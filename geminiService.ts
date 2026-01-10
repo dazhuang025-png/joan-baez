@@ -1,10 +1,7 @@
 
 import { GoogleGenAI } from "@google/genai";
-import { LyricResult, SourceLink } from "../types";
+import { LyricResult, SourceLink, Song } from "../types";
 
-/**
- * 清洗并获取 API Key，防止因复制粘贴带来的空格导致 400 错误
- */
 const getCleanKey = () => {
   const key = process.env.API_KEY;
   return key ? key.trim() : "";
@@ -14,14 +11,12 @@ const CACHE_PREFIX = "jb_archive_";
 
 export const fetchLyricsAndInsights = async (songTitle: string, albumTitle?: string): Promise<LyricResult> => {
   const apiKey = getCleanKey();
-  if (!apiKey) {
-    throw new Error("环境变量 API_KEY 未配置，请在 Vercel 中设置。");
-  }
+  if (!apiKey) throw new Error("API_KEY not configured.");
 
   const ai = new GoogleGenAI({ apiKey });
   const safeTitle = (songTitle || 'unknown').trim();
   const safeAlbum = (albumTitle || 'unknown').trim();
-  const cacheKey = `${CACHE_PREFIX}${safeTitle}_${safeAlbum}`.replace(/\s+/g, '_').toLowerCase();
+  const cacheKey = `${CACHE_PREFIX}lyrics_${safeTitle}_${safeAlbum}`.replace(/\s+/g, '_').toLowerCase();
   
   const cached = localStorage.getItem(cacheKey);
   if (cached) {
@@ -34,7 +29,7 @@ export const fetchLyricsAndInsights = async (songTitle: string, albumTitle?: str
 
   const prompt = `Task: Provide lyrics and analysis for Joan Baez song "${safeTitle}" from album "${safeAlbum}".
   Return JSON: { "lyrics": "...", "translatedLyrics": "...", "meaning": "...", "translatedMeaning": "...", "historicalContext": "...", "translatedHistoricalContext": "..." }.
-  Language: English lyrics, Simplified Chinese for all translations. Use Google Search to ensure accuracy.`;
+  Language: English lyrics, Simplified Chinese for all translations. Use Google Search to ensure accuracy. Include the full, authentic lyrics.`;
 
   try {
     const response = await ai.models.generateContent({
@@ -45,7 +40,7 @@ export const fetchLyricsAndInsights = async (songTitle: string, albumTitle?: str
 
     const text = response.text || "";
     const jsonMatch = text.match(/\{[\s\S]*\}/);
-    if (!jsonMatch) throw new Error("AI 档案读取失败：响应格式不正确。");
+    if (!jsonMatch) throw new Error("Format error in AI response.");
     
     const data = JSON.parse(jsonMatch[0]);
     const sources: SourceLink[] = [];
@@ -74,17 +69,57 @@ export const fetchLyricsAndInsights = async (songTitle: string, albumTitle?: str
   }
 };
 
+export const fetchAlbumTracks = async (albumTitle: string, year: string): Promise<Song[]> => {
+  const cacheKey = `${CACHE_PREFIX}album_${albumTitle.replace(/\s+/g, '_').toLowerCase()}`;
+  const cached = localStorage.getItem(cacheKey);
+  if (cached) {
+    try { return JSON.parse(cached); } catch (e) { localStorage.removeItem(cacheKey); }
+  }
+
+  const apiKey = getCleanKey();
+  if (!apiKey) return [];
+  
+  const ai = new GoogleGenAI({ apiKey });
+  const prompt = `List all songs from Joan Baez's album "${albumTitle}" (${year}). 
+  Return as JSON array: [{ "title": "...", "year": "${year}" }]. 
+  Only return the JSON array, no other text.`;
+
+  try {
+    const response = await ai.models.generateContent({
+      model: 'gemini-3-flash-preview',
+      contents: prompt,
+    });
+    const text = response.text || "";
+    const jsonMatch = text.match(/\[[\s\S]*\]/);
+    if (!jsonMatch) return [];
+    const tracks = JSON.parse(jsonMatch[0]);
+    const result = tracks.map((t: any, i: number) => ({
+      id: `ai-track-${albumTitle}-${i}-${Date.now()}`,
+      title: t.title,
+      albumId: 'unknown',
+      year: t.year || year
+    }));
+    
+    localStorage.setItem(cacheKey, JSON.stringify(result));
+    return result;
+  } catch (e) {
+    console.error("Tracklist Fetch Error:", e);
+    return [];
+  }
+};
+
 export const searchJoanBaezDatabase = async (query: string): Promise<{ title: string; album: string; year: string }[]> => {
   const apiKey = getCleanKey();
   if (!apiKey) return [];
   
   const ai = new GoogleGenAI({ apiKey });
-  const prompt = `Search Joan Baez songs for query: "${query}". Return a JSON array of objects: [{ "title": "...", "album": "...", "year": "..." }]. Only return the JSON.`;
+  const prompt = `Search Joan Baez songs for query: "${query}". Return a JSON array: [{ "title": "...", "album": "...", "year": "..." }]. Use Google Search.`;
   
   try {
     const response = await ai.models.generateContent({
       model: 'gemini-3-flash-preview',
-      contents: prompt
+      contents: prompt,
+      config: { tools: [{ googleSearch: {} }] }
     });
 
     const text = response.text || "";

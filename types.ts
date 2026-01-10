@@ -29,6 +29,14 @@ export interface LyricResult {
   sources: SourceLink[];
 }
 
+export interface Tribute {
+  id: string;
+  title: string;
+  author: string;
+  content: string;
+  date: string;
+}
+
 export interface AppState {
   selectedAlbumId: string | null;
   selectedSong: Song | null;
