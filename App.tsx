@@ -138,20 +138,6 @@ const Sidebar: React.FC<{
             <span className="block text-xs font-medium text-stone-500">献给琼·贝兹 85 岁生日</span>
           </span>
         </button>
-        <button
-          onClick={onSelectGuestbook}
-          className={`mt-2 flex w-full items-center gap-2 rounded-xl border px-4 py-3 text-left text-sm font-bold transition ${
-            view === 'guestbook'
-              ? 'border-amber-700 bg-amber-50 text-amber-900'
-              : 'border-stone-200 bg-white text-stone-700 hover:border-amber-300'
-          }`}
-        >
-          <MessageCircle className="h-4 w-4 shrink-0 text-amber-700" />
-          <span>
-            歌迷留言板
-            <span className="block text-xs font-medium text-stone-500">来都来了，留句话</span>
-          </span>
-        </button>
       </div>
 
       <nav className="flex-1 overflow-y-auto p-4" aria-label="专辑列表">
@@ -184,6 +170,18 @@ const Sidebar: React.FC<{
           </div>
         ))}
       </nav>
+      <div className="border-t border-stone-200 px-6 py-4">
+        <button
+          onClick={onSelectGuestbook}
+          className={`flex items-center gap-1.5 text-xs transition hover:text-amber-800 ${
+            view === 'guestbook' ? 'font-bold text-amber-900' : 'text-stone-500'
+          }`}
+        >
+          <MessageCircle className="h-3.5 w-3.5" />
+          歌迷留言板
+          <span className="text-stone-400">· 来都来了，留句话</span>
+        </button>
+      </div>
     </div>
   );
 };
@@ -233,7 +231,7 @@ const TributePlayer: React.FC = () => {
   );
 };
 
-const TributePanel: React.FC = () => {
+const TributePanel: React.FC<{ onOpenGuestbook?: () => void }> = ({ onOpenGuestbook }) => {
   const [langMode, setLangMode] = useState<LanguageMode>('dual');
   return (
     <main className="h-full overflow-y-auto bg-[#fdf8f0] p-5 md:p-12 lg:p-20">
@@ -287,7 +285,7 @@ const TributePanel: React.FC = () => {
           )}
         </div>
       </article>
-      <SiteFooter />
+      <SiteFooter onOpenGuestbook={onOpenGuestbook} />
     </main>
   );
 };
@@ -453,7 +451,7 @@ const GuestbookAdmin: React.FC = () => {
   );
 };
 
-const SiteFooter: React.FC = () => (
+const SiteFooter: React.FC<{ onOpenGuestbook?: () => void }> = ({ onOpenGuestbook }) => (
   <footer className="mx-auto max-w-5xl px-5 pb-10 pt-2 text-xs leading-relaxed text-stone-500 md:px-10">
     <div className="border-t border-stone-200 pt-6">
       <p className="font-bold text-stone-700">关于本站</p>
@@ -485,6 +483,17 @@ const SiteFooter: React.FC = () => (
         <span className="mx-2 text-stone-300">·</span>
         微信号：sardus
       </p>
+      {onOpenGuestbook && (
+        <p className="mt-3">
+          <button
+            onClick={onOpenGuestbook}
+            className="underline decoration-amber-300 underline-offset-2 transition hover:text-amber-800"
+          >
+            歌迷留言板
+          </button>
+          <span className="text-stone-400"> · 来都来了，留句话</span>
+        </p>
+      )}
       <p className="mt-4 text-center text-stone-400">一个中国小迷弟，为喜欢了很多年的琼·贝兹做的档案。</p>
     </div>
   </footer>
@@ -655,7 +664,7 @@ export default function App() {
         ) : view === 'guestbook' ? (
           <GuestbookPanel />
         ) : view === 'tribute' ? (
-          <TributePanel />
+          <TributePanel onOpenGuestbook={() => { setView('guestbook'); setMobileNavOpen(false); }} />
         ) : selectedTrack !== null ? (
           <main className="flex-1 overflow-y-auto p-5 md:p-10">
             <div className="mx-auto max-w-4xl">
@@ -822,7 +831,7 @@ export default function App() {
                 </article>
               )}
             </div>
-            <SiteFooter />
+            <SiteFooter onOpenGuestbook={() => { setView('guestbook'); setMobileNavOpen(false); }} />
           </main>
         ) : (
           <main className="flex-1 overflow-y-auto">
@@ -881,7 +890,7 @@ export default function App() {
                   </button>
                 ))}
               </div>
-              <SiteFooter />
+              <SiteFooter onOpenGuestbook={() => { setView('guestbook'); setMobileNavOpen(false); }} />
             </div>
           </main>
         )}
