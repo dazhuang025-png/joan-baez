@@ -235,6 +235,11 @@ const TributePanel: React.FC = () => {
           <p className="mt-4 flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-amber-900/60">
             <PenTool className="h-4 w-4" /> By {TRIBUTE.author}
           </p>
+          <div className="mt-6 border-l-2 border-amber-300 pl-4">
+            <p className="serif-font leading-loose text-stone-700">
+              2026年1月9号是我们的民谣女神琼·贝兹85岁的生日，你第一次听到《钻石与铁锈》是在什么时候？那个陪你听歌的人还在吗？想起她，我就会想起希腊电影导演安哲·罗普洛斯和艾莲妮·卡兰德若合作的杰作《永恒与一日》（多像钻石与铁锈啊），于是就以此为题，写下这首歌，遥远的东方的祝福，送给听不到它的Joanie。
+            </p>
+          </div>
           <TributePlayer />
           <div className="mt-8 inline-flex rounded-xl border border-stone-200 bg-stone-100 p-1 shadow-inner">
             {(['en', 'dual', 'zh'] as LanguageMode[]).map((mode) => (
