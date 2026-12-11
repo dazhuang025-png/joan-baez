@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1629,7 +1629,10 @@ export interface EarlyTrackContent {
 export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "joan-baez": "1960 年的首张个人专辑。十九岁的琼抱着吉他，唱的几乎全是流传已久的传统民谣：银匕首、东弗吉尼亚、升起的太阳之屋……这些歌大多已进入公有领域，本站为它们提供完整的中文翻译，让你边听边看懂每一句。",
   "joan-baez-vol-2": "1961 年的第二张专辑，依然以传统民谣为主：芭芭拉·艾伦、樱桃树颂歌、铁路男孩，还有一首法语的《爱情的喜悦》。公有领域的歌在这里有完整中文翻译；两首版权状态待核实的歌，先用逐段大意加原文链接。",
-  "joan-baez-5": "1964 年的《Joan Baez/5》是转折点：她开始唱同时代人的歌——Phil Ochs、Bob Dylan、Johnny Cash，也唱纪念伯明翰教堂爆炸案的《Birmingham Sunday》。受保护的歌本站提供逐段中文大意和原文链接；三首传统民谣则有完整中文翻译。"
+  "joan-baez-5": "1964 年的《Joan Baez/5》是转折点：她开始唱同时代人的歌——Phil Ochs、Bob Dylan、Johnny Cash，也唱纪念伯明翰教堂爆炸案的《Birmingham Sunday》。受保护的歌本站提供逐段中文大意和原文链接；三首传统民谣则有完整中文翻译。",
+  "farewell-angelina": "《Farewell, Angelina》是琼·贝兹1965年10月由 Vanguard 发行的录音室专辑，原版共11首。它是她从纯传统民谣走向当代创作的重要转折：首次加入布鲁斯·兰霍恩的电吉他，全碟收录四首鲍勃·迪伦的歌，其中两首当时迪伦自己的版本尚未正式发行；同时还有伍迪·格思里、皮特·西格、多诺万的作品，法语香颂与德语反战歌，以及两首传统歌曲。封面照片由理查德·阿韦登拍摄。专辑在美国 Billboard 榜单最高达第10位。本站处理方式：A类公有领域歌曲提供完整中文翻译；B/C/D类提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
+  "noel": "《Noël》（1966）是琼·贝兹的第六张录音室专辑、第一张圣诞专辑，由Peter Schickele编曲指挥，首次离开吉他民谣的编制，以羽管键琴、鲁特琴、竖笛与弦乐营造巴洛克式的肃穆氛围。原版LP共17首，其中5首是短小的器乐间奏（《Good King Wenceslas》《Bring a Torch, Jeanette, Isabella》《Angels We Have Heard on High》《Deck the Halls》《Adeste Fidelis》），贝兹并未演唱，本站仍附上这些颂歌的公有领域文本中文译文供对照。她避开轻快商业的圣诞歌，选的多是传统颂歌：从将临期的呼唤、伯利恒婴孩的屠杀，到玛利亚寻找受难的儿子，降生与十字架始终同框。《Ave Maria》与《Cantique de Noël》以德语演唱，《Mary's Wandering》亦为德语，《The Carol of the Birds》献给大提琴家Pablo Casals。版权处理：14首A类（公有领域）给完整中文翻译并注明所据文本与版本差异——其中《The Carol of the Birds》与《Cantique de Noël》她所唱的译词译者未核实，故改据加泰罗尼亚语、法语原词译；2首C类与1首D类只给逐节大意、关键句与外链，不刊载完整原文。",
+  "joan": "《Joan》是琼·贝兹1967年8月发行的第七张录音室专辑，由Peter Schickele编曲指挥。她走出早期一人一吉他的民谣格式，以管弦乐重新诠释当时的流行与摇滚歌曲：Donovan、披头士、Paul Simon、Tim Hardin、Jacques Brel与坡的诗并置，另有她与Nina Dusheck合作的两首歌，以及向亡故妹夫Richard Fariña致意的《Children of Darkness》。反战是全碟的暗线，从《La Colombe》到收尾的《Saigon Bride》；传统民谣《The Greenwood Side》则提醒听众，她的根仍在古老的叙事歌里。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -6645,5 +6648,3507 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       ]
     },
     "lyrics_link": null
+  },
+  "farewell-angelina::Farewell, Angelina": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "Farewell, Angelina",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
+    "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。",
+    "key_line_original": "the sky is on fire and I must go",
+    "key_line_zh": "天空燃着火，我必须走了。",
+    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。",
+    "sources": [
+      "https://www.bobdylan.com/songs/farewell-angelina/",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+      "https://www.shazam.com/song/1791831350/farewell-angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "开场便是一幅失序的图景：象征秩序的钟声被夺走，乐声迟缓，天空仿佛燃烧。叙述者没有解释缘由，只说自己必须追随那声音、必须离去，告别从一开始就带着被迫感。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他劝对方不要愤怒或责怪，也无须证明什么；海边一张空桌已经说明关系与生活的空缺。天空在颤抖，他的离开不是惩罚谁，而是承认局面无法挽回。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "纸牌里的王后与侍从离场，大批流浪者穿过守卫，曾经热闹的位置换了主人。世界像一局被打乱的牌，他说不久后再见，却更像给告别留一句体面的空话。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "斜眼海盗在阳光下开枪取乐，邻居还为每一声枪响喝彩。暴力被当成娱乐，天空也随之变色；他意识到再停留只会更危险，必须尽快脱身。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "怪兽与小精灵在屋顶跳着旧式探戈，化妆师替死者合上眼睛，以免场面难堪。荒诞与死亡被粉饰成表演，天空也像感到羞耻，他只能赶快离开这场闹剧。"
+      },
+      {
+        "label_zh": "第六节",
+        "meaning_zh": "最后枪声、投石与绑在时钟上的炸弹一起出现，时间本身也被武器化。他任人给他安任何名字，只求去一个安静的地方；天空已经爆发，告别至此再无回旋。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/farewell-angelina/",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+    }
+  }
+,
+  "farewell-angelina::Daddy, You Been on My Mind": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "Daddy, You Been on My Mind",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "分手后仍时常想起对方，却坚持这不是哀求、不是忘不掉，只是一个人心里留下的惦念。",
+    "interpretation_zh": "迪伦原作题为《Mama, You Been on My Mind》，1964年写成，自己的版本直到1991年才正式发行；贝兹把称呼改成 Daddy 后唱进这张专辑，是这首歌早期最重要的商业录音之一。歌的动人处在分寸感：她反复声明不惹麻烦、不纠缠、不自怜，也不在乎对方如今与谁在一起，可每一节又回到那句惦念。越是说得轻描淡写，越显出放不下。贝兹清亮而带一点倔强的嗓音，把这种体面与不甘唱得格外真实。",
+    "key_line_original": "Daddy, you been on my mind",
+    "key_line_zh": "亲爱的，我一直惦记着你。",
+    "listening_note_zh": "听她每次唱到惦念那句时的停顿，像把话说出口又收回一半。",
+    "sources": [
+      "https://www.bobdylan.com/songs/mama-you-been-my-mind/",
+      "https://en.wikipedia.org/wiki/Mama,_You_Been_on_My_Mind",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她把这份想念归因于阳光、天气或自己正站在的十字路口，仿佛只是环境使然。找了许多外在理由之后，她还是承认：对方确实一直在她心头。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她急忙澄清自己不是来找麻烦，也不是哀求复合，更没有整夜在屋里痛苦徘徊。否认得越完整，越像在说服自己，而非说服对方，分寸里全是倔强。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她说自己的思绪也许混乱狭窄，但对方去过哪里、明天与谁醒来，她都不想过问。这种故作不在乎，与始终惦记形成全歌最微妙的矛盾。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "她不要求对方回答是或否，也明白自己没有立场安排对方的去处。她只是在心里低声呼吸，假装不知道自己其实什么都明白，也什么都放不下。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "结尾她想象对方清晨照镜子时身边没有她，并好奇对方能否像她看他那样清楚地看见自己。惦念最终变成一种更深的理解，而非占有，这正是全歌的温柔之处。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版，原题 Mama）",
+      "url": "https://www.bobdylan.com/songs/mama-you-been-my-mind/",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站以原题 Mama, You Been On My Mind 载完整歌词；琼版把 Mama 改为 Daddy，末节人称亦相应调整，其余内容基本一致。"
+    }
+  }
+,
+  "farewell-angelina::It's All Over Now, Baby Blue": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "It's All Over Now, Baby Blue",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "对 Baby Blue 的决绝告别：带上能带走的，离开旧生活，因为一切已经结束，只能重新开始。",
+    "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。",
+    "key_line_original": "it's all over now, Baby Blue",
+    "key_line_zh": "一切都结束了，宝贝蓝。",
+    "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。",
+    "sources": [
+      "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+      "https://en.wikipedia.org/wiki/It's_All_Over_Now,_Baby_Blue",
+      "https://www.shazam.com/song/295743821/its-all-over-now-baby-blue"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "开场就是逐客令：现在必须走，只能带走自以为能留下的东西，而且要快。持枪的孤儿与走来的圣徒同时出现，旧世界既危险又像在举行一场审判。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "公路属于敢赌的人，叙述者劝对方凭直觉上路，把偶然得来的经验当行囊。空手的画家在床单上涂抹怪图案，连天空都在脚下折叠，熟悉的住所已不再可靠。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "晕船的水手与驯鹿军队都在往家走，刚离开的恋人带走了地板上的毯子，连地毯都在移动。所有依托都在撤退，留下的人只能承认关系与时代一同结束。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "最后他劝对方抛下垫脚石与已逝之人，因为死者不会跟随；门口敲门的流浪汉穿着他旧日的衣服，像过去的自己找上门来。划一根火柴，重新开始，是唯一的出路。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+    }
+  }
+,
+  "farewell-angelina::The Wild Mountain Thyme": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "The Wild Mountain Thyme",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "Francis McPeake (adaptation)",
+      "Robert Tannahill (source poem)"
+    ],
+    "language": "en",
+    "theme_zh": "夏日里邀请姑娘同去采野山百里香，在石楠花丛中许下朴素而长久的相伴。",
+    "interpretation_zh": "这首歌的源头是苏格兰诗人坦纳希尔19世纪初的《The Braes of Balquhither》，贝尔法斯特音乐家弗朗西斯·麦克皮克在20世纪50年代将其改编成如今广为流传的版本，并主张过版权；因此本站按受保护作品处理，只给大意与外链。歌里没有城堡与财富，只有夏日、清泉、花与反复的邀请。贝兹唱得轻盈舒展，低音提琴衬托下，副歌像一群人边走边唱。最后一节谈到真爱离去便再寻他人，听来洒脱，细想却藏着民歌特有的生命韧性。",
+    "key_line_original": "Will ye go, lassie, go?",
+    "key_line_zh": "姑娘，你愿意跟我去吗？",
+    "listening_note_zh": "听副歌的集体感：它不像独唱情歌，更像邀人一起走进山野。",
+    "sources": [
+      "https://music.apple.com/ca/song/the-wild-mountain-thyme/712077372",
+      "https://en.wikipedia.org/wiki/Wild_Mountain_Thyme",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "夏天将至，树木开花，野山百里香在盛开的石楠丛中生长。叙述者向姑娘发出邀请，季节与山野本身就是最有力的说辞，仿佛不去便辜负了好时光。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他提议大家一起去，在石楠花丛中采摘野山百里香，并反复问姑娘愿不愿意同行。邀请从两个人的私语扩大成众人的同游，爱情因此显得坦荡而明亮。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他许诺在清澈的泉边为爱人搭一座凉棚，再把山间的花都堆放在上面。没有贵重聘礼，只有亲手营造的居所与满山的花，朴素却郑重而真诚。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他说若真爱离去，自己终会再找到另一个人，一同去采那山野百里香。这一节常被看作后来添入的转折：失去之后生活仍要继续，山花年年还会开。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，琼·贝兹版）",
+      "url": "https://music.apple.com/ca/song/the-wild-mountain-thyme/712077372",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开验证：页面为 The Wild Mountain Thyme by Joan Baez，标注1965年、时长4:37，属本专辑；歌词正文在 Apple Music 应用内显示。D类按受保护处理。"
+    }
+  }
+,
+  "farewell-angelina::Ranger's Command": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "Ranger's Command",
+    "category": "B",
+    "songwriters": [
+      "Woody Guthrie"
+    ],
+    "language": "en",
+    "theme_zh": "牛仔的律令是握紧枪、绝不逃跑；一位无名姑娘在盗牛贼夜袭时双枪迎战，成为全歌的英雄。",
+    "interpretation_zh": "伍迪·格思里根据传统牛仔民谣《The Fair Maid on the Plains》一类素材改写了这首歌，原版唱片封套也注明了这一来源。故事很短，却把西部神话翻了个面：发号施令、冲在最前面的不是牛仔头领，而是那位被邀去赶牛的姑娘。她愿意同行、愿意喝苦酒，夜里盗贼来袭时又第一个起身。贝兹以柔和的嗓音唱这首枪与土地的歌，少了粗粝，多了抒情，反而让姑娘的勇敢显得格外醒目，也呼应了她一生对女性力量的关注。",
+    "key_line_original": "fight for your land",
+    "key_line_zh": "为你们的土地而战。",
+    "listening_note_zh": "留意最后一节姑娘发令时，贝兹的语气如何从叙事变成号召。",
+    "sources": [
+      "https://woodyguthrie.org/Lyrics/Rangers_Command.htm",
+      "https://secondhandsongs.com/work/141984/all",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者召集各地的牛仔，要教他们巡逻队的律令：握住六响枪，只要枪里还有子弹就绝不逃跑。这既是行规，也是全歌反复回响的誓言。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他遇见一位不知姓名的姑娘，邀她一同去赶牛；她爽快答应，说愿意去寒冷的牛群营地，也愿意喝那杯苦酒。她的干脆为后面的英勇埋下伏笔。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "秋天他们赶着肥牛上路，盗牛贼却在深夜突袭。姑娘从温暖的被窝中起身迎战，毫不迟疑，故事的中心一下子从牛仔转到了她身上，令人措手不及。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "她双手各握一支枪，号召牛仔们为自己的土地而战、绝不退缩。开头的律令由她亲口重申，英雄形象就此完成，也让誓言有了具体的执行者。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Woody Guthrie 官方站，作者版）",
+      "url": "https://woodyguthrie.org/Lyrics/Rangers_Command.htm",
+      "provider": "Woody Guthrie official site",
+      "version": "Woody Guthrie (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题为 Ranger's Command by Woody Guthrie，载完整歌词与版权行；琼版个别措辞略有不同。"
+    }
+  }
+,
+  "farewell-angelina::Colours": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "Colours",
+    "category": "C",
+    "songwriters": [
+      "Donovan"
+    ],
+    "language": "en",
+    "theme_zh": "用黄色、绿色与蓝色描绘清晨醒来时所爱之人与世界，爱意最终落到对自由的谨慎理解上。",
+    "interpretation_zh": "这是苏格兰歌手多诺万1965年的作品，与《Baptism》专辑里叶夫图申科的同名诗作毫无关系，勿混淆。多诺万说这首歌是录音时即兴写成的，结构简单得像儿歌：每节一种颜色，配上清晨醒来的重复句。贝兹的版本加入电吉他，节奏轻快，是全碟最明亮的一首。歌词表面只谈发色、天空与庄稼，深处却在最后一节转弯——自由这个词不能轻易出口，因为它总让他想起被爱过的时光。简单与深情并存，正是它的魅力。",
+    "key_line_original": "Freedom is a word I rarely use",
+    "key_line_zh": "自由，是我很少轻易说出口的词。",
+    "listening_note_zh": "听每节颜色递进时编曲的轻快感，以及最后一节语气如何沉下来。",
+    "sources": [
+      "https://www.luckyvoicekaraoke.com/sing/songs/10578-donovan/colours-karaoke",
+      "https://en.wikipedia.org/wiki/Colours_(Donovan_song)",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "黄色是真爱头发的颜色；清晨两人一同醒来，是他最喜欢的时刻。爱情先落在最亲近、最具体的细节上，画面温暖而日常，毫无距离感。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "绿色是晨光中闪亮庄稼的颜色，醒来的时刻依旧最值得珍惜。视线从爱人扩展到田野，整个清晨的世界都被爱意照亮，连田野也成了情话的一部分。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "蓝色是天空的颜色，同样在清晨醒来时被看见。发色、庄稼、天空由近及远，构成一幅层次分明的晨景，歌的色彩也随之层层打开、愈发明亮。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "见到她时心里涌起柔和安宁的感觉，那仍是他最喜欢的时刻。颜色退到背景，情绪本身成为主题，简单的一句哼唱里全是满足，不需要更多言语来证明。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "他说自由这个词自己很少不假思索地使用，因为一说起它，就会想起曾经被爱的时光。结尾为轻快的情歌添上一层回望：自由与被爱，原来并不矛盾。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Lucky Voice，原唱 Donovan 版）",
+      "url": "https://www.luckyvoicekaraoke.com/sing/songs/10578-donovan/colours-karaoke",
+      "provider": "Lucky Voice Karaoke",
+      "version": "Donovan (original artist)",
+      "language": "en",
+      "notes": "已打开验证：页面标题为 Colours lyrics - Donovan，载完整英文歌词（卡拉OK分音节排版）。未找到可信的琼版歌词直达页，故用原唱版；琼版节序与原唱基本一致，绿与蓝两节顺序可能互换。"
+    }
+  }
+,
+  "farewell-angelina::A Satisfied Mind": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "A Satisfied Mind",
+    "category": "B",
+    "songwriters": [
+      "Joe \"Red\" Hayes",
+      "Jack Rhodes"
+    ],
+    "language": "en",
+    "theme_zh": "真正的富有不是金钱名望，而是拥有一颗知足的心；钱买不回青春、朋友与温暖的心。",
+    "interpretation_zh": "这首乡村歌曲由乔·“雷德”·海斯与杰克·罗兹写成，海斯说歌里的话多来自母亲平日的教诲，标题则源于岳父一句“世上最富有的人，是知足的人”。1955年波特·瓦格纳的版本登上乡村榜首位，此后被无数歌手翻唱。贝兹把它唱成近乎福音歌的沉思，曼陀林与电吉他轻轻衬托，高音在最后一节尤其动人。她唱的不是说教，而是一个看透得失的人的自白：失去一切之后，反而更富有。这也是她走向乡村曲目的重要一步。",
+    "key_line_original": "money won't buy back your youth",
+    "key_line_zh": "金钱买不回你的青春。",
+    "listening_note_zh": "留意最后一节她如何把知足唱成临终的安宁，而非口号。",
+    "sources": [
+      "https://www.shazam.com/en-gb/song/394729447/a-satisfied-mind",
+      "https://en.wikipedia.org/wiki/A_Satisfied_Mind",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "人们常说若有别人的钱，就能按自己的方式生活；但他们不知道，十个富人里也难找到一个真正知足。开场便把财富与满足划清界限，为后面的人生自述定下基调。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "叙述者自述曾拥有财富与名声，足以在人生游戏中起步，却突然失去每一分钱。意外的是，他说自己如今反而更富有，因为他有了知足的心。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "金钱买不回老去的青春、孤独时的朋友，也暖不了一颗变冷的心。与知足者相比，最富有的人有时也像乞丐——这是全歌最核心的价值判断。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "当生命走到尽头，他终将离开亲友与这个世界，但有一件事确定无疑：他会带着知足的心离开。知足至此从生活智慧升华为面对死亡的坦然。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Hamilton Camp 版）",
+      "url": "https://www.shazam.com/en-gb/song/394729447/a-satisfied-mind",
+      "provider": "Shazam (Apple)",
+      "version": "Hamilton Camp (other version)",
+      "language": "en",
+      "notes": "已打开验证：页面为 A Satisfied Mind - Hamilton Camp，标注词曲作者 Jack Rhodes、Joe Hayes，载完整歌词。未找到可信的琼版歌词直达页，故用此正规平台的其他版本，歌词与琼版基本一致。"
+    }
+  }
+,
+  "farewell-angelina::The River in the Pines": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "The River in the Pines",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "玛丽与河上小伙子查理春天成婚，查理却在威斯康星的急流中丧生，两人最终同葬于奇珀瓦河畔的孤坟。",
+    "interpretation_zh": "这是全碟最接近贝兹早期风格的一首：传统美国民谣，吉他伴奏简单，叙事却完整而残酷。春天的新婚与秋天的归期承诺形成对照，承诺越具体，死亡越猝不及防。歌里没有哭喊，查理的遗体被静静发现，结尾只剩放排人年年在坟上种野花；玛丽如何死去并未明说，“两个年轻恋人的坟”一句便把一切补完。贝兹唱得像在讲述一个流传已久的地方传说，悲伤被时间磨得光滑，却依然锋利。",
+    "key_line_original": "From the river in the pines",
+    "key_line_zh": "来自松林中的那条河。",
+    "listening_note_zh": "听每节末尾那句地名式的收束，如何把爱情、死亡与河流绑在一起。",
+    "sources": [
+      "https://www.traditionalmusic.co.uk/baez/pdf/the_river_in_the_pines-joan-baez.pdf",
+      "https://www.shazam.com/song/1837247725/the-river-in-the-pines-remastered-2025",
+      "https://www.library.wisc.edu/news/2017/07/20/pinery-boys-songs-and-songcatching-in-the-lumberjack-era/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统美国民谣，写威斯康星州奇珀瓦河一带伐木放排者的悲剧；早期民歌索引曾指向 Rickaby、Lomax 等人的伐木歌收藏，确切源头与作者未核实。底层文本属公有领域。",
+      "verse_selection_note_zh": "以下按与贝兹演唱对应的传统四节文本完整翻译（每节八行）；其他版本在措辞与细节上可能有出入，不声称与录音逐字完全一致。玛丽之死歌中并未明说，只由结尾“两个年轻恋人的坟”暗示。",
+      "source_url": "https://www.traditionalmusic.co.uk/baez/pdf/the_river_in_the_pines-joan-baez.pdf",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Oh, Mary was a maiden",
+              "zh": "哦，玛丽还是个少女，"
+            },
+            {
+              "original": "When the birds began to sing.",
+              "zh": "那时鸟儿开始歌唱；"
+            },
+            {
+              "original": "She was sweeter than the blooming rose",
+              "zh": "她比盛开的玫瑰更甜美，"
+            },
+            {
+              "original": "So early in the spring.",
+              "zh": "在那早春时节。"
+            },
+            {
+              "original": "Her thoughts were gay and happy",
+              "zh": "她的心思欢快而明亮，"
+            },
+            {
+              "original": "And the morning gay and fine,",
+              "zh": "清晨也明媚美好，"
+            },
+            {
+              "original": "For her lover was a river boy",
+              "zh": "因为她的恋人是个河上的小伙子，"
+            },
+            {
+              "original": "From the river in the pines.",
+              "zh": "来自松林中的那条河。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Now Charlie, he got married",
+              "zh": "如今查理娶了他的玛丽，"
+            },
+            {
+              "original": "To his Mary in the spring",
+              "zh": "就在那个春天，"
+            },
+            {
+              "original": "When the trees were budding early",
+              "zh": "树木早早发芽，"
+            },
+            {
+              "original": "And the birds began to sing.",
+              "zh": "鸟儿开始歌唱的时候。"
+            },
+            {
+              "original": "But early in the autumn",
+              "zh": "但他说，到了初秋，"
+            },
+            {
+              "original": "When the fruit is in the wine,",
+              "zh": "当果实酿成酒时，"
+            },
+            {
+              "original": "I'll return to you, my darling",
+              "zh": "我会回到你身边，我的爱人，"
+            },
+            {
+              "original": "From the river in the pines.",
+              "zh": "从松林中的那条河回来。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "It was early in the morning",
+              "zh": "那是一个清晨，"
+            },
+            {
+              "original": "In Wisconsin's dreary clime",
+              "zh": "在威斯康星阴沉的土地上，"
+            },
+            {
+              "original": "When he rode the fatal rapids",
+              "zh": "他乘着木排冲下致命的急流，"
+            },
+            {
+              "original": "For that last and fatal time.",
+              "zh": "那是最后一次，也是致命的一次。"
+            },
+            {
+              "original": "They found his body lying",
+              "zh": "人们发现他的遗体躺在"
+            },
+            {
+              "original": "On the rocky shore below",
+              "zh": "下游岩石嶙峋的岸边，"
+            },
+            {
+              "original": "Where the silent water ripples",
+              "zh": "那里寂静的水面泛着涟漪，"
+            },
+            {
+              "original": "And the whispering cedars blow.",
+              "zh": "雪松在风中低语。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Now every raft of lumber",
+              "zh": "如今每一排顺流而下的木材，"
+            },
+            {
+              "original": "That comes down the Chippewa,",
+              "zh": "沿着奇珀瓦河漂来时，"
+            },
+            {
+              "original": "There's a lonely grave that's",
+              "zh": "都会经过一座孤坟，"
+            },
+            {
+              "original": "Visited by drivers on their way",
+              "zh": "放排人路过时总会去看望；"
+            },
+            {
+              "original": "They plant wild flowers upon it",
+              "zh": "他们在坟上种下野花，"
+            },
+            {
+              "original": "In the morning fair and fine.",
+              "zh": "在明媚美好的清晨。"
+            },
+            {
+              "original": "'Tis the grave of two young lovers",
+              "zh": "那是两个年轻恋人的坟墓，"
+            },
+            {
+              "original": "From the river in the pines.",
+              "zh": "来自松林中的那条河。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "farewell-angelina::Pauvre Ruteboeuf": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "Pauvre Ruteboeuf",
+    "category": "C",
+    "songwriters": [
+      "Léo Ferré",
+      "Rutebeuf (poem)"
+    ],
+    "language": "fr",
+    "theme_zh": "中世纪诗人哀叹朋友被风吹散、爱情已死、贫困与冬天步步紧逼，只剩对明天的微弱希望。",
+    "interpretation_zh": "13世纪诗人吕特伯夫的原诗早已进入公有领域，但贝兹唱的是法国香颂大师莱奥·费雷1955年的谱曲改编：费雷从《吕特伯夫的哀歌》与《冬天的赌局》等诗中选取段落，改写成现代法语并谱曲。因此本站不全文翻译费雷版，只给逐段大意与法语歌词外链。歌中反复出现的风，既是冬天的寒风，也是时间本身——朋友、爱情、叶子都被它带走。贝兹用法语演唱，咬字清晰而克制，让七百年前的贫困与孤独听来毫无隔阂，结尾那点希望也因此格外珍贵。",
+    "key_line_original": "Que sont mes amis devenus",
+    "key_line_zh": "我的朋友们都到哪里去了？",
+    "listening_note_zh": "留意风的意象每次回来时，贝兹的语气如何从追问变成认命。",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Pauvre_Rutebeuf",
+      "https://en.wikipedia.org/wiki/Rutebeuf",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "诗人追问：那些曾与他亲近、被他深爱的朋友都去了哪里？他们凋零散去，他猜是被风带走了，并断言爱情已经死去。开场便是失去一切的哀叹。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他说那些朋友是被风卷走的友谊，风曾在他门前呼啸，就这样把他们带走。风在这里既是自然之力，也是命运无情的象征，反复出现，挥之不去。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "时光让树木落叶，枝头再无一片叶子能不坠地；贫困从四面八方与他为敌，在冬天把他击倒。他甚至不愿讲述自己如何落到羞耻的地步、又是何种方式。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "开头的追问再次响起：朋友何在、爱情已死。重复不是修辞，而是困境的写照——问了又问，答案始终相同，只有风声作答，令人窒息。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他说祸不单行，该来的不幸都已降临；上天给了他贫乏的才智、贫乏的记忆与微薄的收入，北风还直扑他的身体。粗俗而真实的一笔，让哀歌有了血肉。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌之后只剩一句：对明天的希望，就是他的节日。在朋友、爱情与财产尽失之后，希望成了唯一的庆典，微弱却没有熄灭，仍在发光。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整法语歌词（维基百科法语条目，Léo Ferré 版）",
+      "url": "https://fr.wikipedia.org/wiki/Pauvre_Rutebeuf",
+      "provider": "Wikipedia (fr)",
+      "version": "Léo Ferré (original artist)",
+      "language": "fr",
+      "notes": "已打开验证：法语条目 Pauvre Rutebeuf 载费雷版完整法语歌词，并说明其取材于吕特伯夫两首诗、经费雷改写。专辑拼作 Ruteboeuf，条目拼作 Rutebeuf。未找到 Shazam/Apple 琼版歌词直达页。"
+    }
+  }
+,
+  "farewell-angelina::Sagt Mir wo die Blumen sind": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "Sagt Mir wo die Blumen sind",
+    "category": "C",
+    "songwriters": [
+      "Pete Seeger",
+      "Max Colpet (German lyrics)"
+    ],
+    "language": "de",
+    "theme_zh": "花、姑娘、男人、士兵、坟墓层层追问，战争的循环在德语演唱中更显沉重：人们何时才能明白？",
+    "interpretation_zh": "这是皮特·西格《Where Have All the Flowers Gone?》的德语版。原曲1955年写成，后经乔·希克森补写成如今的循环结构；德语歌词一般归于马克斯·科尔佩特，玛莲娜·迪特里希1962年的演唱使其广为人知——本站版权普查时德语译者未署名，Shazam 等来源则标注科尔佩特，专辑本身只署西格，故此处并列并注明存疑。贝兹用德语唱这首反战歌，在1965年本身就是一种姿态：用曾经发动战争的语言，唱战争如何吞噬一代代人。她的演唱庄重缓慢，每句追问都像敲钟。",
+    "key_line_original": "Wann wird man je verstehen?",
+    "key_line_zh": "人们究竟何时才能明白？",
+    "listening_note_zh": "听五轮追问如何首尾相接成环，最后一轮回到花时语气有何不同。",
+    "sources": [
+      "https://www.shazam.com/song/712077394/sagt-mir-wo-die-blumen-sind",
+      "https://en.wikipedia.org/wiki/Max_Colpet",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "歌者问花都到哪里去了、发生了什么；原来姑娘们很快把花摘走了。随即是全歌的灵魂之问：人们究竟何时才能明白？天真的问题里藏着不祥，听众的笑意也随之收敛。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "接着问姑娘们去了哪里；原来男人们很快把她们带走了。追问的对象逐层推进，听众开始意识到这不是田园小调，而是一条通向战争的链条。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "再问男人们去了哪里；原来他们出发了，战争开始了。至此答案揭晓：花与姑娘的消失，最终都与男人们奔赴战场相连，链条至此完全显露出来。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "再问士兵们去了哪里；原来风正吹过他们的坟墓。没有凯旋，没有归来，只有坟头上的风，战争的代价被一句平静的画面说尽，无须渲染。"
+      },
+      {
+        "label_zh": "第五节与回环",
+        "meaning_zh": "最后问坟墓去了哪里；原来花在夏风中重新开放。于是问题回到开头的花，循环重新开始——若人们仍不明白，同样的悲剧还会重演，这正是反战歌的警告。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整德语歌词（Shazam，琼·贝兹版）",
+      "url": "https://www.shazam.com/song/712077394/sagt-mir-wo-die-blumen-sind",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "language": "de",
+      "notes": "已打开验证：页面为 Sagt Mir Wo Die Blumen Sind - Joan Baez，载完整德语歌词；搜索结果标注词作者含 Max Colpet。页面现显示2025年重制版标题，歌词与1965年版一致。"
+    }
+  }
+,
+  "farewell-angelina::A Hard Rain's A-Gonna Fall": {
+    "album": "Farewell, Angelina",
+    "album_year": 1965,
+    "title": "A Hard Rain's A-Gonna Fall",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "蓝眼睛的儿子走遍雾山、死海与墓园，带回关于暴力、饥饿与谎言的见闻，并誓言在暴雨来临前把一切说出来。",
+    "interpretation_zh": "迪伦1962年写下这首歌，常被与古巴导弹危机及核战阴影联系起来，但歌词的野心远不止于时事：它借用传统民谣《Lord Randall》的问答形式，把整个时代的苦难装进五轮追问。贝兹1965年的版本长达七分半钟，是全碟的压轴与高峰；电吉他与低音提琴衬托下，她以近乎圣歌的平稳唱出末日图景，不煽情、不退缩。最后一节从见证转为行动——回去、讲述、歌唱——也正是贝兹本人一生的写照。",
+    "key_line_original": "it's a hard rain's a-gonna fall",
+    "key_line_zh": "一场暴雨即将落下。",
+    "listening_note_zh": "听五轮问答的累积感：每轮副歌回来时，分量都比上一轮更重。",
+    "sources": [
+      "https://www.bobdylan.com/songs/hard-rains-gonna-fall",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+      "https://www.qobuz.com/us-en/album/farewell-angelina-joan-baez/0015707970150"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：去过哪里",
+        "meaning_zh": "母亲般的声音追问蓝眼睛的儿子去过哪里；他说自己跌跌撞撞走过雾气弥漫的群山、弯曲的公路、悲伤的森林与死寂的海洋，甚至深入墓园之口。旅程一开始就带着死亡气息。"
+      },
+      {
+        "label_zh": "第二节：看见什么",
+        "meaning_zh": "他看见被野狼围困的新生儿、无人行走的钻石公路、滴血的黑枝、锤子流血的人们、被水淹没的白梯、舌头断裂的言说者，以及孩童手中的枪与利剑。所见皆是暴力与失语。"
+      },
+      {
+        "label_zh": "第三节：听见什么",
+        "meaning_zh": "他听见雷声警告、能淹没世界的巨浪、鼓手燃烧的双手、无人倾听的低语、挨饿者与大笑者、死在沟渠里的诗人，以及小丑在巷中哭泣。世界在喧嚣中彼此隔绝。"
+      },
+      {
+        "label_zh": "第四节：遇见谁",
+        "meaning_zh": "他遇见死马旁的孩子、遛黑狗的白人、身体燃烧的女子、递给他彩虹的女孩、为爱受伤的人与满怀仇恨的人。苦难与微光并存，彩虹是全歌少有的希望象征。"
+      },
+      {
+        "label_zh": "第五节：将要做什么",
+        "meaning_zh": "他说要在暴雨落下前回去，走进最深的黑森林，那里人很多却双手空空，毒药污染水源，家园与监狱相连。他要把所见所闻讲述、思考、说出并歌唱，直到沉入海洋为止。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/hard-rains-gonna-fall",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题为 A Hard Rain's A-Gonna Fall，载完整英文歌词及版权行。"
+    }
+  }
+,
+  "noel::O Come, O Come, Emmanuel": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "O Come, O Come, Emmanuel",
+    "category": "A",
+    "songwriters": [
+      "Traditional",
+      "John Mason Neale (English translation)"
+    ],
+    "language": "en",
+    "theme_zh": "被掳的以色列在幽暗中呼唤以马内利来临，副歌以“欢喜”回应长久的等待。",
+    "interpretation_zh": "这首将临期颂歌源于中世纪拉丁文“大对经”，以智慧、晨星、大卫之钥等称号逐一呼唤基督；现行曲调多与15世纪法国方济各会曲调相连。John Mason Neale于1851年前后译成英文，卒于1866年，译文已入公有领域。歌中以色列的被掳既指古代流亡，也成为一切在黑暗中等待拯救者的形象。贝兹以它开场，先把整张专辑定在肃穆、克制的将临期气氛里，而非节日的热闹。",
+    "key_line_original": "Rejoice! Rejoice! Emmanuel shall come to thee, O Israel.",
+    "key_line_zh": "欢喜吧！欢喜吧！以色列啊，以马内利必来到你这里。",
+    "listening_note_zh": "听副歌的“Rejoice”如何不张扬地抬起，像黑暗中先亮起的一点光。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "拉丁圣诗源于中世纪将临期大对经，Neale英译（卒1866）为公有领域文本，本站据此译成中文。",
+      "verse_selection_note_zh": "以下译 commonly sung 的五节（以马内利、智慧、晨星、大卫之钥、列国所慕）；另有版本节数与次序不同，不声称与录音逐节完全一致。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "O come, O come, Emmanuel,",
+              "zh": "来吧，来吧，以马内利，"
+            },
+            {
+              "original": "And ransom captive Israel,",
+              "zh": "救赎被掳的以色列，"
+            },
+            {
+              "original": "That mourns in lonely exile here,",
+              "zh": "他们在此孤单流亡、哀哭，"
+            },
+            {
+              "original": "Until the Son of God appear.",
+              "zh": "直到神的儿子显现。"
+            },
+            {
+              "original": "Rejoice! Rejoice! Emmanuel",
+              "zh": "欢喜吧！欢喜吧！以马内利"
+            },
+            {
+              "original": "Shall come to thee, O Israel.",
+              "zh": "必来到你这里，以色列啊。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "O come, Thou Wisdom from on high,",
+              "zh": "来吧，你这从高天而来的智慧，"
+            },
+            {
+              "original": "Who orderest all things mightily;",
+              "zh": "你以大能安排万事；"
+            },
+            {
+              "original": "To us the path of knowledge show,",
+              "zh": "向我们指示知识的道路，"
+            },
+            {
+              "original": "And teach us in her ways to go.",
+              "zh": "教我们行在她的道中。"
+            },
+            {
+              "original": "Rejoice! Rejoice! Emmanuel",
+              "zh": "欢喜吧！欢喜吧！以马内利"
+            },
+            {
+              "original": "Shall come to thee, O Israel.",
+              "zh": "必来到你这里，以色列啊。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "O come, Thou Dayspring, come and cheer",
+              "zh": "来吧，你这晨光，来安慰"
+            },
+            {
+              "original": "Our spirits by Thine advent here;",
+              "zh": "我们因你降临而振奋的心灵；"
+            },
+            {
+              "original": "Disperse the gloomy clouds of night,",
+              "zh": "驱散黑夜阴沉的云雾，"
+            },
+            {
+              "original": "And death's dark shadows put to flight.",
+              "zh": "使死亡的幽暗阴影逃遁。"
+            },
+            {
+              "original": "Rejoice! Rejoice! Emmanuel",
+              "zh": "欢喜吧！欢喜吧！以马内利"
+            },
+            {
+              "original": "Shall come to thee, O Israel.",
+              "zh": "必来到你这里，以色列啊。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "O come, Thou Key of David, come,",
+              "zh": "来吧，你这大卫的钥匙，来吧，"
+            },
+            {
+              "original": "And open wide our heavenly home;",
+              "zh": "敞开我们天上的家乡；"
+            },
+            {
+              "original": "Make safe the way that leads on high,",
+              "zh": "使通往高天的道路平安，"
+            },
+            {
+              "original": "And close the path to misery.",
+              "zh": "关闭通往苦难的小径。"
+            },
+            {
+              "original": "Rejoice! Rejoice! Emmanuel",
+              "zh": "欢喜吧！欢喜吧！以马内利"
+            },
+            {
+              "original": "Shall come to thee, O Israel.",
+              "zh": "必来到你这里，以色列啊。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "O come, Desire of nations, bind",
+              "zh": "来吧，列国所慕慕的，"
+            },
+            {
+              "original": "All peoples in one heart and mind;",
+              "zh": "将万民结为一心一意；"
+            },
+            {
+              "original": "Bid envy, strife and quarrels cease;",
+              "zh": "叫嫉妒、纷争与吵闹止息；"
+            },
+            {
+              "original": "Fill the whole world with heaven's peace.",
+              "zh": "以天上的平安充满全世界。"
+            },
+            {
+              "original": "Rejoice! Rejoice! Emmanuel",
+              "zh": "欢喜吧！欢喜吧！以马内利"
+            },
+            {
+              "original": "Shall come to thee, O Israel.",
+              "zh": "必来到你这里，以色列啊。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Coventry Carol": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Coventry Carol",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "伯利恒的母亲们唱着摇篮曲，哀悼希律王下令屠杀的婴孩。",
+    "interpretation_zh": "这首16世纪英国颂歌出自考文垂的神秘剧《裁缝与剪工》，剧中妇女在得知希律要杀婴孩后唱起这首“摇篮曲”。它表面是哄睡，实则是预先的挽歌：姐妹们彼此提醒，孩子将被夺走。副歌的“lully, lullay”是摇篮声，也是哭声。贝兹把它放在开场之后，使圣诞叙事一开始就带着暴力与哀伤，这正是《Noël》拒绝甜腻的底色——降生与屠杀同夜发生。",
+    "key_line_original": "Bye bye, lully, lullay",
+    "key_line_zh": "睡吧，睡吧，啦啦，啦啦。",
+    "listening_note_zh": "留意摇篮曲的柔和与歌词的残酷之间的落差。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "16世纪英国传统颂歌，源于考文垂神秘剧，文本已入公有领域。",
+      "verse_selection_note_zh": "以下译通行的三节加副歌。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Lully, lullay, thou little tiny child,",
+              "zh": "啦啦，啦啦，你这小小的婴孩，"
+            },
+            {
+              "original": "Bye bye, lully, lullay.",
+              "zh": "睡吧，睡吧，啦啦，啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "O sisters too, how may we do,",
+              "zh": "啊，姐妹们，我们该怎么办，"
+            },
+            {
+              "original": "For to preserve this day",
+              "zh": "才能保全这一天——"
+            },
+            {
+              "original": "This poor youngling for whom we sing,",
+              "zh": "这可怜的幼童，我们为他歌唱，"
+            },
+            {
+              "original": "Bye bye, lully, lullay.",
+              "zh": "睡吧，睡吧，啦啦，啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Herod the king, in his raging,",
+              "zh": "希律王在他的狂怒中，"
+            },
+            {
+              "original": "Charged he hath this day",
+              "zh": "今日下令，"
+            },
+            {
+              "original": "His men of might, in his own sight,",
+              "zh": "叫他手下的勇士在他眼前"
+            },
+            {
+              "original": "All young children to slay.",
+              "zh": "杀尽所有幼童。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "That woe is me, poor child for thee,",
+              "zh": "我真悲伤，可怜的孩子，为你悲伤，"
+            },
+            {
+              "original": "And ever morn and day",
+              "zh": "每一个清晨与白昼，"
+            },
+            {
+              "original": "For thy parting neither say nor sing,",
+              "zh": "因你的离去，我无话可说、无歌可唱，"
+            },
+            {
+              "original": "Bye bye, lully, lullay.",
+              "zh": "睡吧，睡吧，啦啦，啦啦。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Good King Wenceslas": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Good King Wenceslas",
+    "category": "A",
+    "songwriters": [
+      "John Mason Neale",
+      "Traditional (tune)"
+    ],
+    "language": "instrumental",
+    "theme_zh": "（器乐间奏）好国王文策斯拉斯在雪夜出门救济穷人，侍童踏着他的脚印前行。",
+    "interpretation_zh": "本曲在原版LP上是仅约27秒的器乐间奏，贝兹并未演唱；以下中文译文是供对照的颂歌文本。歌词由John Mason Neale（卒1866）1853年写成，套用13世纪春季曲调，讲述10世纪波希米亚公爵文策斯拉斯在圣斯德望日（12月26日）雪夜探访穷人的传说。侍童怕冷，国王叫他踏着自己的脚印走，脚印里竟有余温——慈善在此不是施舍的姿态，而是亲自走在前面。短短的器乐像一页插图，点到为止。",
+    "key_line_original": "Mark my footsteps, good my page; tread thou in them boldly.",
+    "key_line_zh": "好侍童，看我的脚印，大胆踏着它们走。",
+    "listening_note_zh": "只有短短一段旋律，不妨对照歌词想象雪夜的脚步。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Neale歌词1853年刊、卒1866，曲调传统，公有领域。贝兹版为器乐，未演唱此词。",
+      "verse_selection_note_zh": "以下译完整通行的五节。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Good King Wenceslas looked out on the Feast of Stephen,",
+              "zh": "好国王文策斯拉斯在圣斯德望日向外望，"
+            },
+            {
+              "original": "When the snow lay round about, deep and crisp and even;",
+              "zh": "四周积雪深厚、干硬而平整；"
+            },
+            {
+              "original": "Brightly shone the moon that night, though the frost was cruel,",
+              "zh": "那夜月亮明亮，严霜却刺骨，"
+            },
+            {
+              "original": "When a poor man came in sight, gathering winter fuel.",
+              "zh": "一个穷人出现在眼前，正在拾取冬日的柴火。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "“Hither, page, and stand by me, if thou know'st it, telling,",
+              "zh": "“侍童，过来站在我身边，你若知道就告诉我，"
+            },
+            {
+              "original": "Yonder peasant, who is he? Where and what his dwelling?”",
+              "zh": "那边那个农夫是谁？他住在哪里、境况如何？”"
+            },
+            {
+              "original": "“Sire, he lives a good league hence, underneath the mountain;",
+              "zh": "“陛下，他住在好几里外，山脚之下；"
+            },
+            {
+              "original": "Right against the forest fence, by Saint Agnes' fountain.”",
+              "zh": "正对着森林的篱笆，靠着圣阿格尼丝泉。”"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "“Bring me flesh, and bring me wine, bring me pine logs hither:",
+              "zh": "“给我拿肉来，拿酒来，把松木柴拿来："
+            },
+            {
+              "original": "Thou and I will see him dine, when we bear them thither.”",
+              "zh": "你我把这些送去，看他吃上一餐。”"
+            },
+            {
+              "original": "Page and monarch, forth they went, forth they went together;",
+              "zh": "侍童与国王一同出发，一同出发；"
+            },
+            {
+              "original": "Through the rude wind's wild lament and the bitter weather.",
+              "zh": "穿过狂风的呼啸与严寒的天气。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "“Sire, the night is darker now, and the wind blows stronger;",
+              "zh": "“陛下，夜更黑了，风吹得更猛；"
+            },
+            {
+              "original": "Fails my heart, I know not how; I can go no longer.”",
+              "zh": "我心里发慌，不知如何是好，我再也走不动了。”"
+            },
+            {
+              "original": "“Mark my footsteps, good my page; tread thou in them boldly:",
+              "zh": "“好侍童，看我的脚印，大胆踏着它们走："
+            },
+            {
+              "original": "Thou shalt find the winter's rage freeze thy blood less coldly.”",
+              "zh": "你会发现冬日的狂怒不那么冻彻你的血了。”"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "In his master's steps he trod, where the snow lay dinted;",
+              "zh": "他踏着主人的脚印，雪上留下了凹痕；"
+            },
+            {
+              "original": "Heat was in the very sod which the Saint had printed.",
+              "zh": "圣人踏过的土地里竟有热气。"
+            },
+            {
+              "original": "Therefore, Christian men, be sure, wealth or rank possessing,",
+              "zh": "所以，基督徒们要确信，无论拥有财富或地位，"
+            },
+            {
+              "original": "Ye who now will bless the poor, shall yourselves find blessing.",
+              "zh": "你们若肯祝福穷人，自己也必蒙祝福。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::The Little Drummer Boy": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "The Little Drummer Boy",
+    "category": "C",
+    "songwriters": [
+      "Katherine Kennicott Davis",
+      "Henry Onorati",
+      "Harry Simeone"
+    ],
+    "language": "en",
+    "theme_zh": "贫穷的小鼓手无礼可献，只能为圣婴打鼓，换来他的微笑。",
+    "interpretation_zh": "这首歌由Katherine Kennicott Davis于1941年写成，原题《Carol of the Drum》，1958年经Harry Simeone合唱团唱红，Onorati与Simeone列名共同作者，仍在版权保护期内。故事把东方博士的献礼改写成孩子的视角：别人带贵重礼物，他只有一面鼓。它的动人之处不在贫穷被美化，而在“尽我所能”被接纳——玛利亚点头，牛羊打拍子，圣婴微笑。贝兹的版本克制而庄重，鼓声像心跳。",
+    "key_line_original": "I played my best for Him",
+    "key_line_zh": "我为他尽力演奏了。",
+    "listening_note_zh": "听鼓点的重复如何从怯生生变成坚定。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/The_Little_Drummer_Boy?oldid=756187793"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "有人叫他去看新生的君王，人们带着最好的礼物去献上，为要尊荣他。拟声的鼓声贯穿全曲，既是孩子的乐器，也是他全部的语言。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他对圣婴说：我也是个穷孩子，没有配得上君王的礼物；我可以为你打鼓吗？请求里有自卑，也有孩子式的直截了当。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "玛利亚点头应允，牛和羊为他打拍子；他为圣婴打鼓，尽了全力。最后圣婴向他微笑——他和他的鼓，被接纳了。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规歌词页（Apple Music专辑页兜底）",
+      "url": "https://music.apple.com/us/album/no%C3%ABl-bonus-track-version/712149800",
+      "provider": "Apple Music",
+      "version": "Joan Baez（专辑页兜底）",
+      "language": "en",
+      "notes": "未找到可信的Shazam/Apple琼版歌词直达页；已打开验证Apple Music《Noël》专辑页（1966，23首）。上站请标注为专辑页而非歌词页，勿链来历不明的歌词站。"
+    }
+  }
+,
+  "noel::I Wonder as I Wander": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "I Wonder as I Wander",
+    "category": "C",
+    "songwriters": [
+      "John Jacob Niles"
+    ],
+    "language": "en",
+    "theme_zh": "流浪者在星空下思量：救主为何为像你我这样卑微的人降生受死。",
+    "interpretation_zh": "1933年，民歌采集者John Jacob Niles在北卡罗来纳州Murphy听少女Annie Morgan唱了一段阿巴拉契亚传统片段，他据此扩展成三节、完成旋律，1934年发表；因此底层是传统片段，成歌却属Niles的改编创作，仍受保护。歌词用山地口语（on'ry即ordinary的讹音，意为卑微平凡）发问：他本是君王，要什么都可以有，却生在牛棚里。贝兹的高音与长笛相伴，冷冽如冬夜星空。",
+    "key_line_original": "For poor on'ry people like you and like I",
+    "key_line_zh": "为像你我这样卑微平凡的人。",
+    "listening_note_zh": "留意每节末尾回到同一句发问，像走路时反复想起的心事。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我在星空下流浪思量：救主耶稣为何降世受死，为像你我这样卑微平凡的人？我边走边想，问题没有答案，只有夜空。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "玛利亚在牛棚里生下耶稣，身边有博士、农夫和牧羊人；高天之上星光坠落，唤醒了历代的应许。卑微的出生与宏大的应许同框。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "若耶稣想要任何小东西——天上的星、飞翔的鸟、天使的歌唱——他本都可以拥有，因为他是君王。他却选择了贫寒，这正是歌者不解之处。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规歌词页（Apple Music专辑页兜底）",
+      "url": "https://music.apple.com/us/album/no%C3%ABl-bonus-track-version/712149800",
+      "provider": "Apple Music",
+      "version": "Joan Baez（专辑页兜底）",
+      "language": "en",
+      "notes": "未找到可信的Shazam/Apple琼版歌词直达页；已打开验证Apple Music《Noël》专辑页。上站标注为专辑页兜底。"
+    }
+  }
+,
+  "noel::Bring a Torch, Jeanette, Isabella": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Bring a Torch, Jeanette, Isabella",
+    "category": "A",
+    "songwriters": [
+      "Traditional (French)"
+    ],
+    "language": "instrumental",
+    "theme_zh": "（器乐间奏）少女们举着火把跑去马槽看圣婴，又怕吵醒他而放轻脚步。",
+    "interpretation_zh": "本曲在原版LP上是约38秒的器乐间奏，贝兹并未演唱。原歌是17世纪法国普罗旺斯颂歌《Un flambeau, Jeannette, Isabelle》，本为舞蹈曲，后填入圣诞词：珍妮特与伊莎贝拉举火把去看圣婴，兴奋又怕惊醒他。英文译词常用Edward Caswall（卒1878）的版本。以下按法语原词译出，供聆听时对照——火把的光与“轻声些”的叮咛，是这首小曲的全部画面。",
+    "key_line_original": "Un flambeau, Jeannette, Isabelle",
+    "key_line_zh": "一支火把，珍妮特，伊莎贝拉。",
+    "listening_note_zh": "短小的间奏像火把在夜里晃过，听它的轻快步伐。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "法国传统颂歌，法语原词已入公有领域；贝兹版为器乐。英文Caswall译词（卒1878）亦为公版，此处据法语原文译。",
+      "verse_selection_note_zh": "以下译通行的四节法语原词，副歌每节后重复。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Un flambeau, Jeannette, Isabelle,",
+              "zh": "一支火把，珍妮特，伊莎贝拉，"
+            },
+            {
+              "original": "Un flambeau, courons au berceau!",
+              "zh": "一支火把，我们跑向摇篮！"
+            },
+            {
+              "original": "C'est Jésus, bonnes gens du hameau,",
+              "zh": "那是耶稣，村里的好人们，"
+            },
+            {
+              "original": "Le Christ est né, Marie appelle.",
+              "zh": "基督诞生了，玛利亚在呼唤。"
+            },
+            {
+              "original": "Ah! que la mère est belle,",
+              "zh": "啊！母亲多么美丽，"
+            },
+            {
+              "original": "Ah! que l'enfant est beau!",
+              "zh": "啊！孩子多么俊秀！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "C'est à Bethléem dans une étable",
+              "zh": "就在伯利恒的一间马厩里，"
+            },
+            {
+              "original": "Que Jésus naquit cette nuit;",
+              "zh": "耶稣今夜诞生；"
+            },
+            {
+              "original": "L'âne et le bœuf, de leur haleine,",
+              "zh": "驴和牛用它们的气息，"
+            },
+            {
+              "original": "L'ont réchauffé toute la nuit.",
+              "zh": "整夜为他取暖。"
+            },
+            {
+              "original": "Ah! que la mère est belle,",
+              "zh": "啊！母亲多么美丽，"
+            },
+            {
+              "original": "Ah! que l'enfant est beau!",
+              "zh": "啊！孩子多么俊秀！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Approchez, mais doucement,",
+              "zh": "走近些，但要轻手轻脚，"
+            },
+            {
+              "original": "Que le bruit ne l'éveille;",
+              "zh": "别让声响惊醒他；"
+            },
+            {
+              "original": "Il dort, il rêve en souriant,",
+              "zh": "他睡着了，微笑着做梦，"
+            },
+            {
+              "original": "Sa mère le veille.",
+              "zh": "母亲守在他身旁。"
+            },
+            {
+              "original": "Ah! que la mère est belle,",
+              "zh": "啊！母亲多么美丽，"
+            },
+            {
+              "original": "Ah! que l'enfant est beau!",
+              "zh": "啊！孩子多么俊秀！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Taisez-vous, l'un et l'autre,",
+              "zh": "你们都安静下来，"
+            },
+            {
+              "original": "Au moindre bruit Jésus s'éveille;",
+              "zh": "稍有声响耶稣就会醒；"
+            },
+            {
+              "original": "Chut! chut! il dort à merveille,",
+              "zh": "嘘！嘘！他睡得正香，"
+            },
+            {
+              "original": "Sa mère le veille.",
+              "zh": "母亲守在他身旁。"
+            },
+            {
+              "original": "Ah! que la mère est belle,",
+              "zh": "啊！母亲多么美丽，"
+            },
+            {
+              "original": "Ah! que l'enfant est beau!",
+              "zh": "啊！孩子多么俊秀！"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Down in Yon Forest": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Down in Yon Forest",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "森林深处有一座大厅与一张床，紫袍、鲜血、荆棘与月光层层叠成圣婴降生与受难的预象。",
+    "interpretation_zh": "这首英格兰传统颂歌与中世纪《圣体颂》（Corpus Christi Carol）同源，1908年由Ralph Vaughan Williams等人在德比郡Castle­ton采录。歌词像一幅逐层打开的祭坛画：大厅、床、圣母跪过的石头、半是水半是血的洪流、自降生起便开花的荆棘、床上明亮的月。降生与十字架在此重叠，圣诞夜已预示受难。副歌“我爱我主耶稣胜过一切”反复出现，如钟声。贝兹唱得幽深，是全辑最神秘的一首。",
+    "key_line_original": "And I love my Lord Jesus above anything.",
+    "key_line_zh": "我爱我主耶稣，胜过一切。",
+    "listening_note_zh": "听每节同一句副歌如何像天堂的钟声一再敲响。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/Down_in_Yon_Forest"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "英国传统颂歌，Vaughan Williams等人1908年采录的Derbyshire文本，公有领域。",
+      "verse_selection_note_zh": "以下译通行的六节；另有Niles采录的阿巴拉契亚异文（副歌不同），此处不用。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Down in yon forest there stands a hall:",
+              "zh": "在那边的森林里矗立着一座大厅："
+            },
+            {
+              "original": "The bells of Paradise I heard them ring:",
+              "zh": "我听见天堂的钟声敲响："
+            },
+            {
+              "original": "It's covered all over with purple and pall",
+              "zh": "大厅遍覆紫色与丧帷，"
+            },
+            {
+              "original": "And I love my Lord Jesus above anything.",
+              "zh": "我爱我主耶稣，胜过一切。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "In that hall there stands a bed:",
+              "zh": "大厅里放着一张床："
+            },
+            {
+              "original": "The bells of Paradise I heard them ring:",
+              "zh": "我听见天堂的钟声敲响："
+            },
+            {
+              "original": "It's covered all over with scarlet so red:",
+              "zh": "床上遍覆鲜红的猩红，"
+            },
+            {
+              "original": "And I love my Lord Jesus above anything.",
+              "zh": "我爱我主耶稣，胜过一切。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "At the bed-side there lies a stone:",
+              "zh": "床边有一块石头："
+            },
+            {
+              "original": "The bells of Paradise I heard them ring:",
+              "zh": "我听见天堂的钟声敲响："
+            },
+            {
+              "original": "Which the sweet Virgin Mary knelt upon:",
+              "zh": "温柔的童贞玛利亚曾跪在上面："
+            },
+            {
+              "original": "And I love my Lord Jesus above anything.",
+              "zh": "我爱我主耶稣，胜过一切。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Under that bed there runs a flood:",
+              "zh": "床下奔流着一道洪水："
+            },
+            {
+              "original": "The bells of Paradise I heard them ring:",
+              "zh": "我听见天堂的钟声敲响："
+            },
+            {
+              "original": "The one half runs water, the other runs blood:",
+              "zh": "一半流的是水，一半流的是血："
+            },
+            {
+              "original": "And I love my Lord Jesus above anything.",
+              "zh": "我爱我主耶稣，胜过一切。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "At the bed's foot there grows a thorn:",
+              "zh": "床脚长着一株荆棘："
+            },
+            {
+              "original": "The bells of Paradise I heard them ring:",
+              "zh": "我听见天堂的钟声敲响："
+            },
+            {
+              "original": "Which ever blows blossom since he was born:",
+              "zh": "自他降生以来，它一直开花："
+            },
+            {
+              "original": "And I love my Lord Jesus above anything.",
+              "zh": "我爱我主耶稣，胜过一切。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Over that bed the moon shines bright:",
+              "zh": "床的上方月亮明亮地照着："
+            },
+            {
+              "original": "The bells of Paradise I heard them ring:",
+              "zh": "我听见天堂的钟声敲响："
+            },
+            {
+              "original": "Denoting our Saviour was born this night:",
+              "zh": "表明我们的救主今夜降生："
+            },
+            {
+              "original": "And I love my Lord Jesus above anything.",
+              "zh": "我爱我主耶稣，胜过一切。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::The Carol of the Birds": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "The Carol of the Birds",
+    "category": "A",
+    "songwriters": [
+      "Traditional (Catalan)"
+    ],
+    "language": "en",
+    "theme_zh": "东方星升起，群鸟从远方飞来，以歌声宣告圣婴降生、死亡已被战胜。",
+    "interpretation_zh": "加泰罗尼亚传统颂歌《El cant dels ocells》（群鸟之歌）原词长达十余节，鹰、麻雀、夜莺、鹪鹩等几十种鸟轮番歌唱；大提琴家Pablo Casals以器乐版使它闻名世界，称它为加泰罗尼亚的灵魂，贝兹在专辑中将此曲献给Casals。她唱的是英文缩译本，译者未能核实、不能确认已入公有领域，故本站不刊载该英文译词，改据加泰罗尼亚语原词（传统文本，公有领域）译成中文，内容与她所唱大意对应而节数更全。",
+    "key_line_original": "Jesús és nat, per treure'ns de pecat",
+    "key_line_zh": "耶稣诞生了，为要救我们脱离罪。",
+    "listening_note_zh": "听旋律如何像鸟群盘旋，哀婉而不悲伤。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/El_cant_dels_ocells"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "加泰罗尼亚传统颂歌原词，公有领域。贝兹所唱英文缩译本译者未核实，故据加泰罗尼亚语原文译，并在此明示差异。",
+      "verse_selection_note_zh": "原词十余节，以下译 commonly sung 的前六节（群鸟、鹰、麻雀、朱顶雀、夜莺、鹪鹩与金丝雀）；贝兹英文版只取其中意象缩唱。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Al veure despuntar el major lluminar",
+              "zh": "看见最大的光升起，"
+            },
+            {
+              "original": "en la nit més ditxosa,",
+              "zh": "在这最蒙福的夜里，"
+            },
+            {
+              "original": "els ocellets cantant, a festejar-lo van",
+              "zh": "小鸟们歌唱着，前去庆贺他，"
+            },
+            {
+              "original": "amb sa veu melindrosa.",
+              "zh": "用它们娇柔的嗓音。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "L'àguila imperial se'n vola cel adalt,",
+              "zh": "帝鹰飞上高空，"
+            },
+            {
+              "original": "cantant amb melodia,",
+              "zh": "以旋律歌唱，"
+            },
+            {
+              "original": "dient: Jesús és nat, per treure'ns de pecat",
+              "zh": "说：耶稣诞生了，为救我们脱离罪，"
+            },
+            {
+              "original": "i dar-nos alegria.",
+              "zh": "并赐我们喜乐。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Respon-li lo pardal: Avui, nit de Nadal,",
+              "zh": "麻雀回应它：今天，圣诞之夜，"
+            },
+            {
+              "original": "és nit de gran contento!",
+              "zh": "是极大喜乐的夜！"
+            },
+            {
+              "original": "El verdum i el lluer diuen cantant, també:",
+              "zh": "绿金翅与黄雀也歌唱着说："
+            },
+            {
+              "original": "Oh, quina alegria sento!",
+              "zh": "啊，我感到多大的喜乐！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Cantava el passerell: Oh, que hermós i que bell",
+              "zh": "朱顶雀唱道：啊，玛利亚的孩子"
+            },
+            {
+              "original": "és l'infant de Maria!",
+              "zh": "多么美丽、多么俊秀！"
+            },
+            {
+              "original": "I li respon el tord: Vençuda n'és la mort,",
+              "zh": "画眉回应它：死亡已被战胜，"
+            },
+            {
+              "original": "ja naix la vida mia!",
+              "zh": "我的生命已经诞生！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Refila el rossinyol: És més bonic que el sol",
+              "zh": "夜莺婉转歌唱：他比太阳更美，"
+            },
+            {
+              "original": "més brillant que una estrella!",
+              "zh": "比星星更明亮！"
+            },
+            {
+              "original": "La cotxa i el bitxac festegen al manyac",
+              "zh": "红尾鸲与石䳭庆贺那小小的婴孩，"
+            },
+            {
+              "original": "i a sa Mare donzella.",
+              "zh": "和他童贞的母亲。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Cantava el reietó per glòria del Senyor,",
+              "zh": "鹪鹩为荣耀主而歌唱，"
+            },
+            {
+              "original": "inflant amb biçarria;",
+              "zh": "神气地鼓起羽毛；"
+            },
+            {
+              "original": "el canari segueix: llur música pareix",
+              "zh": "金丝雀随之歌唱：它们的音乐仿佛"
+            },
+            {
+              "original": "del Cel gran melodia.",
+              "zh": "天上宏大的旋律。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Angels We Have Heard on High": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Angels We Have Heard on High",
+    "category": "A",
+    "songwriters": [
+      "Traditional (French)"
+    ],
+    "language": "instrumental",
+    "theme_zh": "（器乐间奏）天使在高天歌唱，牧羊人彼此相问：为何这般欢欣？",
+    "interpretation_zh": "本曲在原版LP上是约1分20秒的器乐间奏，贝兹并未演唱。原歌是法国传统颂歌《Les anges dans nos campagnes》（天使在我们的田野上），副歌的“Gloria in excelsis Deo”是拉丁文“荣耀归于至高之处的神”。英文词常归于James Chadwick主教（卒1882）一系的19世纪译本。以下据通行的英文公版文本译出；那段著名的“Gloria”旋律一音多转，正是天使歌声盘旋的形象，器乐版听来尤为清楚。",
+    "key_line_original": "Gloria in excelsis Deo",
+    "key_line_zh": "荣耀归于至高之处的神。",
+    "listening_note_zh": "听“Gloria”长长的旋律线如何盘旋升降。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "法国传统颂歌，英文19世纪译本（Chadwick一系，卒1882）为公有领域；贝兹版为器乐。",
+      "verse_selection_note_zh": "以下译通行的三节。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Angels we have heard on high",
+              "zh": "我们听见天使在高天"
+            },
+            {
+              "original": "Sweetly singing o'er the plains,",
+              "zh": "甜美地在平原上歌唱，"
+            },
+            {
+              "original": "And the mountains in reply",
+              "zh": "群山回应着，"
+            },
+            {
+              "original": "Echoing their joyous strains.",
+              "zh": "回荡他们喜乐的歌声。"
+            },
+            {
+              "original": "Gloria in excelsis Deo.",
+              "zh": "荣耀归于至高之处的神。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Shepherds, why this jubilee?",
+              "zh": "牧羊人，为何这般欢庆？"
+            },
+            {
+              "original": "Why your joyous strains prolong?",
+              "zh": "为何你们喜乐的歌声绵延不止？"
+            },
+            {
+              "original": "What the gladsome tidings be",
+              "zh": "那令人欢喜的信息是什么，"
+            },
+            {
+              "original": "Which inspire your heavenly song?",
+              "zh": "竟激发你们天上的歌？"
+            },
+            {
+              "original": "Gloria in excelsis Deo.",
+              "zh": "荣耀归于至高之处的神。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Come to Bethlehem and see",
+              "zh": "来伯利恒看吧，"
+            },
+            {
+              "original": "Him whose birth the angels sing;",
+              "zh": "看天使所歌唱其降生的那一位；"
+            },
+            {
+              "original": "Come, adore on bended knee",
+              "zh": "来，屈膝敬拜"
+            },
+            {
+              "original": "Christ the Lord, the newborn King.",
+              "zh": "基督我主，新生的君王。"
+            },
+            {
+              "original": "Gloria in excelsis Deo.",
+              "zh": "荣耀归于至高之处的神。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Ave Maria": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Ave Maria",
+    "category": "A",
+    "songwriters": [
+      "Franz Schubert",
+      "Adam Storck (German text, after Walter Scott)"
+    ],
+    "language": "de",
+    "theme_zh": "少女艾伦在荒野岩洞中向圣母祈祷，求她庇护自己与父亲安睡。",
+    "interpretation_zh": "贝兹以德语演唱。舒伯特1825年的《艾伦的第三首歌》并非为拉丁文《圣母经》谱曲，而是为Walter Scott叙事诗《湖上夫人》中艾伦的祈祷谱曲，德语词由Adam Storck（卒1822）译自Scott（卒1832），两者皆为公有领域。后来人们把拉丁《圣母经》填进这段旋律，才有了婚礼上常见的版本；贝兹唱的是舒伯特原版的德语词。祈祷者是流亡中的少女，求的不是奇迹，只是安稳睡到天明。",
+    "key_line_original": "O Mutter, hör ein bittend Kind!",
+    "key_line_zh": "啊，母亲，听一个祈求的孩子！",
+    "listening_note_zh": "听长长的旋律线如何托着祈祷，不急不迫。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/Ellens_dritter_Gesang"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Schubert（卒1828）1825年歌曲，Storck德语词（卒1822）译自Scott，公有领域。贝兹唱德语原版，非拉丁《圣母经》填词版。",
+      "verse_selection_note_zh": "以下译完整的三节德语词。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Ave Maria! Jungfrau mild,",
+              "zh": "万福玛利亚！温柔的童贞女，"
+            },
+            {
+              "original": "Erhöre einer Jungfrau Flehen,",
+              "zh": "请听一个少女的祈求，"
+            },
+            {
+              "original": "Aus diesem Felsen starr und wild",
+              "zh": "从这僵硬荒凉的岩石中，"
+            },
+            {
+              "original": "Soll mein Gebet zu dir hinwehen.",
+              "zh": "愿我的祈祷飘向你。"
+            },
+            {
+              "original": "Wir schlafen sicher bis zum Morgen,",
+              "zh": "愿我们安稳睡到天明，"
+            },
+            {
+              "original": "Ob Menschen noch so grausam sind.",
+              "zh": "无论世人多么残酷。"
+            },
+            {
+              "original": "O Jungfrau, sieh der Jungfrau Sorgen,",
+              "zh": "啊，童贞女，看这少女的忧虑，"
+            },
+            {
+              "original": "O Mutter, hör ein bittend Kind!",
+              "zh": "啊，母亲，听一个祈求的孩子！"
+            },
+            {
+              "original": "Ave Maria!",
+              "zh": "万福玛利亚！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Ave Maria! Unbefleckt!",
+              "zh": "万福玛利亚！纯洁无瑕者！"
+            },
+            {
+              "original": "Wenn wir auf diesen Fels hinsinken",
+              "zh": "当我们在这岩石上沉沉睡去，"
+            },
+            {
+              "original": "Zum Schlaf, und uns dein Schutz bedeckt,",
+              "zh": "有你的庇护覆庇我们，"
+            },
+            {
+              "original": "Wird weich der harte Fels uns dünken.",
+              "zh": "坚硬的岩石也会显得柔软。"
+            },
+            {
+              "original": "Du lächelst, Rosendüfte wehen",
+              "zh": "你微笑着，玫瑰的芬芳飘散，"
+            },
+            {
+              "original": "In dieser dumpfen Felsenkluft.",
+              "zh": "在这阴暗的岩洞之中。"
+            },
+            {
+              "original": "O Mutter, höre Kindes Flehen,",
+              "zh": "啊，母亲，听孩子的祈求，"
+            },
+            {
+              "original": "O Jungfrau, eine Jungfrau ruft!",
+              "zh": "啊，童贞女，一个少女在呼唤！"
+            },
+            {
+              "original": "Ave Maria!",
+              "zh": "万福玛利亚！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Ave Maria! Reine Magd!",
+              "zh": "万福玛利亚！纯洁的侍女！"
+            },
+            {
+              "original": "Der Erde und der Luft Dämonen,",
+              "zh": "大地与空中的恶魔，"
+            },
+            {
+              "original": "Von deines Auges Huld verjagt,",
+              "zh": "被你眼中的恩慈驱散，"
+            },
+            {
+              "original": "Sie können hier nicht bei uns wohnen.",
+              "zh": "不能在此与我们同住。"
+            },
+            {
+              "original": "Wir woll'n uns still dem Schicksal beugen,",
+              "zh": "我们愿静静顺服命运，"
+            },
+            {
+              "original": "Da uns dein heil'ger Trost anweht;",
+              "zh": "因你圣洁的安慰轻拂我们；"
+            },
+            {
+              "original": "Der Jungfrau wolle hold dich neigen,",
+              "zh": "愿你仁慈地俯就这少女，"
+            },
+            {
+              "original": "Dem Kind, das für den Vater fleht.",
+              "zh": "俯就这为父亲祈求的孩子。"
+            },
+            {
+              "original": "Ave Maria!",
+              "zh": "万福玛利亚！"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Mary's Wandering": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Mary's Wandering",
+    "category": "D",
+    "songwriters": [
+      "Traditional (German)"
+    ],
+    "language": "de",
+    "theme_zh": "玛利亚走遍大地寻找儿子，遇见圣彼得，得知他头戴荆棘冠、背负十字架。",
+    "interpretation_zh": "专辑标注为德国传统歌曲，贝兹以德语演唱；它不是常被混淆的《Maria durch ein Dornwald ging》（玛利亚穿过荆棘林，那是怀着圣婴的将临期歌），而是《Maria ging aus wandern》一系、讲述受难的歌，英文本见于1928年《牛津颂歌集》作《Mary's Wandering》。其德语原词的年代与英文译者未能确切核实，故按待核实（D类）从严处理：本站只给逐节大意，不刊载完整原文，也未找到可信的正规歌词页。圣诞专辑里收一首受难歌，是贝兹的深意：摇篮通向十字架。",
+    "key_line_original": "A crown of thorns He wore; a cross He also bore.",
+    "key_line_zh": "他头戴荆棘冠，也背负着十字架。（英文本关键句）",
+    "listening_note_zh": "听问答式的推进：母亲的每一问，都离真相更近一步。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://hymnary.org/hymn/OBC1928/179"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "玛利亚出门远行，走遍大地，为要寻见她的儿子。歌一开始便是寻找，没有交代缘由，母亲的焦灼不言而喻。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "途中她遇见圣彼得，彼得神情悲伤地望着她。她问：你可曾看见我所爱的、我已失去的儿子？"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "彼得答道：我确实见过他，就在宫殿门口，他的境况极其悲惨。回答克制，却已预告了下文。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "玛利亚追问他头上戴着什么；彼得说：他戴着荆棘冠，也背负着十字架。寻找的终点不是重逢，而是受难的图景。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "歌回到开头的寻找：玛利亚仍要走遍大地寻见儿子。循环的结构让悲伤没有出口，也呼应圣母在十字架下的守望。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规歌词页（Apple Music专辑页兜底）",
+      "url": "https://music.apple.com/us/album/no%C3%ABl-bonus-track-version/712149800",
+      "provider": "Apple Music",
+      "version": "Joan Baez（专辑页兜底）",
+      "language": "de",
+      "notes": "未找到可信的德语原文正规歌词页（Shazam/Apple/Musixmatch/Genius均无琼版直达页）；已打开验证Apple Music《Noël》专辑页。上站标注为专辑页兜底，勿链来历不明的歌词站。"
+    }
+  }
+,
+  "noel::Deck the Halls": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Deck the Halls",
+    "category": "A",
+    "songwriters": [
+      "Traditional (Welsh tune)",
+      "Thomas Oliphant (English lyrics)"
+    ],
+    "language": "instrumental",
+    "theme_zh": "（器乐间奏）以冬青装点厅堂，唱起“Fa la la”，迎接新年。",
+    "interpretation_zh": "本曲在原版LP上是约20秒的器乐间奏，贝兹并未演唱，也是全辑最轻快的一瞬。曲调源于威尔士传统歌《Nos Galan》（除夕），英文词由Thomas Oliphant（卒1895）于19世纪写成，公有领域。“Deck the halls with boughs of holly”是英国以常绿植物装点屋宇过冬的古俗，歌中唱的是新年将至、旧年将逝的欢庆。短短的长笛间奏像推开一扇窗，让肃穆的专辑透一口气。",
+    "key_line_original": "Deck the halls with boughs of holly",
+    "key_line_zh": "用冬青枝装点厅堂。",
+    "listening_note_zh": "只有几秒钟的欢快，别错过它与前后曲目的反差。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "威尔士传统曲调，Oliphant英文词（卒1895），公有领域；贝兹版为器乐。",
+      "verse_selection_note_zh": "以下译通行的三节。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Deck the halls with boughs of holly,",
+              "zh": "用冬青枝装点厅堂，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            },
+            {
+              "original": "'Tis the season to be jolly,",
+              "zh": "这是欢庆的时节，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            },
+            {
+              "original": "Don we now our gay apparel,",
+              "zh": "我们穿上鲜艳的衣裳，"
+            },
+            {
+              "original": "Fa la la, la la la, la la la.",
+              "zh": "啦啦啦，啦啦啦，啦啦啦。"
+            },
+            {
+              "original": "Troll the ancient Yuletide carol,",
+              "zh": "唱起古老的圣诞颂歌，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "See the blazing Yule before us,",
+              "zh": "看我们面前熊熊的圣诞柴火，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            },
+            {
+              "original": "Strike the harp and join the chorus,",
+              "zh": "拨动竖琴，加入合唱，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            },
+            {
+              "original": "Follow me in merry measure,",
+              "zh": "跟着我欢快的节拍，"
+            },
+            {
+              "original": "Fa la la, la la la, la la la.",
+              "zh": "啦啦啦，啦啦啦，啦啦啦。"
+            },
+            {
+              "original": "While I tell of Yule-tide treasure,",
+              "zh": "听我讲述圣诞时节的珍宝，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Fast away the old year passes,",
+              "zh": "旧年飞快地逝去，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            },
+            {
+              "original": "Hail the new, ye lads and lasses,",
+              "zh": "小伙子姑娘们，迎接新年吧，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            },
+            {
+              "original": "Sing we joyous all together,",
+              "zh": "让我们一同欢唱，"
+            },
+            {
+              "original": "Fa la la, la la la, la la la.",
+              "zh": "啦啦啦，啦啦啦，啦啦啦。"
+            },
+            {
+              "original": "Heedless of the wind and weather,",
+              "zh": "不顾风雨如何，"
+            },
+            {
+              "original": "Fa la la la la, la la la la.",
+              "zh": "啦啦啦啦啦，啦啦啦啦。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Away in a Manger": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Away in a Manger",
+    "category": "A",
+    "songwriters": [
+      "Anonymous",
+      "James Ramsey Murray"
+    ],
+    "language": "en",
+    "theme_zh": "圣婴睡在马槽里无枕可依，孩子祈求他留在身边、护佑众孩童。",
+    "interpretation_zh": "歌词佚名，1887年刊于美国，曲调由James Ramsey Murray（卒1905）所作，皆为公有领域；曾误传为马丁·路德所作，其实与路德无关。歌以孩子的口吻唱：星星俯视、牛鸣惊醒、圣婴不哭，结尾转为祈祷，求他亲近并祝福所有孩子。原版LP贝兹唱英文版，CD加赠曲另有法语版。她的演唱如摇篮曲般轻，配乐有鲁特琴与铃声，甜而不腻。",
+    "key_line_original": "I love Thee, Lord Jesus; look down from the sky",
+    "key_line_zh": "我爱你，主耶稣；请从天上俯视。",
+    "listening_note_zh": "听铃声如何点缀摇篮的摇晃。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "歌词佚名1887年刊，Murray曲调（卒1905），公有领域。贝兹原版唱英文，法语版为CD加赠曲。",
+      "verse_selection_note_zh": "以下译通行的三节。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Away in a manger, no crib for a bed,",
+              "zh": "远在马槽里，没有摇篮作床，"
+            },
+            {
+              "original": "The little Lord Jesus laid down His sweet head.",
+              "zh": "小小的主耶稣安放他可爱的头。"
+            },
+            {
+              "original": "The stars in the sky looked down where He lay,",
+              "zh": "天上的星星俯视他躺卧之处，"
+            },
+            {
+              "original": "The little Lord Jesus asleep on the hay.",
+              "zh": "小小的主耶稣睡在干草上。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "The cattle are lowing, the poor baby wakes,",
+              "zh": "牛群低鸣，可怜的婴孩醒来，"
+            },
+            {
+              "original": "But little Lord Jesus, no crying He makes.",
+              "zh": "但小小的主耶稣没有哭泣。"
+            },
+            {
+              "original": "I love Thee, Lord Jesus; look down from the sky,",
+              "zh": "我爱你，主耶稣；请从天上俯视，"
+            },
+            {
+              "original": "And stay by my side until morning is nigh.",
+              "zh": "留在我身边，直到清晨临近。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Be near me, Lord Jesus, I ask Thee to stay",
+              "zh": "亲近我吧，主耶稣，我求你留下，"
+            },
+            {
+              "original": "Close by me forever, and love me, I pray.",
+              "zh": "永远在我身旁，爱我，我祈求。"
+            },
+            {
+              "original": "Bless all the dear children in Thy tender care,",
+              "zh": "祝福所有亲爱的孩子，在你温柔的看顾中，"
+            },
+            {
+              "original": "And take us to heaven to live with Thee there.",
+              "zh": "带我们到天堂，与你在那里同住。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Adeste Fidelis": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Adeste Fidelis",
+    "category": "A",
+    "songwriters": [
+      "Traditional",
+      "John Francis Wade"
+    ],
+    "language": "instrumental",
+    "theme_zh": "（器乐间奏）信众啊来吧，欢欣凯旋地来伯利恒朝拜新生的君王。",
+    "interpretation_zh": "本曲在原版LP上是约47秒的器乐间奏，贝兹并未演唱。拉丁颂歌《Adeste Fideles》与John Francis Wade（卒1786）谱系相连，英文版即《O Come, All Ye Faithful》。以下按拉丁原文译出通行的四节：召集信众、伯利恒的婴孩、天使的歌唱、向道成肉身者致敬。器乐版省去了歌词，旋律本身已足够庄严，像队伍行进的步伐。",
+    "key_line_original": "Venite adoremus Dominum",
+    "key_line_zh": "来吧，让我们敬拜主。",
+    "listening_note_zh": "听旋律的行进感，想象烛光队伍走向马槽。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "拉丁圣诗，Wade谱系（卒1786），后增节为19世纪佚名，公有领域；贝兹版为器乐。",
+      "verse_selection_note_zh": "以下译通行的四节拉丁原文。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Adeste fideles, laeti triumphantes,",
+              "zh": "来吧，信众们，欢欣凯旋地来，"
+            },
+            {
+              "original": "Venite, venite in Bethlehem;",
+              "zh": "来吧，来伯利恒；"
+            },
+            {
+              "original": "Natum videte Regem angelorum:",
+              "zh": "看那降生的、天使的君王："
+            },
+            {
+              "original": "Venite adoremus, venite adoremus,",
+              "zh": "来吧，让我们敬拜，来吧，让我们敬拜，"
+            },
+            {
+              "original": "Venite adoremus Dominum.",
+              "zh": "来吧，让我们敬拜主。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Deum de Deo, lumen de lumine,",
+              "zh": "神出于神，光出于光，"
+            },
+            {
+              "original": "Gestant puellae viscera;",
+              "zh": "少女的腹中怀着他；"
+            },
+            {
+              "original": "Deum verum, genitum, non factum:",
+              "zh": "真神，是受生的，不是被造的："
+            },
+            {
+              "original": "Venite adoremus, venite adoremus,",
+              "zh": "来吧，让我们敬拜，来吧，让我们敬拜，"
+            },
+            {
+              "original": "Venite adoremus Dominum.",
+              "zh": "来吧，让我们敬拜主。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Cantet nunc io chorus angelorum;",
+              "zh": "如今让天使的合唱团欢唱；"
+            },
+            {
+              "original": "Cantet nunc aula caelestium:",
+              "zh": "让天上的庭院歌唱："
+            },
+            {
+              "original": "Gloria, gloria in excelsis Deo:",
+              "zh": "荣耀，荣耀归于至高之处的神："
+            },
+            {
+              "original": "Venite adoremus, venite adoremus,",
+              "zh": "来吧，让我们敬拜，来吧，让我们敬拜，"
+            },
+            {
+              "original": "Venite adoremus Dominum.",
+              "zh": "来吧，让我们敬拜主。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Ergo qui natus die hodierna,",
+              "zh": "所以，你这今日降生的，"
+            },
+            {
+              "original": "Iesu, tibi sit gloria,",
+              "zh": "耶稣，愿荣耀归于你，"
+            },
+            {
+              "original": "Patris aeterni Verbum caro factum:",
+              "zh": "永恒之父的道成了肉身："
+            },
+            {
+              "original": "Venite adoremus, venite adoremus,",
+              "zh": "来吧，让我们敬拜，来吧，让我们敬拜，"
+            },
+            {
+              "original": "Venite adoremus Dominum.",
+              "zh": "来吧，让我们敬拜主。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Cantique de Noël (O Holy Night)": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Cantique de Noël (O Holy Night)",
+    "category": "A",
+    "songwriters": [
+      "Adolphe Adam",
+      "Placide Cappeau (French lyrics)"
+    ],
+    "language": "de",
+    "theme_zh": "午夜时分，救主降临，奴隶的锁链被打破，众人站起来歌唱得救。",
+    "interpretation_zh": "贝兹以德语演唱此曲（Apple Music专辑说明与曲目标注均为德语版），但德语译者未能核实、不能确认已入公有领域，故本站不刊载德语译词，改据法语原词译成中文：Placide Cappeau（卒1877）1847年作词、Adolphe Adam（卒1856）作曲，皆为公有领域。法语原词比英文版（Dwight译，卒1893）更激进：救主打破一切锁链、奴隶成为弟兄。贝兹的德语演唱庄严克制，高潮处不炫技。",
+    "key_line_original": "Le Rédempteur a brisé toute entrave",
+    "key_line_zh": "救主已打破一切锁链。（法语原词关键句）",
+    "listening_note_zh": "听副歌“救主在此”的呼喊如何层层推进。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/O_Holy_Night"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Cappeau法语原词1847年（卒1877）、Adam作曲（卒1856），公有领域。贝兹唱德语版，德语译者未核实，故据法语原文译并明示。",
+      "verse_selection_note_zh": "以下译法语原词完整的三节。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Minuit! Chrétiens, c'est l'heure solennelle",
+              "zh": "午夜！基督徒们，这是庄严的时刻，"
+            },
+            {
+              "original": "Où l'homme Dieu descendit jusqu'à nous,",
+              "zh": "神人降临到我们中间，"
+            },
+            {
+              "original": "Pour effacer la tache originelle",
+              "zh": "为抹去原罪的污点，"
+            },
+            {
+              "original": "Et de son père arrêter le courroux:",
+              "zh": "止息他父的怒气："
+            },
+            {
+              "original": "Le monde entier tressaille d'espérance",
+              "zh": "全世界因希望而颤动，"
+            },
+            {
+              "original": "A cette nuit qui lui donne un sauveur",
+              "zh": "在这赐给它一位救主的夜里。"
+            },
+            {
+              "original": "Peuple à genoux, attends ta délivrance",
+              "zh": "众人啊，跪下等待你的拯救，"
+            },
+            {
+              "original": "Noël! Noël! Voici le Rédempteur!",
+              "zh": "圣诞！圣诞！救主在此！"
+            },
+            {
+              "original": "Noël! Noël! Voici le Rédempteur!",
+              "zh": "圣诞！圣诞！救主在此！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "De notre foi que la lumière ardente",
+              "zh": "愿我们信仰的炽热光芒"
+            },
+            {
+              "original": "Nous guide tous au berceau de l'enfant",
+              "zh": "引导我们众人到婴孩的摇篮前，"
+            },
+            {
+              "original": "Comme autrefois, une étoile brillante",
+              "zh": "如同从前，一颗明亮的星"
+            },
+            {
+              "original": "Y conduisit les chefs de l'Orient",
+              "zh": "引导东方的君王到那里。"
+            },
+            {
+              "original": "Le Roi des Rois naît dans une humble crèche,",
+              "zh": "万王之王生在卑微的马槽里，"
+            },
+            {
+              "original": "Puissants du jour fiers de votre grandeur,",
+              "zh": "今日的权贵啊，你们以伟大自夸，"
+            },
+            {
+              "original": "A votre orgueil c'est de là qu'un Dieu prêche,",
+              "zh": "神正从那里向你们的骄傲宣讲，"
+            },
+            {
+              "original": "Courbez vos fronts devant le Rédempteur!",
+              "zh": "在救主面前低下你们的头！"
+            },
+            {
+              "original": "Courbez vos fronts devant le Rédempteur!",
+              "zh": "在救主面前低下你们的头！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Le Rédempteur a brisé toute entrave:",
+              "zh": "救主已打破一切锁链："
+            },
+            {
+              "original": "La terre est libre et le ciel est ouvert",
+              "zh": "大地自由了，天也敞开了，"
+            },
+            {
+              "original": "Il voit un frère où n'était qu'un esclave",
+              "zh": "他看见弟兄，在原先只有奴隶之处，"
+            },
+            {
+              "original": "L'amour unit ceux qu'enchaînait le fer,",
+              "zh": "爱联合了曾被铁链捆绑的人。"
+            },
+            {
+              "original": "Qui lui dira notre reconnaissance?",
+              "zh": "谁来向他诉说我们的感恩？"
+            },
+            {
+              "original": "C'est pour nous tous qu'il naît, qu'il souffre et meurt:",
+              "zh": "他为我们众人而生、受苦、死去："
+            },
+            {
+              "original": "Peuple, debout! chante ta délivrance,",
+              "zh": "众人啊，站起来！歌唱你的拯救，"
+            },
+            {
+              "original": "Noël! Noël! chantons le Rédempteur!",
+              "zh": "圣诞！圣诞！让我们歌唱救主！"
+            },
+            {
+              "original": "Noël! Noël! chantons le Rédempteur!",
+              "zh": "圣诞！圣诞！让我们歌唱救主！"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::What Child Is This": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "What Child Is This",
+    "category": "A",
+    "songwriters": [
+      "William Chatterton Dix",
+      "Traditional (Greensleeves tune)"
+    ],
+    "language": "en",
+    "theme_zh": "玛利亚怀中安睡的婴孩是谁？天使歌唱、牧羊人守望，他是君王基督。",
+    "interpretation_zh": "歌词由William Chatterton Dix（卒1898）1865年写成，套用传统曲调《Greensleeves》，公有领域。全歌以问答推进：这孩子是谁？为何睡在牲口槽中？为何钉子与矛已在等候？降生与受难再次同框，最后一节转为献礼的呼召——带来乳香、没药与黄金。贝兹的版本节奏较明快，古典吉他与长笛相伴，是全辑少有的轻盈时刻，却不失庄重。",
+    "key_line_original": "This, this is Christ the King",
+    "key_line_zh": "这，这就是君王基督。",
+    "listening_note_zh": "听《Greensleeves》旋律在圣诞词下如何焕然一新。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Dix歌词1865年（卒1898），Greensleeves传统曲调，公有领域。",
+      "verse_selection_note_zh": "以下译通行的三节。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "What child is this, who, laid to rest,",
+              "zh": "这孩子是谁，安睡在"
+            },
+            {
+              "original": "On Mary's lap is sleeping?",
+              "zh": "玛利亚的怀中？"
+            },
+            {
+              "original": "Whom angels greet with anthems sweet,",
+              "zh": "天使以甜美的颂歌迎候他，"
+            },
+            {
+              "original": "While shepherds watch are keeping?",
+              "zh": "牧羊人在一旁守望。"
+            },
+            {
+              "original": "This, this is Christ the King,",
+              "zh": "这，这就是君王基督，"
+            },
+            {
+              "original": "Whom shepherds guard and angels sing;",
+              "zh": "牧羊人守护他，天使为他歌唱；"
+            },
+            {
+              "original": "Haste, haste to bring Him laud,",
+              "zh": "快，快来向他献上赞美，"
+            },
+            {
+              "original": "The Babe, the Son of Mary.",
+              "zh": "这婴孩，玛利亚的儿子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Why lies He in such mean estate,",
+              "zh": "他为何躺在如此卑微之处，"
+            },
+            {
+              "original": "Where ox and ass are feeding?",
+              "zh": "在牛驴吃草的地方？"
+            },
+            {
+              "original": "Good Christians, fear, for sinners here",
+              "zh": "好基督徒们，要敬畏，因为罪人在此，"
+            },
+            {
+              "original": "The silent Word is pleading.",
+              "zh": "无声的道正在恳求。"
+            },
+            {
+              "original": "Nails, spear shall pierce Him through,",
+              "zh": "钉子与矛将刺穿他，"
+            },
+            {
+              "original": "The cross be borne for me, for you;",
+              "zh": "十字架为我、为你而背负；"
+            },
+            {
+              "original": "Hail, hail the Word made flesh,",
+              "zh": "欢呼，欢呼道成肉身，"
+            },
+            {
+              "original": "The Babe, the Son of Mary.",
+              "zh": "这婴孩，玛利亚的儿子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "So bring Him incense, gold and myrrh,",
+              "zh": "所以为他带来乳香、黄金与没药，"
+            },
+            {
+              "original": "Come peasant, king, to own Him;",
+              "zh": "农夫与君王都来承认他；"
+            },
+            {
+              "original": "The King of kings salvation brings,",
+              "zh": "万王之王带来救恩，"
+            },
+            {
+              "original": "Let loving hearts enthrone Him.",
+              "zh": "让爱心拥他为王。"
+            },
+            {
+              "original": "Raise, raise the song on high,",
+              "zh": "高高唱起这首歌，"
+            },
+            {
+              "original": "The virgin sings her lullaby;",
+              "zh": "童贞女唱着她的摇篮曲；"
+            },
+            {
+              "original": "Joy, joy for Christ is born,",
+              "zh": "喜乐，喜乐，因基督已降生，"
+            },
+            {
+              "original": "The Babe, the Son of Mary.",
+              "zh": "这婴孩，玛利亚的儿子。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "noel::Silent Night": {
+    "album": "Noël",
+    "album_year": 1966,
+    "title": "Silent Night",
+    "category": "A",
+    "songwriters": [
+      "Joseph Mohr",
+      "Franz Xaver Gruber",
+      "John Freeman Young (English translation)"
+    ],
+    "language": "en",
+    "theme_zh": "平安夜，万籁俱寂，圣婴在天上的安宁中安睡，牧羊人听见天使报喜。",
+    "interpretation_zh": "1818年圣诞夜，奥地利Oberndorf的Joseph Mohr神父（卒1848）作词、Franz Xaver Gruber（卒1863）作曲，因教堂风琴损坏而以吉他伴奏首唱。英文词由John Freeman Young（卒1885）1859年译自Mohr六节中的三节，公有领域。贝兹以英文版为专辑收尾，唱得极轻，如耳语。歌中没有喧闹的庆典，只有“睡在天上的安宁里”的重复——整张专辑的肃穆在此安静落地。",
+    "key_line_original": "Sleep in heavenly peace",
+    "key_line_zh": "睡在天上的安宁里。",
+    "listening_note_zh": "听最后一句如何渐弱，像蜡烛熄灭前的光。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/Silent_Night"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Mohr词（卒1848）、Gruber曲（卒1863），Young英译（卒1885），公有领域。",
+      "verse_selection_note_zh": "以下译Young英译通行的三节（Mohr原词共六节）。",
+      "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Silent night, holy night,",
+              "zh": "平安夜，圣洁的夜，"
+            },
+            {
+              "original": "All is calm, all is bright",
+              "zh": "万籁俱寂，光明照耀，"
+            },
+            {
+              "original": "Round yon virgin mother and child.",
+              "zh": "环绕着童贞母亲与婴孩。"
+            },
+            {
+              "original": "Holy infant so tender and mild,",
+              "zh": "圣婴如此温柔可亲，"
+            },
+            {
+              "original": "Sleep in heavenly peace,",
+              "zh": "睡在天上的安宁里，"
+            },
+            {
+              "original": "Sleep in heavenly peace.",
+              "zh": "睡在天上的安宁里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Silent night, holy night,",
+              "zh": "平安夜，圣洁的夜，"
+            },
+            {
+              "original": "Shepherds quake at the sight;",
+              "zh": "牧羊人见此景战兢；"
+            },
+            {
+              "original": "Glories stream from heaven afar,",
+              "zh": "荣耀从远天倾泻而下，"
+            },
+            {
+              "original": "Heavenly hosts sing Alleluia;",
+              "zh": "天军歌唱哈利路亚；"
+            },
+            {
+              "original": "Christ the Saviour is born,",
+              "zh": "救主基督已降生，"
+            },
+            {
+              "original": "Christ the Saviour is born.",
+              "zh": "救主基督已降生。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Silent night, holy night,",
+              "zh": "平安夜，圣洁的夜，"
+            },
+            {
+              "original": "Son of God, love's pure light,",
+              "zh": "神的儿子，爱纯净的光，"
+            },
+            {
+              "original": "Radiant beams from Thy holy face",
+              "zh": "光芒从你圣洁的面容射出，"
+            },
+            {
+              "original": "With the dawn of redeeming grace,",
+              "zh": "伴着救赎恩典的黎明，"
+            },
+            {
+              "original": "Jesus, Lord, at Thy birth,",
+              "zh": "耶稣，我主，在你降生之时，"
+            },
+            {
+              "original": "Jesus, Lord, at Thy birth.",
+              "zh": "耶稣，我主，在你降生之时。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "joan::Be Not Too Hard": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Be Not Too Hard",
+    "category": "C",
+    "songwriters": [
+      "Donovan",
+      "Christopher Logue (lyrics)"
+    ],
+    "language": "en",
+    "theme_zh": "劝人不要苛责他人：人生短暂，没有什么是理所当然赐予人的，每个人都只能尽力而为。",
+    "interpretation_zh": "开篇曲的词源于诗人Christopher Logue的诗，Donovan谱曲，后来也用于肯·洛奇的电影《Poor Cow》。它不是口号式的抗议，而是近乎箴言的宽容：买卖谋生、盲目赴死、说谎、心肠变硬，都被放回“人只能尽力应付”的尺度里衡量。1967年越南战争正酣，其中为不属于自己的东西盲目死去一句，在贝兹口中尤其刺耳。她唱得克制，像在提醒听众：谴责战争机器时，不要把普通人一并钉死。",
+    "key_line_original": "be not too hard, for life is short",
+    "key_line_zh": "不要太苛刻，因为人生短暂。",
+    "listening_note_zh": "留意她近乎吟诵的咬字，副歌式的重复不是煽情，而是把箴言一遍遍放轻。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://www.listeningsessions.ca/p/a-complete-unknown-and-baez-goes",
+      "https://animazefestival.com/ken-remember-when-we-began-u-k-folk-icon-donovan-on-working-with-ken-loach-on-his-first-feature-film/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "先立总纲：不要太苛刻，因为人生短暂，没有什么东西是生来就赐给人的；即便一个人靠买卖度日，也不过是在尽力维持生活。判断他人之前，先承认生存本身的局促。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "接着把宽容推向更难处：有人盲目地为不属于自己的东西送命，有人说谎，有人的心有时硬得像石头。歌并不替这些行为开脱，只是不愿用单一的道德尺子把人压扁。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "收束回到死亡与醒悟：人很快会死去，许多人到后来比起初更明智；所以仍应少些苛责。重复的结尾把整首歌收成一句劝告，也为全碟的反战与悲悯定调。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+    }
+  }
+,
+  "joan::Eleanor Rigby": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Eleanor Rigby",
+    "category": "C",
+    "songwriters": [
+      "John Lennon",
+      "Paul McCartney"
+    ],
+    "language": "en",
+    "theme_zh": "两个孤独的人——拾米的埃莉诺与写无人聆听的布道的麦肯齐神父——在城市里彼此错过，死后也无人哀悼。",
+    "interpretation_zh": "披头士1966年的原作以弦乐四重奏写现代孤独，贝兹次年翻唱时，Peter Schickele的管弦编配让它更像一首挽歌。埃莉诺在教堂里拾起婚礼剩下的米，麦肯齐神父夜里补袜子、写没人听的布道，两人最终在葬礼上相遇：一个埋葬另一个。歌反复追问所有孤独的人从哪里来、归于何处，却不给答案。贝兹清亮的嗓音去掉了原作的冷峻距离，把旁观变成了哀悼。",
+    "key_line_original": "All the lonely people",
+    "key_line_zh": "所有孤独的人啊。",
+    "listening_note_zh": "听副歌每次回来时弦乐的推进，像人群涌过却没有人停下脚步。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://music.apple.com/us/song/eleanor-rigby/1441134125"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "埃莉诺在刚办过婚礼的教堂里拾米，活在梦里；她在窗边等待，戴着一副存放在门边罐子里的面孔。叙述者忍不住问：这副面孔究竟是为谁准备的？孤独先以日常细节出现。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "镜头拉开到所有孤独的人，反复追问他们从何而来、最终归于何处。问题没有答案，正是这首歌的寒意：城市里到处是人，却没有人真正被看见、被接纳。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "麦肯齐神父写着无人会听的布道，没人走近他；夜里他独自补袜子。他的孤独与埃莉诺互为镜像——一个守着教堂，一个守着信仰，两人都在为缺席的人忙碌。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "埃莉诺死去，葬礼上只有神父一人，他擦去手上的泥土，无人得救、无人哀悼。先前的问题再次响起，孤独从个人处境变成了整座城市的命运。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，披头士原唱版）",
+      "url": "https://music.apple.com/us/song/eleanor-rigby/1441134125",
+      "provider": "Apple Music",
+      "version": "The Beatles (original)",
+      "language": "en",
+      "notes": "已打开验证：Eleanor Rigby by The Beatles，1966，时长2:08，页面标题标注 Song with Lyrics。未找到可信的琼版单曲歌词页，故链原唱版并须标注。"
+    }
+  }
+,
+  "joan::Turquoise": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Turquoise",
+    "category": "C",
+    "songwriters": [
+      "Donovan"
+    ],
+    "language": "en",
+    "theme_zh": "一首写给贝兹本人的情歌：爱慕者把心比作玻璃，请她轻拿轻放，也提醒她慎选所爱之人。",
+    "interpretation_zh": "Donovan自称这首歌写的是他当时爱慕的朋友琼·贝兹，1965年先以单曲发行，贝兹在《Joan》中亲自唱回，成了全碟最私密的互文。歌里没有占有欲，只有小心翼翼的托付：微笑如海鸥翅膀上的阳光，眼睛如静默落在身上，心是玻璃做的。末节他说自己在几日之间尝到了精髓，又劝她慎选爱人，因为对方可能不懂珍惜。由被写的人来唱，警告便带上了自知之明。",
+    "key_line_original": "Take care with my heart, oh darling, she's made of glass",
+    "key_line_zh": "小心我的心，亲爱的，它是玻璃做的。",
+    "listening_note_zh": "听竖琴与圆号如何把歌托得像水面，贝兹唱“玻璃”时几乎不着力。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://en.wikipedia.org/wiki/Turquoise_(song)",
+      "https://www.shazam.com/song/1436284172/turquoise"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她的微笑像海鸥翅膀上的阳光，树叶在她身后起舞；叙述者请她像握一朵花那样握住自己的手，并小心那颗玻璃做的心。爱慕从一开始就带着易碎感。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她的目光如静默落在他身上，她起身时鸟儿停止歌唱；他请她骑稳那匹仙马、飞得小心些，免得跌落。赞美里藏着不安：越是轻盈，越怕坠落。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他在粉彩色的落日天空里徘徊，眼耳与心都绷到极致，自认在短短几日里尝到了精髓。最后他劝她慎选所爱之人，因为那个人可能根本不懂她。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Donovan原唱版）",
+      "url": "https://www.shazam.com/song/1436284172/turquoise",
+      "provider": "Shazam",
+      "version": "Donovan (original)",
+      "language": "en",
+      "notes": "已打开验证：Turquoise - Donovan，页面含完整英文歌词，作者Donovan。未找到可信的琼版单曲歌词页，故链原唱版并须标注；琼版个别词句与原唱略有出入。"
+    }
+  }
+,
+  "joan::La Colombe (The Dove)": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "La Colombe (The Dove)",
+    "category": "C",
+    "songwriters": [
+      "Jacques Brel",
+      "Alasdair Clayre (English translation)"
+    ],
+    "language": "en",
+    "theme_zh": "年轻士兵被号声与列车送往战场，和平之鸽折断翅膀；人们不再歌唱爱情，而是来杀死鸽子。",
+    "interpretation_zh": "Jacques Brel 1959年的法语原作常被联系到阿尔及利亚战争中被征召的法国青年；贝兹在《Joan》中唱的是Alasdair Clayre的英译版（Judy Collins此前也录过这一英译），因此本站按英文演唱理解，法语原作只作背景。歌以一连串“为什么”发问：号声、操练、命令、列车、欢送的人群，最后都指向同一件事——童年必须死去。副歌里鸽子折翼，是和平与纯真一并被战争没收的意象。",
+    "key_line_original": "We're here to kill the dove",
+    "key_line_zh": "我们来这里，是为了杀死鸽子。",
+    "listening_note_zh": "五分多钟里听编配如何像葬礼行进，副歌每次回来都更沉重。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://en.wikipedia.org/wiki/Alasdair_Clayre",
+      "https://www.allmusic.com/artist/jacques-brel-mn0000121590",
+      "https://collectingbrel.com/2019/02/04/jacques-brel-la-valse-a-mille-temps/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "号声为何哭泣，成队的年轻人为何操练、为何等在列车旁去杀人也被杀？命令粗哑，机车呻吟着把所有人拖向一场大屠杀。开场全是疑问，答案却已在画面里。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "鸽子折断了翅膀，于是再没有爱情的歌；人们不是来歌唱的，而是来杀死鸽子的。和平的象征被亲手毁掉，副歌把战争的目的说得赤裸而残酷。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "为何必须迎来童年死去的时刻，为何欢送的人群又唱又哭、亲人彼此告别？歌把出征写成一场集体葬礼，青春在上车之前就已经被宣告结束。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "号声、操练与列车的画面再次回旋，副歌也随之重现，仿佛这台机器不会停下。贝兹的演唱让质问不变成呐喊，而是持续不断的哀悼。这一重复本身就是控诉。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "已确认贝兹唱的是Alasdair Clayre英译版（英文演唱），法语为Brel原作。未找到可信的琼版英文歌词单曲页，暂链 Apple Music《Joan》专辑页兜底（已打开验证）；不要链法语歌词页冒充她所唱的版本。"
+    }
+  }
+,
+  "joan::Dangling Conversation": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Dangling Conversation",
+    "category": "C",
+    "songwriters": [
+      "Paul Simon"
+    ],
+    "language": "en",
+    "theme_zh": "一对恋人坐在午后房间里喝咖啡、读各自的诗人，谈话悬而未决，亲密只剩下影子。",
+    "interpretation_zh": "Paul Simon 1966年为Simon & Garfunkel写的歌，题名在《Joan》上省去了定冠词。她读Emily Dickinson，他读Robert Frost，连书签都在丈量彼此失去的东西——文学趣味成了疏离的度量衡。歌最痛处不在争吵，而在礼貌：谈的都是“要紧事”，却句句悬空；他吻到的只是她的影子，握不到她的手。贝兹的独唱去掉了和声的陪伴，房间显得更空。",
+    "key_line_original": "You're a stranger now unto me",
+    "key_line_zh": "如今你对我已是陌生人。",
+    "listening_note_zh": "听她处理“悬着的谈话”时的停顿，像话说到一半就落了空。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://mays.tamu.edu/news/2022/11/03/dangling-conversations/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "午后将尽，阳光透过蕾丝窗帘，影子漫过房间；两人坐着喝咖啡，沉浸在冷漠里，像岸边的空贝壳，只听见远处海浪般的谈话与敷衍的叹息划定生活的边界。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她读狄金森，他读弗罗斯特，书签标记着各自读到的地方，也丈量着已经失去的东西。两人像一首写坏的诗，诗句不在节奏上，对句不押韵，错拍地走着。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他们谈着看似要紧的问题，房间却渐渐暗淡；他只能吻她的影子，感受不到她的手。她已成为陌生人，迷失在悬而未决的谈话与表面的叹息之中。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+    }
+  }
+,
+  "joan::The Lady Came from Baltimore": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "The Lady Came from Baltimore",
+    "category": "C",
+    "songwriters": [
+      "Tim Hardin"
+    ],
+    "language": "en",
+    "theme_zh": "一个本想抢劫富家小姐的穷小子爱上了她，最终什么也没偷走，只娶了她。",
+    "interpretation_zh": "Tim Hardin把自己的婚姻写进了歌里：妻子Susan出身巴尔的摩富裕家庭，家人不认可这段关系，歌中的Susan Moore与读法律的父亲都由此而来。叙述者自陈是去偷钱、抢戒指的，却爱上了小姐，空手而归——“空手”成了全歌的笑点与真心。贝兹以女性嗓音唱男性自白，距离感让故事更像一则民间小品：阶级的高墙挡得住强盗，挡不住爱情。",
+    "key_line_original": "Then I fell in love with the lady",
+    "key_line_zh": "然后我爱上了那位小姐。",
+    "listening_note_zh": "全碟最轻快的一首，听副歌“空手而归”时的自嘲笑意。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://en.wikipedia.org/wiki/The_Lady_Came_from_Baltimore",
+      "https://www.shazam.com/song/1120262815/the-lady-came-from-baltimore"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "小姐从巴尔的摩来，浑身蕾丝，不知道叙述者贫穷，也没见过他的住处。他本是去偷她的钱、抢她的戒指逃走的，却爱上了她，结果什么也没带走。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "小姐名叫Susan Moore，父亲是读法律的人；她不知道他贫穷、活在法律之外。父亲说他是贼、不是为爱娶她，她却坚信他是真心。副歌再次点明他空手而归。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她家宅外有高墙防贼，她却从没想过他正是冲着财物而来。信任与算计对照之下，爱情显得格外天真，也正是这份天真救了两个人。这一对照正是全歌的机锋所在。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Billy Forest翻唱版）",
+      "url": "https://www.shazam.com/song/1120262815/the-lady-came-from-baltimore",
+      "provider": "Shazam",
+      "version": "Billy Forest (cover)",
+      "language": "en",
+      "notes": "已打开验证：页面含完整英文歌词，标注Written by Tim Hardin，但演唱者为Billy Forest（1997），非琼版亦非Hardin原唱；上站须如实标注版本。个别词句与琼版略有出入。"
+    }
+  }
+,
+  "joan::North": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "North",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Nina Dusheck (lyrics)"
+    ],
+    "language": "en",
+    "theme_zh": "外界已是春天，心里却仍是冬天；她要向北去寻找那个曾是她的春夏的人。",
+    "interpretation_zh": "这是贝兹在《Joan》上两首自作曲之一，词由Nina Dusheck所写，Apple Music的专辑评介称之为“令人心痛的失恋之歌”。歌只有三节，意象却很完整：冰柱挂过的地方花在摇曳，鸟群北飞、丁香在月夜里飘香，唯独她的心没有春天。方向感是全歌的引擎——鸟向北，她也向北，心像被风吹的鸟被春天派往明亮的北方。找不到人，便不休息。",
+    "key_line_original": "It's always winter without you",
+    "key_line_zh": "没有你，永远是冬天。",
+    "listening_note_zh": "听三节之间季节意象的推进，从静止的冬天到出发的决心。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://music.apple.com/us/album/joan-bonus-track-version/712134418"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "曾经挂冰柱的地方，如今花朵摇曳，她的心里却没有春天。对方曾是她的春天、也是她的夏天；没有那个人，季节便停在冬天，复苏只发生在身外。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "鸟群向北飞，丁香盛开，夜里香气漫进月光下的房间。她再次想起对方曾带来的春夏，于是决定也向北去寻找，把思念变成一次出发。思念由此有了明确的方向。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她的心像一只被风吹的鸟，被春天派往明亮的北方。她对那个人说：你仍是我的春夏，在找到你之前，我不会休息。结尾是誓言，不是安慰。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+    }
+  }
+,
+  "joan::Children of Darkness": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Children of Darkness",
+    "category": "B",
+    "songwriters": [
+      "Richard Fariña"
+    ],
+    "language": "en",
+    "theme_zh": "在理性之光熄灭、海上燃火的混乱年代，一对“黑暗之子”彼此伸手，相依为命。",
+    "interpretation_zh": "作者Richard Fariña是贝兹的妹夫，1966年死于摩托车事故；贝兹录这首歌是向他致意，唱片上还题献给他在卡梅尔谷的朋友们。歌中的“黑暗之子”是被骄傲国度猎食的一代人：他们曾在春天的风里自由漫游，如今夏日的微风却缠着阴森的设计。爱在这里不是浪漫装饰，而是乱世中的结盟——正因为战争高涨，才更需要彼此的陪伴与手。",
+    "key_line_original": "For we are the children of darkness",
+    "key_line_zh": "因为我们是黑暗之子。",
+    "listening_note_zh": "听管乐编配如何把挽歌与情歌叠在一起，像为亡者也为生者而唱。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://mimiandrichardfarina.com/dedications.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "现在正是需要爱与陪伴的时候：理性之光正在熄灭，海面上燃着火焰。在这个混乱的年代，叙述者自称是狂野孤独的孩子、愤怒者之子，在战争高涨时向对方伸出手。"
+      },
+      {
+        "label_zh": "副歌式段落",
+        "meaning_zh": "他们是黑暗之子，是一个骄傲国度的猎物。这一句把私人情歌推向一代人的处境：黑暗既是时代给的，也是他们共同的身份，因此更要彼此守望。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他曾自由地在春日心绪的风里漫游，云朵甜得像丁香酒；如今夏日的微风为何缠上了阴森的设计？回望越明亮，越显得当下被战争与恐惧改写。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "歌回到开头的呼唤：现在正是需要爱与陪伴的时候。重复不是原地打转，而是确认——在理性失效、火光照海的年代，相依是仅剩的抵抗方式。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "分类B：中国著作权期限可能已过、美国仍受保护，按受保护歌曲处理。未找到可信的琼版单曲歌词页，暂链 Apple Music《Joan》专辑页兜底（已打开验证）。"
+    }
+  }
+,
+  "joan::The Greenwood Side": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "The Greenwood Side",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "未婚生子的女子在绿林中害死双生子、假装少女回家，孩子们的亡魂回来宣判她七年又七年的赎罪。",
+    "interpretation_zh": "这是Child民谣第20号《The Cruel Mother》谱系，全碟最长的一首，贝兹唱了十余节，副歌里玫瑰与椴树的意象在苏格兰版本中常见。故事残酷，但民谣的重点不在猎奇，而在审判：母亲事后许诺面包、葡萄酒与丝绸，孩子们逐项驳回——你们活着时什么都没得到。七年飞鸟、七年游鱼、七年钟声、七年地狱守门，是民间信仰里的赎罪阶梯。贝兹唱得如圣歌，越平静越令人不寒而栗。",
+    "key_line_original": "Seven years a fowl in the woods",
+    "key_line_zh": "七年做林中的飞鸟。",
+    "listening_note_zh": "留意每节副歌的升起与落下，像钟声一下下敲在叙事上。",
+    "sources": [
+      "http://www.contemplator.com/child/variant20.html",
+      "https://en.wikipedia.org/wiki/The_Cruel_Mother",
+      "http://en.wikipedia.org/wiki/Joan_(album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统民谣，Child民谣第20号《The Cruel Mother》谱系，别名《The Greenwood Side》《Fine Flowers in the Valley》等，18世纪已有片段记录，版本众多。内容涉及杀婴叙事，译文忠实但不渲染细节。",
+      "verse_selection_note_zh": "以下译Child所收I版（Buchan《Ballads of the North of Scotland》谱系，副歌为玫瑰与椴树，与贝兹演唱的副歌意象相近）共十七节；贝兹录音节次有删减、措辞有异，其他版本另有小刀、墓穴、天堂地狱等节，不声称与录音逐字一致。",
+      "source_url": "http://www.contemplator.com/child/variant20.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "The minister's daughter of New York,",
+              "zh": "纽约牧师的女儿，"
+            },
+            {
+              "original": "Hey wi the rose and the lindie, O",
+              "zh": "嘿，玫瑰与椴树啊，"
+            },
+            {
+              "original": "Has faen in love wi her father's clerk.",
+              "zh": "爱上了她父亲的文书。"
+            },
+            {
+              "original": "Alone by the green burn sidie, O",
+              "zh": "独自在青青溪水边啊。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "She courted him six years and a day,",
+              "zh": "她与他相恋六年又一天，"
+            },
+            {
+              "original": "At length her belly did her betray.",
+              "zh": "终于，她的身孕出卖了她。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "She did her down to the greenwood gang,",
+              "zh": "她走进那片绿林，"
+            },
+            {
+              "original": "To spend awa a while o her time.",
+              "zh": "去度过她的一段时光。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "She lent her back unto a thorn,",
+              "zh": "她把背靠在一棵荆棘上，"
+            },
+            {
+              "original": "And she's got her twa bonny boys born.",
+              "zh": "生下了两个漂亮的男孩。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "She's taen the ribbons frae her hair,",
+              "zh": "她取下发间的丝带，"
+            },
+            {
+              "original": "Bound their bodyes fast and sair.",
+              "zh": "把他们的身子紧紧捆住。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "She's put them aneath a marble stane.",
+              "zh": "她把他们放在一块大理石下，"
+            },
+            {
+              "original": "Thinking a maiden to gae hame.",
+              "zh": "想着自己还能以少女之身回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "Looking oer her castle wa,",
+              "zh": "她望向城堡的墙外，"
+            },
+            {
+              "original": "She spied her bonny boys at the ha.",
+              "zh": "看见她漂亮的男孩在玩球。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "'O bonny babies, if ye worn mine,",
+              "zh": "“啊，漂亮的宝贝，要是你们是我的，"
+            },
+            {
+              "original": "I woud feed you with the white bread and wine.",
+              "zh": "我会喂你们白面包和葡萄酒。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第九节",
+          "lines": [
+            {
+              "original": "'I woud feed you wi the ferra cow's milk,",
+              "zh": "“我会喂你们母牛的奶，"
+            },
+            {
+              "original": "And dress you in the finest silk.'",
+              "zh": "给你们穿最精美的丝绸。”"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十节",
+          "lines": [
+            {
+              "original": "'O cruel mother, when we were thine,",
+              "zh": "“啊，残忍的母亲，当我们是你的孩子时，"
+            },
+            {
+              "original": "We saw none of your bread and wine.",
+              "zh": "我们没见过你的面包和葡萄酒。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十一节",
+          "lines": [
+            {
+              "original": "'We saw none of your ferra cow's milk,",
+              "zh": "“我们没见过母牛的奶，"
+            },
+            {
+              "original": "Nor worn we of your finest silk.'",
+              "zh": "也没穿过你最精美的丝绸。”"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十二节",
+          "lines": [
+            {
+              "original": "'O bonny babies, can ye tell me,",
+              "zh": "“啊，漂亮的宝贝，你们能告诉我，"
+            },
+            {
+              "original": "What sort of death for you I must die?'",
+              "zh": "为了你们，我必须怎样死去吗？”"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十三节",
+          "lines": [
+            {
+              "original": "'Yes, cruel mother, we'll tell to thee,",
+              "zh": "“能，残忍的母亲，我们会告诉你，"
+            },
+            {
+              "original": "What sort of death for us you must die.",
+              "zh": "为了我们，你必须怎样死去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十四节",
+          "lines": [
+            {
+              "original": "'Seven years a fowl in the woods,",
+              "zh": "“七年做林中的飞鸟，"
+            },
+            {
+              "original": "Seven years a fish in the floods.",
+              "zh": "七年做洪水中的鱼。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十五节",
+          "lines": [
+            {
+              "original": "'Seven years to be a church bell,",
+              "zh": "“七年做教堂的钟，"
+            },
+            {
+              "original": "Seven years a porter in hell.'",
+              "zh": "七年在地狱里做守门人。”"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十六节",
+          "lines": [
+            {
+              "original": "'Welcome, welcome, fowl in the wood[s],",
+              "zh": "“欢迎，欢迎，林中的飞鸟，"
+            },
+            {
+              "original": "Welcome, welcome, fish in the flood[s].",
+              "zh": "欢迎，欢迎，洪水中的鱼。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十七节",
+          "lines": [
+            {
+              "original": "'Welcome, welcome, to be a church bell,",
+              "zh": "“欢迎，欢迎，做教堂的钟，"
+            },
+            {
+              "original": "But heavens keep me out of hell.'",
+              "zh": "但愿上天让我免于地狱。”"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
+,
+  "joan::If You Were a Carpenter": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "If You Were a Carpenter",
+    "category": "C",
+    "songwriters": [
+      "Tim Hardin"
+    ],
+    "language": "en",
+    "theme_zh": "男子连番假设：若我是木匠、补锅匠、磨坊主，你还愿意嫁给我、爱我吗？女子答：愿意。",
+    "interpretation_zh": "Tim Hardin 1966年的作品，同年Bobby Darin的版本打进排行榜前十；贝兹在《Joan》上的题名作《If You Were a Carpenter》。全歌是一场阶级试探：木匠、补锅匠、磨坊主都是靠手吃饭的人，他问的其实是——爱能不能越过身份与体面。女子的回答只有一次，却足够坚定：我会把你放在我之上。贝兹唱男子的提问与女子的回答于一身，对话感变成了自问自答的誓言。",
+    "key_line_original": "Answer me, babe: yes I would",
+    "key_line_zh": "回答我，亲爱的：是的，我愿意。",
+    "listening_note_zh": "听最后一问重复时的语气，像把誓言又确认了一遍。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://www.songswithearlierhistories.com/tag/bobby-darin/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他假设自己是木匠、她是淑女，问她是否仍愿嫁给他、为他生孩子；又假设自己以补锅为业，她是否仍愿跟在他身后，提着他做的锅。问题直指身份差距。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他请她把爱留给孤独与悲伤，自己交出全部的唯一，只求她给出明天。这段不再是假设，而是交换：我没有什么，只有我自己和往后的人生。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "若他双手在木头上劳作，她还爱他吗？她回答：愿意，我会把你放在我之上。若他是磨坊里磨面的磨坊主，她会不会想念梳妆盒与光亮的软鞋？"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "歌回到最初的木匠之问并重复收尾，像誓言需要说两遍才算数。阶级试探没有被回避，而是在回答里被爱情正面接住。爱在这里先于条件而存在。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+    }
+  }
+,
+  "joan::Annabel Lee": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Annabel Lee",
+    "category": "D",
+    "songwriters": [
+      "Edgar Allan Poe (poem)",
+      "Don Dilworth (music)"
+    ],
+    "language": "en",
+    "theme_zh": "海边王国里少年少女相爱，少女被嫉妒的天使夺走，叙述者夜夜躺在她海边的墓旁。",
+    "interpretation_zh": "诗是Edgar Allan Poe 1849年的遗作，本身已入公有领域；但贝兹唱的是Don Dilworth的现代谱曲，谱曲与编配另有权利，因此本站按受保护歌曲处理，只写逐段大意，不把贝兹版呈现为完整译文。读者可经外链阅读坡诗原文。诗中叙述者把爱人的死归咎于天使的嫉妒，并宣称天堂与海底都拆不散两人的灵魂。贝兹五分钟的演唱把哥特式的执念唱成了摇篮曲般的守夜。",
+    "key_line_original": "a love that was more than love",
+    "key_line_zh": "一种超越爱情的爱。",
+    "listening_note_zh": "听海浪般的重复句式如何一节节把人推向墓旁的守夜。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://viva.pressbooks.pub/amlit1/chapter/annabel-lee-1849-edgar-allan-poe/",
+      "https://www.eapoe.org/WorkS/harrison/jah07n52.htm"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "许多许多年前，在海边的王国里，住着一位名叫安娜贝尔·李的少女，她活着只为爱叙述者、也被他所爱。开场如童话，地点却从一开始就带着海的阴影。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "两人当时都还是孩子，爱却超越了爱情本身，连天堂里有翼的六翼天使都嫉妒他们。纯真被写得越绝对，越预示着毁灭将以超自然的方式降临。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "正因如此，一阵风从云中吹出，冻僵了美丽的安娜贝尔·李；她出身高贵的亲族把她带走，关进海边王国的墓穴。死亡被写成一场抢夺。哥特气氛由此层层加深。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "天使们在天堂并不幸福，于是嫉妒这对恋人；叙述者认定，正是夜里那阵风冻死并杀死了她。指控天使，是他拒绝接受无常的方式。哥特气氛由此层层加深。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "但他们的爱比年长者、智者们的爱更强，天上的天使与海底的恶魔都无法把他的灵魂与她的灵魂拆散。执念在此升格为信条。哥特气氛由此层层加深。"
+      },
+      {
+        "label_zh": "第六节",
+        "meaning_zh": "月亮升起便带来她的梦，星星升起便让他感到她的眼睛；整个夜里，他躺在心爱之人、新娘的墓旁，躺在海浪作响的墓边。哥特气氛由此层层加深。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "坡诗原文（公有领域，American Literature I选本）",
+      "url": "https://viva.pressbooks.pub/amlit1/chapter/annabel-lee-1849-edgar-allan-poe/",
+      "provider": "VIVA Pressbooks",
+      "version": "Edgar Allan Poe poem (1849), public domain",
+      "language": "en",
+      "notes": "已打开验证：页面为Annabel Lee全文，标注(1849)，来源为公有领域选本。此链接是诗作原文，不是贝兹版歌词页；贝兹所唱为Don Dilworth现代谱曲，未找到可信的琼版歌词单曲页，专辑页兜底：https://music.apple.com/us/album/joan-bonus-track-version/712134418"
+    }
+  }
+,
+  "joan::Saigon Bride": {
+    "album": "Joan",
+    "album_year": 1967,
+    "title": "Saigon Bride",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Nina Dusheck (lyrics)"
+    ],
+    "language": "en",
+    "theme_zh": "士兵向西贡新娘告别，去阻挡一股不见海的潮汐，连番追问要死多少人、杀多少孩子，潮水才会静止。",
+    "interpretation_zh": "贝兹与Nina Dusheck合作的反越战歌，是《Joan》的收尾曲，Apple Music评介称之为政治意味浓厚的作品。潮汐是全歌的核心隐喻：它穿过丛林、绕过树木，有人说它黄、有人说它红，死后便都不重要——冷战的意识形态标签在尸体面前失效。歌还讽刺征兵话术：把年轻人带离街头、教他们有用的手艺、幸运的还有薪水。告别因此不是私人抒情，而是对战争机器的质问。",
+    "key_line_original": "How many children must we kill",
+    "key_line_zh": "我们必须杀死多少孩子？",
+    "listening_note_zh": "听铜管编配的阴森感与告别句的重复，像潮水一次次涌回。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://music.apple.com/us/song/saigon-bride/712134523"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他向忧郁的西贡新娘告别，要去阻挡一股从未见过海的潮汐；它穿过丛林、绕过树木，有人说它黄、有人说它红，死了便都不重要。战争先被写成自然灾害。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他连番追问：要多少死人才能筑起不破的堤坝，要杀多少孩子才能让波浪静止？奇迹如今代价高昂，人们却付得起。质问把反战立场说得毫不含糊。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "歌转而讽刺征兵的说辞：把年轻人带离街头、送去他们独自绝不会去的地方，教他们有用的手艺，幸运的男孩甚至有薪水。温情话术掩盖的是送死。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "人们为法老的陵墓而死，子宫仍源源不断；要多少人才能征服火星、多少死者才能抵达星辰？最后告别与潮汐的画面重现，问题仍无答案。这一段的情绪在此收束。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，琼·贝兹版）",
+      "url": "https://music.apple.com/us/song/saigon-bride/712134523",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开验证：Saigon Bride by Joan Baez，1967，时长3:15，页面标题标注 Song with Lyrics；歌词正文在Apple Music应用内显示。"
+    }
   }
 };

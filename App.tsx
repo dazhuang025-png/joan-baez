@@ -482,7 +482,7 @@ export default function App() {
                   <Music className="mx-auto h-10 w-10 text-amber-700" />
                   <h3 className="serif-font mt-4 text-2xl font-bold">中文解读正在准备中</h3>
                   <p className="mx-auto mt-3 max-w-xl leading-relaxed text-stone-600">
-                    这首歌已经收录在《{album.title}》（{album.year}）的曲目里。《钻石与铁锈》和早期三张专辑已经做好，
+                    这首歌已经收录在《{album.title}》（{album.year}）的曲目里。已完成的专辑已经做好，
                     其他专辑会一张张慢慢补齐，不会用现编的内容糊弄你。
                   </p>
                   <button
@@ -524,7 +524,7 @@ export default function App() {
                   ) : (
                     <p className="mt-5 max-w-3xl leading-loose text-stone-600">
                       这张专辑的完整曲目已经预先收录好，点开任意一首就能看。中文解读正在按专辑一张张准备，
-                      先完成的是主打专辑《钻石与铁锈》和早期三张专辑。
+                      主打专辑《钻石与铁锈》和 1960–1967 年的录音室专辑已经完成。
                     </p>
                   )}
                 </div>
