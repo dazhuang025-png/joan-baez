@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks; live batch 1962-1964: 39 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks; live batch 1962-1964: 39 tracks; live batch 1969-1976 (In Italy/From Every Stage): 35 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1654,7 +1654,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "whistle-down-the-wind": "《Whistle Down the Wind》是琼·贝兹2018年3月2日发行的最后一张录音室专辑，美国由Bobolink/Razor & Tie发行，英国等地由Proper发行；距上一张《Day After Tomorrow》近十年。Joe Henry在洛杉矶用十天录制并制作，十首全是翻唱：Waits与Brennan、Josh Ritter、Anohni、Mary Chapin Carpenter、Zoe Mulford、Eliza Gilkyson与Tim Eriksen。Fare Thee Well告别巡演2018至2019年，此后她退出巡演；她说嗓音越来越难控制，猜想这也是最后一张专辑，希望它与首专构成书挡。专辑登Billboard相关榜第18与第4，为1975年以来最佳，并获第61届格莱美最佳民谣专辑提名。告别而不煽情，是这张唱片的底色。",
   "joan-baez-in-concert": "《Joan Baez in Concert》录于1962年美国巡演途中，同年9月由 Vanguard 发行，后来再版时称作《Joan Baez in Concert, Part 1》，曾登上 Billboard 专辑榜第10名并获金唱片。彼时贝兹刚过二十岁，一人一吉他站在舞台中央：英格兰古老叙事歌、非裔灵歌、福音歌、巴西情歌与同代作者的新作并置一堂。她唱安妮·布雷登的离别歌，后来经她传到吉米·佩奇与罗伯特·普兰特耳中；她唱马尔维娜·雷诺兹反核试验的《What Have They Done to the Rain》，温柔得像摇篮曲，控诉却入骨。现场版的魅力在于克制——没有乐队，只有清亮的高音与指弹吉他，长篇叙事歌因此像围炉讲述。中文读者可借本站的译文与大意，听懂她在唱什么，也听懂1962年的美国青年为何为这把声音屏息。",
   "joan-baez-in-concert-part-2": "《Joan Baez in Concert, Part 2》是琼·贝兹1963年11月由 Vanguard 发行的现场专辑，录于1963年4至5月的美国巡演，登上 Billboard 专辑榜第7位。这是她第一张收录鲍勃·迪伦歌曲的专辑——《Don't Think Twice It's Alright》与《With God on Our Side》，后者据她说还是她学会的第一首迪伦歌；封套内页还印了迪伦的一首无题诗。其中《We Shall Overcome》1963年5月录于亚拉巴马州伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天。本站采用立体声版曲目：单声道版删去了《With God on Our Side》，改收《Railroad Bill》与《Rambler Gambler》；《Manhã de Carnaval》与《Te Ador》在本站按原专辑计作一轨。全碟只有贝兹一人一琴，从英美传统叙事歌、民权颂歌、反战歌唱到巴西巴萨诺瓦与那不勒斯情歌，正是一个二十二岁歌手把传统民谣推向当代现场的记录。",
-  "joan-baez-in-san-francisco": "先说清楚：这不是现场专辑，也不是琼·贝兹正式发行的作品。1958年6月，十七岁、刚高中毕业的贝兹在旧金山的Coast Recorders录音室录了一盘小样（demo），只有她一人弹唱，目的是争取唱片合约，但当时无人问津。几年后她已成名，Fantasy唱片公司未经许可把这盘小样发行成《Joan Baez in San Francisco》；贝兹起诉要求禁制发行，唱片随后被撤回。发行年份各来源不一：维基百科条目正文称1963年发行、曾登上Billboard专辑榜第45位，其信息框却写1964年5月，本站按1964年归档；加州上诉法院1972年的判决书则记载，相关方在1964年4至5月间租下这盘1958年的录音带并生产销售了四万多张，明知无权如此。AllMusic的传记又把未经授权的发行放在1963年之内，年份之争至今未有定论。后来这些录音以“最早录音”的面貌重见天日：Apple Music上有《Joan Baez in San Francisco, 1958 (Her Earliest Recordings)》，Bear Family的商店也售卖收录这十二首歌的《The First Lady of Folk 1958-61》套装。听这张专辑，听的不是舞台上的贝兹，而是成名前的少女在录音室里把自己会唱的歌一首首唱给不存在的听众：贝拉方特的卡利普索、黑人灵歌与劳工歌、节奏布鲁斯、矿工歌、墨西哥民歌与古老的谜语歌——她日后六十年的曲目版图，雏形已在这里。"
+  "joan-baez-in-san-francisco": "先说清楚：这不是现场专辑，也不是琼·贝兹正式发行的作品。1958年6月，十七岁、刚高中毕业的贝兹在旧金山的Coast Recorders录音室录了一盘小样（demo），只有她一人弹唱，目的是争取唱片合约，但当时无人问津。几年后她已成名，Fantasy唱片公司未经许可把这盘小样发行成《Joan Baez in San Francisco》；贝兹起诉要求禁制发行，唱片随后被撤回。发行年份各来源不一：维基百科条目正文称1963年发行、曾登上Billboard专辑榜第45位，其信息框却写1964年5月，本站按1964年归档；加州上诉法院1972年的判决书则记载，相关方在1964年4至5月间租下这盘1958年的录音带并生产销售了四万多张，明知无权如此。AllMusic的传记又把未经授权的发行放在1963年之内，年份之争至今未有定论。后来这些录音以“最早录音”的面貌重见天日：Apple Music上有《Joan Baez in San Francisco, 1958 (Her Earliest Recordings)》，Bear Family的商店也售卖收录这十二首歌的《The First Lady of Folk 1958-61》套装。听这张专辑，听的不是舞台上的贝兹，而是成名前的少女在录音室里把自己会唱的歌一首首唱给不存在的听众：贝拉方特的卡利普索、黑人灵歌与劳工歌、节奏布鲁斯、矿工歌、墨西哥民歌与古老的谜语歌——她日后六十年的曲目版图，雏形已在这里。",
+  "joan-baez-in-italy": "《Joan Baez in Italy》录于1967年5月29日米兰利里科剧院，收尾的意大利语歌则录于同年6月2日的维也纳；唱片先于1967年在意大利发行，后来又有1969、1972年的版本，本站按1969年归档。一人一琴的舞台上，她唱迪伦、唱披头士的《Yesterday》、唱民权颂歌与灵歌，最后用意大利语唱一个爱披头士与滚石、却被征召去越南的男孩——1967年的欧洲听众，听到的正是民谣与反战浪潮相遇的声音。封面有几处误印：《Farewel Angelina》《Saigon Bridge》《God's On Our Side》《Dona Dona》，本站保留原题并在各曲注明正名。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链，意大利语歌链接意大利语原文。",
+  "from-every-stage": "《From Every Stage》是琼·贝兹1976年1月由A&M发行的双张现场专辑，录于1975年7月25日至8月10日的美国巡演，登上Billboard 200第34位。上半部是她一人一琴的独唱，下半部加入电声乐队，Larry Carlton、James Jamerson、Jim Gordon等乐手在列。曲目像一次生涯回顾：民权自由歌开场，科恩、迪伦五首、她自己的《Blessed Are...》与刚发行的《Diamonds & Rust》并置，收尾是灵歌与《Amazing Grace》；其中《Blowin' in the Wind》现场版后来被收入电影《阿甘正传》原声，《Natalya》献给俄国诗人、异见者纳塔利娅·戈尔巴涅夫斯卡娅。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链。",
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -23758,5 +23760,2202 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       ]
     },
     "lyrics_link": null
+  },
+  "joan-baez-in-italy::Farewel Angelina": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Farewel Angelina",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
+    "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。",
+    "key_line_original": "the sky is on fire and I must go",
+    "key_line_zh": "天空燃着火，我必须走了。",
+    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。 1967年米兰现场一人一琴，迪伦的告别歌在意大利观众面前唱来更像远行前的回望；本站复用《Farewell, Angelina》录音室版的中文解读。",
+    "sources": [
+      "https://www.bobdylan.com/songs/farewell-angelina/",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+      "https://www.shazam.com/song/1791831350/farewell-angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "开场便是一幅失序的图景：象征秩序的钟声被夺走，乐声迟缓，天空仿佛燃烧。叙述者没有解释缘由，只说自己必须追随那声音、必须离去，告别从一开始就带着被迫感。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他劝对方不要愤怒或责怪，也无须证明什么；海边一张空桌已经说明关系与生活的空缺。天空在颤抖，他的离开不是惩罚谁，而是承认局面无法挽回。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "纸牌里的王后与侍从离场，大批流浪者穿过守卫，曾经热闹的位置换了主人。世界像一局被打乱的牌，他说不久后再见，却更像给告别留一句体面的空话。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "斜眼海盗在阳光下开枪取乐，邻居还为每一声枪响喝彩。暴力被当成娱乐，天空也随之变色；他意识到再停留只会更危险，必须尽快脱身。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "怪兽与小精灵在屋顶跳着旧式探戈，化妆师替死者合上眼睛，以免场面难堪。荒诞与死亡被粉饰成表演，天空也像感到羞耻，他只能赶快离开这场闹剧。"
+      },
+      {
+        "label_zh": "第六节",
+        "meaning_zh": "最后枪声、投石与绑在时钟上的炸弹一起出现，时间本身也被武器化。他任人给他安任何名字，只求去一个安静的地方；天空已经爆发，告别至此再无回旋。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/farewell-angelina/",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+    }
+  },
+  "joan-baez-in-italy::Oh! Freedom": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Oh! Freedom",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "歌者宣告宁愿葬身坟墓、回到主身边得自由，也不愿做奴隶，并逐段告别哀叹与哭泣。",
+    "interpretation_zh": "《Oh Freedom》由黑人灵歌《Before I'd Be a Slave》改编而来，内战后成为自由之歌，1906年亚特兰大种族屠杀的抗议中已被使用，后来成为民权运动的象征；奥黛塔与贝兹都与它紧密相连，贝兹1963年在华盛顿大游行上唱过它。值得注意的是，1958年小样里十七岁的她已在录音室独自唱这首歌——没有观众、没有游行队伍，只有少女与吉他。那时她还不是公众人物，却已把“宁死不做奴隶”的誓言唱得斩钉截铁。五年后这首歌随她站上林肯纪念堂的台阶，回头看这盘小样，像一份提前写好的宣言。",
+    "key_line_original": "Before I'd be a slave, I'd be buried in my grave",
+    "key_line_zh": "我宁愿葬身坟墓，也不愿做奴隶。",
+    "listening_note_zh": "听她每段末尾“and be free”的落点，克制而坚定，与1963年大游行版本对照更见成长。 这是1967年米兰现场版，灵歌的自由呼喊在欧洲舞台上同样有力；完整译文复用本站已译的传统文本。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oh_Freedom",
+      "https://www.deepriver.site/spirituals/oh-freedom",
+      "https://exhibits.temple.edu/s/william-still/page/african-americans-and-the-amer",
+      "http://en.wikipedia.org/wiki/Joan_Baez_in_San_Francisco"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "非裔美国人自由歌曲，源于灵歌《Before I'd Be a Slave》；内战后成形，20世纪成为民权运动的重要歌曲。歌词在口传中不断增删段落，现代编曲另有权利，此处只译传统文本。",
+      "verse_selection_note_zh": "以下按传统文本的常见段落翻译（自由、哀叹、哭泣、歌唱、欢呼）；不同版本段落顺序与增删不一，贝兹各时期演唱亦有差异，不声称与1958年录音逐节完全一致。",
+      "source_url": "https://www.deepriver.site/spirituals/oh-freedom",
+      "sections": [
+        {
+          "heading_zh": "自由",
+          "lines": [
+            {
+              "original": "Oh, freedom! Oh, freedom!",
+              "zh": "啊，自由！啊，自由！"
+            },
+            {
+              "original": "Oh, freedom over me!",
+              "zh": "啊，自由临到我身上！"
+            },
+            {
+              "original": "And before I'd be a slave,",
+              "zh": "我宁愿——"
+            },
+            {
+              "original": "I'll be buried in my grave,",
+              "zh": "葬身坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free.",
+              "zh": "回到我主身边，得享自由，也不做奴隶。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "不再哀叹",
+          "lines": [
+            {
+              "original": "No more moaning, no more moaning,",
+              "zh": "不再哀叹，不再哀叹，"
+            },
+            {
+              "original": "No more moaning over me!",
+              "zh": "哀叹不再临到我身上！"
+            },
+            {
+              "original": "And before I'd be a slave,",
+              "zh": "我宁愿——"
+            },
+            {
+              "original": "I'll be buried in my grave,",
+              "zh": "葬身坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free.",
+              "zh": "回到我主身边，得享自由，也不做奴隶。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "不再哭泣",
+          "lines": [
+            {
+              "original": "No more weeping, no more weeping,",
+              "zh": "不再哭泣，不再哭泣，"
+            },
+            {
+              "original": "No more weeping over me!",
+              "zh": "哭泣不再临到我身上！"
+            },
+            {
+              "original": "And before I'd be a slave,",
+              "zh": "我宁愿——"
+            },
+            {
+              "original": "I'll be buried in my grave,",
+              "zh": "葬身坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free.",
+              "zh": "回到我主身边，得享自由，也不做奴隶。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "将有歌唱",
+          "lines": [
+            {
+              "original": "There'll be singing, there'll be singing,",
+              "zh": "将有歌唱，将有歌唱，"
+            },
+            {
+              "original": "There'll be singing over me!",
+              "zh": "歌唱将临到我身上！"
+            },
+            {
+              "original": "And before I'd be a slave,",
+              "zh": "我宁愿——"
+            },
+            {
+              "original": "I'll be buried in my grave,",
+              "zh": "葬身坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free.",
+              "zh": "回到我主身边，得享自由，也不做奴隶。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "将有欢呼",
+          "lines": [
+            {
+              "original": "There'll be shouting, there'll be shouting,",
+              "zh": "将有欢呼，将有欢呼，"
+            },
+            {
+              "original": "There'll be shouting over me!",
+              "zh": "欢呼将临到我身上！"
+            },
+            {
+              "original": "And before I'd be a slave,",
+              "zh": "我宁愿——"
+            },
+            {
+              "original": "I'll be buried in my grave,",
+              "zh": "葬身坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free.",
+              "zh": "回到我主身边，得享自由，也不做奴隶。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-in-italy::Yesterday": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Yesterday",
+    "category": "C",
+    "songwriters": [
+      "John Lennon",
+      "Paul McCartney"
+    ],
+    "language": "en",
+    "theme_zh": "失去爱人后，一个人怀念烦恼似乎还很遥远的昨天。",
+    "interpretation_zh": "这首1965年由列侬—麦卡特尼署名、主要由保罗·麦卡特尼写成的歌，把失恋写得异常克制：没有控诉，只有时间感的崩塌。昨天烦恼仿佛远在天边，今天却已住进生活；爱曾经像一场容易的游戏，如今只想找个地方躲起来。歌者不断追问对方为何离开，又承认也许是自己说错了话，于是怀念并不纯粹甜美，还带着自责。琼·贝兹在民谣现场唱这首流行经典，也说明1960年代中期，民谣与摇滚青年文化早已彼此渗透。",
+    "key_line_original": "Oh, I believe in yesterday",
+    "key_line_zh": "哦，我仍然相信昨天。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：没有披头士原版的弦乐，贝兹清亮的嗓音把这首歌还原成一首近乎民谣的自白，现场的安静反而放大了孤单。",
+    "sources": [
+      "https://www.shazam.com/song/1440943201/yesterday-live"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段：烦恼来到眼前",
+        "meaning_zh": "回望昨天，烦恼似乎还很遥远；如今它们像要长久停留，歌者只能说自己仍相信那个已经过去的昨天。"
+      },
+      {
+        "label_zh": "第二段：突然的阴影",
+        "meaning_zh": "变化来得突然，歌者觉得自己只剩从前的一半，一道阴影笼罩着他，昨天也仿佛在一瞬间降临又远去。"
+      },
+      {
+        "label_zh": "副歌式追问：她为何离开",
+        "meaning_zh": "他不知道她为何必须走，她也不肯说明；他怀疑自己说错了什么，因此越发渴望回到昨天。"
+      },
+      {
+        "label_zh": "第三段：爱曾很容易",
+        "meaning_zh": "昨天爱像一场容易玩的游戏，今天却需要一个藏身之处；这组对照是全歌最核心的失落感。"
+      },
+      {
+        "label_zh": "结尾：重复与哼唱",
+        "meaning_zh": "追问和怀念再次出现，最后化作无词的哼唱，像话说到尽头，只剩下旋律里的叹息。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（外部链接）",
+      "url": "https://www.shazam.com/song/1440943201/yesterday-live",
+      "provider": "Shazam",
+      "version": "Paul McCartney 现场版（原作者演唱，非 Joan Baez 版）",
+      "notes": "未找到可信的 Joan Baez 版歌词页；此页为麦卡特尼现场版，歌词与贝兹所唱的英文原词基本相同，署名为 John Lennon、Paul McCartney。"
+    }
+  },
+  "joan-baez-in-italy::Blowin' in the Wind": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Blowin' in the Wind",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一连串关于自由、战争与冷漠的提问，答案仿佛就在风中飘荡。",
+    "interpretation_zh": "迪伦1962年写下这首歌时年仅二十一岁。它不给结论，只把问题一个个抛向听众：一个人要走多少路才算成人，炮弹要飞多少次才会被永远禁止，人们要装作看不见多久。所谓答案在风中，既可以理解为答案无处不在、显而易见，也可以理解为它飘忽难握、至今未被抓住。正是这种开放性，让它成为1960年代民权与反战运动的共同语言，也让每一代听众都觉得这些问题是在问自己。",
+    "key_line_original": "The answer is blowin' in the wind",
+    "key_line_zh": "答案就在风中飘荡。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。",
+    "sources": [
+      "https://www.bobdylan.com/songs/blowin-wind/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段：成人、和平与炮火",
+        "meaning_zh": "从一个人走过的路、白鸽飞越的海，问到炮弹何时被永远禁止，问题由成长扩展到战争；副歌说答案在风中。"
+      },
+      {
+        "label_zh": "第二段：自由与装作看不见",
+        "meaning_zh": "山能存在多少年才被冲入海，有些人要存在多少年才被允许自由，人又能多少次转过头假装没看见。"
+      },
+      {
+        "label_zh": "第三段：抬头、倾听与死亡",
+        "meaning_zh": "人要多少次抬头才能看见天空，要有几双耳朵才能听见哭声，又要死多少人，才明白死者已经太多。"
+      },
+      {
+        "label_zh": "副歌：答案在风中",
+        "meaning_zh": "每段之后重复的副歌不提供具体方案，而是把责任交还给听众：答案也许就在身边，只是没人愿意抓住。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（外部链接）",
+      "url": "https://www.bobdylan.com/songs/blowin-wind/",
+      "provider": "Bob Dylan 官方网站",
+      "version": "Bob Dylan 原作者版官方歌词页",
+      "notes": "迪伦官网刊载的权威文本，页脚标注1962年版权；贝兹现场演唱的段落顺序可能与官网文本略有出入。"
+    }
+  },
+  "joan-baez-in-italy::There But for Fortune": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "There But for Fortune",
+    "category": "C",
+    "songwriters": [
+      "Phil Ochs"
+    ],
+    "language": "en",
+    "theme_zh": "命运与同情：若非际遇不同，你我也可能落到同样境地",
+    "interpretation_zh": "Phil Ochs写于1963年前后的这首歌，是贝兹早期最著名的当代作品之一，单曲曾进入美国与英国榜单。它不用说教口吻，而是逐一请听者看监狱、流浪者、醉汉与战火废墟，再把判断收回到一句谦卑的自省：人与人的差别常常只隔着一层运气。贝兹清亮而克制的演唱，让同情不流于怜悯，而成为对自身位置的清醒认识，也为整张专辑定下基调。",
+    "key_line_original": "There, but for fortune, go you or I",
+    "key_line_zh": "若不是命运眷顾，落到那地步的便是你或我",
+    "listening_note_zh": "注意每段结尾同一句的回落，最后一段由“你或我”变成“你和我”，视野从个人扩大到整个国家。 1967年米兰现场版，菲尔·奥克斯的歌唱给异国听众，命运无常的叹息不需翻译也能抵达；中文内容复用1964年版条目。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://www.shazam.com/song/713902219/there-but-for-fortune"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者请人去看监狱与牢房，看那个生命已经枯萎的囚犯；她说自己能举出许多理由说明，换作命运稍有不同，站在那里的可能就是你我。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "画面转到小巷与火车旁，流浪者在雨中露宿。贫困不再是抽象概念，而是一个具体的人；歌者再次提醒，安全与体面并不全靠个人努力得来。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "地板上的威士忌污渍与踉跄走出酒馆的醉汉，成为第三个例子。成瘾与堕落被写得平静，没有猎奇，也没有居高临下的责备。"
+      },
+      {
+        "label_zh": "第四段",
+        "meaning_zh": "最后她把目光投向遭受轰炸的国家与曾经高耸建筑的废墟，称呼对象也从年轻人变成年轻的土地：战争的受害者同样可能是我们。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez版）",
+      "url": "https://www.shazam.com/song/713902219/there-but-for-fortune",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez版（页面标注收录于The First 10 Years）",
+      "language": "en",
+      "notes": "已实际打开验证标题、演唱者、作者与完整歌词。"
+    }
+  },
+  "joan-baez-in-italy::Kumbaya": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Kumbaya",
+    "category": "A",
+    "songwriters": [
+      "Traditional (African-American spiritual)"
+    ],
+    "language": "en",
+    "theme_zh": "祈求临近：有人哭泣、有人歌唱、有人祈祷时，请主来到身边。",
+    "interpretation_zh": "这是1962年现场版，贝兹独唱配吉他，唱一首源自美国东南沿海非裔社群的灵歌。“Kumbaya”意为“请来到这里”，最初是困苦中的人向神发出的呼求：有人哭泣、有人祈祷、有人歌唱，请主临近。后来它成了营火歌，甚至被误解为天真的口号，但贝兹的演唱提醒我们它的根是苦难与盼望。她唱得朴素克制，重复的呼唤像一圈人围坐着彼此扶持，现场的安静正是这首歌的力量。",
+    "key_line_original": "Kum ba yah, my Lord, kum ba yah",
+    "key_line_zh": "主啊，请来到这里，请来到这里。",
+    "listening_note_zh": "不要只当营火歌听；留意她每遍重复时语气的细微变化，现场版的克制让祈求更真切。 1967年米兰现场版，观众席的安静让这首祈求临近的灵歌更像共同祈祷；完整译文复用本站传统文本。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert",
+      "https://www.classical-music.com/articles/kumbaya-my-lord-lyrics",
+      "https://balladindex.org/Ballads/FSWB368D.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "《Kumbaya》（又作 Kum ba yah）是非裔美国灵歌，1920年代已在佐治亚与南北卡罗来纳沿海的古拉文化中被记录，标题源于“Come by here”（请来到这里）。它在1950至60年代民歌复兴中广为流传。",
+      "verse_selection_note_zh": "以下依最常见的流传文本译出四段；各版本段落次序与“有人……”的意象互有增减，不声称逐字等同贝兹现场所唱。",
+      "source_url": "https://www.classical-music.com/articles/kumbaya-my-lord-lyrics",
+      "sections": [
+        {
+          "heading_zh": "第一段·呼求",
+          "lines": [
+            {
+              "original": "Kum ba yah, my Lord, kum ba yah",
+              "zh": "主啊，请来到这里，请来到这里；"
+            },
+            {
+              "original": "Kum ba yah, my Lord, kum ba yah",
+              "zh": "主啊，请来到这里，请来到这里；"
+            },
+            {
+              "original": "Kum ba yah, my Lord, kum ba yah",
+              "zh": "主啊，请来到这里，请来到这里；"
+            },
+            {
+              "original": "O Lord, kum ba yah",
+              "zh": "哦主啊，请来到这里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二段·有人哭泣",
+          "lines": [
+            {
+              "original": "Someone's crying, Lord, kum ba yah",
+              "zh": "有人在哭泣，主啊，请来到这里；"
+            },
+            {
+              "original": "Someone's crying, Lord, kum ba yah",
+              "zh": "有人在哭泣，主啊，请来到这里；"
+            },
+            {
+              "original": "Someone's crying, Lord, kum ba yah",
+              "zh": "有人在哭泣，主啊，请来到这里；"
+            },
+            {
+              "original": "O Lord, kum ba yah",
+              "zh": "哦主啊，请来到这里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三段·有人歌唱",
+          "lines": [
+            {
+              "original": "Someone's singing, Lord, kum ba yah",
+              "zh": "有人在歌唱，主啊，请来到这里；"
+            },
+            {
+              "original": "Someone's singing, Lord, kum ba yah",
+              "zh": "有人在歌唱，主啊，请来到这里；"
+            },
+            {
+              "original": "Someone's singing, Lord, kum ba yah",
+              "zh": "有人在歌唱，主啊，请来到这里；"
+            },
+            {
+              "original": "O Lord, kum ba yah",
+              "zh": "哦主啊，请来到这里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四段·有人祈祷",
+          "lines": [
+            {
+              "original": "Someone's praying, Lord, kum ba yah",
+              "zh": "有人在祈祷，主啊，请来到这里；"
+            },
+            {
+              "original": "Someone's praying, Lord, kum ba yah",
+              "zh": "有人在祈祷，主啊，请来到这里；"
+            },
+            {
+              "original": "Someone's praying, Lord, kum ba yah",
+              "zh": "有人在祈祷，主啊，请来到这里；"
+            },
+            {
+              "original": "O Lord, kum ba yah",
+              "zh": "哦主啊，请来到这里。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-in-italy::A City Called Heaven": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "A City Called Heaven",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "一个孤苦无依的朝圣者，听说有一座名为天堂的城，便决意以那里为家。",
+    "interpretation_zh": "这是一首非裔美国灵歌。歌中的天堂既是信仰中的归宿，也承载着奴隶制与种族压迫下对自由之地的渴望：现世无家、无望、亲人也不能接纳自己，于是远方那座城成为尊严与安息的象征。母亲已抵达荣耀，父亲仍在罪中行走，兄弟姐妹不认他，只因他想进入那座城——这几句把家庭的裂痕与救赎的孤独写得极为动人。贝兹以民谣歌手的清澈嗓音演唱它，让这首灵歌在欧洲音乐厅里仍保留着朝圣者的疲惫与坚定。",
+    "key_line_original": "I've heard of a city called heaven",
+    "key_line_zh": "我听说有一座城，名叫天堂。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹放慢速度、留出停顿，仿佛一步一歇地赶路，现场的空旷感正贴合歌中朝圣者的孤单。",
+    "sources": [
+      "https://www.hymnlyrics.org/hymns_spirituals/city_called_heaven.php",
+      "https://christianmusicandhymns.com/2023/03/city-called-heaven-lyrics-story-and-video.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "《A City Called Heaven》又作《City Called Heaven》，是流传已久的非裔美国灵歌，作者不详，属传统公共领域文本；不同歌集与演唱者之间词句互有出入，例如首段第二句有“被抛在这广阔世界里独自一人”与“被留在这旧世界里独自一人”等异文。以下译自通行传统文本，并非对琼·贝兹现场演唱的逐字听写，贝兹实际所唱段落与词句可能略有不同。",
+      "verse_selection_note_zh": "选取通行版本的两段主歌及反复出现的副歌部分完整译出；个别歌集另有描写天堂城墙街道的段落，本页未收，以免把不同传统异文混为一谈。",
+      "source_url": "https://www.hymnlyrics.org/hymns_spirituals/city_called_heaven.php",
+      "sections": [
+        {
+          "heading_zh": "第一段",
+          "lines": [
+            {
+              "original": "I am a poor pilgrim of sorrow",
+              "zh": "我是一个满怀忧伤的可怜朝圣者"
+            },
+            {
+              "original": "I'm tossed in this wide world alone",
+              "zh": "在这广阔世界里被抛来抛去，独自一人"
+            },
+            {
+              "original": "No hope have I for tomorrow",
+              "zh": "对明天，我没有一点希望"
+            },
+            {
+              "original": "I've started to make heaven my home",
+              "zh": "我已启程，要把天堂当作我的家"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Sometimes I am tossed and driven, Lord",
+              "zh": "有时我被风浪抛掷、被驱赶，主啊"
+            },
+            {
+              "original": "Sometimes I don't know where to roam",
+              "zh": "有时我不知道该往哪里流浪"
+            },
+            {
+              "original": "I've heard of a city called heaven",
+              "zh": "我听说有一座城，名叫天堂"
+            },
+            {
+              "original": "I've started to make it my home",
+              "zh": "我已启程，要把那里当作我的家"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二段",
+          "lines": [
+            {
+              "original": "My mother has reached that pure glory",
+              "zh": "我的母亲已经抵达那纯净的荣耀之地"
+            },
+            {
+              "original": "My father's still walking in sin",
+              "zh": "我的父亲仍在罪中行走"
+            },
+            {
+              "original": "My brothers and sisters won't own me",
+              "zh": "我的兄弟姐妹不肯认我"
+            },
+            {
+              "original": "Because I am trying to get in",
+              "zh": "只因为我正努力想要进入那座城"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌（重复）",
+          "lines": [
+            {
+              "original": "Sometimes I am tossed and driven, Lord",
+              "zh": "有时我被风浪抛掷、被驱赶，主啊"
+            },
+            {
+              "original": "Sometimes I don't know where to roam",
+              "zh": "有时我不知道该往哪里流浪"
+            },
+            {
+              "original": "I've heard of a city called heaven",
+              "zh": "我听说有一座城，名叫天堂"
+            },
+            {
+              "original": "I've started to make it my home",
+              "zh": "我已启程，要把那里当作我的家"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-in-italy::Saigon Bridge": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Saigon Bridge",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Nina Dusheck (lyrics)"
+    ],
+    "language": "en",
+    "theme_zh": "士兵向西贡新娘告别，去阻挡一股不见海的潮汐，连番追问要死多少人、杀多少孩子，潮水才会静止。",
+    "interpretation_zh": "贝兹与Nina Dusheck合作的反越战歌，是《Joan》的收尾曲，Apple Music评介称之为政治意味浓厚的作品。潮汐是全歌的核心隐喻：它穿过丛林、绕过树木，有人说它黄、有人说它红，死后便都不重要——冷战的意识形态标签在尸体面前失效。歌还讽刺征兵话术：把年轻人带离街头、教他们有用的手艺、幸运的还有薪水。告别因此不是私人抒情，而是对战争机器的质问。",
+    "key_line_original": "How many children must we kill",
+    "key_line_zh": "我们必须杀死多少孩子？",
+    "listening_note_zh": "听铜管编配的阴森感与告别句的重复，像潮水一次次涌回。 唱片封面误印为“Saigon Bridge”，实为《Saigon Bride》；1967年米兰唱起西贡新娘，反战之意正浓。中文内容复用《Joan》专辑条目。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Joan_(album)",
+      "https://music.apple.com/us/song/saigon-bride/712134523"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他向忧郁的西贡新娘告别，要去阻挡一股从未见过海的潮汐；它穿过丛林、绕过树木，有人说它黄、有人说它红，死了便都不重要。战争先被写成自然灾害。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他连番追问：要多少死人才能筑起不破的堤坝，要杀多少孩子才能让波浪静止？奇迹如今代价高昂，人们却付得起。质问把反战立场说得毫不含糊。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "歌转而讽刺征兵的说辞：把年轻人带离街头、送去他们独自绝不会去的地方，教他们有用的手艺，幸运的男孩甚至有薪水。温情话术掩盖的是送死。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "人们为法老的陵墓而死，子宫仍源源不断；要多少人才能征服火星、多少死者才能抵达星辰？最后告别与潮汐的画面重现，问题仍无答案。这一段的情绪在此收束。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，琼·贝兹版）",
+      "url": "https://music.apple.com/us/song/saigon-bride/712134523",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开验证：Saigon Bride by Joan Baez，1967，时长3:15，页面标题标注 Song with Lyrics；歌词正文在Apple Music应用内显示。"
+    }
+  },
+  "joan-baez-in-italy::It's All Over Now, Baby Blue": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "It's All Over Now, Baby Blue",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "对 Baby Blue 的决绝告别：带上能带走的，离开旧生活，因为一切已经结束，只能重新开始。",
+    "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。",
+    "key_line_original": "it's all over now, Baby Blue",
+    "key_line_zh": "一切都结束了，宝贝蓝。",
+    "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。 1967年米兰现场版，迪伦的告别歌唱得干脆利落；中文内容复用1965年录音室版条目。",
+    "sources": [
+      "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+      "https://en.wikipedia.org/wiki/It's_All_Over_Now,_Baby_Blue",
+      "https://www.shazam.com/song/295743821/its-all-over-now-baby-blue"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "开场就是逐客令：现在必须走，只能带走自以为能留下的东西，而且要快。持枪的孤儿与走来的圣徒同时出现，旧世界既危险又像在举行一场审判。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "公路属于敢赌的人，叙述者劝对方凭直觉上路，把偶然得来的经验当行囊。空手的画家在床单上涂抹怪图案，连天空都在脚下折叠，熟悉的住所已不再可靠。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "晕船的水手与驯鹿军队都在往家走，刚离开的恋人带走了地板上的毯子，连地毯都在移动。所有依托都在撤退，留下的人只能承认关系与时代一同结束。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "最后他劝对方抛下垫脚石与已逝之人，因为死者不会跟随；门口敲门的流浪汉穿着他旧日的衣服，像过去的自己找上门来。划一根火柴，重新开始，是唯一的出路。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+    }
+  },
+  "joan-baez-in-italy::Where Have All the Flowers Gone": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Where Have All the Flowers Gone",
+    "category": "C",
+    "songwriters": [
+      "Pete Seeger",
+      "Joe Hickerson"
+    ],
+    "language": "en",
+    "theme_zh": "花、姑娘、青年、士兵与坟墓循环相接，追问人类何时才能学会不再重蹈战争覆辙。",
+    "interpretation_zh": "皮特·西格1955年写下前三段，灵感来自肖洛霍夫《静静的顿河》中引用的乌克兰民歌；1960年乔·希克森补上士兵与坟墓两段，使它成为首尾相连的循环之歌。花被姑娘摘走，姑娘嫁给青年，青年穿上军装，士兵走进坟墓，坟墓上又开满鲜花——没有一句口号，战争的代价却在日常生活的链条里显形。每段末尾的追问“他们何时才能学会”，到最后悄悄变成“我们何时才能学会”，听众再也不能置身事外。贝兹另唱过它的德语版，此处为英文版。",
+    "key_line_original": "Oh, when will they ever learn?",
+    "key_line_zh": "哦，他们究竟何时才能学会？",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹以近乎摇篮曲的平稳节奏唱完这个循环，越是平静，坟墓上重新开花的画面越令人不安。",
+    "sources": [
+      "https://www.shazam.com/song/261183400/where-have-all-the-flowers-gone",
+      "https://balladindex.org/Ballads/DTwherfl.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段：花去了哪里",
+        "meaning_zh": "时光流逝，花都去了哪里？原来被姑娘们一朵朵摘走了；歌者随即追问，他们何时才能学会。"
+      },
+      {
+        "label_zh": "第二段：姑娘去了哪里",
+        "meaning_zh": "年轻的姑娘们去了哪里？她们都已嫁作人妇，青春在岁月里悄然转手。"
+      },
+      {
+        "label_zh": "第三段：青年去了哪里",
+        "meaning_zh": "年轻的男子去了哪里？他们都穿上了军装——循环在此由生活转向战争。"
+      },
+      {
+        "label_zh": "第四段：士兵去了哪里",
+        "meaning_zh": "士兵们去了哪里？他们都走进了坟墓，战争的结局被一句平静的问答揭开。"
+      },
+      {
+        "label_zh": "第五段：坟墓去了哪里",
+        "meaning_zh": "坟墓上开满鲜花，故事回到起点；最后的追问由“他们”变成“我们”，暗示若不学习，循环还会重演。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（外部链接）",
+      "url": "https://www.shazam.com/song/261183400/where-have-all-the-flowers-gone",
+      "provider": "Shazam",
+      "version": "Pete Seeger 原作者版（非 Joan Baez 版）",
+      "notes": "Shazam 页署名 Joe Hickerson 与 Pete Seeger；贝兹在 Farewell, Angelina 专辑中另有德语版 Sagt Mir wo die Blumen sind，本专辑所唱为英文版。"
+    }
+  },
+  "joan-baez-in-italy::God's On Our Side": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "God's On Our Side",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一堂反讽的美国史课：每一次战争，人们都说上帝站在我们这边——直到核武器与犹大之问。",
+    "interpretation_zh": "据贝兹说，这是她学会的第一首迪伦歌；1963年她与迪伦在蒙特雷、纽波特合唱过，现场版收进本专辑时，迪伦自己的录音室版还没发行。歌词九节，从中西部少年的爱国教育写起，逐一点名对原住民的屠杀、美西战争、内战、两次世界大战、大屠杀后的德国、冷战与核武器，最后问：犹大出卖耶稣时，上帝站在他那边吗？旋律借自多米尼克·比汉的《The Patriot Game》，引发过争议。贝兹1963年现场唱得庄严克制，反讽因此更锋利：她像唱圣歌一样唱质疑。",
+    "key_line_original": "If God's on our side, he'll stop the next war",
+    "key_line_zh": "如果上帝站在我们这边，他会阻止下一场战争。",
+    "listening_note_zh": "听每节末尾“上帝站在……这边”的主语变化：从我们、他们到我，最后变成一个条件句。 封面题作“God's On Our Side”，即迪伦的《With God on Our Side》；1967年米兰现场，一堂反讽的美国史课。中文内容复用1963年现场版条目。",
+    "sources": [
+      "https://www.bobdylan.com/songs/god-our-side/",
+      "https://en.wikipedia.org/wiki/With_God_on_Our_Side_(song)",
+      "https://www.allmusic.com/song/with-god-on-our-side-mt0003416855",
+      "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert,_Part_2"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我的名字不重要，年龄更不重要，我来自中西部，从小被教导守法，并相信我生活的土地有上帝站在它那边。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "历史书讲得真好：骑兵冲锋，原住民倒下；这个国家还年轻，上帝站在它那边。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "美西战争与内战都过去了，英雄的名字要背下来——他们手里有枪，上帝站在他们那边。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "第一次世界大战结束了，我始终没弄清为什么打；但我学会了自豪地接受，因为上帝站在你这边时，死人不必数。"
+      },
+      {
+        "label_zh": "第五、六节",
+        "meaning_zh": "二战结束，我们原谅了德国人、成了朋友；尽管他们在焚尸炉里杀了六百万人，如今上帝也站在他们那边。我一生被教导憎恨俄国人，下一场战争若来就得跟他们打，还要勇敢接受，因为上帝站在我这边。"
+      },
+      {
+        "label_zh": "末三节",
+        "meaning_zh": "如今有了化学武器，一按按钮世界就毁灭，而上帝站在你这边时你从不提问。许多个黑夜我都在想：耶稣被一吻出卖，犹大那边有上帝吗？这得你自己判断。我离开时疲惫不堪，只剩一句：如果上帝真站在我们这边，他会阻止下一场战争。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站）",
+      "url": "https://www.bobdylan.com/songs/god-our-side/",
+      "provider": "Bob Dylan 官方站",
+      "version": "Bob Dylan 原版歌词页",
+      "notes": "已打开核实为迪伦官方歌词页；贝兹1963年现场版歌词与原版大体相同，个别词句有出入。本曲只收在立体声版中，单声道版以《Railroad Bill》《Rambler Gambler》替代。"
+    }
+  },
+  "joan-baez-in-italy::(We Want Our) Freedom Now": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "(We Want Our) Freedom Now",
+    "category": "D",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "以“我们现在就要自由”为核心呼喊的民权运动自由歌，拒绝把自由推迟到遥远的将来。",
+    "interpretation_zh": "需要先说明不确定性：这首歌在专辑上署名“传统”，但确切的作者与定型文本难以考证，未找到可信的完整歌词页。它更像民权运动中反复呼喊的口号式自由歌——“Freedom now（现在就要自由）”本就是1960年代民权与反战集会的核心口号，贝兹1968年在新港民谣节也以这首歌收尾。把它与《Oh, Freedom》那类源自灵歌的自由歌区分开很重要：两者精神相通，但并非同一首歌。此处只概括其呼喊的含义，不虚构具体段落。",
+    "key_line_original": "We want our freedom now",
+    "key_line_zh": "我们现在就要我们的自由。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：一个人的声音喊出集体的口号，欧洲音乐厅与美国街头集会之间的距离，在这一刻被歌声拉近。",
+    "sources": [
+      "https://www.counterpunch.org/2019/08/28/algerians-patiently-protest/",
+      "https://www.moshpit.com/joan-baez-newport-folk-festival-jul-26-1968/",
+      "https://en.wikipedia.org/wiki/Oh_Freedom"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "核心呼喊：现在就要自由",
+        "meaning_zh": "全歌围绕“我们现在就要自由”这一句反复展开，关键词是“现在”——自由不是恩赐，也不能无限期等待。"
+      },
+      {
+        "label_zh": "呼喊的语境：民权运动",
+        "meaning_zh": "“Freedom now”是1960年代美国民权抗议的标志性口号，歌声把街头集会的集体诉求带进音乐厅。"
+      },
+      {
+        "label_zh": "与灵歌传统的关联",
+        "meaning_zh": "它与《Oh, Freedom》等源自非裔美国灵歌的自由歌精神相承，但文本与曲调并不相同，不应混为一谈；其确切来源仍待考证。"
+      },
+      {
+        "label_zh": "收尾功能：以口号作结",
+        "meaning_zh": "贝兹常把这类呼喊放在演出后段或结尾，让听众带着一句可以带走、可以一起喊的话离场。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null
+  },
+  "joan-baez-in-italy::We Shall Overcome": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "We Shall Overcome",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "Zilphia Horton",
+      "Guy Carawan",
+      "Frank Hamilton",
+      "Pete Seeger"
+    ],
+    "language": "en",
+    "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
+    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。",
+    "key_line_original": "We shall overcome some day",
+    "key_line_zh": "我们终有一天会克服一切。",
+    "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。 1967年米兰现场版，民权颂歌唱到欧洲；中文内容复用1963年伯明翰现场版条目，可对照两种场合的重量。",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/copyright-struck-down-we-shall-overcome-180964865/",
+      "https://cspd.law.duke.edu/publicdomainday/shrinking/",
+      "https://www.african-american-civil-rights.org/we-shall-overcome/",
+      "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert,_Part_2"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我们终将克服，终有一天会克服；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "我们将手牵手同行，终有一天；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "我们将和平地生活，终有一天；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "我们都将获得自由，终有一天；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "我们不害怕——不是将来，就是今天；内心深处我确信，我们终有一天会克服。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
+      "provider": "Apple Music",
+      "version": "Joan Baez 1963 现场专辑版",
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+    }
+  },
+  "joan-baez-in-italy::Dona Dona": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "Dona Dona",
+    "category": "C",
+    "songwriters": [
+      "Sholom Secunda",
+      "Aaron Zeitlin",
+      "Arthur Kevess",
+      "Teddi Schwartz"
+    ],
+    "language": "en",
+    "theme_zh": "被绑上车送往集市的小牛仰望自由飞翔的燕子，农夫却责备它为何没有翅膀。",
+    "interpretation_zh": "此歌源于1940至1941年纽约意第绪语音乐剧，原题与小牛有关，曲作者Sholom Secunda、原词Aaron Zeitlin，1950年代由Arthur Kevess与Teddi Schwartz译成英文，贝兹1960年的演唱使它广为人知。小牛与燕子的对照常被读作受迫害者与自由者的寓言，也有人联系到大屠杀背景，但这种解读的程度学界并无一致结论，宜作为听众的联想而非定论。农夫的责备最残酷：他把受害者的无力说成它自己的过错。副歌里风笑个不停，自然的漠然与人的残忍叠在一起。",
+    "key_line_original": "whoever treasures freedom",
+    "key_line_zh": "凡是珍视自由的人。",
+    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。 封面拼作“Dona Dona”，即《Donna Donna》；1967年米兰现场，牛犊与燕子的寓言依旧刺痛。中文内容复用1960年首专条目。",
+    "sources": [
+      "https://music.apple.com/za/song/donna-donna/712143035",
+      "https://www.letras.com/baez-joan/357979/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "一辆开往集市的车上，绑着一头眼神哀伤的小牛；它头顶上方，一只燕子迅捷地划过天空。被束缚者与自由者同框出现，命运的对照在开场便已确立，听众立刻明白小牛将去向何处。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "风放声大笑，笑得竭尽全力，整日不停、半个夏夜不休，随后是反复的“Donna”吟唱。自然并不为小牛悲伤，这种漠然的笑声反衬出弱者的孤单，也让副歌像一句没有答案的叹息。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "农夫呵斥小牛不要抱怨，反问是谁让它生而为牛，又问它为何不像骄傲自由的燕子那样长出翅膀飞翔。这番话把责任推给受害者，暴露了强者对弱者处境的冷漠与傲慢。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "结尾点明寓意：牛犊很容易被绑缚、被宰杀，至死也不知缘由；而凡是珍视自由的人，便像燕子一样学会了飞翔。自由在这里不是天赋，而是一种需要学习与争取的能力。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，琼·贝兹版）",
+      "url": "https://music.apple.com/za/song/donna-donna/712143035",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开验证：页面标题为 Donna Donna by Joan Baez，标注 Song with Lyrics，1960年，时长3:12；歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/（已验证标题、演唱者与完整歌词）。"
+    }
+  },
+  "joan-baez-in-italy::C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones": {
+    "album": "Joan Baez In Italy",
+    "album_year": 1969,
+    "title": "C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones",
+    "category": "C",
+    "songwriters": [
+      "Franco Migliacci",
+      "Mauro Lusini"
+    ],
+    "language": "it",
+    "theme_zh": "一个和我一样爱披头士与滚石乐队的美国青年，被征召去越南打仗，最终死在异乡。",
+    "interpretation_zh": "这首意大利语反战歌由毛罗·卢西尼作曲、弗兰科·米利亚奇填词，1966年由詹尼·莫兰迪唱红，曾遭遇意大利广播的审查压力。故事的锋利之处在于对照：青年走遍世界，唱着《Help!》《Yesterday》，高喊自由万岁；一封征召信却让他把吉他送人，回到美国，被命令去越南向越共开枪。长发剪了，吉他换成只会发出同一种声响的武器，朋友与歌迷都没了，最后胸前没有心脏，只有两三枚勋章。贝兹用意大利语唱它，是向意大利听众致意，也是把美国的越南战争直接唱给欧洲人听。",
+    "key_line_original": "Cantava: viva la libertà",
+    "key_line_zh": "他曾唱着：自由万岁。",
+    "listening_note_zh": "本专辑主要录于1967年米兰Teatro Lirico现场、独唱加一把吉他；这首意大利语歌则录于1967年6月2日的维也纳。贝兹以一把吉他和略带口音的意大利语演唱，质朴反而让故事更像亲耳听来的讲述。",
+    "sources": [
+      "https://www.shazam.com/song/1287179355/cera-un-ragazzo-che-come-me-amava-i-beatles-e-i-rolling-stones-live",
+      "https://www.treccani.it/magazine/lingua_italiana/speciali/Ritratti/Speciale_Canzoni64.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段：爱摇滚的青年",
+        "meaning_zh": "曾有一个和我一样的青年，爱披头士与滚石乐队；他来自美国，走遍世界，不算英俊，却因歌唱而总有许多姑娘相伴。"
+      },
+      {
+        "label_zh": "第二段：他唱的歌与自由",
+        "meaning_zh": "他唱《Help!》《Ticket to Ride》《Lady Jane》和《Yesterday》，也唱“自由万岁”——音乐就是他的生活方式。"
+      },
+      {
+        "label_zh": "第三段：一封征召信",
+        "meaning_zh": "他收到一封信，把吉他送给了我，被召回美国；副歌随即响起：停下滚石，停下披头士，他们叫我去越南开枪。"
+      },
+      {
+        "label_zh": "副歌：枪声代替歌声",
+        "meaning_zh": "反复的拟声词模仿机枪扫射，曾经的旋律被单调的枪声取代，这是全歌最刺耳也最有力的设计。"
+      },
+      {
+        "label_zh": "第四段：战争中的他",
+        "meaning_zh": "他最终在越南打仗，不再留长发，不再弹吉他，手中的“乐器”只会发出同一种声响；他没有朋友和歌迷，只看见人们倒下。"
+      },
+      {
+        "label_zh": "结尾：勋章代替心脏",
+        "meaning_zh": "他再也回不了故乡，已死在越南；副歌最后说，他胸膛里不再有心脏，只有两三枚勋章。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整意大利语歌词（外部链接）",
+      "url": "https://www.shazam.com/song/1287179355/cera-un-ragazzo-che-come-me-amava-i-beatles-e-i-rolling-stones-live",
+      "provider": "Shazam",
+      "version": "Claudio Baglioni 与 Gianni Morandi 现场版（原唱者 Morandi 参与，非 Joan Baez 版）",
+      "notes": "意大利语完整歌词页，署名 Franco Migliacci、Mauro Lusini；贝兹所唱为同一意大利语文本，个别词句可能略有出入。"
+    }
+  },
+  "from-every-stage::Ain't Gonna Let Nobody Turn Me 'Round": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "D",
+    "full_translation": null,
+    "interpretation_zh": "这首歌源于黑人灵歌，1962年前后被民权运动改造成自由歌曲，歌词本来就设计成可以不断换上新的对手。贝兹1975年的现场版正是这样做的：她把矛头依次指向当时的美国政府（福特政府）、核武器的先发制人政策、刚在印度实行紧急状态的英迪拉·甘地，以及国务卿基辛格。于是十多年前的民权口号被接到了越战刚结束、冷战仍在继续的当下。副歌里“一直走、一直说”的意象既是游行队伍的脚步，也是非暴力运动的方法本身：不回头、不停步，用持续的行动去建设一个全新的世界。",
+    "key_line_original": "Gonna build a brand new world",
+    "key_line_zh": "我要去建设一个全新的世界",
+    "language": "en",
+    "listening_note_zh": "这是专辑的开场曲，录于1975年夏季巡演，贝兹一人抱着吉他清唱般地领唱。她点名时事人物时语气辛辣，台下不时有笑声和掌声；AllMusic的评论甚至说，时隔多年再听，开场这股对福特政府的怒气依然令人吃惊。听时可留意最后一遍副歌把“走、说”换成了“唱、摇摆”，抗议在结尾变成了庆祝。",
+    "lyrics_link": {
+      "label": "Joan Baez 版完整英文歌词（外部链接）",
+      "notes": "该页标注歌词由 LyricFind 授权提供，内容与本专辑现场版的段落顺序一致；页面上的自动解读误称“尼克松政府”，1975年录音时在任的实为福特政府，请勿采信该解读。专辑曲目表将此曲署为 Traditional（传统歌曲）。",
+      "provider": "SonicHits",
+      "url": "https://sonichits.com/video/Joan_Baez/Ain't_Gonna_Let_Nobody_Turn_Me_Around",
+      "version": "Joan Baez 版（含1975年时事段落）"
+    },
+    "songwriters": [
+      "Traditional"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikipedia.org/wiki/Ain't_Gonna_Let_Nobody_Turn_Me_'Round",
+      "https://www.allmusic.com/album/mw0000318267",
+      "https://sonichits.com/video/Joan_Baez/Ain't_Gonna_Let_Nobody_Turn_Me_Around"
+    ],
+    "theme_zh": "民权运动的进行曲被改写成1975年的时事抗议：谁也不能让我掉头，要一直走下去，建设一个新世界。",
+    "title": "Ain't Gonna Let Nobody Turn Me 'Round",
+    "verse_sections": [
+      {
+        "label_zh": "开篇宣言",
+        "meaning_zh": "歌手先立下总的誓言：没有任何人能让她掉头。她要一直走下去、一直说下去，去建设一个全新的世界——这是全歌反复回到的副歌。"
+      },
+      {
+        "label_zh": "不让政府让我掉头",
+        "meaning_zh": "第一个被点名的是“政府”（the administration）。1975年录音时在任的是福特政府，贝兹把民权歌曲的矛头从地方当局转向上了联邦权力本身。"
+      },
+      {
+        "label_zh": "不让先发制人政策让我掉头",
+        "meaning_zh": "接着她拒绝的是核武器的“先发制人”政策——即主张可以先于对手使用核武器的战略。抗议的对象从具体的人扩大到一种军事思维。"
+      },
+      {
+        "label_zh": "不让英迪拉·甘地让我掉头",
+        "meaning_zh": "1975年6月，印度总理英迪拉·甘地宣布全国紧急状态、逮捕反对派。贝兹唱到她时还插了一句俏皮话，调侃她怎么会叫这个名字（甘地），台下随之发笑。"
+      },
+      {
+        "label_zh": "不让基辛格让我掉头",
+        "meaning_zh": "最后被点名的是国务卿亨利·基辛格，贝兹在歌中直斥他为“杀手”，指向他在越南、柬埔寨与智利等地政策中扮演的角色。这是全歌情绪最烈的一段。"
+      },
+      {
+        "label_zh": "结尾：唱着走下去",
+        "meaning_zh": "歌曲回到最初的宣言，但副歌的动作换成了唱歌与摇摆。抗议没有以愤怒收尾，而是以一种近乎欢庆的坚持结束：新世界要靠走、靠说，也靠唱来建成。"
+      }
+    ]
+  },
+  "from-every-stage::Blessed Are...": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "Blessed Are...",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "借《圣经》“有福了”的句式，为单程旅行者、夜行者、淋雨者与失去孩子的亲人祝福。",
+    "interpretation_zh": "这是贝兹为专辑写的标题曲，也是她作为词曲作者日渐成熟的标志。歌名呼应登山宝训的“有福了”，被祝福的却不是成功者，而是拿着单程票走在单行道上的人、在上帝影子下睡去的午夜骑手、望着雨水想起痛苦的徒步者，以及早逝年轻人的血亲。雨、风、雪山野鹿与撞向天堂之墙的鸟提醒听者：降临到一人身上的，终将降临到所有人。结尾她请人收留哭泣的父母，让眼泪得到安抚。祝福在这里不是奖赏，而是陪伴受苦者的姿态。",
+    "key_line_original": "what comes to one must come to us all",
+    "key_line_zh": "降临到一人身上的，终将降临到我们所有人身上。",
+    "listening_note_zh": "听她如何把一串“有福了”唱得平静而不布道，乡村乐队的托举让祝福像行进中的队伍。 1975年夏巡演现场版，专辑上半部一人一琴；中文内容复用1971年录音室版条目。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.debaser.it/joan-baez/blessed-are/review",
+      "https://www.allmusic.com/album/blessed-are-mw0000119269"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她先祝福单程票的持有者与午夜骑手：前者在无法回头的路上前行，后者在上帝的影子下安睡。人生被写成一条只能向前走的路，信仰是夜里的遮蔽。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "祝福转向淋雨的徒步者与早逝者的亲人。前者亲身尝过痛苦、思索报应，后者来不及陪年轻人走完尘世。受苦本身被郑重看见，不被解释掉。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "雨会来、风会吹，野鹿倒在山雪里，鸟儿撞向天堂的墙。自然意象把个人命运放大：没有人能独善其身，苦难与死亡是共同的处境，祝福因此先落在最容易被忽略的人身上。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她说你我也在这条单行道上，路的另一边是喜乐与希望之水深流的金色山谷。若遇见为亡子哭泣的父母，请收留他们，因为他们的眼泪也是有福的。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "from-every-stage::Suzanne": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是伦纳德·科恩最著名的歌之一，最初是1966年发表的诗，后来才谱成歌。原型是蒙特利尔的舞者苏珊·韦达尔，她住在圣劳伦斯河边，常请科恩喝茶、吃橙子，两人沿着港口散步；科恩说他们之间从未有过肉体关系，亲密只存在于想象。歌里因此有一种奇特的张力：苏珊既是真实的女人，又像引路的圣母；中间一段又转向耶稣，把他写成在水上行走的水手。三段最后都落到同一种领悟——你被对方以心灵触碰，于是愿意闭着眼睛跟她走。",
+    "key_line_original": "she's touched your perfect body with her mind",
+    "key_line_zh": "她已用她的心灵，触碰了你完美的身体",
+    "language": "en",
+    "listening_note_zh": "1975年现场版收在专辑上半部，贝兹一人一吉他演唱。科恩原唱的低沉呢喃到了她这里变成清亮而绵长的高音，诗的意象因此更像圣歌。留意她唱到耶稣一段时放慢的速度，以及每段结尾“与她同行、盲目地同行”时声音的收束。",
+    "lyrics_link": {
+      "label": "Joan Baez 版完整英文歌词（外部链接）",
+      "notes": "Shazam 此页为贝兹较早的录音室版本（页面标注1971年），歌词与1975年现场版基本相同，个别措辞略有出入。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/id-id/song/712071079/suzanne",
+      "version": "Joan Baez 版（非本专辑现场版）"
+    },
+    "songwriters": [
+      "Leonard Cohen"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikipedia.org/wiki/Suzanne_(Leonard_Cohen_song)",
+      "https://americansongwriter.com/behind-the-song-suzanne/",
+      "https://www.shazam.com/id-id/song/712071079/suzanne"
+    ],
+    "theme_zh": "苏珊带你去河边：一段介于爱情、信仰与顿悟之间的相遇，圣与俗在同一首歌里交汇。",
+    "title": "Suzanne",
+    "verse_sections": [
+      {
+        "label_zh": "第一段：河边的苏珊",
+        "meaning_zh": "苏珊带你到她河边的住处，看船只经过，仿佛可以整夜待下去。她有点“疯”，却正因如此你想留在那里；她用来自中国的茶和橙子招待你。"
+      },
+      {
+        "label_zh": "第一段副歌：让河流来回答",
+        "meaning_zh": "当你正想告诉她自己无爱可给，她却让你与她同频，让河流替她回答：你一直是她的爱人。于是你愿意与她同行，哪怕闭着眼睛，也相信她。"
+      },
+      {
+        "label_zh": "第二段：作为水手的耶稣",
+        "meaning_zh": "画面转到耶稣：他是走在水面上的水手，在孤独的木塔上久久瞭望，直到确信只有溺水的人才能看见他。他说众人都要做水手，直到大海使人自由。"
+      },
+      {
+        "label_zh": "第二段副歌：破碎的救主",
+        "meaning_zh": "但耶稣自己早在天开之前就已破碎，被遗弃得近乎凡人，如石头般沉入人的智慧之下。即便如此，你仍愿意与他同行、信任他，因为他以心灵触碰过你。"
+      },
+      {
+        "label_zh": "第三段：牵手走向河流",
+        "meaning_zh": "苏珊再次出现，牵着你的手走向河边。她穿着救世军柜台买来的破衣与羽毛，阳光如蜜洒在港口的圣母像上；她教你在哪里寻找——在垃圾与花丛之间。"
+      },
+      {
+        "label_zh": "结尾：海藻中的英雄",
+        "meaning_zh": "在海藻里有英雄，清晨有孩子，他们为爱探出身子，并将永远如此探身，而苏珊举着镜子。歌在同样的副歌中结束：你知道你会信任她。"
+      }
+    ]
+  },
+  "from-every-stage::Love Song to a Stranger, Part Two": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "1972年《Come from the Shadows》里的《Love Song to a Stranger》写的是与一个陌生人共度两天的温柔与克制，她说不要谈永恒，只谈互相拯救的陌生人。这个“第二部”完全换了姿态：叙述者独自坐在法兰克福的雪夜里，喝着德国最好的酒，一一数起过去的男人——高大的爱尔兰人、想当修士的少年、田纳西山里的浪子，还有第一部里那个在镜前挑玫瑰的波士顿青年。每一位她都曾经想嫁，最后却都没有嫁。浪漫的回忆被一句粗口式的自嘲收尾：这不是忏悔，而是一个女人对自己情史的清醒盘点。",
+    "key_line_original": "love is a pain in the ass",
+    "key_line_zh": "爱情真是个让人头疼的麻烦",
+    "language": "en",
+    "listening_note_zh": "1975年现场版在专辑上半部，贝兹自弹自唱。她唱这首歌时带着明显的戏谑，数到每一位“想嫁的人”时台下常有笑声；最后一句粗口落下时，笑声最响。与第一部的深情相比，现场的她更像在讲一个自嘲的故事。",
+    "lyrics_link": {
+      "label": "Joan Baez 版完整英文歌词（外部链接）",
+      "notes": "未找到 Shazam、Musixmatch、Genius 等授权平台的 Part Two 歌词页（Shazam 只有1972年的第一部）；此页为长期存在的歌词站，文本经与多个来源核对一致，但页面未标注授权信息，个别拼写有误（如 into 误作 ino）。",
+      "provider": "Lyrics On Demand",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/lovesongtoastrangerpart2lyrics.html",
+      "version": "Joan Baez 版（Part 2）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikipedia.org/wiki/Come_from_the_Shadows",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/lovesongtoastrangerpart2lyrics.html",
+      "https://www.shazam.com/song/1444154317/love-song-to-a-stranger"
+    ],
+    "theme_zh": "续篇不再写一次邂逅的温柔，而是回望一串曾经想嫁的人，最后自嘲：爱情真是个麻烦。",
+    "title": "Love Song to a Stranger, Part Two",
+    "verse_sections": [
+      {
+        "label_zh": "开篇：法兰克福的雪夜",
+        "meaning_zh": "有人送来一篮漂亮的水果和两只玻璃洗指碗，沙发是金色的花纹，酒是德国最好的。叙述者的思绪飘进冰封的夜晚，法兰克福被雪覆盖，回忆乘着寒风去往向往之地。"
+      },
+      {
+        "label_zh": "回忆一：爱尔兰玫瑰",
+        "meaning_zh": "她想起那个高大黝黑的“爱尔兰玫瑰”，曾在她的豪华轿车里抱着她，在酒红色被子与丝绸床单间与她同眠——至少在她记忆里是这样。他的脸如上帝雕刻，话语温柔得像爱尔兰的雾，她曾想嫁给他。"
+      },
+      {
+        "label_zh": "回忆二：修道院少年",
+        "meaning_zh": "接着是修道院里想当修士的少年，却带着花和酒来到她房间，两人一起快乐地喝醉。他笑起来像银铃，眼睛是紫翠玉般的蓝，跳太极的姿态如鹿一般优雅——她也曾想嫁给他。"
+      },
+      {
+        "label_zh": "回忆三：田纳西浪子",
+        "meaning_zh": "还有田纳西山里那个“狗儿子”，总说她还年轻，用纯正的南方口音抚平她眼角的细纹，说她就是命中注定的那个人。他喝酒、骂人、自己写歌，四处漂泊；两人纠缠了一年多，她却没法嫁他，只好在路上“同居”。"
+      },
+      {
+        "label_zh": "回忆四：波士顿青年",
+        "meaning_zh": "最后是波士顿那个黑眼睛的美男子，两天相处从不嫌长。他曾站在镜前挑一朵玫瑰——这正是1972年第一部里写过的场景。她说：我已经为他写过一首歌了。"
+      },
+      {
+        "label_zh": "结尾：自嘲的结论",
+        "meaning_zh": "回到当下，她坐在水果篮与洗指碗旁，喝完了那瓶德国最好的酒，总结对往事的回想，得出结论：爱情真是个让人头疼的麻烦。"
+      }
+    ]
+  },
+  "from-every-stage::I Shall Be Released": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "I Shall Be Released",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "囚徒望见自西向东的光，相信“就在这一两天，我将被释放”——专辑标题即取自此歌副歌。",
+    "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。",
+    "key_line_original": "any day now, I shall be released",
+    "key_line_zh": "就在这一两天，我将被释放。",
+    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。 1975年现场版，迪伦的释放之歌唱得轻盈；中文内容复用1968年《Any Day Now》条目。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/i-shall-be-released/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节与副歌",
+        "meaning_zh": "人们说一切都能被替代，却不是所有距离都近；叙述者记得每一个把他送到这里的人的脸。他看见自己的光自西向东照来，相信就在这一两天，他将被释放。"
+      },
+      {
+        "label_zh": "第二节与副歌",
+        "meaning_zh": "人们说人人需要保护、人人终将跌倒；他却发誓看见自己的倒影，在高墙之上的某处。副歌再起，释放的盼望越过墙头，照向墙外。"
+      },
+      {
+        "label_zh": "第三节与副歌",
+        "meaning_zh": "孤独人群中站在他身旁的人发誓自己无辜，整天高喊自己被陷害。叙述者不评判，只再次望见那道光，把个人的冤屈汇入共同的等待。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/i-shall-be-released/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "from-every-stage::Blowin' in the Wind": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "Blowin' in the Wind",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一连串关于自由、战争与冷漠的提问，答案仿佛就在风中飘荡。",
+    "interpretation_zh": "迪伦1962年写下这首歌时年仅二十一岁。它不给结论，只把问题一个个抛向听众：一个人要走多少路才算成人，炮弹要飞多少次才会被永远禁止，人们要装作看不见多久。所谓答案在风中，既可以理解为答案无处不在、显而易见，也可以理解为它飘忽难握、至今未被抓住。正是这种开放性，让它成为1960年代民权与反战运动的共同语言，也让每一代听众都觉得这些问题是在问自己。",
+    "key_line_original": "The answer is blowin' in the wind",
+    "key_line_zh": "答案就在风中飘荡。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。 1975年现场版后来被收入电影《阿甘正传》原声；与1967年米兰版同歌，中文内容复用本批新写的条目，可对照两个年代的唱法。",
+    "sources": [
+      "https://www.bobdylan.com/songs/blowin-wind/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段：成人、和平与炮火",
+        "meaning_zh": "从一个人走过的路、白鸽飞越的海，问到炮弹何时被永远禁止，问题由成长扩展到战争；副歌说答案在风中。"
+      },
+      {
+        "label_zh": "第二段：自由与装作看不见",
+        "meaning_zh": "山能存在多少年才被冲入海，有些人要存在多少年才被允许自由，人又能多少次转过头假装没看见。"
+      },
+      {
+        "label_zh": "第三段：抬头、倾听与死亡",
+        "meaning_zh": "人要多少次抬头才能看见天空，要有几双耳朵才能听见哭声，又要死多少人，才明白死者已经太多。"
+      },
+      {
+        "label_zh": "副歌：答案在风中",
+        "meaning_zh": "每段之后重复的副歌不提供具体方案，而是把责任交还给听众：答案也许就在身边，只是没人愿意抓住。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（外部链接）",
+      "url": "https://www.bobdylan.com/songs/blowin-wind/",
+      "provider": "Bob Dylan 官方网站",
+      "version": "Bob Dylan 原作者版官方歌词页",
+      "notes": "迪伦官网刊载的权威文本，页脚标注1962年版权；贝兹现场演唱的段落顺序可能与官网文本略有出入。"
+    }
+  },
+  "from-every-stage::Stewball": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "Stewball",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "Ralph Rinzler",
+      "Bob Yellin",
+      "John Herald"
+    ],
+    "language": "en",
+    "theme_zh": "赛马叙事歌：不被看好的马赢下比赛，赌徒追悔莫及",
+    "interpretation_zh": "Stewball源于18世纪英国赛马Skewball的叙事歌传统，美国版本经Woody Guthrie、Greenbriar Boys等流传，专辑署名Greenbriar Boys成员，现代编配权利未清，故按受保护处理。贝兹版视角与Peter, Paul and Mary版不同：叙述者更像亲自骑过这匹马、劝赌徒下注的人。歌曲表面写赛马与赌博，内里是对忠诚、眼光与错失机会的民间式感叹。",
+    "key_line_original": "But you never will lose, boys, on my noble Stewball",
+    "key_line_zh": "但小伙子们，押在我高贵的Stewball身上，你们绝不会输",
+    "listening_note_zh": "听她如何用明快的节奏讲故事；后段转调时，比赛结果与灰母马的命运同时揭晓，情绪由兴奋转为惋惜。 1975年现场版把赛马叙事歌唱得更具戏剧性；中文内容复用1964年版条目，该条目因版权层不确定未设歌词外链。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikipedia.org/wiki/Stewball"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者介绍Stewball：一匹抬头挺胸的好马，额前鬃毛细如丝线，银色与金色的装具显示它非同寻常，鞍具的价值更难以估量。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她说自己曾骑它走遍英格兰与西班牙，从未输过、总是获胜，于是劝各地的赌徒不要把钱押在那匹小灰母马身上。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "她预言灰母马很可能失蹄跌倒，而押Stewball的人不会输。重复的劝告像赛场边老手的耳语，带着十足把握。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "赛场挤满人群，投注却一边倒地压在灰母马身上。猫头鹰鸣叫、斑鸠哀鸣，远离家乡的穷小子意识到自己押错了对象。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "比赛过半，灰母马果然跌倒，Stewball昂首走在所有马前面。灰母马虽有一颗金子般的心，却倒在内场，只剩故事被人传唱。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null
+  },
+  "from-every-stage::Natalya": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "娜塔莉亚·戈尔巴涅夫斯卡娅是苏联诗人与人权活动者，1968年参加红场抗议苏军入侵捷克斯洛伐克，又创办地下刊物记录侵犯人权事件，1970年被以“精神不正常”为由关进精神病院，1972年才获释。歌词由伊朗裔歌手舒莎·古皮等人写成，把她称作“织字的人”，一连串问题无人回答：大地在哪里、天空在哪里、朋友在哪里、那个再也见不到的孩子在哪里。最刺痛人的是结尾——歌手明知这首歌她永远听不见，还是要唱。贝兹在现场介绍这首歌时说，正因为有她这样的人，我们才能活着走在大地上。",
+    "key_line_original": "I know this song you'll never hear",
+    "key_line_zh": "我知道，这首歌你永远不会听见",
+    "language": "en",
+    "listening_note_zh": "1975年现场版在专辑上半部，贝兹一人一吉他，唱得极慢、极轻，与开场曲的辛辣形成对照。曲名在不同版本中拼作 Natalya 或 Natalia（本专辑再版多作 Natalia），指的是同一首歌、同一位诗人；歌词中她的姓拼作 Gorbanevskaja。1975年她刚获准移居巴黎，歌唱时她人已在西方，但歌里的处境仍是她被关押的岁月。",
+    "lyrics_link": {
+      "label": "Joan Baez 版完整英文歌词（外部链接）",
+      "notes": "该页标注歌词由 LyricFind 授权提供；曲名拼作 Natalia，歌词中姓氏拼作 Gorbanevskaja，均为当时常见的转写方式。",
+      "provider": "SonicHits",
+      "url": "https://sonichits.com/video/Joan_Baez/Natalia_(Live)",
+      "version": "Joan Baez 现场版（页题作 Natalia）"
+    },
+    "songwriters": [
+      "Roy Apps",
+      "G.T. Moore",
+      "Shusha Guppy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikipedia.org/wiki/Natalya_Gorbanevskaya",
+      "https://www.poetryfoundation.org/poets/natalya-gorbanevskaya",
+      "https://sonichits.com/video/Joan_Baez/Natalia_(Live)"
+    ],
+    "theme_zh": "献给被关进苏联精神病院的诗人娜塔莉亚·戈尔巴涅夫斯卡娅：一封明知对方听不见的信。",
+    "title": "Natalya",
+    "verse_sections": [
+      {
+        "label_zh": "第一段：织字的人",
+        "meaning_zh": "歌手呼唤她为“织字的人”——以文字为业的诗人，却独自活在恐惧与悲伤中。她问：能让你自由的词语在哪里？也许在明天。"
+      },
+      {
+        "label_zh": "第一段续：大地与光在哪里",
+        "meaning_zh": "问题继续：大地在哪里，天空在哪里，你渴望的光在哪里？你如今身在何处，还有什么希望？每段最后都呼唤她的全名，像在点名确认她还在。"
+      },
+      {
+        "label_zh": "第二段：病房之内",
+        "meaning_zh": "画面进入精神病院的病房：赤裸而残酷，生命从那些努力活下去、不肯被摧折的人身上被偷走。政治迫害被包装成医疗，歌词直指其本质。"
+      },
+      {
+        "label_zh": "第二段续：朋友与孩子",
+        "meaning_zh": "她问朋友在哪里、男人们在哪里，谁能保护你？还有那个你再也见不到的孩子在哪里？戈尔巴涅夫斯卡娅被捕时刚生下孩子不久，这一问格外沉重。"
+      },
+      {
+        "label_zh": "第三段：永不打开的门",
+        "meaning_zh": "那扇永不打开的门后还活着什么？你真如他们所说疯了，还是只是被抛弃？你还在吗，还在乎吗，还是已经永远迷失？"
+      },
+      {
+        "label_zh": "结尾：听不见的歌",
+        "meaning_zh": "歌手承认：我知道这首歌你永远不会听见。歌在两遍呼唤她全名中结束——明知传不到，还是要唱，这正是声援的意义。"
+      }
+    ]
+  },
+  "from-every-stage::The Ballad of Sacco and Vanzetti": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "尼古拉·萨科与巴托洛梅奥·万泽蒂是意大利移民，1920年在美国被控抢劫杀人，在证据薄弱、反移民与反激进情绪高涨的氛围中被判死刑，1927年被电椅处死，后世普遍认为这是冤案。1971年意大利电影《萨科与万泽蒂》请恩尼奥·莫里康内作曲、贝兹作词并演唱，写成三部曲。现场版只取中间一部：以囚犯给父亲的信的口吻，逐项数出与他们为敌的力量——法律、警察、金钱、种族仇恨与贫穷。最后的信念是：革命不需要美元，需要想象、苦难、光明与爱；与这些相比，死亡是渺小的。",
+    "key_line_original": "The crime of love and brotherhood",
+    "key_line_zh": "我的罪名，是爱与兄弟情",
+    "language": "en",
+    "listening_note_zh": "1975年现场版在专辑上半部，贝兹一人一吉他，省去了电影原声三部曲的第一部（移民抵达新大陆）与第三部（给儿子的信），只唱核心的第二部，叙事因此更集中。莫里康内的旋律在她吉他上被简化，靠声音的起伏推进；唱到逐项控诉时，她一字一顿，如法庭陈词。",
+    "lyrics_link": {
+      "label": "Joan Baez 版完整英文歌词（外部链接）",
+      "notes": "Shazam 此页即本专辑曲目，标注1976年1月1日由 A&M 发行；歌词为三部曲中的第二部，与现场版一致。部分地区打开时歌词区可能不显示，可改用 Apple Music 同曲目页查看。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/1425153655/the-ballad-of-sacco-and-vanzetti-live-on-tour-1975",
+      "version": "Joan Baez 1975年巡演现场版（本专辑版）"
+    },
+    "songwriters": [
+      "Joan Baez",
+      "Ennio Morricone"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikiquote.org/wiki/Joan_Baez",
+      "https://www.shazam.com/song/1425153655/the-ballad-of-sacco-and-vanzetti-live-on-tour-1975"
+    ],
+    "theme_zh": "两个意大利移民无政府主义者被处死前的心声：我的罪名是爱与兄弟情，唯有沉默才是耻辱。",
+    "title": "The Ballad of Sacco and Vanzetti",
+    "verse_sections": [
+      {
+        "label_zh": "开篇：父亲，我是囚犯",
+        "meaning_zh": "囚犯对父亲说：是的，我是囚犯，不要害怕说出我的罪名——我的罪是爱那些被遗弃的人，唯有沉默才是耻辱。歌词化用了万泽蒂狱中书信的口吻。"
+      },
+      {
+        "label_zh": "控诉一：法律与警察",
+        "meaning_zh": "他开始数与他们为敌的力量：这是延续了几个世纪的“技艺”，翻开历史便能看到它如何玷污一切。与我们为敌的是法律，带着它庞大的力量；警察能把一个人变成有罪或无辜。"
+      },
+      {
+        "label_zh": "控诉二：金钱、仇恨与贫穷",
+        "meaning_zh": "人们无耻的谎言总能用金子买单，与我们为敌的是金钱的力量；还有种族仇恨，以及一个简单的事实——我们贫穷。"
+      },
+      {
+        "label_zh": "重申：罪名是爱与兄弟情",
+        "meaning_zh": "他再次对父亲说：不要以我的罪名为耻，我的罪是爱与兄弟情，唯有沉默才是耻辱。与我同在的有我的爱、我的清白、工人与穷人，因此我安稳而坚强，希望属于我。"
+      },
+      {
+        "label_zh": "信念：革命不需要美元",
+        "meaning_zh": "反抗与革命不需要金钱，需要的是想象、苦难、光明与爱，以及对每一个人的关怀。你从不偷窃、从不杀人，你是希望与生命的一部分。"
+      },
+      {
+        "label_zh": "结尾：死亡是渺小的",
+        "meaning_zh": "革命从一个人传到另一个人、从一颗心传到另一颗心；仰望星空，他感到我们都是生命的孩子。与这一切相比，死亡是渺小的。"
+      }
+    ]
+  },
+  "from-every-stage::Joe Hill": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "Joe Hill",
+    "category": "C",
+    "songwriters": [
+      "Alfred Hayes",
+      "Earl Robinson"
+    ],
+    "language": "en",
+    "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
+    "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。",
+    "key_line_original": "I never died, says he",
+    "key_line_zh": "他说：我从未死去。",
+    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。 1975年现场版，劳工歌手的幽灵再次走上舞台；中文内容复用1970年版条目。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
+      "https://www.songofamerica.net/song/joe-hill",
+      "http://www.historylink.org/File/2029"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者梦见乔·希尔活生生站在面前，惊讶地说你已死了十年；乔·希尔回答：我从未死去。梦境与现实的界线被一句话打破。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他提起盐湖城的审判：他们以谋杀罪陷害你。乔·希尔平静地否认死亡，仿佛判决从未真正生效。法庭的判决被梦境推翻。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "叙述者说铜矿老板们枪杀了你；他回答，杀死一个人需要的远不止枪炮。肉体可以被消灭，信念不能。这句话是全歌的信条。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他站在那里微笑着说，他们忘记杀死的东西，后来继续组织工人。他的死反而成了运动的种子。组织工作成为他的复活。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "从圣地亚哥到缅因，每座矿山与工厂里，只要工人在罢工与组织，就能找到乔·希尔；梦境首尾呼应，他仍活着。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/1425153663/joe-hill",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "from-every-stage::Love Is Just a Four-Letter Word": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "Love Is Just a Four-Letter Word",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "叙述者辗转多年才明白：所谓“爱不过是个四字母词”，陷阱原来都是自己设下的。",
+    "interpretation_zh": "迪伦约在1965年写下此歌，自己从未正式发行、也未公开演唱；1965年纪录片《Dont Look Back》里，贝兹在酒店房间哼唱未完成的片段，说他写完她就录。三年后她真的录了，还发行单曲登上Hot 100第86位。这首歌几乎只靠贝兹活在世上，因此听来格外像两人的私语：她唱的既是迪伦的词，也是她守了多年的约定。",
+    "key_line_original": "traps are only set by me",
+    "key_line_zh": "陷阱原来都是我自己设下的。",
+    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。 1975年现场版有乐队伴奏，迪伦未曾正式发行的歌经她继续流传；中文内容复用1968年版条目。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
+      "https://en.wikipedia.org/wiki/Love_Is_Just_a_Four-Letter_Word"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "仿佛就在昨天，叙述者在吉普赛咖啡馆把心落在身后；朋友的朋友膝上抱着孩子，却谈着最自由的生活，眼里没有苦难。他第一次从她那里听见：爱不过是个四字母词。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "破晓时分，临街橱窗外猫叫不停，他闭口不言，因为经验浅薄、无话可说；她与孩子的父亲说话，以为他没听见，他却听见她说出那句话。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他悄然告别，投入自己的游戏，在一个个无名的生命之间漂流，寻找自己的分身与彻底的消融；找不到任何门时，他以为没有比那句话更荒谬的事了。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他从不懂她对自己的男人说话时的意思，只能从自己出发，如今才明白：本该永恒的圣吻会化作烟雾，命运落在陌生人身上自由远行；陷阱都是自己设的。"
+      },
+      {
+        "label_zh": "贝兹版末段（官方迪伦页未收）",
+        "meaning_zh": "多年后与你并肩、时局倒转，奇怪得令人难以置信；听见“永远”之类的词，船队般的思绪涌过脑海。她无话可说，只能重复听来的那句：爱不过是个四字母词。此段见于贝兹演唱版本，迪伦官方歌词页未收录。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已打开验证；官方文本只有四段，贝兹演唱版本另有末段（见逐段大意），上站时应注明此差异，勿标为贝兹版完整歌词。"
+    }
+  },
+  "from-every-stage::Forever Young": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "迪伦在1970年代初写下这首歌，想着自己的一个儿子，又不想写得太感伤；1974年的《Planet Waves》里收了快慢两个版本。它几乎没有叙事，全是祝福的排比：愿你为他人做事，也让他人为你做事；愿你搭一架通往星星的梯子，一级一级爬上去；愿你在风向转变时有坚固的根基。所谓“永远年轻”不是不老，而是心里始终有喜悦、口中始终有歌。贝兹唱它时，祝福的对象从迪伦的孩子扩大到台下所有人，也包括她自己那一代正在步入中年的听众。",
+    "key_line_original": "May you stay forever young",
+    "key_line_zh": "愿你永远年轻",
+    "language": "en",
+    "listening_note_zh": "这首歌在专辑下半部，由电声乐队伴奏，与上半部的独唱形成对照；1975年巡演时它还是新歌（迪伦1974年才发表）。贝兹的版本比迪伦的慢版更明亮，副歌的重复像全场一起许愿。留意她与乐队在每段结尾的呼应。",
+    "lyrics_link": {
+      "label": "Bob Dylan 原唱版完整英文歌词（外部链接）",
+      "notes": "迪伦官网歌词页，标注版权为1973年 Ram's Horn Music；贝兹现场版歌词与此一致。",
+      "provider": "Bob Dylan 官方网站",
+      "url": "https://www.bobdylan.com/songs/forever-young/",
+      "version": "Bob Dylan 原唱版（词曲作者版）"
+    },
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://www.bobdylan.com/songs/forever-young/",
+      "https://faroutmagazine.co.uk/genius-bob-dylan-wrote-for-children/"
+    ],
+    "theme_zh": "父亲写给孩子的祝福：愿你正直、勇敢、心里常有歌，愿你永远年轻。",
+    "title": "Forever Young",
+    "verse_sections": [
+      {
+        "label_zh": "第一段：祝福与梯子",
+        "meaning_zh": "愿上帝永远祝福你、守护你，愿你的愿望都实现；愿你常为他人做事，也让他人为你做事；愿你搭一架通往星星的梯子，一级一级爬上去。"
+      },
+      {
+        "label_zh": "副歌：永远年轻",
+        "meaning_zh": "每段祝福最后都归结为同一句愿望：愿你永远年轻。这句重复三遍，像祈祷的叠句。"
+      },
+      {
+        "label_zh": "第二段：正直与勇敢",
+        "meaning_zh": "愿你长大后正直而真诚，永远知道真相，看见环绕你的光；愿你永远勇敢，站得笔直而坚强。"
+      },
+      {
+        "label_zh": "第三段：双手与根基",
+        "meaning_zh": "愿你的双手永远忙碌，双脚永远轻快；当变革之风转向时，愿你有坚固的根基，不被吹倒。"
+      },
+      {
+        "label_zh": "结尾：心中有歌",
+        "meaning_zh": "愿你的心永远喜悦，愿你的歌永远被唱下去——然后再次回到那句祝福：愿你永远年轻。"
+      }
+    ]
+  },
+  "from-every-stage::Diamonds & Rust": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "Diamonds & Rust",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
+    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这首歌本站已在《钻石与铁锈》专辑页完整解读，这里复用同一份中文内容，并补上1975年现场版的听法。",
+    "key_line_original": "we both know what memories can bring",
+    "key_line_zh": "我们都知道，回忆会带来什么",
+    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。 1975年夏巡演的现场版有电声乐队伴奏，离录音室版发行不过数月，唱给台下观众时，旧情故事多了一层当众坦白的意味。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
+      "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371",
+      "https://en.wikipedia.org/wiki/From_Every_Stage"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "满月之夜，旧情人忽然打来电话。她半开玩笑地把他的声音比作又回来纠缠的幽灵；相隔仿佛光年，她握着听筒，明知回忆一打开，自己就会再次坠落。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她想起他蓝得像知更鸟蛋的眼睛，也想起他曾取笑她的诗写得差。十年前互赠的小礼物浮上心头，她由此点题：回忆带来的既有钻石般的珍贵，也有铁锈般的腐蚀。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "回望他初登场时，她形容他一出现便像传奇：不修边幅的奇才、漂泊的流浪者。他曾在她怀里停留，她像圣母或贝壳中的少女一样护着他，可那停留终究只是暂时的迷失。"
+      },
+      {
+        "label_zh": "桥段",
+        "meaning_zh": "画面转到华盛顿广场旁简陋旅馆的窗前：落叶、发间的雪、两人呼出的白气交融。她说就自己而言，那一刻幸福得仿佛死在那里也无憾，这是全歌最柔软也最刺痛的定格。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "回到电话里，她反问：你说自己并不怀旧，那请换个词吧——你最擅长用词，也最擅长含糊。她承认自己深爱过，并说若这就是钻石与铁锈，她早已为此付过代价。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+    }
+  },
+  "from-every-stage::Boulder to Birmingham": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这首歌是艾米萝·哈里斯为1973年去世的格拉姆·帕森斯写的挽歌，1975年收在她的专辑《Pieces of the Sky》中。歌中的人拒绝情歌与伤心故事，在飞机上、荒野大火与深夜公路边反复想起逝者。副歌借用福音歌的宗教意象，把思念说成一种近乎祈祷的愿望：只要能再看一眼那张脸，她愿意从科罗拉多的博尔德一路走到阿拉巴马的伯明翰。最痛的一层是她清楚知道自己终将活下去——哀伤不是要随他而去，而是要带着缺口继续生活。",
+    "key_line_original": "the hardest part is knowing I'll survive",
+    "key_line_zh": "最难的是，我知道自己终将活下去",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场录音，位于专辑电声乐队伴奏的后半程。贝兹唱这首刚问世不久的新歌时不煽情，靠清亮高音把副歌的祈祷感托起来；乐队的克制正衬出歌里压着的悲伤。",
+    "lyrics_link": {
+      "label": "在 Apple Music 查看原唱歌词（Emmylou Harris）",
+      "notes": "链接为词曲作者本人的原始录音歌词页；贝兹1975年现场版歌词与原版基本一致。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/boulder-to-birmingham/5559908?i=5559851",
+      "version": "Emmylou Harris 原版（Pieces of the Sky, 1975）"
+    },
+    "songwriters": [
+      "Emmylou Harris",
+      "Bill Danoff"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikipedia.org/wiki/Boulder_to_Birmingham",
+      "https://americansongwriter.com/emmylou-harris-channeled-her-heartbreak-into-a-song-that-was-covered-by-dolly-parton-and-joan-baez/",
+      "https://music.apple.com/us/album/boulder-to-birmingham/5559908?i=5559851"
+    ],
+    "theme_zh": "悼念亡友：宁愿徒步千里，只求再见一面",
+    "title": "Boulder to Birmingham",
+    "verse_sections": [
+      {
+        "label_zh": "第一节：不想听情歌",
+        "meaning_zh": "叙述者登上飞机只为飞行，脚下的大地只剩下草原与天空；她拒绝再听关于心碎与渴望的故事，因为那种感受她已经历过。"
+      },
+      {
+        "label_zh": "荒野与大火的记忆",
+        "meaning_zh": "上一次有这种感觉时，她身在荒野，峡谷燃着大火，她站在夜里的山上看着它烧——那是失去发生时的内心景象。"
+      },
+      {
+        "label_zh": "副歌：从博尔德走到伯明翰",
+        "meaning_zh": "她愿把灵魂安放在亚伯拉罕的怀中、把生命交托给救赎的恩典；只要能再见逝者一面，她愿徒步走完两座城市之间的漫长路途。"
+      },
+      {
+        "label_zh": "第二节：知道自己会活下去",
+        "meaning_zh": "她承认这一次真的被击中了，而最难的是明白自己终将活下去；夜里她听着95号公路上卡车的声音，假装那是能把她洗净的海潮。"
+      },
+      {
+        "label_zh": "副歌重现",
+        "meaning_zh": "祈祷般的愿望再次响起并收束全曲：路途再远、信仰再虔诚，也换不回那张脸，这正是挽歌的无力与深情。"
+      }
+    ]
+  },
+  "from-every-stage::Swing Low, Sweet Chariot": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "A",
+    "full_translation": {
+      "background_zh": "非裔美国人传统灵歌，传为被奴役者华莱士·威利斯所作，最早印行于1872年费斯克大学朱比利歌手的《Jubilee Songs》，属公有领域。以下按1872年印本的副歌加四节翻译；口头流传中个别词句有异文（如末节末句亦有“still I know I'm heavenward bound”的唱法），贝兹现场所唱节数与顺序也可能与印本略有出入。",
+      "sections": [
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Swing low, sweet chariot,",
+              "zh": "低低荡来吧，甜美的车驾，"
+            },
+            {
+              "original": "Coming for to carry me home.",
+              "zh": "来载我回家。"
+            },
+            {
+              "original": "Swing low, sweet chariot,",
+              "zh": "低低荡来吧，甜美的车驾，"
+            },
+            {
+              "original": "Coming for to carry me home.",
+              "zh": "来载我回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I looked over Jordan, and what did I see,",
+              "zh": "我望向约旦河彼岸，看见了什么，"
+            },
+            {
+              "original": "Coming for to carry me home?",
+              "zh": "来载我回家？"
+            },
+            {
+              "original": "A band of angels coming after me,",
+              "zh": "一队天使正向我而来，"
+            },
+            {
+              "original": "Coming for to carry me home.",
+              "zh": "来载我回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "If you get there before I do,",
+              "zh": "如果你比我先到那里，"
+            },
+            {
+              "original": "Coming for to carry me home,",
+              "zh": "来载我回家，"
+            },
+            {
+              "original": "Tell all my friends I'm coming too,",
+              "zh": "告诉我所有的朋友，我也正在路上，"
+            },
+            {
+              "original": "Coming for to carry me home.",
+              "zh": "来载我回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "The brightest day that ever I saw,",
+              "zh": "我见过最明亮的一天，"
+            },
+            {
+              "original": "Coming for to carry me home,",
+              "zh": "来载我回家，"
+            },
+            {
+              "original": "When Jesus washed my sins away,",
+              "zh": "是耶稣洗去我罪孽的那一天，"
+            },
+            {
+              "original": "Coming for to carry me home.",
+              "zh": "来载我回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I'm sometimes up and sometimes down,",
+              "zh": "我有时振作，有时低沉，"
+            },
+            {
+              "original": "Coming for to carry me home;",
+              "zh": "来载我回家；"
+            },
+            {
+              "original": "But still my soul feels heavenly bound,",
+              "zh": "但我的灵魂仍感到正向天国而去，"
+            },
+            {
+              "original": "Coming for to carry me home.",
+              "zh": "来载我回家。"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+      "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
+    },
+    "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。",
+    "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
+    "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场，排在专辑电声乐队后半程的福音歌段落，与下一首《Oh, Happy Day》连成一组。贝兹的唱法庄重而舒展，让这首灵歌在摇滚乐队伴奏下仍保有圣歌的呼吸感。",
+    "lyrics_link": null,
+    "songwriters": [
+      "Traditional (attributed to Wallace Willis)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+      "https://stackapella.com/songs/swing-low"
+    ],
+    "theme_zh": "黑人灵歌：盼望天国的车驾来接自己回家",
+    "title": "Swing Low, Sweet Chariot",
+    "verse_sections": null
+  },
+  "from-every-stage::Oh Happy Day": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "D",
+    "full_translation": null,
+    "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以本站只作大意并外链歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。",
+    "key_line_original": "Oh happy day, when Jesus washed my sins away",
+    "key_line_zh": "哦，快乐的日子，耶稣洗去了我的罪",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。",
+    "lyrics_link": {
+      "label": "在 Apple Music 查看歌词（The Edwin Hawkins Singers）",
+      "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故外链其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/gb/song/oh-happy-day/1492500492",
+      "version": "The Edwin Hawkins Singers 现代福音版（1969年热门录音）"
+    },
+    "songwriters": [
+      "Edwin Hawkins",
+      "Philip Doddridge"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://www.classical-music.com/articles/o-happy-day-lyrics",
+      "https://music.apple.com/gb/song/oh-happy-day/1492500492"
+    ],
+    "theme_zh": "福音歌：罪被洗净的快乐日子",
+    "title": "Oh Happy Day",
+    "verse_sections": [
+      {
+        "label_zh": "主歌：快乐的日子",
+        "meaning_zh": "反复高唱“哦，快乐的日子”，庆祝耶稣洗去歌者罪孽的那一刻；呼应式的重复本身就是福音歌的喜乐表达。"
+      },
+      {
+        "label_zh": "桥段：学会警醒与祷告",
+        "meaning_zh": "他教导歌者如何警醒、奋斗与祷告，并从此每日喜乐地生活——信仰不只是一次性的感动，而是日常的功课。"
+      },
+      {
+        "label_zh": "呼应段：罪被洗净",
+        "meaning_zh": "领唱与应答交替确认同一件事：耶稣洗去了歌者的罪。这段反复是全曲的情感核心，也是现场听众最容易跟唱的部分。"
+      },
+      {
+        "label_zh": "主歌重现与收束",
+        "meaning_zh": "“快乐的日子”一再回环、层层推高，在现场合唱般的氛围中结束；整首歌靠重复与律动而非叙事打动人。"
+      }
+    ]
+  },
+  "from-every-stage::Please Come to Boston": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "戴夫·洛金斯1974年的成名作。漂泊的歌手先后在波士顿、丹佛与洛杉矶向心上人发出邀请：来吧，这里有房间、可以卖画、可以躲进雪山、可以住望海的房子。她每次都拒绝，反问他为何不回家、安定下来，并说自己是“田纳西来的那个人”的头号歌迷。歌的动人之处在于两种生活都真诚：他给不了安稳，她也不肯陪他流浪。贝兹把叙述视角翻转过来唱——由女声唱出邀请、再唱出拒绝，别有一层温柔的自嘲。",
+    "key_line_original": "I'm the number one fan of the man from Tennessee",
+    "key_line_zh": "我是那个田纳西来的男人头号歌迷",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场，位于专辑电声乐队伴奏的后半程。贝兹以女声演绎原本男性叙述者的歌，乐队的柔和律动衬出三段邀请的层层推进，结尾的重复像不肯死心的挽留。",
+    "lyrics_link": {
+      "label": "在 Shazam 查看原唱歌词（Dave Loggins）",
+      "notes": "链接为词曲作者本人的原始录音歌词页；贝兹现场版个别词句（如人称）与原版略有出入。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/271599161/please-come-to-boston",
+      "version": "Dave Loggins 原版（1974）"
+    },
+    "songwriters": [
+      "Dave Loggins"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://www.shazam.com/song/271599161/please-come-to-boston",
+      "https://happyasis.com/video/video/external/video_id/2380?format=frame"
+    ],
+    "theme_zh": "漂泊者与守候者：三座城市，三次拒绝",
+    "title": "Please Come to Boston",
+    "verse_sections": [
+      {
+        "label_zh": "第一节：请来波士顿",
+        "meaning_zh": "春天里他住在波士顿朋友家，房间宽敞；她可以在人行道上卖画，靠近他希望不久去工作的咖啡馆。他恳请她来。"
+      },
+      {
+        "label_zh": "副歌：她的拒绝",
+        "meaning_zh": "她说不，反问他为何不回家安定下来：波士顿不是他的城市，那里没有金子，也没有像她这样的人；她是那个田纳西男人的头号歌迷。"
+      },
+      {
+        "label_zh": "第二节：请来丹佛",
+        "meaning_zh": "雪落时他邀她去丹佛，躲进深山无人能寻，把“我爱你”的回声抛进峡谷，夜里醒着等它荡回来。她依然拒绝，理由如前。"
+      },
+      {
+        "label_zh": "桥段：漂泊者的自白",
+        "meaning_zh": "他承认漂泊的世界不停转动，梦想得失无数，而他始终需要一个可以为之歌唱的人——这是邀请背后的孤独。"
+      },
+      {
+        "label_zh": "第三节：请来洛杉矶",
+        "meaning_zh": "他邀她去洛杉矶定居一生，说独自经营加州生活太难；他有面朝大海的房子和山坡上的星光。她最后一次拒绝，仍自称他的头号歌迷。"
+      }
+    ]
+  },
+  "from-every-stage::Lily, Rosemary and the Jack of Hearts": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "迪伦1975年《Blood on the Tracks》中的长篇叙事歌，十五节如一出西部电影。节庆散场后的小镇酒馆里，神秘的“红桃杰克”悄然现身；同伙在隔壁凿墙劫银行，他却在台前台后周旋于歌女莉莉、矿主大吉姆和吉姆的妻子罗斯玛丽之间。莉莉爱他，罗斯玛丽想借他了结与丈夫的旧账。最终吉姆死于背后的小刀，罗斯玛丽走上绞架，杰克不知所踪，只剩莉莉在空荡的酒馆里想他。贝兹曾说，迪伦当面向她念这首新词的记忆，催生了她自己的《Diamonds & Rust》。",
+    "key_line_original": "lookin' like the Jack of Hearts",
+    "key_line_zh": "看上去就像红桃杰克",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场，长达近九分钟，是专辑电声乐队后半程的叙事重头戏。贝兹一字不落唱完十五节，乐队以轻快的律动推着故事走，现场听众的反应也随剧情起伏。",
+    "lyrics_link": {
+      "label": "在 Bob Dylan 官网查看完整歌词",
+      "notes": "迪伦官方网站的权威歌词页；贝兹1975年现场版基本逐节照唱原词。",
+      "provider": "bobdylan.com",
+      "url": "https://www.bobdylan.com/songs/lily-rosemary-and-jack-hearts/",
+      "version": "Bob Dylan 原版（Blood on the Tracks, 1975）"
+    },
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://www.bobdylan.com/songs/lily-rosemary-and-jack-hearts/",
+      "https://www.shazam.com/song/158321231/lily-rosemary-and-the-jack-of-hearts"
+    ],
+    "theme_zh": "西部叙事长歌：红桃杰克、两个女人与一场劫案",
+    "title": "Lily, Rosemary and the Jack of Hearts",
+    "verse_sections": [
+      {
+        "label_zh": "第一幕：杰克登场（第1–3节）",
+        "meaning_zh": "节庆结束、赌轮停转，有点理智的人都已离开小镇；酒馆墙里传来凿墙声。红桃杰克站在门口，走进镜厅请全场喝酒，又低调退到角落。后后台，歌女莉莉正打牌，恰好抽到了红桃杰克——命运的牌面就此定下。"
+      },
+      {
+        "label_zh": "第二幕：大吉姆与罗斯玛丽（第4–6节）",
+        "meaning_zh": "镇上唯一的钻石矿主大吉姆带着保镖与银手杖登场，予取予求；他的妻子罗斯玛丽随后溜进侧门，却发现丈夫心不在焉。大吉姆盯着杰克，觉得这张脸似曾相识；灯光暗下时，两个男人隔着人群对视，莉莉成了焦点。"
+      },
+      {
+        "label_zh": "第三幕：莉莉的身世与绞刑法官（第7–8节）",
+        "meaning_zh": "莉莉出身破碎家庭，阅人无数，却从未遇过杰克这样的人。绞刑的法官悄然入场受人款待，凿墙声仍在继续却无人留意；人人都知道莉莉戴着吉姆的戒指，没什么能介入她与“国王”之间——除非是红桃杰克。"
+      },
+      {
+        "label_zh": "第四幕：罗斯玛丽的决心（第9节）",
+        "meaning_zh": "罗斯玛丽借酒浇愁，在刀刃上看见自己的倒影；她厌倦了扮演大吉姆妻子的角色，做过许多坏事，甚至自杀未遂，只想在死前做一件好事。她把全部希望押在了红桃杰克身上。"
+      },
+      {
+        "label_zh": "第五幕：后台的相会（第10–12节）",
+        "meaning_zh": "莉莉洗去妆容、埋掉裙子，与杰克在化妆间相会，笑谈运气与生死；走廊里脚步声逼近。后台经理察觉异样却找不到清醒的法官，杰克扮作修士从容脱身——没有哪个演员比他更会演。莉莉紧抱着他，他却感到门外嫉妒与恐惧的气息。"
+      },
+      {
+        "label_zh": "第六幕：劫案得手（第13–14节）",
+        "meaning_zh": "化妆间的门被撞开，左轮手枪咔哒作响：大吉姆站在门口，罗斯玛丽紧随其后，目光镇定，身子却向杰克倾斜。与此同时，隔壁两间房外，同伙终于凿穿墙壁、洗劫了银行金库，在河边黑暗中等最后一名成员归队——没有红桃杰克，他们走不远。"
+      },
+      {
+        "label_zh": "尾声：绞刑日与空酒馆（第15–16节）",
+        "meaning_zh": "次日天色阴黑，是行刑的日子：大吉姆背中一记小刀而死，罗斯玛丽走上绞架毫不眨眼，法官难得清醒，唯独红桃杰克不见踪影。酒馆空无一人，挂着“停业整修”的牌子；莉莉洗去发色，想着父亲、罗斯玛丽与法律，但想得最多的，还是红桃杰克。"
+      }
+    ]
+  },
+  "from-every-stage::The Night They Drove Old Dixie Down": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "title": "The Night They Drove Old Dixie Down",
+    "category": "C",
+    "songwriters": [
+      "Robbie Robertson"
+    ],
+    "language": "en",
+    "theme_zh": "内战末期一个南方穷白人铁路工人的自述：饥饿、弟弟战死与故土陷落，副歌却像节日合唱。",
+    "interpretation_zh": "罗比·罗伯逊为乐队The Band写的这首歌1969年发表，利文·赫尔姆主唱；贝兹1971年的翻唱成为她最大的单曲成功，美国流行榜第3位、英国第6位。她当年是听唱片学歌、没看过印刷歌词，唱错了几处：把斯通曼骑兵听成“许多骑兵”，把罗伯特·E·李唱得像一艘船，后来演出时改回原词。歌中主人公维吉尔·凯恩是虚构的丹维尔铁路工人，弟弟十八岁死于北方士兵之手。贝兹明亮的大合唱让挽歌带上庆典感，这正是它走红也惹争议的原因。",
+    "key_line_original": "the night they drove old Dixie down",
+    "key_line_zh": "他们攻陷旧南方迪克西的那一夜。",
+    "listening_note_zh": "听副歌里她从录音室里召集的大合唱如何涌起，与主歌的个人叙述形成人群与个体的对照。 1975年现场版有电声乐队，南方挽歌的重量更足；中文内容复用1971年版条目。",
+    "sources": [
+      "https://americansongwriter.com/remembering-when-joan-baez-messed-up-the-lyrics-to-a-classic-by-the-band-and-walked-away-with-her-biggest-hit-in-1971/",
+      "https://theband.hiof.no/albums/blessed_are.html",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "维吉尔·凯恩在丹维尔铁路工作，直到北方骑兵来拆毁铁轨。1865年冬天他们饥饿濒死，里士满陷落的那一刻他记得清清楚楚。战争先以生计被毁的方式到来。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "“他们攻陷迪克西的那一夜”钟声响起、人群歌唱，只剩下无词的哼唱。败亡被唱成一场众人参与的仪式，欢腾与哀伤难以分辨，哼唱代替了说不出口的话。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "回到田纳西的妻子身边，她喊他来看罗伯特·E·李经过。他不介意劈柴、不在乎钱作废，只说人们可以拿走所需，却不该夺走最好的东西。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他像父亲一样靠劳动生活，弟弟却在十八岁时以叛军身份战死。他对着脚下的泥土发誓：一个凯恩倒下后，再也扶不起来。家族的伤口就此定型。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/the-night-they-drove-old-dixie-down/711619430?i=711619575&uo=4",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+    }
+  },
+  "from-every-stage::Amazing Grace": {
+    "album": "From Every Stage",
+    "album_year": 1976,
+    "category": "A",
+    "full_translation": {
+      "background_zh": "词：约翰·牛顿，1779年印于《Olney Hymns》；曲：传统曲调《New Britain》。词曲均属公有领域。以下译牛顿原作六节，并附后世常唱的匿名结尾节（“一万年”一节并非牛顿所作，19世纪起被添入，流传极广）。",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Amazing grace! How sweet the sound",
+              "zh": "奇异恩典，何等甘甜，"
+            },
+            {
+              "original": "That saved a wretch like me!",
+              "zh": "拯救了我这样可怜的人！"
+            },
+            {
+              "original": "I once was lost, but now am found;",
+              "zh": "我曾迷失，如今已被寻回；"
+            },
+            {
+              "original": "Was blind, but now I see.",
+              "zh": "曾是盲目，如今得见光明。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "'Twas grace that taught my heart to fear,",
+              "zh": "是恩典教我的心学会敬畏，"
+            },
+            {
+              "original": "And grace my fears relieved;",
+              "zh": "也是恩典解除了我的恐惧；"
+            },
+            {
+              "original": "How precious did that grace appear",
+              "zh": "那恩典显得何等宝贵，"
+            },
+            {
+              "original": "The hour I first believed!",
+              "zh": "在我初次相信的那一刻！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Through many dangers, toils and snares,",
+              "zh": "历经许多危险、劳苦与网罗，"
+            },
+            {
+              "original": "I have already come;",
+              "zh": "我已经一路走来；"
+            },
+            {
+              "original": "'Tis grace hath brought me safe thus far,",
+              "zh": "是恩典带我平安走到如今，"
+            },
+            {
+              "original": "And grace will lead me home.",
+              "zh": "恩典也必引我回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "The Lord has promised good to me,",
+              "zh": "主已应许要赐福给我，"
+            },
+            {
+              "original": "His Word my hope secures;",
+              "zh": "他的话语坚固我的盼望；"
+            },
+            {
+              "original": "He will my Shield and Portion be,",
+              "zh": "他必作我的盾牌与产业，"
+            },
+            {
+              "original": "As long as life endures.",
+              "zh": "只要我生命尚存。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Yea, when this flesh and heart shall fail,",
+              "zh": "是的，当这血肉与心脏衰残，"
+            },
+            {
+              "original": "And mortal life shall cease,",
+              "zh": "当必死的生命止息，"
+            },
+            {
+              "original": "I shall possess, within the veil,",
+              "zh": "我将在幔内得着"
+            },
+            {
+              "original": "A life of joy and peace.",
+              "zh": "喜乐与平安的生命。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "The earth shall soon dissolve like snow,",
+              "zh": "大地不久将如雪消融，"
+            },
+            {
+              "original": "The sun forbear to shine;",
+              "zh": "太阳也不再发光；"
+            },
+            {
+              "original": "But God, Who called me here below,",
+              "zh": "但那在地上呼召我的上帝，"
+            },
+            {
+              "original": "Shall be forever mine.",
+              "zh": "将永远属于我。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "结尾节（后世添入，作者不详）",
+          "lines": [
+            {
+              "original": "When we've been there ten thousand years,",
+              "zh": "当我们在那里度过一万年，"
+            },
+            {
+              "original": "Bright shining as the sun,",
+              "zh": "如太阳般明亮照耀，"
+            },
+            {
+              "original": "We've no less days to sing God's praise",
+              "zh": "我们颂赞上帝的日子不会减少，"
+            },
+            {
+              "original": "Than when we'd first begun.",
+              "zh": "与最初开始时一样长久。"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://openhymnal.org/Lyrics/Amazing_Grace-New_Britain.html",
+      "verse_selection_note_zh": "贝兹现场可能只选唱其中数节（常见唱法为第1、2、3节加结尾节）；此处给出完整文本供对照。"
+    },
+    "interpretation_zh": "约翰·牛顿年轻时从事奴隶贸易，1748年在一场风暴中呼求上帝，此后转向信仰、成为牧师与废奴者。他为1773年元旦讲道写下这首诗，1779年印于《Olney Hymns》；后来配上美国民间曲调《New Britain》，成为英语世界传唱最广的圣诗。歌词是牛顿的自传：迷失而被寻回、盲目而得看见，历经危险劳苦仍被恩典带回家。它既是教堂圣诗，也成了民歌与黑人灵歌的共同语言，贝兹以它为整张现场专辑收尾，分量不言而喻。",
+    "key_line_original": "I once was lost, but now am found",
+    "key_line_zh": "我曾迷失，如今已被寻回",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场的专辑压轴曲，排在电声乐队后半程之末。贝兹唱得庄严克制，让这首人人耳熟的圣诗成为整场演出的祝福与告别，现场的安静本身就是回响。",
+    "lyrics_link": null,
+    "songwriters": [
+      "John Newton",
+      "Traditional"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://hymnary.org/text/amazing_grace_how_sweet_the_sound?page=10&tab=rtunes&extended=true",
+      "https://openhymnal.org/Lyrics/Amazing_Grace-New_Britain.html"
+    ],
+    "theme_zh": "圣诗：奇异恩典，失而复得、盲而复明",
+    "title": "Amazing Grace",
+    "verse_sections": null
   }
 };
