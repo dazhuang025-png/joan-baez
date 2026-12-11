@@ -15,7 +15,7 @@ import {
   Sparkles,
   X,
 } from 'lucide-react';
-import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, DIAMONDS_VERSE_MEANING, DIAMONDS_MEDLEY_FULL, TRIBUTE, ArchiveAlbum } from './archiveData';
+import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, DIAMONDS_VERSE_MEANING, DIAMONDS_MEDLEY_FULL, EARLY_ALBUM_INTROS, EARLY_TRACK_CONTENT, TRIBUTE, ArchiveAlbum } from './archiveData';
 
 type LanguageMode = 'en' | 'zh' | 'dual';
 type View = 'album' | 'tribute';
@@ -235,7 +235,38 @@ export default function App() {
     setMobileNavOpen(false);
   };
 
-  const detail = isFeatured && selectedTrack !== null ? DIAMONDS_TRACKS[selectedTrack] : null;
+  const earlyContent = selectedTrack !== null ? EARLY_TRACK_CONTENT[`${album.id}::${album.tracks[selectedTrack]}`] : undefined;
+  const diamondsDetail = isFeatured && selectedTrack !== null ? DIAMONDS_TRACKS[selectedTrack] : null;
+  const detail = diamondsDetail
+    ? {
+        title: diamondsDetail.title,
+        songwriters: diamondsDetail.songwriters,
+        theme_zh: diamondsDetail.theme_zh,
+        interpretation_zh: diamondsDetail.interpretation_zh,
+        key_line_original: diamondsDetail.key_line_en,
+        key_line_zh: diamondsDetail.key_line_zh,
+        listening_note_zh: diamondsDetail.listening_note_zh,
+        sources: diamondsDetail.sources,
+        verse_sections: DIAMONDS_VERSE_MEANING[diamondsDetail.title]?.sections || null,
+        structure_note_zh: DIAMONDS_VERSE_MEANING[diamondsDetail.title]?.structure_uncertainty_zh || '',
+        lyrics_link: DIAMONDS_VERSE_MEANING[diamondsDetail.title]?.lyrics_link || null,
+        full_translation:
+          diamondsDetail.title === 'I Dream of Jeannie / Danny Boy (Medley)'
+            ? {
+                background_zh: DIAMONDS_MEDLEY_FULL.background_zh,
+                verse_selection_note_zh: DIAMONDS_MEDLEY_FULL.verse_selection_note_zh,
+                source_url: '',
+                sections: DIAMONDS_MEDLEY_FULL.sections.map((section) => ({
+                  heading_zh: section.heading_zh,
+                  lines: section.lines.map((line) => ({ original: line.en, zh: line.zh })),
+                })),
+              }
+            : null,
+        category: '',
+      }
+    : earlyContent
+      ? { ...earlyContent, structure_note_zh: '' }
+      : null;
 
   return (
     <div className="flex h-screen overflow-hidden bg-[#fdfbf7] text-stone-900">
@@ -351,7 +382,7 @@ export default function App() {
                   </div>
 
                   <blockquote className="rounded-2xl bg-amber-50 p-6 text-center">
-                    <p className="serif-font text-xl italic text-amber-950">“{detail.key_line_en}”</p>
+                    <p className="serif-font text-xl italic text-amber-950">“{detail.key_line_original}”</p>
                     <p className="mt-2 font-semibold text-amber-900">{detail.key_line_zh}</p>
                   </blockquote>
 
@@ -360,30 +391,33 @@ export default function App() {
                     <p className="leading-loose text-stone-700">{detail.interpretation_zh}</p>
                   </div>
 
-                  {DIAMONDS_VERSE_MEANING[detail.title] && (
+                  {detail.verse_sections && (
                     <div>
                       <h3 className="mb-4 text-xs font-black uppercase tracking-[0.25em] text-amber-800">逐段中文大意</h3>
                       <div className="space-y-4">
-                        {DIAMONDS_VERSE_MEANING[detail.title].sections.map((section) => (
+                        {detail.verse_sections.map((section) => (
                           <section key={section.label_zh} className="rounded-2xl bg-stone-50 p-5">
                             <h4 className="mb-2 font-bold text-amber-900">{section.label_zh}</h4>
                             <p className="leading-loose text-stone-700">{section.meaning_zh}</p>
                           </section>
                         ))}
                       </div>
-                      {DIAMONDS_VERSE_MEANING[detail.title].structure_uncertainty_zh && (
-                        <p className="mt-3 text-xs leading-relaxed text-stone-400">{DIAMONDS_VERSE_MEANING[detail.title].structure_uncertainty_zh}</p>
+                      {detail.structure_note_zh && (
+                        <p className="mt-3 text-xs leading-relaxed text-stone-400">{detail.structure_note_zh}</p>
                       )}
-                      {DIAMONDS_VERSE_MEANING[detail.title].lyrics_link && (
+                      {detail.lyrics_link && (
                         <a
-                          href={DIAMONDS_VERSE_MEANING[detail.title].lyrics_link!.url}
+                          href={detail.lyrics_link.url}
                           target="_blank"
                           rel="noreferrer"
                           className="mt-5 inline-flex items-center gap-2 rounded-full bg-amber-800 px-6 py-3 text-sm font-bold text-white shadow transition hover:bg-amber-900"
                         >
                           <ExternalLink className="h-4 w-4" />
-                          {DIAMONDS_VERSE_MEANING[detail.title].lyrics_link!.label}
+                          {detail.lyrics_link.label}
                         </a>
+                      )}
+                      {detail.lyrics_link?.notes && (
+                        <p className="mt-2 text-xs leading-relaxed text-stone-400">{detail.lyrics_link.notes}</p>
                       )}
                       {detail.title === 'Blue Sky' && (
                         <p className="mt-2 text-xs text-stone-400">未找到可信的琼·贝兹版歌词直达页，此链接为原唱版歌词页，歌词文本与琼版基本一致。</p>
@@ -394,19 +428,19 @@ export default function App() {
                     </div>
                   )}
 
-                  {detail.title === 'I Dream of Jeannie / Danny Boy (Medley)' && (
+                  {detail.full_translation && (
                     <div>
                       <h3 className="mb-4 text-xs font-black uppercase tracking-[0.25em] text-amber-800">完整中文翻译（公有领域原作）</h3>
-                      <p className="leading-loose text-stone-700">{DIAMONDS_MEDLEY_FULL.background_zh}</p>
-                      <p className="mt-3 rounded-2xl bg-amber-50 p-4 text-sm leading-relaxed text-stone-600">{DIAMONDS_MEDLEY_FULL.verse_selection_note_zh}</p>
+                      <p className="leading-loose text-stone-700">{detail.full_translation.background_zh}</p>
+                      <p className="mt-3 rounded-2xl bg-amber-50 p-4 text-sm leading-relaxed text-stone-600">{detail.full_translation.verse_selection_note_zh}</p>
                       <div className="mt-6 space-y-8">
-                        {DIAMONDS_MEDLEY_FULL.sections.map((section) => (
+                        {detail.full_translation.sections.map((section) => (
                           <section key={section.heading_zh}>
                             <h4 className="mb-3 font-bold text-amber-900">{section.heading_zh}</h4>
                             <div className="space-y-3">
                               {section.lines.map((line, index) => (
                                 <div key={index} className="grid gap-1 md:grid-cols-2 md:gap-6">
-                                  <p className="serif-font italic leading-relaxed text-stone-500">{line.en}</p>
+                                  <p className="serif-font italic leading-relaxed text-stone-500">{line.original}</p>
                                   <p className="leading-relaxed text-stone-800">{line.zh}</p>
                                 </div>
                               ))}
@@ -414,7 +448,15 @@ export default function App() {
                           </section>
                         ))}
                       </div>
-                      <p className="mt-4 text-xs leading-relaxed text-stone-400">{DIAMONDS_MEDLEY_FULL.spelling_note_zh}</p>
+                      {detail.full_translation.source_url && (
+                        <p className="mt-4 text-xs leading-relaxed text-stone-400">
+                          原文来源：
+                          <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href={detail.full_translation.source_url} target="_blank" rel="noreferrer">
+                            公有领域文本出处
+                          </a>
+                          。传统歌曲版本众多，选节可能与琼的录音不完全一致。
+                        </p>
+                      )}
                     </div>
                   )}
 
@@ -440,7 +482,7 @@ export default function App() {
                   <Music className="mx-auto h-10 w-10 text-amber-700" />
                   <h3 className="serif-font mt-4 text-2xl font-bold">中文解读正在准备中</h3>
                   <p className="mx-auto mt-3 max-w-xl leading-relaxed text-stone-600">
-                    这首歌已经收录在《{album.title}》（{album.year}）的曲目里。主打专辑《钻石与铁锈》的 11 首歌已经全部做好，
+                    这首歌已经收录在《{album.title}》（{album.year}）的曲目里。《钻石与铁锈》和早期三张专辑已经做好，
                     其他专辑会一张张慢慢补齐，不会用现编的内容糊弄你。
                   </p>
                   <button
@@ -477,10 +519,12 @@ export default function App() {
                       <p className="mt-2 text-xl font-semibold text-amber-900">{DIAMONDS_ALBUM.title_zh}</p>
                       <p className="mt-5 max-w-3xl leading-loose text-stone-700">{DIAMONDS_ALBUM.album_intro_zh}</p>
                     </>
+                  ) : EARLY_ALBUM_INTROS[album.id] ? (
+                    <p className="mt-5 max-w-3xl leading-loose text-stone-700">{EARLY_ALBUM_INTROS[album.id]}</p>
                   ) : (
                     <p className="mt-5 max-w-3xl leading-loose text-stone-600">
                       这张专辑的完整曲目已经预先收录好，点开任意一首就能看。中文解读正在按专辑一张张准备，
-                      先完成的是主打专辑《钻石与铁锈》。
+                      先完成的是主打专辑《钻石与铁锈》和早期三张专辑。
                     </p>
                   )}
                 </div>
@@ -502,7 +546,13 @@ export default function App() {
                     <span className="min-w-0 flex-1">
                       <span className="block truncate font-semibold text-stone-800">{track}</span>
                       <span className="block text-xs text-stone-400">
-                        {isFeatured ? `词曲：${DIAMONDS_TRACKS[index].songwriters.join('、')} · 中文解读已完成` : '曲目已收录 · 中文解读准备中'}
+                        {isFeatured
+                          ? `词曲：${DIAMONDS_TRACKS[index].songwriters.join('、')} · 中文解读已完成`
+                          : EARLY_TRACK_CONTENT[`${album.id}::${track}`]
+                            ? EARLY_TRACK_CONTENT[`${album.id}::${track}`].category === 'A'
+                              ? '完整中文翻译已完成（公有领域）'
+                              : '逐段中文大意 + 原文链接已完成'
+                            : '曲目已收录 · 中文解读准备中'}
                       </span>
                     </span>
                     <ChevronRight className="h-4 w-4 shrink-0 text-stone-300" />

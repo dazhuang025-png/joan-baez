@@ -1089,7 +1089,7 @@ export const TRIBUTE = {
 };
 
 export interface VerseSection { label_zh: string; meaning_zh: string; }
-export interface LyricsLink { label: string; url: string; provider: string; version: string; notes: string; }
+export interface LyricsLink { label: string; url: string; provider: string; version: string; notes: string; language?: string; }
 export interface TrackVerseMeaning { sections: VerseSection[]; structure_uncertainty_zh: string; lyrics_link: LyricsLink | null; }
 
 export const DIAMONDS_VERSE_MEANING: Record<string, TrackVerseMeaning> = {
@@ -1609,4 +1609,5041 @@ export const DIAMONDS_MEDLEY_FULL = {
       "used_for": "Cross-check: lyrics written by Frederic Weatherly in 1910, set to the traditional Irish melody 'Londonderry Air' in 1913, published 1913 by Boosey & Company; 1913 lyrics cross-checked against Wikisource."
     }
   ]
+};
+
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks.
+// Category A = public-domain underlying work, full Chinese translation from PD text.
+// Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
+export interface FullTranslationLine { original: string; zh: string; }
+export interface FullTranslationSection { heading_zh: string; lines: FullTranslationLine[]; }
+export interface EarlyTrackContent {
+  album: string; album_year: number; title: string; category: string;
+  songwriters: string[]; language: string;
+  theme_zh: string; interpretation_zh: string;
+  key_line_original: string; key_line_zh: string;
+  listening_note_zh: string; sources: string[];
+  verse_sections: VerseSection[] | null;
+  full_translation: { background_zh: string; verse_selection_note_zh: string; source_url: string; sections: FullTranslationSection[] } | null;
+  lyrics_link: LyricsLink | null;
+}
+export const EARLY_ALBUM_INTROS: Record<string, string> = {
+  "joan-baez": "1960 年的首张个人专辑。十九岁的琼抱着吉他，唱的几乎全是流传已久的传统民谣：银匕首、东弗吉尼亚、升起的太阳之屋……这些歌大多已进入公有领域，本站为它们提供完整的中文翻译，让你边听边看懂每一句。",
+  "joan-baez-vol-2": "1961 年的第二张专辑，依然以传统民谣为主：芭芭拉·艾伦、樱桃树颂歌、铁路男孩，还有一首法语的《爱情的喜悦》。公有领域的歌在这里有完整中文翻译；两首版权状态待核实的歌，先用逐段大意加原文链接。",
+  "joan-baez-5": "1964 年的《Joan Baez/5》是转折点：她开始唱同时代人的歌——Phil Ochs、Bob Dylan、Johnny Cash，也唱纪念伯明翰教堂爆炸案的《Birmingham Sunday》。受保护的歌本站提供逐段中文大意和原文链接；三首传统民谣则有完整中文翻译。"
+};
+export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
+  "joan-baez::Silver Dagger": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Silver Dagger",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "少女拒绝求爱者，因为母亲以自身被辜负的经历警告她男人不可信，她宁愿终身独眠。",
+    "interpretation_zh": "这首美国民谣与《Drowsy Sleeper》《Katy Dear》等夜访求爱歌同源，版本众多；琼·贝兹1960年唱的是其中一个片段，而非父母阻婚、双双殉情的完整长篇。歌中母亲手握银匕首睡在女儿身边，匕首既是威胁，也是上一代伤痛的象征：父亲被写成拴着五英里长链、每环都挂着被他辜负的少女之心的英俊魔鬼。少女的拒绝因此不只是冷淡，而是把母亲的经验内化成自我保护。十九岁的贝兹以清澈高音唱出这份决绝，让警告听来既像摇篮曲，又像判词。",
+    "key_line_original": "All men are false, says my mother",
+    "key_line_zh": "母亲说，男人全都不可信。",
+    "listening_note_zh": "留意开头的低声警告与最后一节的平静决断，情绪不是爆发，而是关门。",
+    "sources": [
+      "https://www.contemplator.com/america/sdagger.html",
+      "https://en.wikipedia.org/wiki/Silver_Dagger_(song)",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统美国民谣，源头可能在英国，与夜访、父母反对、银匕首等母题相连；早期美国刊本可追溯到19世纪中叶。贝兹版为完整叙事民谣的片段。",
+      "verse_selection_note_zh": "以下按传统文本中与贝兹演唱对应的四节翻译；其他版本还有求婚、殉情等情节，节次与措辞不一，不声称与录音逐字完全一致。",
+      "source_url": "https://www.contemplator.com/america/sdagger.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Don't sing love songs, you'll wake my mother",
+              "zh": "别唱情歌，你会吵醒我母亲，"
+            },
+            {
+              "original": "She's sleeping here right by my side",
+              "zh": "她就睡在我身旁；"
+            },
+            {
+              "original": "And in her right hand a silver dagger,",
+              "zh": "她右手握着一把银匕首，"
+            },
+            {
+              "original": "She says that I can't be your bride.",
+              "zh": "她说，我不能做你的新娘。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "All men are false, says my mother,",
+              "zh": "母亲说，男人全都不可信，"
+            },
+            {
+              "original": "They'll tell you wicked, lovin' lies.",
+              "zh": "他们会用甜言蜜语骗你；"
+            },
+            {
+              "original": "The very next evening, they'll court another,",
+              "zh": "转眼到了第二天晚上，他们又去追求别人，"
+            },
+            {
+              "original": "Leave you alone to pine and sigh.",
+              "zh": "留你独自憔悴叹息。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "My daddy is a handsome devil",
+              "zh": "我父亲是个英俊的魔鬼，"
+            },
+            {
+              "original": "He's got a chain five miles long,",
+              "zh": "他有一条五英里长的链子，"
+            },
+            {
+              "original": "And on every link a heart does dangle",
+              "zh": "每一个链环上都悬着一颗心，"
+            },
+            {
+              "original": "Of another maid he's loved and wronged.",
+              "zh": "那是又一个被他爱过又辜负的姑娘。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Go court another tender maiden,",
+              "zh": "去追求另一个温柔的姑娘吧，"
+            },
+            {
+              "original": "And hope that she will be your wife,",
+              "zh": "盼她能成为你的妻子；"
+            },
+            {
+              "original": "For I've been warned, and I've decided",
+              "zh": "因为我已得到警告，也已下定决心，"
+            },
+            {
+              "original": "To sleep alone all of my life.",
+              "zh": "这一生都独自安眠。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::East Virginia": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "East Virginia",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "男子远离故乡遇见不知姓名的姑娘，相思成疾，宁愿躲进无光的幽谷，也不愿看她属于别人。",
+    "interpretation_zh": "这首阿巴拉契亚传统歌与《East Virginia Blues》《Old Virginny》《Dark Hollow》《Greenback Dollar》彼此交织，浮动歌词在不同歌手间来回迁移。贝兹所唱的谱系接近里奇家族的《Old Virginny》：没有绿钞与怀表链的拒绝，也没有回故乡的收束，重点全在单相思的身体感受——夜里梦见、白天不得安息、胸口疼痛，最后甚至想象自己躺在棺材里，请她坐在身旁想想她做了什么。姑娘始终无名，更像一个幻影；贝兹拖长的旋律把哀怨唱成了近乎圣歌的凝望。",
+    "key_line_original": "I'd rather be in some dark holler",
+    "key_line_zh": "我宁愿待在幽暗的山谷里。",
+    "listening_note_zh": "听她如何把每一节末尾拉长，像在山谷里喊话而无人应答。",
+    "sources": [
+      "https://sarahmcquaid.bandcamp.com/track/east-virginia",
+      "http://www.bluegrassmessengers.com/111111111111111111111111111111111111111111111new-page.aspx",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "阿巴拉契亚传统歌，最早刊本包括1913年Richard Burnett歌本中的相关文本与Cecil Sharp采集的《In Old Virginny》；与多首传统歌共享浮动歌词。",
+      "verse_selection_note_zh": "以下采用与贝兹谱系接近的传统五节文本翻译；其他版本另有绿钞、船夫、回东弗吉尼亚等节，顺序与措辞不一，不声称与录音逐字完全一致。",
+      "source_url": "https://sarahmcquaid.bandcamp.com/track/east-virginia",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I was born in East Virginia",
+              "zh": "我生在东弗吉尼亚，"
+            },
+            {
+              "original": "North Carolina I did roam",
+              "zh": "曾在北卡罗来纳漂泊；"
+            },
+            {
+              "original": "There I met a fair pretty maiden",
+              "zh": "在那里我遇见一位美丽的姑娘，"
+            },
+            {
+              "original": "Her name and age I do not know.",
+              "zh": "却不知道她的名字和年纪。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Her hair it was of a brightsome color",
+              "zh": "她的头发颜色明亮，"
+            },
+            {
+              "original": "And her lips were a ruby red",
+              "zh": "她的嘴唇如红宝石般鲜红；"
+            },
+            {
+              "original": "On her breast she wore white lilies",
+              "zh": "她胸前佩戴着白百合，"
+            },
+            {
+              "original": "There I longed to lay my head.",
+              "zh": "我多想把头枕在那里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I'd rather be in some dark holler",
+              "zh": "我宁愿待在某个幽暗的山谷，"
+            },
+            {
+              "original": "Where the sun refused to shine",
+              "zh": "那里连太阳也不肯照耀，"
+            },
+            {
+              "original": "Than to see you another man's darling",
+              "zh": "也不愿看见你成为别人的心上人，"
+            },
+            {
+              "original": "And to know you'd never be mine.",
+              "zh": "知道你永远不会属于我。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "For in the night I'm dreaming 'bout you",
+              "zh": "因为夜里我梦见你，"
+            },
+            {
+              "original": "And in the day I can take no rest",
+              "zh": "白天也无法安歇；"
+            },
+            {
+              "original": "Just the thought of you my darling",
+              "zh": "只要一想到你，我的爱人，"
+            },
+            {
+              "original": "Sends aching pains right through my breast.",
+              "zh": "胸口便一阵阵疼痛。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "And when I'm dead and in my coffin",
+              "zh": "当我死去、躺进棺材，"
+            },
+            {
+              "original": "With my feet turned to the sun",
+              "zh": "双脚朝着太阳，"
+            },
+            {
+              "original": "Come and sit beside me darling",
+              "zh": "请来坐在我身旁，我的爱人，"
+            },
+            {
+              "original": "Come and think on the way you done.",
+              "zh": "想想你对我做过的一切。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "For in my heart you are my darling",
+              "zh": "因为在我心里，你是我的爱人，"
+            },
+            {
+              "original": "And at my gate you're welcome in",
+              "zh": "我的大门随时欢迎你进来；"
+            },
+            {
+              "original": "At my door I'll meet you my darling",
+              "zh": "我会在门口迎接你，我的爱人，"
+            },
+            {
+              "original": "If your love I could only win.",
+              "zh": "只要我能赢得你的爱。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Fare Thee Well (Ten Thousand Miles)": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Fare Thee Well (Ten Thousand Miles)",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "离别者许诺纵然远行一万英里也必归来、永不变心，用乌鸦变白、白昼变夜等不可能之事作誓。",
+    "interpretation_zh": "这首告别歌的早期刊本可追溯到1710年前后的《The True Lover's Farewell》，与彭斯《一朵红红的玫瑰》共享海枯石烂式的誓言意象。贝兹版的四节层层推进：先说必须离去却必返回，再说一万英里之遥使哭声无人听见，接着以黑乌鸦变白、日转夜来赌咒，最后以河流不干、岩石不化收束。它的动人之处在于誓言越说越绝对，听者却越能感到分离的无力——能保证的只有心，不能保证的是路。贝兹在每节末尾的重复像回声，把告别拖得更长。",
+    "key_line_original": "If I go ten thousand miles",
+    "key_line_zh": "哪怕我远行一万英里。",
+    "listening_note_zh": "注意每节末尾重复句的回声感，像离别时一再回头。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fare_Thee_Well_(song)",
+      "https://jonimitchell.com/music/song.cfm?id=647",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统告别歌，早期版本题为《The True Lover's Farewell》，见于1710年前后的民谣集；别名《Ten Thousand Miles》，版本众多。",
+      "verse_selection_note_zh": "以下按与贝兹演唱对应的传统四节翻译（含节末重复的合并处理）；其他版本另有斑鸠、谁为你系鞋等节，不声称节次与录音完全一致。",
+      "source_url": "https://en.wikipedia.org/wiki/Fare_Thee_Well_(song)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Oh fare thee well, I must be gone",
+              "zh": "啊，珍重吧，我必须离去，"
+            },
+            {
+              "original": "And leave you for a while",
+              "zh": "暂时离开你；"
+            },
+            {
+              "original": "Wherever I go, I will return",
+              "zh": "无论我去到哪里，我都会回来，"
+            },
+            {
+              "original": "If I go ten thousand miles.",
+              "zh": "哪怕我远行一万英里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Oh ten thousand miles, it is so far",
+              "zh": "啊，一万英里，实在太远，"
+            },
+            {
+              "original": "To leave me here alone",
+              "zh": "把我独自留在这里；"
+            },
+            {
+              "original": "Well I may lie, lament and cry",
+              "zh": "我也许会躺着悲叹哭泣，"
+            },
+            {
+              "original": "And you'll not hear my moan.",
+              "zh": "而你听不见我的呻吟。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Oh the crow that is so black, my love",
+              "zh": "啊，那只乌鸦如此漆黑，我的爱，"
+            },
+            {
+              "original": "Will change his color white",
+              "zh": "它会变成白色，"
+            },
+            {
+              "original": "If ever I should prove false to thee",
+              "zh": "如果我竟然对你变心，"
+            },
+            {
+              "original": "The day will turn to night.",
+              "zh": "白昼也会变成黑夜。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Oh the rivers never will run dry",
+              "zh": "啊，河流永远不会干涸，"
+            },
+            {
+              "original": "Nor the rocks melt with the sun",
+              "zh": "岩石也不会被太阳熔化；"
+            },
+            {
+              "original": "I'll never prove false to the boy I love",
+              "zh": "我永远不会对我所爱的男子变心，"
+            },
+            {
+              "original": "Till all these things be done.",
+              "zh": "直到这一切不可能之事都发生。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::House of the Rising Sun": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "House of the Rising Sun",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "叙述者警告妹妹远离新奥尔良那座毁了许多穷姑娘的“旭日之屋”，自己却仍要回去耗尽余生。",
+    "interpretation_zh": "这首歌源头不详，在美国南方口传已久；1937年Alan Lomax在肯塔基录下十六岁矿工女儿Georgia Turner的演唱，女性叙述的版本由此广为流传。贝兹1960年的演唱早于动物乐队1964年的电声版，她保留了女性视角：母亲是裁缝，心上人是酒鬼或赌徒，屋子究竟是赌场还是妓院，歌里并不明说。最刺痛的是结尾的自相矛盾——她劝妹妹避开，自己却一脚在站台、一脚在火车上，要回去戴上镣铐。警告与沉沦同在一个人身上，使它不只是道德训诫，而是成瘾与命运的自白。",
+    "key_line_original": "It's been the ruin of many a poor girl",
+    "key_line_zh": "它毁了许多可怜的姑娘。",
+    "listening_note_zh": "对比她劝妹妹时的清醒与结尾回去时的无力，同一嗓音两种命运。",
+    "sources": [
+      "https://www.cpdl.org/wiki/index.php?title=The_House_of_the_Rising_Sun_(Traditional)&oldid=859610",
+      "https://h2g2.com/edited_entry/A12460772",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "美国传统民歌，源头不详；1930年代的采集文本多为女性叙述，后来的著名版本有改成男性叙述者者。现代编曲与录音另有权利，此处只译传统文本。",
+      "verse_selection_note_zh": "以下按传统女性叙述文本翻译；各版本在酒鬼/赌徒、节次顺序上有差异，不声称与贝兹录音逐节完全一致。",
+      "source_url": "https://www.cpdl.org/wiki/index.php?title=The_House_of_the_Rising_Sun_(Traditional)&oldid=859610",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "There is a house in New Orleans",
+              "zh": "新奥尔良有一座房子，"
+            },
+            {
+              "original": "They call the Rising Sun.",
+              "zh": "人们叫它“旭日之屋”；"
+            },
+            {
+              "original": "It's been the ruin of many a poor girl,",
+              "zh": "它毁了许多可怜的姑娘，"
+            },
+            {
+              "original": "And me, O God, was one.",
+              "zh": "天哪，我就是其中之一。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "If I had listened what Mamma said,",
+              "zh": "要是我当初听了妈妈的话，"
+            },
+            {
+              "original": "I had been at home today.",
+              "zh": "今天我还会待在家里；"
+            },
+            {
+              "original": "But being a young and foolish poor girl,",
+              "zh": "可我年轻又愚蠢，是个可怜的姑娘，"
+            },
+            {
+              "original": "A gambler lead me astray.",
+              "zh": "被一个赌徒引上了歧路。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "My mother is a tailor;",
+              "zh": "我母亲是个裁缝，"
+            },
+            {
+              "original": "She sews those new blue jeans.",
+              "zh": "她缝制那些新蓝牛仔裤；"
+            },
+            {
+              "original": "My sweetheart, he's a drunkard,",
+              "zh": "我的心上人是个酒鬼，"
+            },
+            {
+              "original": "Lord, lives down in New Orleans.",
+              "zh": "主啊，他就住在新奥尔良。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "The only thing a drunkard needs",
+              "zh": "酒鬼唯一需要的，"
+            },
+            {
+              "original": "Is a suitcase and a trunk",
+              "zh": "是一只手提箱和一只大箱子；"
+            },
+            {
+              "original": "And the only time he's satisfied",
+              "zh": "他唯一满足的时候，"
+            },
+            {
+              "original": "Is when he's on a drunk.",
+              "zh": "是他喝醉的时候。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "He fills his glasses to the brim,",
+              "zh": "他把酒杯斟得满满的，"
+            },
+            {
+              "original": "He passes them around",
+              "zh": "一杯杯传给众人；"
+            },
+            {
+              "original": "And the only pleasure he gets out of life",
+              "zh": "他生活中唯一的乐趣，"
+            },
+            {
+              "original": "Is bumming from town to town.",
+              "zh": "就是从一个镇子流浪到另一个镇子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Go tell my baby sister",
+              "zh": "去告诉我的小妹妹，"
+            },
+            {
+              "original": "Never do like I have done",
+              "zh": "永远不要像我这样，"
+            },
+            {
+              "original": "To shun that house in New Orleans",
+              "zh": "要避开新奥尔良那座房子，"
+            },
+            {
+              "original": "They call the Rising Sun.",
+              "zh": "那座叫“旭日之屋”的房子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "It's one foot on the platform",
+              "zh": "我一只脚踏在站台上，"
+            },
+            {
+              "original": "And the other one on the train.",
+              "zh": "另一只脚踏上了火车；"
+            },
+            {
+              "original": "I'm going back to New Orleans",
+              "zh": "我要回到新奥尔良，"
+            },
+            {
+              "original": "To wear that ball and chain.",
+              "zh": "去戴上那副镣铐。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "I'm going back to New Orleans,",
+              "zh": "我要回到新奥尔良，"
+            },
+            {
+              "original": "My race is almost run.",
+              "zh": "我的人生之路已近终点；"
+            },
+            {
+              "original": "I'm going back to spend my life",
+              "zh": "我要回去耗尽余生，"
+            },
+            {
+              "original": "Beneath that Rising Sun.",
+              "zh": "在那轮“旭日”之下。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::All My Trials": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "All My Trials",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "临终的母亲安慰孩子不要哭，因为她命中注定要死，而她一生的磨难很快就会结束。",
+    "interpretation_zh": "这首歌常被归为灵歌，别名《Bahamian Lullaby》；其起源并不清楚，1956年Bob Gibson的商业录音之前，民间歌谣索引中少有记载。《Joan Baez Songbook》称它源于美国南方福音歌、流传到巴哈马成了摇篮曲又传回美国，但这一说法缺乏确证，只能作为一种流传说法。歌词把死亡写得异常平静：宗教若能用钱买，富人长生、穷人早死；乐园里有生命之树；约旦河水寒冷刺骨却温暖灵魂。贝兹唱得像摇篮曲而非哀歌，正因如此，抗议年代的听众从中听见了“苦难终将结束”的许诺。",
+    "key_line_original": "All my trials, Lord, soon be over",
+    "key_line_zh": "主啊，我的磨难很快就会结束。",
+    "listening_note_zh": "听副歌每次回来时力量的变化，像安慰孩子也安慰自己。",
+    "sources": [
+      "https://www.ibiblio.org/jimmy/folkden-wp/?p=6997",
+      "https://en.wikipedia.org/wiki/All_My_Trials",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统灵歌/摇篮曲，起源不确；有巴哈马流传之说，但早期文献记载不足。现代编曲另有权利，此处只译传统歌词。",
+      "verse_selection_note_zh": "以下按流传较广的传统文本翻译并合并重复副歌；各版本另有约旦河、小书等节，节次不一，不声称与贝兹录音完全一致。",
+      "source_url": "https://www.ibiblio.org/jimmy/folkden-wp/?p=6997",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Hush little baby don't you cry",
+              "zh": "安静些，小宝贝，别哭，"
+            },
+            {
+              "original": "You know your mama's bound to die",
+              "zh": "你知道妈妈注定要死去；"
+            },
+            {
+              "original": "All my trials Lord",
+              "zh": "主啊，我所有的磨难，"
+            },
+            {
+              "original": "Will soon be over",
+              "zh": "很快就会结束。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "If religion was a thing that money could buy",
+              "zh": "如果宗教是能用钱买到的东西，"
+            },
+            {
+              "original": "The rich would live and the poor would die",
+              "zh": "富人就会长生，穷人就会死去；"
+            },
+            {
+              "original": "All my trials Lord",
+              "zh": "主啊，我所有的磨难，"
+            },
+            {
+              "original": "Soon be over",
+              "zh": "很快就会结束。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Too late my brothers",
+              "zh": "太迟了，我的弟兄们，"
+            },
+            {
+              "original": "Too late, but never mind",
+              "zh": "太迟了，但不要紧；"
+            },
+            {
+              "original": "All my trials Lord",
+              "zh": "主啊，我所有的磨难，"
+            },
+            {
+              "original": "Soon be over",
+              "zh": "很快就会结束。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "There is a tree in Paradise",
+              "zh": "乐园里有一棵树，"
+            },
+            {
+              "original": "The Pilgrims call it the tree of life",
+              "zh": "朝圣者称它为生命之树；"
+            },
+            {
+              "original": "All my trials Lord",
+              "zh": "主啊，我所有的磨难，"
+            },
+            {
+              "original": "Soon be over",
+              "zh": "很快就会结束。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Wildwood Flower": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Wildwood Flower",
+    "category": "A",
+    "songwriters": [
+      "Joseph Philbrick Webster",
+      "Maud Irving"
+    ],
+    "language": "en",
+    "theme_zh": "被负心人抛弃的女子强颜欢笑、发誓不再想他，只等看他悔恨当初赢得又冷落了这朵脆弱的野花。",
+    "interpretation_zh": "此歌原题《I'll Twine 'Mid the Ringlets》，1860年出版，曲作者Joseph Philbrick Webster，词署名Maud Irving——这一署名可能是诗人J. William Van Namee的笔名，尚无定论。卡特家族1928年的录音使它成为乡村音乐经典，口传中歌词被听错、改写出许多版本，贝兹唱的也带有这种民间变体。此处译的是1860年原版五节：从编花入发、强颜欢笑，到他许诺相爱却另有所爱，最后醒悟偶像不过是泥塑。越是说要笑得欢畅，越显得心在破碎。",
+    "key_line_original": "The frail wildwood flower",
+    "key_line_zh": "那朵脆弱的野木之花。",
+    "listening_note_zh": "留意欢快旋律与哀伤歌词的反差，这正是原版的苦味所在。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wildwood_Flower",
+      "https://nativeground.com/wildwood-flower/",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "1860年出版的客厅歌曲，原题《I'll Twine 'Mid the Ringlets》；卡特家族1928年录音后广为流传，民间版本歌词多有听误与改写。",
+      "verse_selection_note_zh": "以下译1860年原版五节；贝兹演唱的是民间流传变体，个别词句与原版不同，不声称逐字对应录音。",
+      "source_url": "https://en.wikipedia.org/wiki/Wildwood_Flower",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I'll twine 'mid the ringlets",
+              "zh": "我要把花编进我乌黑的鬈发里，"
+            },
+            {
+              "original": "Of my raven black hair,",
+              "zh": "编进那如乌鸦羽翼般的黑发；"
+            },
+            {
+              "original": "The lilies so pale",
+              "zh": "苍白的百合，"
+            },
+            {
+              "original": "And the roses so fair,",
+              "zh": "美丽的玫瑰，"
+            },
+            {
+              "original": "The myrtle so bright",
+              "zh": "明亮的桃金娘，"
+            },
+            {
+              "original": "With an emerald hue,",
+              "zh": "带着翡翠般的色泽，"
+            },
+            {
+              "original": "And the pale aronatus",
+              "zh": "还有苍白的aronatus花，"
+            },
+            {
+              "original": "With eyes of bright blue.",
+              "zh": "开着明亮的蓝色花心。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I'll sing, and I'll dance,",
+              "zh": "我要唱歌，我要跳舞，"
+            },
+            {
+              "original": "My laugh shall be gay,",
+              "zh": "我的笑声要欢畅；"
+            },
+            {
+              "original": "I'll cease this wild weeping",
+              "zh": "我要停止这放纵的哭泣，"
+            },
+            {
+              "original": "Drive sorrow away,",
+              "zh": "把忧伤赶走；"
+            },
+            {
+              "original": "Tho' my heart is now breaking,",
+              "zh": "尽管我的心正在破碎，"
+            },
+            {
+              "original": "He never shall know,",
+              "zh": "他永远不会知道，"
+            },
+            {
+              "original": "That his name made me tremble",
+              "zh": "他的名字曾让我颤抖，"
+            },
+            {
+              "original": "And my pale cheek to glow.",
+              "zh": "让我的苍白脸颊泛起红晕。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I'll think of him never",
+              "zh": "我永远不再想他，"
+            },
+            {
+              "original": "I'll be wildly gay,",
+              "zh": "我要纵情欢乐；"
+            },
+            {
+              "original": "I'll charm ev'ry heart",
+              "zh": "我要迷住每一颗心，"
+            },
+            {
+              "original": "And the crowd I will sway,",
+              "zh": "让众人随我摇摆；"
+            },
+            {
+              "original": "I'll live yet to see him",
+              "zh": "我要活着看见他"
+            },
+            {
+              "original": "Regret the dark hour",
+              "zh": "悔恨那个黑暗的时刻——"
+            },
+            {
+              "original": "When he won, then neglected,",
+              "zh": "他赢得了、又冷落了"
+            },
+            {
+              "original": "The frail wildwood flower.",
+              "zh": "那朵脆弱的野木之花。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "He told me he loved me,",
+              "zh": "他曾告诉我他爱我，"
+            },
+            {
+              "original": "And promis'd to love,",
+              "zh": "许诺会爱我，"
+            },
+            {
+              "original": "Through ill and misfortune,",
+              "zh": "历经不幸与厄运，"
+            },
+            {
+              "original": "All others above,",
+              "zh": "胜过爱其他所有人；"
+            },
+            {
+              "original": "Another has won him,",
+              "zh": "如今另一个人赢得了他，"
+            },
+            {
+              "original": "Ah! misery to tell;",
+              "zh": "啊，说来多么痛苦；"
+            },
+            {
+              "original": "He left me in silence",
+              "zh": "他默默地离开了我，"
+            },
+            {
+              "original": "No word of farewell!",
+              "zh": "连一句告别的话也没有！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "He taught me to love him,",
+              "zh": "他教会了我爱他，"
+            },
+            {
+              "original": "He call'd me his flower",
+              "zh": "他称我为他的花，"
+            },
+            {
+              "original": "That blossom'd for him",
+              "zh": "为他绽放，"
+            },
+            {
+              "original": "All the brighter each hour;",
+              "zh": "每一小时都开得更明艳；"
+            },
+            {
+              "original": "But I woke from my dreaming,",
+              "zh": "但我从梦中醒来，"
+            },
+            {
+              "original": "My idol was clay;",
+              "zh": "我的偶像不过是泥塑；"
+            },
+            {
+              "original": "My visions of love",
+              "zh": "我对爱的幻想，"
+            },
+            {
+              "original": "Have all faded away.",
+              "zh": "已经全部消散。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Donna Donna": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Donna Donna",
+    "category": "C",
+    "songwriters": [
+      "Sholom Secunda",
+      "Aaron Zeitlin",
+      "Arthur Kevess",
+      "Teddi Schwartz"
+    ],
+    "language": "en",
+    "theme_zh": "被绑上车送往集市的小牛仰望自由飞翔的燕子，农夫却责备它为何没有翅膀。",
+    "interpretation_zh": "此歌源于1940至1941年纽约意第绪语音乐剧，原题与小牛有关，曲作者Sholom Secunda、原词Aaron Zeitlin，1950年代由Arthur Kevess与Teddi Schwartz译成英文，贝兹1960年的演唱使它广为人知。小牛与燕子的对照常被读作受迫害者与自由者的寓言，也有人联系到大屠杀背景，但这种解读的程度学界并无一致结论，宜作为听众的联想而非定论。农夫的责备最残酷：他把受害者的无力说成它自己的过错。副歌里风笑个不停，自然的漠然与人的残忍叠在一起。",
+    "key_line_original": "whoever treasures freedom",
+    "key_line_zh": "凡是珍视自由的人。",
+    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。",
+    "sources": [
+      "https://music.apple.com/za/song/donna-donna/712143035",
+      "https://www.letras.com/baez-joan/357979/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "一辆开往集市的车上，绑着一头眼神哀伤的小牛；它头顶上方，一只燕子迅捷地划过天空。被束缚者与自由者同框出现，命运的对照在开场便已确立，听众立刻明白小牛将去向何处。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "风放声大笑，笑得竭尽全力，整日不停、半个夏夜不休，随后是反复的“Donna”吟唱。自然并不为小牛悲伤，这种漠然的笑声反衬出弱者的孤单，也让副歌像一句没有答案的叹息。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "农夫呵斥小牛不要抱怨，反问是谁让它生而为牛，又问它为何不像骄傲自由的燕子那样长出翅膀飞翔。这番话把责任推给受害者，暴露了强者对弱者处境的冷漠与傲慢。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "结尾点明寓意：牛犊很容易被绑缚、被宰杀，至死也不知缘由；而凡是珍视自由的人，便像燕子一样学会了飞翔。自由在这里不是天赋，而是一种需要学习与争取的能力。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，琼·贝兹版）",
+      "url": "https://music.apple.com/za/song/donna-donna/712143035",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开验证：页面标题为 Donna Donna by Joan Baez，标注 Song with Lyrics，1960年，时长3:12；歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/（已验证标题、演唱者与完整歌词）。"
+    }
+  },
+  "joan-baez::John Riley": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "John Riley",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "少女拒绝陌生求婚者，坚守出海七年的恋人；陌生人正是归来的约翰·赖利本人。",
+    "interpretation_zh": "这首歌被认为经17世纪英国民谣传统转述了《奥德赛》中奥德修斯试探妻子的母题：归来者先以假设试探——若他战死、溺亡或另娶，你怎么办？少女的回答层层递进：战死则随月亏而死，溺亡则守其记忆，另娶则祝福他们。最后一种回答最动人，因为忠贞不以占有为条件。贝兹的演唱平静克制，直到最后一节揭晓身份才轻轻一转，像多年等待忽然有了回音。注意它与爱尔兰移民士兵John Riley的现代歌曲无关，同名而已。",
+    "key_line_original": "I am your long lost John Riley",
+    "key_line_zh": "我就是你久别的约翰·赖利。",
+    "listening_note_zh": "听最后一节揭晓前的停顿，七年的等待在一句话里落地。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Riley_(song)",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统民谣，别名《A Fair Young Maid All in Her Garden》；故事母题常被追溯到《奥德赛》，经英国民谣传统流传。",
+      "verse_selection_note_zh": "以下按流传较广的传统六节翻译；各版本在年数、措辞上有差异，贝兹另有加长版录音，不声称节次与本版录音完全一致。",
+      "source_url": "https://en.wikipedia.org/wiki/John_Riley_(song)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "A fair young maid all in her garden,",
+              "zh": "一位美丽的少女在花园里，"
+            },
+            {
+              "original": "A strange young man comes passing by",
+              "zh": "一个陌生的年轻人走过；"
+            },
+            {
+              "original": "Saying fair maid, will you marry me",
+              "zh": "他说：美丽的姑娘，你愿意嫁给我吗？"
+            },
+            {
+              "original": "And this answer was her reply",
+              "zh": "她的回答是这样的——"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "No kind sir, I cannot marry thee",
+              "zh": "不，好心的先生，我不能嫁给你，"
+            },
+            {
+              "original": "For I've a love who sails all on the sea",
+              "zh": "因为我的爱人在海上航行；"
+            },
+            {
+              "original": "He's been gone for seven years",
+              "zh": "他已经离开七年了，"
+            },
+            {
+              "original": "But still no man shall marry me",
+              "zh": "但我仍不会嫁给任何人。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Well what if he's in some battle slain",
+              "zh": "那么，万一他已在某场战斗中阵亡，"
+            },
+            {
+              "original": "Or drowned in the deep salt sea",
+              "zh": "或溺死在深深的咸海里？"
+            },
+            {
+              "original": "Or what if he's found another love",
+              "zh": "又万一他已找到另一个爱人，"
+            },
+            {
+              "original": "And he and his love both married be?",
+              "zh": "他和他的爱人已经成婚了呢？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "If he's in some battle slain",
+              "zh": "如果他已在战斗中阵亡，"
+            },
+            {
+              "original": "I will die, when the moon doth wane",
+              "zh": "我将在月亮亏缺时死去；"
+            },
+            {
+              "original": "And if he's drowned in the deep salt sea",
+              "zh": "如果他溺死在深深的咸海里，"
+            },
+            {
+              "original": "I'll be true to his memory",
+              "zh": "我将忠于对他的记忆。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "And if he's found another love",
+              "zh": "如果他已找到另一个爱人，"
+            },
+            {
+              "original": "And he and his love both married be",
+              "zh": "他和他的爱人已经成婚，"
+            },
+            {
+              "original": "Then I wish them health and happiness",
+              "zh": "那我祝他们健康幸福，"
+            },
+            {
+              "original": "Where they now dwell across the sea",
+              "zh": "在他们如今居住的海那边。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "He picked her up all in his arms",
+              "zh": "他把她抱进怀里，"
+            },
+            {
+              "original": "And kisses gave her one two and three",
+              "zh": "亲吻她，一次、两次、三次，"
+            },
+            {
+              "original": "Saying weep no more my own true love",
+              "zh": "说道：别再哭了，我的真爱，"
+            },
+            {
+              "original": "I am your long lost John Riley.",
+              "zh": "我就是你久别的约翰·赖利。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Rake and Rambling Boy": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Rake and Rambling Boy",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "浪荡子自述走遍许多城市、娶了心爱的妻子，甚至为她抢劫大路，死后只愿骨殖泡在酒里、脚边放一只白鸽。",
+    "interpretation_zh": "这是全碟最短、最轻快的一首，却装着民谣典型的浮动意象：浪荡子、为爱抢劫、死后不埋葬而泡在酒里，与《The Unfortunate Rake》等歌共享葬礼意象。叙述者毫无悔意——他爱妻子胜过生命，所以抢劫是爱的证明；白鸽放在脚边，是要让全世界知道他为爱而死。道德在歌里被爱情与江湖义气取代，听来像酒馆里的自吹自擂。贝兹唱得明快俏皮，与前后几首的沉重形成对照，也显示她早期曲目中不只有哀歌，还有这种带笑的亡命徒小调。",
+    "key_line_original": "I love her dearer than I love my life",
+    "key_line_zh": "我爱她胜过爱自己的生命。",
+    "listening_note_zh": "全碟最短的一首，听它的轻快如何与死亡意象并存。",
+    "sources": [
+      "https://sonichits.com/video/Joan_Baez/Rake_%26_Rambling_Boy",
+      "https://earlyblues.com/Essay%20-%20Tracing%20The%20Origins%20of%20Dying%20Crapshooters%20Blues%20-%20Chapter%20III.htm",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统民谣，与《The Unfortunate Rake》一系共享死后葬礼等浮动歌词；19世纪末至20世纪初在美国流传的版本较多。",
+      "verse_selection_note_zh": "以下按与贝兹演唱对应的传统三节加副歌翻译；其他版本节数与地名、葬礼细节不一，不声称与录音逐字完全一致。",
+      "source_url": "https://sonichits.com/video/Joan_Baez/Rake_%26_Rambling_Boy",
+      "sections": [
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Well I'm a rake and ramblin' boy.",
+              "zh": "我是个浪荡子、流浪汉，"
+            },
+            {
+              "original": "There's many a city I did enjoy,",
+              "zh": "许多城市我都游历过；"
+            },
+            {
+              "original": "And now I've married me a pretty little wife",
+              "zh": "如今我娶了一位美丽的小妻子，"
+            },
+            {
+              "original": "And I love her dearer than I love my life.",
+              "zh": "我爱她胜过爱自己的生命。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Oh, she was pretty, both neat and gay",
+              "zh": "啊，她美丽、整洁又快活，"
+            },
+            {
+              "original": "Caused me to rob the broad highway",
+              "zh": "使我去抢劫那条大路；"
+            },
+            {
+              "original": "Oh, yes, I robbed it, I do declare.",
+              "zh": "哦，是的，我抢了，我坦白承认，"
+            },
+            {
+              "original": "And I got myself ten thousand bail.",
+              "zh": "还为自己弄到了一万保释金。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Oh when I die don't bury me at all",
+              "zh": "啊，我死后不要埋葬我，"
+            },
+            {
+              "original": "Place my bones in alcohol",
+              "zh": "把我的骨殖泡在酒里；"
+            },
+            {
+              "original": "And at my feet place a snow white dove",
+              "zh": "在我脚边放一只雪白的鸽子，"
+            },
+            {
+              "original": "To let the world know I died for love.",
+              "zh": "让全世界知道，我是为爱而死。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Little Moses": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Little Moses",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "宗教民谣用五节唱完摩西的一生：尼罗河边的婴孩、红海分开、山上离世安息。",
+    "interpretation_zh": "这首宗教叙事歌1905年以《Moses in the Bulrushes》之名被密苏里民俗学会采集，卡特家族1929年的录音使它广为流传，贝兹的版本与之相近。它把《出埃及记》的宏大叙事压缩成摇篮曲式的五幕：法老的女儿在河边发现婴孩、送回亲生母亲身边抚养、红海分开、最后在高山上离世。每节末尾两句重复，像主日学课堂的齐唱。值得注意的是歌里称以色列人为“犹太人”、称摩西为“小摩西”，亲切口吻使先知成了邻家孩子，这正是美国民间宗教歌的特色。",
+    "key_line_original": "Little Moses, the servant of God",
+    "key_line_zh": "小摩西，上帝的仆人。",
+    "listening_note_zh": "听每节末尾重复句的摇篮曲感，宏大故事被唱得很亲切。",
+    "sources": [
+      "https://www.lizlyle.lofgrens.org/RmOlSngs/RTOS-LittleMoses.html",
+      "https://maxhunter.missouristate.edu/songinformation.aspx?ID=156",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统宗教民谣，1905年以《Moses in the Bulrushes》被采集；卡特家族1929年录音后流传更广。卡特家族的版权主张不改变底层传统文本的性质，此处只译传统歌词。",
+      "verse_selection_note_zh": "以下按传统五节翻译，每节末尾重复句只译一次；各版本在河水清澈/蔚蓝等词上有差异，不声称与贝兹录音逐字完全一致。",
+      "source_url": "https://www.lizlyle.lofgrens.org/RmOlSngs/RTOS-LittleMoses.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Away by the river so clear,",
+              "zh": "在那清澈的河边，"
+            },
+            {
+              "original": "The ladies were winding their way,",
+              "zh": "女士们沿着小路走来；"
+            },
+            {
+              "original": "While Pharaoh's little daughter stepped down in the water",
+              "zh": "法老的小女儿走进水中，"
+            },
+            {
+              "original": "To bathe in the cool of the day.",
+              "zh": "在一天凉爽的时候沐浴。"
+            },
+            {
+              "original": "Before it was dark, she opened the ark",
+              "zh": "天黑之前，她打开了那只箱子，"
+            },
+            {
+              "original": "And found the sweet infant was there.",
+              "zh": "发现可爱的婴孩就在里面。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "And away by the waters so blue,",
+              "zh": "在那蔚蓝的水边，"
+            },
+            {
+              "original": "The infant was lonely and sad;",
+              "zh": "婴孩孤单又悲伤；"
+            },
+            {
+              "original": "She took him in pity and thought him so pretty,",
+              "zh": "她怜悯地抱起他，觉得他多么可爱，"
+            },
+            {
+              "original": "And it made little Moses so glad.",
+              "zh": "这让小摩西非常高兴。"
+            },
+            {
+              "original": "She called him her own, her beautiful son,",
+              "zh": "她称他为自己的孩子、她美丽的儿子，"
+            },
+            {
+              "original": "And sent for a nurse that was near.",
+              "zh": "派人去请附近的乳母。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "And away by the river so clear,",
+              "zh": "在那清澈的河边，"
+            },
+            {
+              "original": "They carried that beautiful child,",
+              "zh": "他们抱着那美丽的孩子，"
+            },
+            {
+              "original": "To his own tender mother, his sister and brother,",
+              "zh": "送到他温柔的母亲、姐姐和哥哥那里，"
+            },
+            {
+              "original": "Little Moses looked happy and smiled.",
+              "zh": "小摩西看上去快乐地微笑着。"
+            },
+            {
+              "original": "His mother, so good, done all that she could",
+              "zh": "他善良的母亲竭尽所能，"
+            },
+            {
+              "original": "To rear him and teach him with care.",
+              "zh": "细心地抚养他、教导他。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "And away by the sea that was red,",
+              "zh": "在那红色的海边，"
+            },
+            {
+              "original": "Little Moses, the servant of God,",
+              "zh": "小摩西，上帝的仆人，"
+            },
+            {
+              "original": "While in Him confided, the sea was divided",
+              "zh": "当他信靠上帝时，海水分开了，"
+            },
+            {
+              "original": "As upwards he lifted his rod.",
+              "zh": "当他向上举起手杖。"
+            },
+            {
+              "original": "The Jews safely crossed while Pharaoh's host",
+              "zh": "以色列人平安渡过，而法老的军队"
+            },
+            {
+              "original": "Was drownded in the waters and lost.",
+              "zh": "淹没在水中，覆灭了。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "And away on the mountain so high,",
+              "zh": "在那高高的山上，"
+            },
+            {
+              "original": "The last one that ever did see,",
+              "zh": "那是他最后一次眺望；"
+            },
+            {
+              "original": "While in his victorious, his hope was most glorious,",
+              "zh": "他得胜之时，希望最为辉煌，"
+            },
+            {
+              "original": "He'd soon o'er the Jordan be free.",
+              "zh": "他很快就能渡过约旦河得自由。"
+            },
+            {
+              "original": "When his labors did cease, he departed in peace,",
+              "zh": "当他的劳苦结束，他平静地离世，"
+            },
+            {
+              "original": "And rested in the Heavens above.",
+              "zh": "安息在上面的天堂。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Mary Hamilton": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Mary Hamilton",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "女王的侍女玛丽·汉密尔顿生下孩子后将其溺死，被判绞刑，临刑前感叹昨夜四个玛丽、今夜只剩三个。",
+    "interpretation_zh": "这是Child民谣第173号，苏格兰传统叙事歌。玛丽的真实身份历来有争议：有人联系到苏格兰女王玛丽的四位侍女，有人联系到1719年在俄国宫廷被处死的同名女子，歌词本身把不同传说揉在了一起，不能当作确切史实。贝兹的版本把地点设在格拉斯哥，叙事完整而冷静：消息传遍厨房与大厅、女王质问、她先否认后承认、穿白衣赴刑、国王迟来的挽留、最后以四个玛丽的点名收尾。最残忍的是对比——她曾为女王梳头、洗脚，如今报酬是绞架。贝兹近六分钟的演唱几乎不带煽情，让故事的寒意自己显现。",
+    "key_line_original": "Tonight there'll be but three",
+    "key_line_zh": "今夜将只剩下三个。",
+    "listening_note_zh": "全碟最长的一首，听叙事如何一步步收紧到最后的点名。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mary_Hamilton",
+      "https://sacred-texts.com:8443/book/the-english-and-scottish-popular-ballads/173-mary-hamilton",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "苏格兰传统民谣，Child第173号、Roud第79号；主人公身份有多种说法，歌词混合了不同传说，史实成分不确定。",
+      "verse_selection_note_zh": "以下按与贝兹叙事对应的传统文本翻译（地点取格拉斯哥一系）；Child集中的苏格兰语版本在地点、节数上差异很大，不声称与录音逐节完全一致。",
+      "source_url": "https://en.wikipedia.org/wiki/Mary_Hamilton",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Word is to the kitchen gone, and word is to the hall,",
+              "zh": "消息传到了厨房，消息传到了大厅，"
+            },
+            {
+              "original": "And word is up to Madam the Queen, and that is the worst of all:",
+              "zh": "消息传到了女王陛下那里，那是最糟糕的："
+            },
+            {
+              "original": "That Mary Hamilton has borne a babe",
+              "zh": "玛丽·汉密尔顿生下了一个孩子，"
+            },
+            {
+              "original": "To the highest Stuart of all.",
+              "zh": "是与最高贵的斯图亚特所生。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Arise, arise, Mary Hamilton, arise and tell to me",
+              "zh": "起来，起来，玛丽·汉密尔顿，起来告诉我，"
+            },
+            {
+              "original": "What thou did with thy sweet babe",
+              "zh": "你把你那可爱的孩子怎么了，"
+            },
+            {
+              "original": "I saw and heard weep by thee.",
+              "zh": "我看见、听见他在你身旁哭泣。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I put him in his cradle, I rocked him all to sleep;",
+              "zh": "我把他放进摇篮，摇他入睡；"
+            },
+            {
+              "original": "And though he sleep or though he wake,",
+              "zh": "无论他睡着还是醒着，"
+            },
+            {
+              "original": "This precious child to keep.",
+              "zh": "都要守着这个珍贵的孩子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Arise, arise, Mary Hamilton, arise and come with me;",
+              "zh": "起来，起来，玛丽·汉密尔顿，起来跟我走；"
+            },
+            {
+              "original": "There is a wedding in Glasgow town,",
+              "zh": "格拉斯哥城里有一场婚礼，"
+            },
+            {
+              "original": "This night we'll go and see.",
+              "zh": "今夜我们去看看。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "She put not on her robes of black, nor her robes of brown,",
+              "zh": "她没有穿黑色的袍子，也没有穿棕色的袍子，"
+            },
+            {
+              "original": "But she put on her robes of white,",
+              "zh": "而是穿上了白色的袍子，"
+            },
+            {
+              "original": "To ride into Glasgow town.",
+              "zh": "骑马进入格拉斯哥城。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "And as she rode into Glasgow town, the city for to see,",
+              "zh": "当她骑进格拉斯哥城、观看这座城市时，"
+            },
+            {
+              "original": "Oh tie a napkin round my eyes,",
+              "zh": "啊，把手帕系在我眼睛上，"
+            },
+            {
+              "original": "And let me not see to die.",
+              "zh": "不要让我看见自己死去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "You need not weep for me, she cried, you need not weep for me;",
+              "zh": "你们不必为我哭泣，她喊道，你们不必为我哭泣；"
+            },
+            {
+              "original": "For I have done a deed of shame",
+              "zh": "因为我做了一件羞耻的事，"
+            },
+            {
+              "original": "And must hang on the gallows tree.",
+              "zh": "必须吊死在绞架上。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "Last night I washed the Queen's feet, and put the gold in her hair;",
+              "zh": "昨夜我为女王洗脚，把金饰放进她的头发；"
+            },
+            {
+              "original": "And now I've gotten for my reward",
+              "zh": "如今我得到的报酬，"
+            },
+            {
+              "original": "The gallows to be my share.",
+              "zh": "是绞架归我所有。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第九节",
+          "lines": [
+            {
+              "original": "Then by and came the King himself, looked up with a pitying eye;",
+              "zh": "随后国王亲自来了，带着怜悯的目光抬头看；"
+            },
+            {
+              "original": "Come down, come down, Mary Hamilton,",
+              "zh": "下来吧，下来吧，玛丽·汉密尔顿，"
+            },
+            {
+              "original": "Tonight you will dine with me.",
+              "zh": "今夜你将与我共进晚餐。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第十节",
+          "lines": [
+            {
+              "original": "Last night there were four Maries;",
+              "zh": "昨夜有四个玛丽；"
+            },
+            {
+              "original": "Tonight there'll be but three:",
+              "zh": "今夜将只剩下三个："
+            },
+            {
+              "original": "There was Mary Beaton and Mary Seton",
+              "zh": "有玛丽·比顿和玛丽·西顿，"
+            },
+            {
+              "original": "And Mary Carmichael and me.",
+              "zh": "还有玛丽·卡迈克尔和我。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::Henry Martin": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "Henry Martin",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "苏格兰三兄弟抽签决定谁去海上抢劫维持生计，幼弟亨利·马丁击沉了拒绝停船的富商船。",
+    "interpretation_zh": "这是Child民谣第250号，常与《Andrew Bartin》混淆，主人公名字在各版本中多变；有学者认为它源于亨利八世时期巴顿兄弟海上劫掠的史事，但这一联系并不确凿。歌的道德立场耐人寻味：抢劫被写成维持兄弟生计的不得已，商船拒绝降帆也被写得理直气壮，两边都不退让，于是两三个小时的炮战以沉船收场。坏消息传到伦敦、全船人溺亡的结尾没有欢呼，只有海盗扬帆而去。贝兹的演唱带着进行曲般的步伐，每节重复的词组像船桨的节奏。",
+    "key_line_original": "To maintain his two brothers and he",
+    "key_line_zh": "为了养活他的两个哥哥和他自己。",
+    "listening_note_zh": "听每节中重复词组的桨声节奏，以及结尾坏消息的冷峻。",
+    "sources": [
+      "https://www.contemplator.com/child/hmartin.html",
+      "https://archive.sacred-texts.com/neu/eng/child/ch250.htm",
+      "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统海盗民谣，Child第250号；主人公姓名各版本不一，与16世纪巴顿兄弟史事的联系为学者推测，未有定论。",
+      "verse_selection_note_zh": "以下按流传较广的传统文本翻译并合并节内重复词组；各版本节数与措辞不一，不声称与贝兹录音逐节完全一致。",
+      "source_url": "https://www.contemplator.com/child/hmartin.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "There were three brothers in merry Scotland,",
+              "zh": "快乐的苏格兰有三兄弟，"
+            },
+            {
+              "original": "In merry Scotland there were three,",
+              "zh": "在快乐的苏格兰，他们有三人；"
+            },
+            {
+              "original": "And they did cast lots which of them should go",
+              "zh": "他们抽签决定谁去，"
+            },
+            {
+              "original": "And turn robber all on the salt sea.",
+              "zh": "到咸海上去做强盗。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "The lot it fell first upon Henry Martin,",
+              "zh": "签先落在了亨利·马丁身上，"
+            },
+            {
+              "original": "The youngest of all three;",
+              "zh": "他是三人中最年轻的；"
+            },
+            {
+              "original": "That he should turn robber all on the salt sea,",
+              "zh": "他要到咸海上去做强盗，"
+            },
+            {
+              "original": "For to maintain his two brothers and he.",
+              "zh": "为了养活他的两个哥哥和他自己。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "He had not been sailing but a long winter's night",
+              "zh": "他航行了不过一个漫长的冬夜，"
+            },
+            {
+              "original": "And a part of a short winter's day,",
+              "zh": "和短暂冬日的一部分，"
+            },
+            {
+              "original": "Before he espied a stout lofty ship",
+              "zh": "便望见一艘坚固高大的船，"
+            },
+            {
+              "original": "Come sailing down on him straight way.",
+              "zh": "径直朝他驶来。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Hullo! Hullo! cried Henry Martin,",
+              "zh": "喂！喂！亨利·马丁喊道，"
+            },
+            {
+              "original": "What makes you sail so nigh?",
+              "zh": "你为何驶得这么近？"
+            },
+            {
+              "original": "I'm a rich merchant bound for fair London town,",
+              "zh": "我是个富商，要去美丽的伦敦城，"
+            },
+            {
+              "original": "Will you please for to let me pass by?",
+              "zh": "请你让我过去好吗？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Oh no! Oh no! cried Henry Martin,",
+              "zh": "哦不！哦不！亨利·马丁喊道，"
+            },
+            {
+              "original": "That thing it never could be,",
+              "zh": "那是绝不可能的事，"
+            },
+            {
+              "original": "For I am turned robber all on the salt sea",
+              "zh": "因为我已在咸海上做了强盗，"
+            },
+            {
+              "original": "For to maintain my brothers and me.",
+              "zh": "为了养活我的哥哥们和我自己。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Come lower your topsail and brail up your mizz'n",
+              "zh": "降下你的顶帆，收起你的后桅帆，"
+            },
+            {
+              "original": "And bring your ship under my lee,",
+              "zh": "把你的船驶到我的下风处；"
+            },
+            {
+              "original": "Or I will give you a full flowing ball,",
+              "zh": "否则我将给你一发炮弹，"
+            },
+            {
+              "original": "And your dear bodies drown in the salt sea.",
+              "zh": "让你们的身体淹死在咸海里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "Oh no! we won't lower our lofty topsail,",
+              "zh": "哦不！我们不会降下高高的顶帆，"
+            },
+            {
+              "original": "Nor bow ourselves under your lee,",
+              "zh": "也不会在你的下风处低头；"
+            },
+            {
+              "original": "And you shan't take from us our rich merchant goods",
+              "zh": "你休想夺走我们富商的货物，"
+            },
+            {
+              "original": "Nor point our bold guns to the sea.",
+              "zh": "也休想让我们的炮口转向大海。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "With broadside and broadside and at it they went",
+              "zh": "他们一轮轮舷炮齐射，交战起来，"
+            },
+            {
+              "original": "For fully two hours or three,",
+              "zh": "整整两三个小时，"
+            },
+            {
+              "original": "Till Henry Martin gave to her the deathshot,",
+              "zh": "直到亨利·马丁给了她致命一击，"
+            },
+            {
+              "original": "And straight to the bottom went she.",
+              "zh": "她径直沉到了海底。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第九节",
+          "lines": [
+            {
+              "original": "Bad news, bad news, to old England came,",
+              "zh": "坏消息，坏消息，传到了老英格兰，"
+            },
+            {
+              "original": "Bad news to fair London Town,",
+              "zh": "坏消息传到了美丽的伦敦城："
+            },
+            {
+              "original": "There's been a rich vessel and she's cast away,",
+              "zh": "有一艘富商的船失事了，"
+            },
+            {
+              "original": "And all of her merry men drowned.",
+              "zh": "她船上所有快乐的水手都淹死了。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez::El Preso Número Nueve": {
+    "album": "Joan Baez",
+    "album_year": 1960,
+    "title": "El Preso Número Nueve",
+    "category": "C",
+    "songwriters": [
+      "Roberto Cantoral"
+    ],
+    "language": "es",
+    "theme_zh": "九号囚犯黎明前将被处决，他向神父坦承杀了妻子与不忠的朋友，却毫无悔意，誓言来世还要追杀他们。",
+    "interpretation_zh": "此歌由墨西哥词曲作者Roberto Cantoral创作（有些资料署名Cantoral兄弟），是ranchera传统中的名曲，贝兹以西班牙语演唱，为专辑收尾。叙事采用倒叙：先写囚室告解，再回溯他本是正派人、回家撞见爱人在情敌怀中、怒火中烧酿成命案，最后号角响起、行刑队列队，他走向刑场仍重复不悔的誓言。歌的张力在于宗教形式与内容的冲突——告解本应带来忏悔，他却把告解当作宣战书，甚至说要到阴间继续追杀。以现代眼光看，它歌颂的是危险的占有欲，听时宜保持距离。",
+    "key_line_original": "Padre, no me arrepiento",
+    "key_line_zh": "神父，我不后悔。",
+    "listening_note_zh": "听副歌每次回来时誓言的加重，以及结尾走向刑场的步伐感。",
+    "sources": [
+      "https://www.letras.com/baez-joan/362004/",
+      "https://mudcat.org/detail.cfm?messages__Message_ID=1317295"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "九号囚犯将被听取告解，他在囚室里与监狱神父祈祷；黎明之前他将被处死，因为他杀了妻子和一个不忠的朋友。开场即交代死刑的时限，告解的场景因此格外紧迫。"
+      },
+      {
+        "label_zh": "告白",
+        "meaning_zh": "他在告解中直言：人是我杀的，没错；若能重生，我还会再杀他们。这不是忏悔，而是当着神父的面重申杀意，把告解仪式变成了对自己行为的再次确认。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他对神父说自己不后悔，也不惧怕永恒；他相信天上的至高者自会审判，而他要追随那两人的脚步，到阴间去寻找他们。复仇的执念甚至超越了死亡本身。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "回溯往事：九号囚犯本是个很正派的人，那夜他满心欢喜地回到小屋，却看见爱人躺在情敌怀里，胸中怒火燃起，再也无法忍耐。命案的缘由至此交代清楚。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "号角响起，行刑队列队，他走向刑场时仍重复那段誓言：不后悔、不惧永恒、要到阴间追寻他们。歌在走向死亡的步伐中结束，没有救赎，也没有动摇。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras，琼·贝兹版）",
+      "url": "https://www.letras.com/baez-joan/362004/",
+      "provider": "Letras.com",
+      "version": "Joan Baez",
+      "language": "es",
+      "notes": "已打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词。未找到可信的Shazam/Apple琼版歌词页，故采用Letras琼版页。"
+    }
+  },
+  "joan-baez-vol-2::Wagoner's Lad": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Wagoner's Lad",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "贫穷恋人被门第拆散，女子控诉女人一生受制",
+    "interpretation_zh": "开篇不是情话，而是一句近乎宣言的控诉：女人先受父母管束，嫁人后又受丈夫支配。叙述者爱上赶车人的儿子，父母嫌他贫穷、不配进门；她几次用喂马、修车等借口挽留，他却一一推辞，驾车离去。贝兹以清亮女声唱这首阿巴拉契亚民歌，使私人别离带上女性命运的普遍重量：阻力不只来自一对父母，也来自整个把婚姻当作财产与身份安排的旧秩序。",
+    "key_line_original": "Hard is the fortune of all womankind",
+    "key_line_zh": "所有女人的命运都如此艰难",
+    "listening_note_zh": "留意开头的宣言式唱法，以及对话段落中挽留与推辞的一问一答；结尾没有哭喊，只有车轮远去的决绝。",
+    "sources": [
+      "https://peggyseeger.bandcamp.com/track/wagoners-lad",
+      "https://www.deaddisc.com/songs/Wagoners_Lad.htm",
+      "https://en.wikipedia.org/wiki/Joan_Baez,_Vol._2"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "源于英美口传传统，开头数行可追溯到18世纪英国歌曲，后与阿巴拉契亚的赶车人恋歌合流；1928年Buell Kazee的录音使这一文本广为人知。",
+      "verse_selection_note_zh": "译文依据传统文本（与Kazee一系相近的五节）；各版本节序与个别词句有出入，不声称与贝兹录音逐字逐节完全一致。",
+      "source_url": "https://www.traditionalmusic.co.uk/old-time-music/old-time-songs/pdf/wagoners_lad.pdf",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Hard is the fortune of all womankind",
+              "zh": "所有女人的命运都如此艰难"
+            },
+            {
+              "original": "They're always controlled, they're always confined",
+              "zh": "她们总是受人管束，总是被束缚"
+            },
+            {
+              "original": "Controlled by their parents until they are wives",
+              "zh": "出嫁前受父母管束"
+            },
+            {
+              "original": "Then slaves to their husbands the rest of their lives",
+              "zh": "嫁人后余生又成了丈夫的奴仆"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I am a poor girl, my fortune is sad",
+              "zh": "我是个贫穷的姑娘，命运悲伤"
+            },
+            {
+              "original": "I've always been courted by the wagoner's lad",
+              "zh": "赶车人的儿子一直追求我"
+            },
+            {
+              "original": "He courted me daily, by night and by day",
+              "zh": "他日夜向我求爱"
+            },
+            {
+              "original": "And now he is loaded and going away",
+              "zh": "如今他装好车，要远行了"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Your parents don't like me because I am poor",
+              "zh": "你的父母不喜欢我，因为我贫穷"
+            },
+            {
+              "original": "They say I'm not worthy of entering your door",
+              "zh": "他们说我不配踏进你家的门"
+            },
+            {
+              "original": "I work for my living, my money's my own",
+              "zh": "我靠劳动谋生，钱是我自己挣的"
+            },
+            {
+              "original": "And if they don't like me they can leave me alone",
+              "zh": "他们若不喜欢我，尽管别理我"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Your horses are hungry, go feed them some hay",
+              "zh": "你的马饿了，去喂它们些干草吧"
+            },
+            {
+              "original": "Come sit down beside me as long as you stay",
+              "zh": "你停留多久，就在我身边坐多久"
+            },
+            {
+              "original": "My horses ain't hungry, they won't eat your hay",
+              "zh": "我的马不饿，不会吃你的干草"
+            },
+            {
+              "original": "So fare you well, darling, I'll be on my way",
+              "zh": "再见了，亲爱的，我要上路了"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Your wagon needs greasing, your whip is to mend",
+              "zh": "你的车需要上油，鞭子也该修了"
+            },
+            {
+              "original": "Come sit down here by me as long as you can",
+              "zh": "能停多久，就在我身边坐多久"
+            },
+            {
+              "original": "My wagon is greasy, my whip's in my hand",
+              "zh": "我的车已上好油，鞭子握在手里"
+            },
+            {
+              "original": "So fare you well, darling, no longer to stand",
+              "zh": "再见了，亲爱的，我不能再停留"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::The Trees They Do Grow High": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "The Trees They Do Grow High",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "包办的少年婚姻：新娘等丈夫长大，却等来早逝",
+    "interpretation_zh": "这是一首关于童婚与包办婚姻的苏格兰—英格兰传统叙事歌。女子被嫁给年纪太小的少年，父亲用门第与将来安慰她，她只能把他送去读书、系上丝带标明已婚。时间残酷地快进：十六岁成婚、十七岁做父亲、十八岁坟上已长青草。树木年年长高、绿叶年年回来，人却没有等到长大。贝兹克制的演唱让年龄数字一节节落下，像丧钟，也像对旧式婚姻安排的无声控诉。",
+    "key_line_original": "The bonny lad was young, but a-growing",
+    "key_line_zh": "那俊俏的少年还小，却正在长大",
+    "listening_note_zh": "注意每节末尾“正在长大”的重复如何由希望变成反讽；最后树叶意象回来时，意味已全然不同。",
+    "sources": [
+      "https://en.wikisource.org/wiki/Page:Folk_Songs_from_Somerset.djvu/56",
+      "https://www.contemplator.com/england/treehigh.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "又名Long a-Growing、Daily Growing等，18世纪已有刊本，故事常被联系到17世纪苏格兰少年领主的婚姻，但并无确证。",
+      "verse_selection_note_zh": "译文依据《Folk Songs from Somerset》所收六节公版文本；其他版本少年年龄与节数不同，不声称与贝兹录音选节完全相同。",
+      "source_url": "https://en.wikisource.org/wiki/Page:Folk_Songs_from_Somerset.djvu/56",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "The trees they do grow high, and the leaves they do grow green",
+              "zh": "树木确实长得高，叶子确实长得绿"
+            },
+            {
+              "original": "But the time is gone and past, my love, that you and I have seen",
+              "zh": "可是亲爱的，你我共度的时光已经过去"
+            },
+            {
+              "original": "It's a cold winter's night, my love, when you and I must bide alone",
+              "zh": "亲爱的，那是寒冷的冬夜，你我只能独自守候"
+            },
+            {
+              "original": "The bonny lad was young, but a-growing",
+              "zh": "那俊俏的少年还小，却正在长大"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "O father, dear father, I fear you've done me harm",
+              "zh": "啊父亲，亲爱的父亲，我怕您害了我"
+            },
+            {
+              "original": "You've married me to a bonny boy, but I fear he is too young",
+              "zh": "您把我嫁给一个俊俏男孩，可我怕他太年幼"
+            },
+            {
+              "original": "O daughter, dearest daughter, but if you stay at home with me",
+              "zh": "啊女儿，最亲爱的女儿，你若留在家里陪我"
+            },
+            {
+              "original": "A lady you shall be, while he's growing",
+              "zh": "在他长大期间，你会过上贵妇人的生活"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "We will send him to the college for one year or two",
+              "zh": "我们送他去学院读一两年书"
+            },
+            {
+              "original": "And then perhaps in time, my love, a man he may grow",
+              "zh": "亲爱的，或许过些时候他就能长成男人"
+            },
+            {
+              "original": "I will buy you white ribbons to tie about his bonny waist",
+              "zh": "我要买白丝带系在他俊俏的腰间"
+            },
+            {
+              "original": "To let the ladies know that he's married",
+              "zh": "好让姑娘们知道他已经结婚"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "At the age of sixteen, O he was a married man",
+              "zh": "十六岁时，啊，他已是成婚的男人"
+            },
+            {
+              "original": "At the age of seventeen, he was the father of a son",
+              "zh": "十七岁时，他已是一个儿子的父亲"
+            },
+            {
+              "original": "At the age of eighteen, my love, his grave it was a-growing green",
+              "zh": "十八岁时，亲爱的，他的坟上已长满青草"
+            },
+            {
+              "original": "And so she saw the end of his growing",
+              "zh": "于是她看见了他成长的终点"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "She made her love a shroud of the holland, O so fine",
+              "zh": "她为爱人缝制细麻布寿衣，啊，那样精细"
+            },
+            {
+              "original": "And every stitch she put in it, the tears came trinkling down",
+              "zh": "她每缝一针，眼泪便簌簌落下"
+            },
+            {
+              "original": "O once I had a sweetheart, but now I have got never a one",
+              "zh": "啊，我曾经有过爱人，如今却一个也没有了"
+            },
+            {
+              "original": "So fare you well, my own true love, for ever",
+              "zh": "永别了，我真正的爱人，永别了"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "The trees they do grow high, and the leaves they do grow green",
+              "zh": "树木确实长得高，叶子确实长得绿"
+            },
+            {
+              "original": "But the time is gone and past, my love, that you and I have seen",
+              "zh": "可是亲爱的，你我共度的时光已经过去"
+            },
+            {
+              "original": "It's a cold winter's night, my love, when you and I must bide alone",
+              "zh": "亲爱的，那是寒冷的冬夜，你我只能独自守候"
+            },
+            {
+              "original": "So fare you well, my own true love, for ever",
+              "zh": "永别了，我真正的爱人，永别了"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::The Lily of the West": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "The Lily of the West",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "嫉妒杀人叙事歌：被背叛者仍爱着“西部的百合”",
+    "interpretation_zh": "叙述者在路易斯维尔爱上来自列克星敦的弗洛拉，称她为“西部的百合”；她却转向地位更高的男子。他在树林里撞见两人，嫉妒之下拔刀刺死情敌，受审后等待绞刑。最刺人的是结尾：明知她背叛、自己将死，他仍说爱她。贝兹以女性声音唱男性叙述者的自白，不改性别，反而让占有欲与痴情的纠缠更显赤裸；这也是传统谋杀叙事歌常见的道德暧昧——忏悔与执迷同时存在。",
+    "key_line_original": "I love my faithless Flora",
+    "key_line_zh": "我爱我那不忠的弗洛拉",
+    "listening_note_zh": "听每节末尾“西部的百合”如何从赞美逐渐变成控诉与挽歌；旋律与《Lakes of Pontchartrain》同属一族。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lily_of_the_West",
+      "https://www.contemplator.com/america/lilywest.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "英爱街头歌谣（broadside）传统，19世纪在英格兰、爱尔兰广为流传，后传入美国，地名与女主角名字随版本变化。",
+      "verse_selection_note_zh": "译文依据流传较广的美国文本五节；英爱版本地名、结局（有的获释远行）不同，不声称与贝兹录音逐节完全一致。",
+      "source_url": "https://www.contemplator.com/america/lilywest.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "When first I came to Louisville",
+              "zh": "当我初到路易斯维尔"
+            },
+            {
+              "original": "Some pleasure there to find",
+              "zh": "想在那里寻些欢乐"
+            },
+            {
+              "original": "A damsel there from Lexington",
+              "zh": "一位来自列克星敦的姑娘"
+            },
+            {
+              "original": "Was pleasing to my mind",
+              "zh": "令我心生爱慕"
+            },
+            {
+              "original": "Her rosy cheeks, her ruby lips",
+              "zh": "她玫瑰色的脸颊、红宝石般的嘴唇"
+            },
+            {
+              "original": "Like arrows pierced my breast",
+              "zh": "像箭一样刺穿我的胸膛"
+            },
+            {
+              "original": "The name she bore was Flora",
+              "zh": "她的名字叫弗洛拉"
+            },
+            {
+              "original": "The Lily of the West",
+              "zh": "西部的百合"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I courted lovely Flora",
+              "zh": "我追求可爱的弗洛拉"
+            },
+            {
+              "original": "And to her I was so kind",
+              "zh": "待她那样温柔体贴"
+            },
+            {
+              "original": "But she went to another man",
+              "zh": "她却投向另一个男人"
+            },
+            {
+              "original": "It nearly wrecked my mind",
+              "zh": "几乎令我心神崩溃"
+            },
+            {
+              "original": "She robbed me of my freedom",
+              "zh": "她夺走了我的自由"
+            },
+            {
+              "original": "Deprived me of my rest",
+              "zh": "使我不得安宁"
+            },
+            {
+              "original": "Betrayed was I by Flora",
+              "zh": "我被弗洛拉背叛了"
+            },
+            {
+              "original": "The Lily of the West",
+              "zh": "西部的百合"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "He met her in a shady grove",
+              "zh": "他在幽暗的树林里与她相会"
+            },
+            {
+              "original": "This man of high degree",
+              "zh": "这个地位高贵的人"
+            },
+            {
+              "original": "I saw him kiss my Flora",
+              "zh": "我看见他亲吻我的弗洛拉"
+            },
+            {
+              "original": "And it sure did things to me",
+              "zh": "那景象深深刺痛了我"
+            },
+            {
+              "original": "She told me he was just a friend",
+              "zh": "她对我说他只是朋友"
+            },
+            {
+              "original": "But still I was depressed",
+              "zh": "可我依然忧郁难平"
+            },
+            {
+              "original": "Betrayed was I by Flora",
+              "zh": "我被弗洛拉背叛了"
+            },
+            {
+              "original": "The Lily of the West",
+              "zh": "西部的百合"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I stepped up to my rival",
+              "zh": "我走向我的情敌"
+            },
+            {
+              "original": "With my dagger in my hand",
+              "zh": "手里握着匕首"
+            },
+            {
+              "original": "I seized him by the collar",
+              "zh": "我揪住他的衣领"
+            },
+            {
+              "original": "It's not hard to understand",
+              "zh": "这并不难理解"
+            },
+            {
+              "original": "That, blinded by my jealousy",
+              "zh": "嫉妒蒙蔽了我的双眼"
+            },
+            {
+              "original": "I pierced him in the breast",
+              "zh": "我刺穿了他的胸膛"
+            },
+            {
+              "original": "Betrayed was I by Flora",
+              "zh": "我被弗洛拉背叛了"
+            },
+            {
+              "original": "The Lily of the West",
+              "zh": "西部的百合"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "The trial was held, I made my plea",
+              "zh": "审判举行，我作了申辩"
+            },
+            {
+              "original": "But 'twas of no avail",
+              "zh": "却毫无用处"
+            },
+            {
+              "original": "Now I await the hangman",
+              "zh": "如今我在等刽子手"
+            },
+            {
+              "original": "In a stinkin' rotten jail",
+              "zh": "身处臭气熏天的破牢房"
+            },
+            {
+              "original": "But though I give my all away",
+              "zh": "尽管我付出了一切"
+            },
+            {
+              "original": "And though my life is messed",
+              "zh": "尽管我的人生已经毁了"
+            },
+            {
+              "original": "I love my faithless Flora",
+              "zh": "我仍爱我那不忠的弗洛拉"
+            },
+            {
+              "original": "The Lily of the West",
+              "zh": "西部的百合"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Silkie": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Silkie",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "海豹人传说：人间母亲、海中父亲与预言中的枪声",
+    "interpretation_zh": "这是Child民谣第113号，来自设得兰与奥克尼的海豹人（selkie）传说。凡人乳母抱着孩子歌唱，不知孩子父亲是谁；男人现身承认自己陆上为人、海中为海豹，家在苏尔礁。他留下金子，许诺夏天来带儿子学游泳，并预言她将嫁给一个枪手，而枪手的第一枪会同时射杀他和孩子。全歌只有七节，却把异类之恋、母子分离与宿命压缩得令人窒息；贝兹空灵的嗓音正适合这片寒冷海域。",
+    "key_line_original": "I am a man upon the land",
+    "key_line_zh": "我在陆地上是人",
+    "listening_note_zh": "原文为苏格兰方言，听时可对照译文；注意预言在结尾戛然而止，悲剧并未演出，却已注定。",
+    "sources": [
+      "https://archive.sacred-texts.com/neu/eng/child/ch113.htm",
+      "https://en.wikipedia.org/wiki/The_Great_Silkie_of_Sule_Skerry"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "设得兰短版1850年代刊出，后收入Francis James Child《英格兰与苏格兰流行民谣》第113号；奥克尼版本更长。",
+      "verse_selection_note_zh": "译文依据Child所收七节苏格兰方言文本；贝兹演唱的个别词句可能经现代拼写调整，不声称逐字相同。",
+      "source_url": "https://archive.sacred-texts.com/neu/eng/child/ch113.htm",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "An eartly nourris sits and sings",
+              "zh": "一位凡间乳母坐着歌唱"
+            },
+            {
+              "original": "And aye she sings, Ba, lily wean!",
+              "zh": "她一直唱着：睡吧，我可爱的孩子！"
+            },
+            {
+              "original": "Little ken I my bairn's father",
+              "zh": "我几乎不知道我孩子的父亲是谁"
+            },
+            {
+              "original": "Far less the land that he staps in",
+              "zh": "更不知道他栖身的土地在哪里"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Then ane arose at her bed-fit",
+              "zh": "这时一个身影在她床脚站起"
+            },
+            {
+              "original": "An a grumly guest I'm sure was he",
+              "zh": "我敢说，那是位阴郁的客人"
+            },
+            {
+              "original": "Here am I, thy bairn's father",
+              "zh": "他说：我在这里，我是你孩子的父亲"
+            },
+            {
+              "original": "Although that I be not comelie",
+              "zh": "尽管我并不俊美"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I am a man, upo the lan",
+              "zh": "我在陆地上是人"
+            },
+            {
+              "original": "An I am a silkie in the sea",
+              "zh": "在海里我是海豹人"
+            },
+            {
+              "original": "And when I'm far and far frae lan",
+              "zh": "当我远离陆地之时"
+            },
+            {
+              "original": "My dwelling is in Sule Skerrie",
+              "zh": "我的家在苏尔礁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "It was na weel, quo the maiden fair",
+              "zh": "这不好，美丽的姑娘说"
+            },
+            {
+              "original": "It was na weel, indeed, quo she",
+              "zh": "这实在不好，她说"
+            },
+            {
+              "original": "That the Great Silkie of Sule Skerrie",
+              "zh": "苏尔礁的大海豹人"
+            },
+            {
+              "original": "Suld hae come and aught a bairn to me",
+              "zh": "竟来让我怀上一个孩子"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Now he has taen a purse of goud",
+              "zh": "他拿出一袋金子"
+            },
+            {
+              "original": "And he has pat it upo her knee",
+              "zh": "放在她的膝上"
+            },
+            {
+              "original": "Sayin, Gie to me my little young son",
+              "zh": "说道：把我的小儿子给我"
+            },
+            {
+              "original": "An tak thee up thy nourris-fee",
+              "zh": "你拿去你的哺乳酬金吧"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "An it sall come to pass on a simmer's day",
+              "zh": "将来某个夏日"
+            },
+            {
+              "original": "When the sin shines het on evera stane",
+              "zh": "当太阳炽热地照着每一块石头"
+            },
+            {
+              "original": "That I will tak my little young son",
+              "zh": "我会带走我的小儿子"
+            },
+            {
+              "original": "An teach him for to swim the faem",
+              "zh": "教他在浪花里游泳"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "An thu sall marry a proud gunner",
+              "zh": "而你将嫁给一个骄傲的枪手"
+            },
+            {
+              "original": "An a proud gunner I'm sure he'll be",
+              "zh": "我敢说，他会是个骄傲的枪手"
+            },
+            {
+              "original": "An the very first schot that ere he schoots",
+              "zh": "他开的第一枪"
+            },
+            {
+              "original": "He'll schoot baith my young son and me",
+              "zh": "就会同时射杀我的小儿子和我"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Engine 143": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Engine 143",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "A.P. Carter (credited in some metadata)"
+    ],
+    "language": "en",
+    "theme_zh": "火车事故叙事歌：年轻司机与他所爱的机车同死",
+    "interpretation_zh": "歌曲源于1890年切萨皮克与俄亥俄铁路“Fast Flying Virginian”列车在西弗吉尼亚州欣顿附近撞上落石的真实事故，司机乔治·阿利为停车救乘客而死。民谣大幅改写了事实：母亲的警告、为赶时间冒险、临终对143号机车的告白，多属传说加工。版权上它属D类：底层是传统火车歌，1913年已有刊本，但卡特家族1929年以此题录制时署名A.P. Carter，贝兹版本多半承袭卡特一系，故本站按受保护处理，只作逐段大意。",
+    "key_line_original": "I want to die for the engine I love",
+    "key_line_zh": "我想为我所爱的机车而死",
+    "listening_note_zh": "听叙事如何从赶路、警告、事故一路加速到临终告白；母亲一段在史实中并不存在，是民谣的情感装置。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Engine_One-Forty-Three",
+      "https://www.wvencyclopedia.org/entries/2209",
+      "https://www.shazam.com/album/712142981/joan-baez-vol-2"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "全线最快的列车沿C&O铁路飞驰，已经晚点，驶入车站接收严格的调度命令，紧迫感从一开始就拉满。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "乔治的母亲提着桶来叮嘱儿子小心驾驶：许多人因想赶回失去的时间而丧命；只要稳稳开车，就能准时到达。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "列车冲上轨道撞上岩石，机车翻覆，乔治身受重伤、被火焰包围，却说自己生来就是要在C&O铁路上做司机而死。"
+      },
+      {
+        "label_zh": "第四段",
+        "meaning_zh": "医生劝他安静，或许还能活命；乔治拒绝，说宁愿自由地死去，为他所爱的143号机车而死。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "医生宣告无救，他将葬在孤坟之中；满脸是血的乔治最后念出圣诗《与主更亲近》，在信仰中告别。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam专辑页兜底）",
+      "url": "https://www.shazam.com/album/712142981/joan-baez-vol-2",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez专辑页（未找到可验证的单曲歌词直达页）",
+      "language": "en",
+      "notes": "已实际打开验证为Joan Baez, Vol. 2专辑页；单曲歌词请在Shazam/Apple Music应用内查看。上站时标注为专辑页兜底，不要标成歌词直达页。"
+    }
+  },
+  "joan-baez-vol-2::Once I Knew a Pretty Girl": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Once I Knew a Pretty Girl",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "被拒者的回信：青春美貌如绿树终将凋零",
+    "interpretation_zh": "叙述者曾深爱一个姑娘，愿以心与手娶她；她却牵他到门口、抱住他说不要再来。半年后她写信求他回来，他回信拒绝：没有哪个年轻人会再去一个曾经进不去的地方。结尾把私人怨气升华为对所有恋人的警告——不要把感情寄托在绿树上，叶子会枯、根会烂，少女的美貌也会消逝。贝兹以女性声音唱男性叙述者，性别错位反而让这份报复式的清醒更耐人寻味。",
+    "key_line_original": "Never place your affections on a green growing tree",
+    "key_line_zh": "永远不要把感情寄托在一棵绿树上",
+    "listening_note_zh": "每节末尾的重复句像回声；注意最后两节语气从叙事转为布道式的警告。",
+    "sources": [
+      "https://archive.org/stream/AmericanEnglishFolkSongs/AmericanEnglishFolkSongs_djvu.txt",
+      "https://www.shazam.com/song/712143172/once-i-knew-a-pretty-girl"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "阿巴拉契亚传统歌，Cecil Sharp1918年《American-English Folk-Songs》中题作The Rejected Lover（被拒的恋人）。",
+      "verse_selection_note_zh": "译文依据Sharp所收六节公版文本；贝兹版本词句略有现代调整，不声称逐字相同。",
+      "source_url": "https://archive.org/stream/AmericanEnglishFolkSongs/AmericanEnglishFolkSongs_djvu.txt",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "O once I knew a pretty girl, and I loved her as my life",
+              "zh": "啊，我曾经认识一个美丽的姑娘，我爱她如爱自己的生命"
+            },
+            {
+              "original": "And I'd freely give my heart and hand to make her my wife",
+              "zh": "我愿毫不犹豫献上心与手，娶她为妻"
+            },
+            {
+              "original": "O to make her my wife",
+              "zh": "啊，娶她为妻"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "She took me by the hand and she led me to the door",
+              "zh": "她牵起我的手，把我领到门口"
+            },
+            {
+              "original": "And she put her arms around me, saying: You can't come any more",
+              "zh": "她抱住我说：你不能再来了"
+            },
+            {
+              "original": "O you can't come any more",
+              "zh": "啊，你不能再来了"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "And I'd not been gone but six months before she did complain",
+              "zh": "我离开还不到六个月，她就开始诉苦"
+            },
+            {
+              "original": "And she wrote me a letter, saying: O do come again",
+              "zh": "她写信给我说：啊，请你回来吧"
+            },
+            {
+              "original": "O do come again",
+              "zh": "啊，请你回来吧"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "And I wrote her an answer, just for to let her know",
+              "zh": "我回信给她，只为让她知道"
+            },
+            {
+              "original": "That no young man would venture where he once could not go",
+              "zh": "没有哪个年轻人会再去一个曾经进不去的地方"
+            },
+            {
+              "original": "O he once could not go",
+              "zh": "啊，曾经进不去的地方"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Come all you true lovers, take warning by me",
+              "zh": "所有真心相爱的人啊，以我为戒吧"
+            },
+            {
+              "original": "And never place your affections on a green growing tree",
+              "zh": "永远不要把感情寄托在一棵绿树上"
+            },
+            {
+              "original": "O a green growing tree",
+              "zh": "啊，一棵绿树上"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "For the leaves they will wither, and the roots they will decay",
+              "zh": "因为叶子会枯萎，根也会腐烂"
+            },
+            {
+              "original": "And the beauty of a fair maid will soon fade away",
+              "zh": "美丽少女的容颜也会很快消逝"
+            },
+            {
+              "original": "O will soon fade away",
+              "zh": "啊，很快就会消逝"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Lonesome Road": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Lonesome Road",
+    "category": "D",
+    "songwriters": [
+      "Gene Austin",
+      "Nathaniel Shilkret"
+    ],
+    "language": "en",
+    "theme_zh": "孤寂之路：朋友散尽，只能与谎言同行",
+    "interpretation_zh": "这首歌1927年由吉恩·奥斯汀作词、纳撒尼尔·希尔克雷特作曲，以非裔美国民歌的风格写成，并有更早的口传来源记载；专辑却标注为传统歌曲，署名冲突使它列入D类，本站按受保护处理。歌中人望着孤寂的长路，朋友都已离去，只剩自己与一个满口谎言的人同桌吃冷面包、咸肉汁，甚至宁愿从未出生。贝兹把这种苦涩唱得平静克制，反而更显绝望：路还得走下去，陪伴却已变成惩罚。",
+    "key_line_original": "Look up and down that lonesome road",
+    "key_line_zh": "望一望那条孤寂的长路",
+    "listening_note_zh": "留意副歌式呼告与主歌的苦涩日常之间的对照；这不是远行歌，而是无路可走的歌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lonesome_Road",
+      "https://americanhistory.si.edu/collections/object/nmah_1331152",
+      "https://www.shazam.com/album/712142981/joan-baez-vol-2"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "歌者望着孤寂长路的上下两端：朋友们都已离去，只剩下你和我，必须走上这条路。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "他宁愿自己从未出生、或在婴儿时就死去，也不必坐在这里，与一个满口谎言的人一起吃冷面包和咸肉汁。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "孤寂之路的意象再次回来：没有朋友、没有退路，两个人只能继续同行，孤独因此加倍。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam专辑页兜底）",
+      "url": "https://www.shazam.com/album/712142981/joan-baez-vol-2",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez专辑页（未找到可验证的单曲歌词直达页）",
+      "language": "en",
+      "notes": "已实际打开验证为Joan Baez, Vol. 2专辑页；单曲歌词请在Shazam/Apple Music应用内查看。上站时标注为专辑页兜底，不要标成歌词直达页。注意不要误链同名其他歌曲。"
+    }
+  },
+  "joan-baez-vol-2::Banks of the Ohio": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Banks of the Ohio",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "俄亥俄河畔谋杀叙事歌：求婚被拒后的占有欲杀人",
+    "interpretation_zh": "这是19世纪美国谋杀叙事歌，与Knoxville Girl一族相关。叙述者邀爱人到俄亥俄河畔散步谈婚事，被拒后拔刀相逼，把她拖下河岸溺死；回家路上才惊问自己做了什么。副歌反复恳求“只要说你属于我”，与暴行形成令人不安的对照：所谓爱不过是占有。贝兹与Greenbriar Boys的蓝草伴奏让旋律轻快明亮，歌词却阴冷，这种反差正是传统谋杀歌的典型魅力，也提醒听众不要浪漫化它。",
+    "key_line_original": "Only say that you'll be mine",
+    "key_line_zh": "只要说你会属于我",
+    "listening_note_zh": "听副歌的甜美与主歌暴行之间的反差；贝兹版本叙述者性别与部分传统文本相反，属常见变体。",
+    "sources": [
+      "http://bluegrassmessengers.com/66-on-the-banks-of-the-ohio-.aspx",
+      "https://www.classical-music.com/articles/banks-of-the-ohio-lyrics"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "19世纪谋杀叙事歌，作者不详，1927年已有录音；与On the Banks of the Ohio为同一首歌。",
+      "verse_selection_note_zh": "译文依据北卡罗来纳民谣集所收传统文本A（男性叙述者）；贝兹演唱时性别多有对调、节次或有删减，不声称与录音逐节相同。",
+      "source_url": "http://bluegrassmessengers.com/66-on-the-banks-of-the-ohio-.aspx",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I asked my love to take a walk",
+              "zh": "我邀我的爱人去散步"
+            },
+            {
+              "original": "Just to be alone with me",
+              "zh": "只为与我独处"
+            },
+            {
+              "original": "And as we walked we'd have a talk",
+              "zh": "我们边走边谈"
+            },
+            {
+              "original": "About our wedding day to be",
+              "zh": "谈我们将来的婚礼之日"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Only say that you'll be mine",
+              "zh": "只要说你会属于我"
+            },
+            {
+              "original": "Happy in my home you'll find",
+              "zh": "你会在我家里得到幸福"
+            },
+            {
+              "original": "Down beside where the waters flow",
+              "zh": "就在流水之畔"
+            },
+            {
+              "original": "On the banks of the Ohio",
+              "zh": "在俄亥俄河的岸边"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I asked your mother for you, dear",
+              "zh": "亲爱的，我向你母亲求娶你"
+            },
+            {
+              "original": "And she said you were too young",
+              "zh": "她说你还太年轻"
+            },
+            {
+              "original": "Only say that you'll be mine",
+              "zh": "只要说你会属于我"
+            },
+            {
+              "original": "Happy in my home you'll find",
+              "zh": "你会在我家里得到幸福"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I drew a knife across her breast",
+              "zh": "我把刀横在她胸前"
+            },
+            {
+              "original": "In my arms she dearly pressed",
+              "zh": "她紧紧靠在我怀里"
+            },
+            {
+              "original": "Crying, O please, don't murder me",
+              "zh": "哭喊道：啊，求你别杀我"
+            },
+            {
+              "original": "For I'm unprepared to die",
+              "zh": "因为我还没有准备好面对死亡"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I took her by her pale white hand",
+              "zh": "我握住她苍白的手"
+            },
+            {
+              "original": "Led her to the river bank",
+              "zh": "把她带到河岸边"
+            },
+            {
+              "original": "There threw her in to drown",
+              "zh": "在那里把她扔进水里溺死"
+            },
+            {
+              "original": "Stood and watched her float on down",
+              "zh": "站着看她顺流漂去"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Goin' home between twelve and one",
+              "zh": "午夜十二点到一点之间我往家走"
+            },
+            {
+              "original": "Thinking of the deed I'd done",
+              "zh": "想着我所做下的事"
+            },
+            {
+              "original": "I murdered the only girl I love",
+              "zh": "我谋杀了唯一爱着的姑娘"
+            },
+            {
+              "original": "Because she would not marry me",
+              "zh": "因为她不肯嫁给我"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Pal of Mine": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Pal of Mine",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "小伙伴之歌：明知她爱别人，仍至死不渝",
+    "interpretation_zh": "这首歌以灵歌《When the World's on Fire》的曲调填词，卡特家族1928年录制后广为流传，贝兹与Greenbriar Boys以蓝草风格重唱。歌者明知心上人心里爱着别人，仍夜夜难眠、白日相随，最后只求棺木、寿衣与坟墓，死后请她亲吻那曾背叛的嘴唇。“Pal”（伙伴）这个称呼把恋人降格为朋友，既亲昵又卑微，道尽单恋者的自知之明。旋律后来被伍迪·格思里借去写《This Land Is Your Land》，听时别有一番趣味。",
+    "key_line_original": "How I love you none can tell",
+    "key_line_zh": "我多么爱你，无人能说清",
+    "listening_note_zh": "注意班卓与和声带来的明亮感如何与歌词的绝望对照；也可对照《This Land Is Your Land》的旋律源头。",
+    "sources": [
+      "https://mudcat.org/thread.cfm?threadid=116137&messages=395&page=4&desc=yes",
+      "https://www.shazam.com/album/712142981/joan-baez-vol-2"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统歌词配灵歌曲调，卡特家族1928年以Little Darlin', Pal of Mine录制；A.P. Carter的作者主张与传统来源并存，本站按任务分类作公版处理并注明不确定。",
+      "verse_selection_note_zh": "译文依据1928年前后流传的传统文本，副歌在每节后重复；贝兹版本重复次数或有不同。",
+      "source_url": "https://mudcat.org/thread.cfm?threadid=116137&messages=395&page=4&desc=yes",
+      "sections": [
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "My little darling, oh, how I love you",
+              "zh": "我的小宝贝，啊，我多么爱你"
+            },
+            {
+              "original": "How I love you none can tell",
+              "zh": "我多么爱你，无人能说清"
+            },
+            {
+              "original": "In your heart you love another",
+              "zh": "你心里爱着另一个人"
+            },
+            {
+              "original": "Little darling pal of mine",
+              "zh": "我亲爱的小伙伴"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Many a night while you lay sleeping",
+              "zh": "许多夜里，当你安睡"
+            },
+            {
+              "original": "Dreaming of your rambler's life",
+              "zh": "梦见你漂泊的生活"
+            },
+            {
+              "original": "Lay a poor boy brokenhearted",
+              "zh": "一个可怜的男孩心碎地躺着"
+            },
+            {
+              "original": "Listening to the wind outside",
+              "zh": "听着屋外的风声"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌再现",
+          "lines": [
+            {
+              "original": "My little darling, oh, how I love you",
+              "zh": "我的小宝贝，啊，我多么爱你"
+            },
+            {
+              "original": "How I love you none can tell",
+              "zh": "我多么爱你，无人能说清"
+            },
+            {
+              "original": "In your heart you love another",
+              "zh": "你心里爱着另一个人"
+            },
+            {
+              "original": "Little darling pal of mine",
+              "zh": "我亲爱的小伙伴"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Many a day with you I've rambled",
+              "zh": "许多日子我与你一同漫游"
+            },
+            {
+              "original": "Countless hours with you I've spent",
+              "zh": "与你共度了无数时光"
+            },
+            {
+              "original": "Thought I had your heart forever",
+              "zh": "以为我永远拥有你的心"
+            },
+            {
+              "original": "But I found it only lent",
+              "zh": "却发现那只是借来的"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌再现",
+          "lines": [
+            {
+              "original": "My little darling, oh, how I love you",
+              "zh": "我的小宝贝，啊，我多么爱你"
+            },
+            {
+              "original": "How I love you none can tell",
+              "zh": "我多么爱你，无人能说清"
+            },
+            {
+              "original": "In your heart you love another",
+              "zh": "你心里爱着另一个人"
+            },
+            {
+              "original": "Little darling pal of mine",
+              "zh": "我亲爱的小伙伴"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "There is just three things I wish for",
+              "zh": "我只盼望三样东西"
+            },
+            {
+              "original": "That's a casket, shroud, and grave",
+              "zh": "那就是棺木、寿衣和坟墓"
+            },
+            {
+              "original": "When I'm dead, don't weep for me",
+              "zh": "我死后，不要为我哭泣"
+            },
+            {
+              "original": "Just kiss those lips that you betrayed",
+              "zh": "只要亲吻那曾背叛的嘴唇"
+            }
+          ]
+        },
+        {
+          "heading_zh": "结尾副歌",
+          "lines": [
+            {
+              "original": "My little darling, oh, how I love you",
+              "zh": "我的小宝贝，啊，我多么爱你"
+            },
+            {
+              "original": "How I love you none can tell",
+              "zh": "我多么爱你，无人能说清"
+            },
+            {
+              "original": "In your heart you love another",
+              "zh": "你心里爱着另一个人"
+            },
+            {
+              "original": "Little darling pal of mine",
+              "zh": "我亲爱的小伙伴"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Barbara Allen": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Barbara Allen",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "无情的芭芭拉·艾伦：迟到的悔恨与玫瑰荆棘",
+    "interpretation_zh": "这是英语世界最著名的传统民谣之一，Child第84号，1666年佩皮斯日记已提及。青年威廉因爱芭芭拉·艾伦病危，她迟迟来到床边，只说一句“年轻人，我想你快死了”；他转脸向墙、含恨而终。丧钟声里她悔恨交加，请母亲铺好窄床，次日随他而去。两人坟上长出红玫瑰与荆棘，在教堂尖塔上缠成真爱结。贝兹四分多钟的演唱不煽情，冷静叙述反而让这份迟到的爱更痛。",
+    "key_line_original": "Young man, I think you're dying",
+    "key_line_zh": "年轻人，我想你快要死了",
+    "listening_note_zh": "注意叙事的冷静与节制：没有哭喊，悔恨全在丧钟与玫瑰荆棘的意象里完成。",
+    "sources": [
+      "https://www.contemplator.com/child/brballen.html",
+      "https://archive.sacred-texts.com/neu/eng/child/ch084.htm"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Child民谣第84号，英格兰与苏格兰均有源流，版本数以百计，男主角名字与地名随版本变化。",
+      "verse_selection_note_zh": "译文依据流传较广的九节传统文本（Scarlet Town一系）；贝兹版本节次或有增减，不声称逐节相同。",
+      "source_url": "https://www.contemplator.com/child/brballen.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "In Scarlet town where I was born",
+              "zh": "在我出生的斯卡利特镇"
+            },
+            {
+              "original": "There was a fair maid dwellin'",
+              "zh": "住着一位美丽的姑娘"
+            },
+            {
+              "original": "Made every youth cry Well-a-day",
+              "zh": "令每个青年都叹息：唉！"
+            },
+            {
+              "original": "Her name was Barb'ra Allen",
+              "zh": "她的名字叫芭芭拉·艾伦"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "All in the merry month of May",
+              "zh": "在欢乐的五月里"
+            },
+            {
+              "original": "When green buds they were swellin'",
+              "zh": "当绿芽正在膨胀"
+            },
+            {
+              "original": "Young Willie Grove on his death-bed lay",
+              "zh": "年轻的威利·格罗夫躺在临终的床上"
+            },
+            {
+              "original": "For love of Barb'ra Allen",
+              "zh": "因为他爱芭芭拉·艾伦"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "He sent his servant to her door",
+              "zh": "他派仆人到她门前"
+            },
+            {
+              "original": "To the town where he was dwellin'",
+              "zh": "到他所住的镇上"
+            },
+            {
+              "original": "Haste ye come, to my master's call",
+              "zh": "快来吧，应我主人的召唤"
+            },
+            {
+              "original": "If your name be Barb'ra Allen",
+              "zh": "如果你名叫芭芭拉·艾伦"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "So slowly, slowly got she up",
+              "zh": "她慢慢地、慢慢地起身"
+            },
+            {
+              "original": "And slowly she drew nigh him",
+              "zh": "慢慢地走近他"
+            },
+            {
+              "original": "And all she said when there she came",
+              "zh": "她到了那里，只说了一句"
+            },
+            {
+              "original": "Young man, I think you're dying!",
+              "zh": "年轻人，我想你快要死了！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "He turned his face unto the wall",
+              "zh": "他把脸转向墙壁"
+            },
+            {
+              "original": "And death was drawing nigh him",
+              "zh": "死亡正向他逼近"
+            },
+            {
+              "original": "Good bye, good bye to dear friends all",
+              "zh": "再见了，再见了，我亲爱的朋友们"
+            },
+            {
+              "original": "Be kind to Barb'ra Allen",
+              "zh": "请善待芭芭拉·艾伦"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "When he was dead and laid in grave",
+              "zh": "当他死去、被葬入坟墓"
+            },
+            {
+              "original": "She heard the death bell knelling",
+              "zh": "她听见丧钟敲响"
+            },
+            {
+              "original": "And every note did seem to say",
+              "zh": "每一声钟响似乎都在说"
+            },
+            {
+              "original": "Oh, cruel Barb'ra Allen",
+              "zh": "啊，残忍的芭芭拉·艾伦"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "Oh mother, mother, make my bed",
+              "zh": "啊母亲，母亲，为我铺床吧"
+            },
+            {
+              "original": "Make it soft and narrow",
+              "zh": "铺得柔软而狭窄"
+            },
+            {
+              "original": "Sweet William died for love of me",
+              "zh": "亲爱的威廉因爱我而死"
+            },
+            {
+              "original": "And I shall die of sorrow",
+              "zh": "而我将因悲伤而死"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "They buried her in the old churchyard",
+              "zh": "他们把她葬在旧教堂墓地"
+            },
+            {
+              "original": "Sweet William's grave was nigh hers",
+              "zh": "亲爱的威廉的坟就在她旁边"
+            },
+            {
+              "original": "And from his grave grew a red, red rose",
+              "zh": "他的坟上长出一朵红红的玫瑰"
+            },
+            {
+              "original": "From hers a cruel briar",
+              "zh": "她的坟上长出一丛残忍的荆棘"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第九节",
+          "lines": [
+            {
+              "original": "They grew and grew up the old church spire",
+              "zh": "它们沿着旧教堂尖塔生长、生长"
+            },
+            {
+              "original": "Until they could grow no higher",
+              "zh": "直到再也长不高"
+            },
+            {
+              "original": "And there they twined, in a true love knot",
+              "zh": "在那里它们缠绕成一个真爱结"
+            },
+            {
+              "original": "The red, red rose and the briar",
+              "zh": "红红的玫瑰与荆棘"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::The Cherry Tree Carol": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "The Cherry Tree Carol",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "樱桃树颂歌：民间福音里的神迹与预言",
+    "interpretation_zh": "这是Child民谣第54号，源于伪经《伪马太福音》的民间传说。玛利亚怀孕时想吃樱桃，约瑟刻薄地让她找使她怀孕的人去摘；腹中婴儿开口，樱桃树应声弯到母亲手边。随后天使宣告君王将在牛棚诞生，幼子又预言自己的死亡与复活。民间信仰把神圣叙事讲得天真质朴：神迹不是为了炫耀，而是为一位想吃樱桃的母亲弯腰。贝兹清澈的演唱让这份质朴愈发动人。",
+    "key_line_original": "Bow down, good cherry-tree",
+    "key_line_zh": "好樱桃树，弯下身来",
+    "listening_note_zh": "注意故事从家庭口角到神迹再到受难预言的转折；这是民间口传的福音，与正典叙事不同。",
+    "sources": [
+      "http://bluegrassmessengers.com/the-cherry-tree-carol---husk-1884-child-b-a.aspx",
+      "https://www.ibiblio.org/jimmy/folkden-wp/?p=7865"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Child民谣第54号，故事源于伪经传说，英格兰宽幅歌谣（broadside）广为流传，版本众多。",
+      "verse_selection_note_zh": "译文依据Child所收B版（Husk《Songs of the Nativity》1884）十八节；贝兹录音时长较短，很可能有所删节，不声称逐节相同。",
+      "source_url": "http://bluegrassmessengers.com/the-cherry-tree-carol---husk-1884-child-b-a.aspx",
+      "sections": [
+        {
+          "heading_zh": "第1节",
+          "lines": [
+            {
+              "original": "Joseph was an old man, and an old man was he",
+              "zh": "约瑟是个老人，他确实是个老人"
+            },
+            {
+              "original": "And he married Mary, the Queen of Galilee",
+              "zh": "他娶了玛利亚，加利利的女王"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第2节",
+          "lines": [
+            {
+              "original": "When Joseph was married, and Mary home had brought",
+              "zh": "约瑟成婚后，把玛利亚带回家"
+            },
+            {
+              "original": "Mary proved with child, and Joseph knew it not",
+              "zh": "玛利亚怀了孕，约瑟却不知道"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第3节",
+          "lines": [
+            {
+              "original": "Joseph and Mary walked through a garden gay",
+              "zh": "约瑟和玛利亚走过一座美丽的花园"
+            },
+            {
+              "original": "Where the cherries they grew upon every tree",
+              "zh": "那里每棵树上都结着樱桃"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第4节",
+          "lines": [
+            {
+              "original": "O then bespoke Mary, with words both meek and mild",
+              "zh": "啊，这时玛利亚开口，言语温顺柔和"
+            },
+            {
+              "original": "O gather me cherries, Joseph, they run so in my mind",
+              "zh": "啊，约瑟，为我摘些樱桃吧，我心里一直想着它们"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第5节",
+          "lines": [
+            {
+              "original": "And then replied Joseph, with words so unkind",
+              "zh": "约瑟回答，言语那样刻薄"
+            },
+            {
+              "original": "Let him gather thee cherries that got thee with child",
+              "zh": "让那个使你怀孕的人为你摘樱桃吧"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第6节",
+          "lines": [
+            {
+              "original": "O then bespoke our Saviour, all in his mother's womb",
+              "zh": "啊，这时我们的救主在母腹中开口"
+            },
+            {
+              "original": "Bow down, good cherry-tree, to my mother's hand",
+              "zh": "好樱桃树，弯下身来，到我母亲手边"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第7节",
+          "lines": [
+            {
+              "original": "The uppermost sprig bowed down to Mary's knee",
+              "zh": "最高的枝条弯到玛利亚膝边"
+            },
+            {
+              "original": "Thus you may see, Joseph, these cherries are for me",
+              "zh": "约瑟，你看，这些樱桃是给我的"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第8节",
+          "lines": [
+            {
+              "original": "O eat your cherries, Mary, O eat your cherries now",
+              "zh": "啊，吃你的樱桃吧，玛利亚，现在就吃吧"
+            },
+            {
+              "original": "O eat your cherries, Mary, that grow upon the bough",
+              "zh": "啊，吃你的樱桃吧，玛利亚，那长在枝头的樱桃"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第9节",
+          "lines": [
+            {
+              "original": "As Joseph was a walking, he heard an angel sing",
+              "zh": "约瑟走着走着，听见天使歌唱"
+            },
+            {
+              "original": "This night shall be born our heavenly king",
+              "zh": "今夜，我们天上的君王将要诞生"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第10节",
+          "lines": [
+            {
+              "original": "He neither shall be born in housen nor in hall",
+              "zh": "他不会生在房屋里，也不会生在大厅里"
+            },
+            {
+              "original": "Nor in the place of Paradise, but in an ox's stall",
+              "zh": "不在乐园之地，而在牛棚里"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第11节",
+          "lines": [
+            {
+              "original": "He neither shall be clothed in purple nor in pall",
+              "zh": "他不会穿紫袍，也不会裹华美的布"
+            },
+            {
+              "original": "But all in fair linen, as were babies all",
+              "zh": "只穿洁净的细麻布，像所有婴儿一样"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第12节",
+          "lines": [
+            {
+              "original": "He neither shall be rocked in silver nor in gold",
+              "zh": "他不会在银摇篮或金摇篮里摇晃"
+            },
+            {
+              "original": "But in a wooden cradle, that rocks on the mould",
+              "zh": "而在木摇篮里，在泥土上摇晃"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第13节",
+          "lines": [
+            {
+              "original": "He neither shall be christened in white wine nor red",
+              "zh": "他不会用白葡萄酒或红葡萄酒受洗"
+            },
+            {
+              "original": "But with fair spring water, with which we were christened",
+              "zh": "而用洁净的泉水，就是我们受洗用的水"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第14节",
+          "lines": [
+            {
+              "original": "Then Mary took her young son, and set him on her knee",
+              "zh": "然后玛利亚抱起幼子，让他坐在膝上"
+            },
+            {
+              "original": "I pray thee now, dear child, tell how this world shall be",
+              "zh": "亲爱的孩子，我求你告诉我，这世界将如何"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第15节",
+          "lines": [
+            {
+              "original": "O I shall be as dead, mother, as the stones in the wall",
+              "zh": "啊母亲，我将如墙里的石头一样死去"
+            },
+            {
+              "original": "O the stones in the street, mother, shall mourn for me all",
+              "zh": "啊母亲，街上的石头都将为我哀悼"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第16节",
+          "lines": [
+            {
+              "original": "And upon a Wednesday my vow I will make",
+              "zh": "在星期三，我将立下誓愿"
+            },
+            {
+              "original": "And upon Good Friday my death I will take",
+              "zh": "在受难日，我将赴死"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第17节",
+          "lines": [
+            {
+              "original": "Upon Easter-day, mother, my rising shall be",
+              "zh": "母亲，在复活节，我将复活"
+            },
+            {
+              "original": "O the sun and the moon shall uprise with me",
+              "zh": "啊，太阳和月亮将与我一同升起"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第18节",
+          "lines": [
+            {
+              "original": "The people shall rejoice, and the birds they shall sing",
+              "zh": "人们将欢欣，鸟儿将歌唱"
+            },
+            {
+              "original": "To see the uprising of the heavenly king",
+              "zh": "看见天上君王的复活"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Old Blue": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Old Blue",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "老猎犬布鲁：人与狗的深情与天堂重逢",
+    "interpretation_zh": "这是美国南方流传的猎犬歌，19世纪密西西比河流域一带已有传唱。主人讲述老布鲁如何把负鼠赶上柿子树、如何吠叫报信，病死后以银锹挖墓、金链下葬，最后许愿到了天堂第一件事就是吹号唤布鲁。歌词朴素甚至滑稽，情感却真挚：对靠打猎谋生的人家，狗是伙伴也是家人。贝兹唱得轻快亲切，让这首小歌在满是悲剧的专辑里成为难得的暖意。",
+    "key_line_original": "I had a little dog and his name was Blue",
+    "key_line_zh": "我有一只小狗，它的名字叫布鲁",
+    "listening_note_zh": "听每节后“Old Blue”的呼唤如何从夸耀变成悼念；负鼠与柿子树的细节是南方乡村生活的写照。",
+    "sources": [
+      "https://digitalcollections.uark.edu/digital/collection/OzarkFolkSong/id/903/",
+      "https://balladofamerica.org/old-blue/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "美国传统猎犬歌，奥扎克等地民歌采集均有记录，版本众多，副歌形式各异。",
+      "verse_selection_note_zh": "译文依据阿肯色大学奥扎克民歌收藏1954年采集文本九节；贝兹版本节次与副歌形式可能不同。",
+      "source_url": "https://digitalcollections.uark.edu/digital/collection/OzarkFolkSong/id/903/",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I had a little dog and his name was Blue",
+              "zh": "我有一只小狗，它的名字叫布鲁"
+            },
+            {
+              "original": "I want to tell you what Blue could do",
+              "zh": "我想告诉你布鲁有多能干"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Every night just about dark",
+              "zh": "每天夜里，天刚黑时"
+            },
+            {
+              "original": "You'll hear Old Blue begin to bark",
+              "zh": "你就会听见老布鲁开始吠叫"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I lights my lantern and goes to see",
+              "zh": "我点起灯笼去查看"
+            },
+            {
+              "original": "He's got a possum up a 'simmon tree",
+              "zh": "它把一只负鼠赶上了柿子树"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I climbs right up and I fotch him down",
+              "zh": "我爬上树把负鼠抓下来"
+            },
+            {
+              "original": "I takes him home and bakes him brown",
+              "zh": "带回家烤得焦黄"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Early one morning Old Blue took sick",
+              "zh": "一天清晨，老布鲁病了"
+            },
+            {
+              "original": "I sent for the doctor to come right quick",
+              "zh": "我派人请医生快来"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "When the doctor come he come on a run",
+              "zh": "医生来时一路奔跑"
+            },
+            {
+              "original": "He say, Old Blue, your huntin's done",
+              "zh": "他说：老布鲁，你的打猎生涯结束了"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "When Old Blue died he died so hard",
+              "zh": "老布鲁死时，死得那样痛苦"
+            },
+            {
+              "original": "He dug little holes all over the yard",
+              "zh": "它在院子里刨出许多小坑"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "I dug his grave with a silver spade",
+              "zh": "我用银锹为它挖墓"
+            },
+            {
+              "original": "And let him down with a golden chain",
+              "zh": "用金链把它放下去"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第九节",
+          "lines": [
+            {
+              "original": "I'll clasp my heart and I'll cross my hands",
+              "zh": "我将双手交握、按住心口"
+            },
+            {
+              "original": "And pray to meet Blue in the Promised Land",
+              "zh": "祈祷在应许之地与布鲁重逢"
+            },
+            {
+              "original": "Old Blue, Old Blue",
+              "zh": "老布鲁，老布鲁"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Railroad Boy": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Railroad Boy",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "被抛弃的姑娘：遗书、雪白鸽子与为爱而死",
+    "interpretation_zh": "这首歌源于英美传统叙事歌《The Butcher's Boy》（屠夫的儿子），贝兹沿用Buell Kazee的文本，把男主角换成铁路少年。姑娘被恋人抛弃——他另有更富有的新欢——上楼写下遗书后自缢，父亲发现时只剩一封信：请把墓挖得宽而深，头脚立大理石碑，胸前放一只雪白鸽子，告诉世界她为爱而死。叙事冷峻克制，没有控诉，只有遗愿；贝兹的演唱让这份克制成为全专辑最令人心碎的时刻之一。",
+    "key_line_original": "To tell the world that I died of love",
+    "key_line_zh": "告诉世界，我为爱而死",
+    "listening_note_zh": "注意视角在姑娘、母亲、父亲之间的转换，以及遗书一段的平静语气；主题沉重，请量力聆听。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Butcher%27s_Boy_(folk_song)",
+      "http://bluegrassmessengers.com/butchers-boy--jane-goon-oh-1915-jaf-eddy-a.aspx"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "源于《The Butcher's Boy》一系，约1860年美国宽幅歌谣已有近乎相同的文本；贝兹题作Railroad Boy，男主角身份随版本变化。",
+      "verse_selection_note_zh": "译文依据1916年《Journal of American Folklore》所刊传统文本八节（屠夫版）；贝兹铁路版节次较少、个别词句不同，不声称逐节相同。",
+      "source_url": "http://bluegrassmessengers.com/butchers-boy--jane-goon-oh-1915-jaf-eddy-a.aspx",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "New Jersey city where I did dwell",
+              "zh": "我住在新泽西城"
+            },
+            {
+              "original": "A butcher's boy I loved so well",
+              "zh": "我深爱一个屠夫的儿子"
+            },
+            {
+              "original": "He courted me my heart away",
+              "zh": "他追求我，夺走了我的心"
+            },
+            {
+              "original": "And then with me he would not stay",
+              "zh": "然后却不肯与我相守"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "There is a man in this same town",
+              "zh": "在这同一座城里有个人"
+            },
+            {
+              "original": "Where my love goes and sits him down",
+              "zh": "我的爱人去他那里坐下"
+            },
+            {
+              "original": "And there he takes strange girls on his knee",
+              "zh": "在那里他让陌生的姑娘坐在膝上"
+            },
+            {
+              "original": "And tells to them what he did to me",
+              "zh": "把他对我做过的事告诉她们"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "It's grief and pain to tell you why",
+              "zh": "说出原因令人悲痛"
+            },
+            {
+              "original": "Because they had more gold than I",
+              "zh": "因为她们比我有更多的金子"
+            },
+            {
+              "original": "But in time of need she will be as poor as I",
+              "zh": "但到了困窘之时，她也会和我一样贫穷"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I went upstairs to make my bed",
+              "zh": "我上楼去铺床"
+            },
+            {
+              "original": "And nothing to my mother said",
+              "zh": "什么也没对母亲说"
+            },
+            {
+              "original": "My mother she came up to me",
+              "zh": "母亲上楼来到我身边"
+            },
+            {
+              "original": "Oh, what's the matter, my daughter dear?",
+              "zh": "啊，怎么了，我亲爱的女儿？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "O mother dear, it's grief and pain and sorrow, woe",
+              "zh": "啊亲爱的母亲，是悲伤、痛苦与哀愁"
+            },
+            {
+              "original": "Go get me a chair to sit me on",
+              "zh": "去给我拿把椅子让我坐下"
+            },
+            {
+              "original": "A pen and ink to write it down",
+              "zh": "拿笔和墨水让我写下来"
+            },
+            {
+              "original": "And every line she dropped a tear",
+              "zh": "她每写一行就落一滴泪"
+            },
+            {
+              "original": "Calling home her Willie dear",
+              "zh": "呼唤她亲爱的威利回家"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "And when her father he came home",
+              "zh": "当她父亲回到家"
+            },
+            {
+              "original": "He says: Where's my daughter gone?",
+              "zh": "他说：我的女儿去哪了？"
+            },
+            {
+              "original": "He went upstairs, the door he broke",
+              "zh": "他上楼去，撞开了门"
+            },
+            {
+              "original": "And there she hung upon a rope",
+              "zh": "她就吊在绳索上"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "He took his knife and cut her down",
+              "zh": "他拿刀把她放下来"
+            },
+            {
+              "original": "And in her breast these words he found",
+              "zh": "在她胸前发现这些话"
+            },
+            {
+              "original": "Oh! what a silly maid was I",
+              "zh": "啊！我是个多么愚蠢的姑娘"
+            },
+            {
+              "original": "To hang myself for a butcher's boy!",
+              "zh": "为一个屠夫的儿子上吊自尽！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "Go dig my grave both wide and deep",
+              "zh": "去把我的墓挖得宽而深"
+            },
+            {
+              "original": "Place marble stone at my head and feet",
+              "zh": "在我的头和脚边立大理石碑"
+            },
+            {
+              "original": "And on my breast a turtle dove",
+              "zh": "在我胸前放一只斑鸠"
+            },
+            {
+              "original": "To show this world that I died for love",
+              "zh": "向世界表明，我为爱而死"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-vol-2::Plaisir d'Amour": {
+    "album": "Joan Baez, Vol. 2",
+    "album_year": 1961,
+    "title": "Plaisir d'Amour",
+    "category": "A",
+    "songwriters": [
+      "Jean-Paul-Égide Martini",
+      "Jean-Pierre Claris de Florian"
+    ],
+    "language": "fr",
+    "theme_zh": "法语浪漫曲：爱的欢愉只一瞬，爱的悲伤却一生",
+    "interpretation_zh": "这首1784年的法语浪漫曲，词出自弗洛里安的小说《塞莱斯蒂娜》，马蒂尼谱曲，原题《牧羊人的浪漫曲》。歌者为负心的西尔维抛弃一切，她却另觅新欢；她曾以溪水为誓说永远爱他，如今水仍流淌，人却已变。副歌一句成为千古名言：爱的欢愉只持续一瞬，爱的悲伤却持续一生。贝兹以法语演唱收尾全辑，旋律后来被借用于流行歌《Can't Help Falling in Love》，听时可留意这条跨越两个世纪的旋律血脉。",
+    "key_line_original": "Plaisir d'amour ne dure qu'un moment",
+    "key_line_zh": "爱的欢愉只持续一瞬",
+    "listening_note_zh": "这是全辑唯一的法语歌；听副歌两次回来时语气的变化，并对照后来流行版本的同一旋律。",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Plaisir_d%27amour"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "1784年作品，词作者弗洛里安（1755–1794），曲作者马蒂尼（1741–1816），公有领域。",
+      "verse_selection_note_zh": "译文依据通行的法语公版文本两节加副歌；个别版本人称（我/你）有异文。",
+      "source_url": "https://fr.wikipedia.org/wiki/Plaisir_d%27amour",
+      "sections": [
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Plaisir d'amour ne dure qu'un moment",
+              "zh": "爱的欢愉只持续一瞬"
+            },
+            {
+              "original": "Chagrin d'amour dure toute la vie",
+              "zh": "爱的悲伤却持续一生"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "J'ai tout quitté pour l'ingrate Sylvie",
+              "zh": "我为负心的西尔维抛弃了一切"
+            },
+            {
+              "original": "Elle me quitte et prend un autre amant",
+              "zh": "她离开我，另觅新欢"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌再现",
+          "lines": [
+            {
+              "original": "Plaisir d'amour ne dure qu'un moment",
+              "zh": "爱的欢愉只持续一瞬"
+            },
+            {
+              "original": "Chagrin d'amour dure toute la vie",
+              "zh": "爱的悲伤却持续一生"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Tant que cette eau coulera doucement",
+              "zh": "只要这水还静静流淌"
+            },
+            {
+              "original": "Vers ce ruisseau qui borde la prairie",
+              "zh": "流向草地边的那条小溪"
+            },
+            {
+              "original": "Je t'aimerai, me répétait Sylvie",
+              "zh": "我会爱你，西尔维曾反复对我说"
+            },
+            {
+              "original": "L'eau coule encore, elle a changé pourtant",
+              "zh": "水仍在流淌，她却已经变了心"
+            }
+          ]
+        },
+        {
+          "heading_zh": "结尾副歌",
+          "lines": [
+            {
+              "original": "Plaisir d'amour ne dure qu'un moment",
+              "zh": "爱的欢愉只持续一瞬"
+            },
+            {
+              "original": "Chagrin d'amour dure toute la vie",
+              "zh": "爱的悲伤却持续一生"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-5::There but for Fortune": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "There but for Fortune",
+    "category": "C",
+    "songwriters": [
+      "Phil Ochs"
+    ],
+    "language": "en",
+    "theme_zh": "命运与同情：若非际遇不同，你我也可能落到同样境地",
+    "interpretation_zh": "Phil Ochs写于1963年前后的这首歌，是贝兹早期最著名的当代作品之一，单曲曾进入美国与英国榜单。它不用说教口吻，而是逐一请听者看监狱、流浪者、醉汉与战火废墟，再把判断收回到一句谦卑的自省：人与人的差别常常只隔着一层运气。贝兹清亮而克制的演唱，让同情不流于怜悯，而成为对自身位置的清醒认识，也为整张专辑定下基调。",
+    "key_line_original": "There, but for fortune, go you or I",
+    "key_line_zh": "若不是命运眷顾，落到那地步的便是你或我",
+    "listening_note_zh": "注意每段结尾同一句的回落，最后一段由“你或我”变成“你和我”，视野从个人扩大到整个国家。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://www.shazam.com/song/713902219/there-but-for-fortune"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者请人去看监狱与牢房，看那个生命已经枯萎的囚犯；她说自己能举出许多理由说明，换作命运稍有不同，站在那里的可能就是你我。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "画面转到小巷与火车旁，流浪者在雨中露宿。贫困不再是抽象概念，而是一个具体的人；歌者再次提醒，安全与体面并不全靠个人努力得来。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "地板上的威士忌污渍与踉跄走出酒馆的醉汉，成为第三个例子。成瘾与堕落被写得平静，没有猎奇，也没有居高临下的责备。"
+      },
+      {
+        "label_zh": "第四段",
+        "meaning_zh": "最后她把目光投向遭受轰炸的国家与曾经高耸建筑的废墟，称呼对象也从年轻人变成年轻的土地：战争的受害者同样可能是我们。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez版）",
+      "url": "https://www.shazam.com/song/713902219/there-but-for-fortune",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez版（页面标注收录于The First 10 Years）",
+      "language": "en",
+      "notes": "已实际打开验证标题、演唱者、作者与完整歌词。"
+    }
+  },
+  "joan-baez-5::Stewball": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "Stewball",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "Ralph Rinzler",
+      "Bob Yellin",
+      "John Herald"
+    ],
+    "language": "en",
+    "theme_zh": "赛马叙事歌：不被看好的马赢下比赛，赌徒追悔莫及",
+    "interpretation_zh": "Stewball源于18世纪英国赛马Skewball的叙事歌传统，美国版本经Woody Guthrie、Greenbriar Boys等流传，专辑署名Greenbriar Boys成员，现代编配权利未清，故按受保护处理。贝兹版视角与Peter, Paul and Mary版不同：叙述者更像亲自骑过这匹马、劝赌徒下注的人。歌曲表面写赛马与赌博，内里是对忠诚、眼光与错失机会的民间式感叹。",
+    "key_line_original": "But you never will lose, boys, on my noble Stewball",
+    "key_line_zh": "但小伙子们，押在我高贵的Stewball身上，你们绝不会输",
+    "listening_note_zh": "听她如何用明快的节奏讲故事；后段转调时，比赛结果与灰母马的命运同时揭晓，情绪由兴奋转为惋惜。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikipedia.org/wiki/Stewball"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者介绍Stewball：一匹抬头挺胸的好马，额前鬃毛细如丝线，银色与金色的装具显示它非同寻常，鞍具的价值更难以估量。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她说自己曾骑它走遍英格兰与西班牙，从未输过、总是获胜，于是劝各地的赌徒不要把钱押在那匹小灰母马身上。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "她预言灰母马很可能失蹄跌倒，而押Stewball的人不会输。重复的劝告像赛场边老手的耳语，带着十足把握。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "赛场挤满人群，投注却一边倒地压在灰母马身上。猫头鹰鸣叫、斑鸠哀鸣，远离家乡的穷小子意识到自己押错了对象。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "比赛过半，灰母马果然跌倒，Stewball昂首走在所有马前面。灰母马虽有一颗金子般的心，却倒在内场，只剩故事被人传唱。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null
+  },
+  "joan-baez-5::It Ain't Me Babe": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "It Ain't Me Babe",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "拒绝成为对方理想中的恋人：清醒而温和的告别",
+    "interpretation_zh": "这是Bob Dylan 1964年的作品，贝兹同年收入本专辑。歌中的拒绝不是愤怒的驱逐，而是一次坦白：对方想要的是永不软弱、永远守护、随时回应的人，而歌者承认自己做不到。与上一首John Jacob Niles的《Go 'Way from My Window》相邻收录也很有意味——Dylan的开篇正呼应了那首老歌。贝兹以女性声音唱出这份拒绝，显得格外从容坚定。",
+    "key_line_original": "It ain't me you're lookin' for, babe",
+    "key_line_zh": "亲爱的，你要找的那个人不是我",
+    "listening_note_zh": "注意副歌三声否定的递进：不是决裂的喊叫，而是把话说清后轻轻关门。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://www.bobdylan.com/songs/it-aint-me-babe/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者请对方离开自己的窗前，按自己的速度走，并直言自己不是对方想要、也不是对方需要的人。对方寻找的是永远坚强、能无条件保护与辩护、为她打开每一扇门的人。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌用反复的否定收束：那个人不是我，你要找的不是我。拒绝说得干脆，却没有贬低对方的渴望。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她劝对方轻步离开，不要站在危险的边缘，因为自己只会让对方失望。对方想要永不分离、为她闭上眼睛与心、甚至为她而死的人。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "最后她请对方融回夜色，说自己内心如石头、没有什么在动，而且并不孤单。对方想要随时扶起她、不断采花、随叫随到、一生相守的恋人，而她再次说：不是我。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan官方站，原作者版）",
+      "url": "https://www.bobdylan.com/songs/it-aint-me-babe/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan原作者版",
+      "language": "en",
+      "notes": "已实际打开验证标题与完整歌词；贝兹版词句与原版基本一致。"
+    }
+  },
+  "joan-baez-5::The Death of Queen Jane": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "The Death of Queen Jane",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "传统叙事歌（Child 170）：王后难产，以命换子",
+    "interpretation_zh": "这首传统叙事歌通常被认为写英格兰王后Jane Seymour，她1537年生下后来的Edward VI，十二天后病逝；歌中剖腹取子的情节是民间传说，与史实不同。Child收录了二十个版本，细节互有出入，但核心一致：王后难产多日，恳求剖开身体救孩子，众人拒绝，最终孩子得救、王后去世。贝兹的演唱庄重克制，让宫廷悲剧带着民间哀歌的质朴。",
+    "key_line_original": "To rip up my two sides and save my babie",
+    "key_line_zh": "剖开我的两肋，救救我的孩子",
+    "listening_note_zh": "听叙事如何靠对话推进：王后的请求一次次被拒绝，紧张感在重复中累积。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikipedia.org/wiki/The_Death_of_Queen_Jane"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Child叙事歌第170号，底层为公有领域传统文本。所指王后一般认为是亨利八世的第三任王后Jane Seymour；史实中她自然分娩后因发热去世，歌中的剖腹情节属民间传说。",
+      "verse_selection_note_zh": "译的是Child 170B版标准公版全文（原拼写保留）。贝兹录音的实际选段与措辞可能与此版本不同，上线前建议对照录音核对；传统歌版本众多，此处不声称与贝兹演唱逐句一致。",
+      "source_url": "https://en.wikipedia.org/wiki/The_Death_of_Queen_Jane",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Queen Jeanie, Queen Jeanie, traveld six weeks and more,",
+              "zh": "珍妮王后，珍妮王后，难产了六个多星期，"
+            },
+            {
+              "original": "Till women and midwives had quite gien her oer:",
+              "zh": "直到妇人与助产婆都已对她束手无策："
+            },
+            {
+              "original": "O if ye were women as women should be,",
+              "zh": "啊，你们若是尽职的妇人，"
+            },
+            {
+              "original": "Ye would send for a doctor, a doctor to me.'",
+              "zh": "就会替我去请一位医生来。'"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "The doctor was called for and set by her bedside:",
+              "zh": "医生被请来了，坐在她的床边："
+            },
+            {
+              "original": "'What aileth thee, my ladie, thine eyes seem so red?'",
+              "zh": "'夫人，您怎么了？您的眼睛为何这样红？'"
+            },
+            {
+              "original": "'O doctor, O doctor, will ye do this for me,",
+              "zh": "'啊医生，医生，您能为我做这件事吗，"
+            },
+            {
+              "original": "To rip up my two sides and save my babie?'",
+              "zh": "剖开我的两肋，救救我的孩子？'"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "'Queen Jeanie, Queen Jeanie, that's the thing I'll neer do,",
+              "zh": "'珍妮王后，珍妮王后，这件事我绝不能做，"
+            },
+            {
+              "original": "To rip up your two sides to save your babie:'",
+              "zh": "剖开您的两肋去救您的孩子：'"
+            },
+            {
+              "original": "Queen Jeanie, Queen Jeanie, traveld six weeks and more,",
+              "zh": "珍妮王后，珍妮王后，难产了六个多星期，"
+            },
+            {
+              "original": "Till women and midwives had quite gien her oer.",
+              "zh": "直到妇人与助产婆都已对她束手无策。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "'O if you were doctors as doctors should be,",
+              "zh": "'啊，你们若是尽职的医生，"
+            },
+            {
+              "original": "Ye would send for King Henry, King Henry to me:'",
+              "zh": "就会替我去请亨利王，请亨利王到我身边来：'"
+            },
+            {
+              "original": "King Henry was called for and sat by her bedside,",
+              "zh": "亨利王被请来了，坐在她的床边，"
+            },
+            {
+              "original": "'What aileth thee, Jeanie? what aileth my bride?'",
+              "zh": "'珍妮，你怎么了？我的新娘，你怎么了？'"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "'King Henry, King Henry, will you do this for me,",
+              "zh": "'亨利王，亨利王，你能为我做这件事吗，"
+            },
+            {
+              "original": "To rip up my two sides, and save my babie?'",
+              "zh": "剖开我的两肋，救救我的孩子？'"
+            },
+            {
+              "original": "'Queen Jeanie, Queen Jeanie, that's what I'll never do,",
+              "zh": "'珍妮王后，珍妮王后，这件事我绝不能做，"
+            },
+            {
+              "original": "To rip up your two sides to save your babie.'",
+              "zh": "剖开你的两肋去救你的孩子。'"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "But with sighing and sobbing she's fallen in a swoon,",
+              "zh": "但她叹息着、抽泣着，昏厥了过去，"
+            },
+            {
+              "original": "Her side it was ript up, and her babie was found;",
+              "zh": "她的身侧被剖开，孩子被取了出来；"
+            },
+            {
+              "original": "At this bonnie babie's christning there was meikle joy and mirth,",
+              "zh": "这漂亮孩子的洗礼上满是欢乐与笑声，"
+            },
+            {
+              "original": "But bonnie Queen Jeanie lies cold in the earth.",
+              "zh": "但美丽的珍妮王后已冰冷地躺在土中。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "Six and six coaches, and six and six more,",
+              "zh": "六辆又六辆马车，六辆又六辆马车，"
+            },
+            {
+              "original": "And royal King Henry went mourning before;",
+              "zh": "尊贵的亨利王走在前面哀悼；"
+            },
+            {
+              "original": "O two and two gentlemen carried her away,",
+              "zh": "啊，绅士们两人一组抬走了她，"
+            },
+            {
+              "original": "But royal King Henry went weeping away.",
+              "zh": "而尊贵的亨利王哭泣着离去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "O black were their stockings, and black were their bands,",
+              "zh": "啊，他们的长袜是黑的，他们的饰带是黑的，"
+            },
+            {
+              "original": "And black were the weapons they held in their hands;",
+              "zh": "他们手中的武器也是黑的；"
+            },
+            {
+              "original": "O black were their mufflers, and black were their shoes,",
+              "zh": "啊，他们的围巾是黑的，他们的鞋子是黑的，"
+            },
+            {
+              "original": "And black were the chevrons they drew on their luves.",
+              "zh": "他们手套上绣的纹章也是黑的。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第九节",
+          "lines": [
+            {
+              "original": "They mourned in the kitchen, and the mourned in the ha,",
+              "zh": "他们在厨房里哀悼，他们在大厅里哀悼，"
+            },
+            {
+              "original": "But royal King Henry mourned langest of a':",
+              "zh": "但尊贵的亨利王哀悼得最久："
+            },
+            {
+              "original": "Farewell to fair England, farewell for evermore!",
+              "zh": "永别了，美丽的英格兰，永别了！"
+            },
+            {
+              "original": "For the fair flower of England will never shine more.",
+              "zh": "因为英格兰美丽的花朵再也不会绽放光芒。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-5::Bachianas Brasileiras No. 5: Aria": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "Bachianas Brasileiras No. 5: Aria",
+    "category": "B",
+    "songwriters": [
+      "Heitor Villa-Lobos",
+      "Ruth Valadares Corrêa"
+    ],
+    "language": "pt",
+    "theme_zh": "巴西古典咏叹调：月色、晚云与如歌的人声",
+    "interpretation_zh": "这是巴西作曲家Villa-Lobos 1938年为女高音与八把大提琴写的名作，贝兹只唱第一乐章《咏叹调》。结构是典型的A-B-A：首尾是无词的人声哼唱（vocalise），人声像一件乐器在长线条上滑行；中间段才唱出Ruth Valadares Corrêa的葡萄牙语诗，写粉色晚云、冉冉升起的月亮与醒来的思念（saudade）。贝兹以民谣歌手的嗓音挑战古典曲目，是本专辑最出人意料的一步。",
+    "key_line_original": "A cruel saudade que ri e chora",
+    "key_line_zh": "那又笑又哭的、残酷的思念",
+    "listening_note_zh": "先放下歌词，听无词段落中人声与大提琴的对话；中间有词段出现时，画面感会突然变得具体。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://www.shazam.com/song/712172249/bachianas-brasileiras-no-5",
+      "https://naxos.com/sungtext/pdf/557827_sung_texts_english.pdf"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "无词段落（开头）",
+        "meaning_zh": "没有歌词：贝兹以哼唱唱出悠长的旋律，人声被当作乐器使用，营造黄昏将至、云层舒展的氛围。这一段不需要理解词义，听音色与气息即可。"
+      },
+      {
+        "label_zh": "有词段落（中间）",
+        "meaning_zh": "葡萄牙语诗描绘傍晚：缓慢透明的粉色云朵飘过天空，月亮温柔地升起，像一位羞怯的少女装扮晚空；大自然向天地呼喊，鸟儿停下悲鸣，海面映出月光，而柔和的月色唤醒了那又笑又哭的思念。"
+      },
+      {
+        "label_zh": "无词段落（结尾）",
+        "meaning_zh": "歌词退去，人声回到哼唱，旋律再现并渐渐收束，像月亮升起后夜色重新安静下来。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整葡萄牙语歌词（Shazam，Joan Baez版；仅有词段）",
+      "url": "https://www.shazam.com/song/712172249/bachianas-brasileiras-no-5",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez版",
+      "language": "pt",
+      "notes": "已实际打开验证标题、演唱者与葡萄牙语歌词；首尾无词哼唱段本无歌词，页面未呈现，属正常。"
+    }
+  },
+  "joan-baez-5::Go 'Way from My Window": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "Go 'Way from My Window",
+    "category": "D",
+    "songwriters": [
+      "John Jacob Niles"
+    ],
+    "language": "en",
+    "theme_zh": "诀别歌：请你离开我的窗前，别再打扰我",
+    "interpretation_zh": "John Jacob Niles十六岁时写下这首歌，据他自述灵感来自1908年听一位掘沟工人哼唱的片段，后来整理成四段；首刊年份未完全核实，故按受保护处理。歌中人一面决绝地请旧情人离开，一面承认自己忘不了真爱，这种口是心非正是它动人的地方。Dylan的《It Ain't Me Babe》开篇借用了它的第一句，两首在本专辑中遥相呼应。",
+    "key_line_original": "Go 'way from my window, go 'way from my door",
+    "key_line_zh": "离开我的窗前，离开我的门前",
+    "listening_note_zh": "只有两分多钟，听她如何把重复的驱赶唱得既坚决又心碎。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikipedia.org/wiki/John_Jacob_Niles"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者请对方离开自己的窗前、门前与床边，不要再来打扰；同一句驱赶反复出现，像下定决心后仍需不断说服自己。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她说要去告诉所有兄弟姐妹，自己心碎的原因全在于对方——诀别不只是私事，还要向家人交代。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "她愿意归还信件与戒指，却坦承只要歌鸟还在唱，自己就忘不了这份真爱。决绝的外表下，留恋一览无余。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "开头的话再次响起：离开我的窗前，别再打扰我。重复让告别显得既是命令，也是自我提醒。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null
+  },
+  "joan-baez-5::I Still Miss Someone": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "I Still Miss Someone",
+    "category": "C",
+    "songwriters": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+    ],
+    "language": "en",
+    "theme_zh": "乡村情歌：热闹散场后，仍想念那个人",
+    "interpretation_zh": "Johnny Cash与侄子Roy Cash Jr.合写的这首歌1958年问世，是乡村音乐的经典曲目。歌词极简：门前落叶、冷风、成双的恋人、派对的暗角，最后都落到一句“我仍想念某个人”。贝兹把男性叙述者的歌唱成自己的心事，蓝眼睛的意象因此更显柔软。她后来与Cash的友谊与合作，也让这首早期翻唱多了一层缘分。",
+    "key_line_original": "And I still miss someone",
+    "key_line_zh": "而我仍想念着某个人",
+    "listening_note_zh": "注意副歌中“蓝眼睛”出现时旋律的打开——全歌的情感都在那一刻涌出。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://www.shazam.com/song/193069646/i-still-miss-someone-live"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "门前落叶纷飞，冷冽的野风将至，恋人们成双走过，而歌者仍想念着某个人。季节与人群都成了孤单的衬托。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她去参加派对想找点乐子，却只找到一个昏暗的角落，因为心里仍装着那个人。热闹反而放大了缺席。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她始终忘不了那双蓝眼睛，仿佛到处都能看见；她想念曾经拥抱自己的臂弯，想念爱意尚存的时光，也猜测对方是否为离开而后悔。她相信某处会有属于自己的人，但此刻仍在想念。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Johnny Cash原唱版）",
+      "url": "https://www.shazam.com/song/193069646/i-still-miss-someone-live",
+      "provider": "Shazam (Apple)",
+      "version": "Johnny Cash现场版（原作者）",
+      "language": "en",
+      "notes": "已实际打开验证标题、演唱者、作者与完整歌词；未找到可信的贝兹版歌词页，故链原作者版，词句基本一致。"
+    }
+  },
+  "joan-baez-5::When You Hear Them Cuckoos Hollerin'": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "When You Hear Them Cuckoos Hollerin'",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "传统民歌：杜鹃叫预示下雨，猫头鹰叫预示死亡",
+    "interpretation_zh": "这首传统歌属于英美“杜鹃歌”大家族：英国源头是18世纪末至19世纪初的歌谣小册，美国版本衍生出许多漂浮段落。贝兹版以民间预兆为核心——听见杜鹃叫是将要下雨的征兆，听见猫头鹰叫则有人将要死去，中间穿插上山看情人、不再回家的段落。北美民间确有把黄嘴杜鹃叫作“雨鸦”、认为其鸣叫预示下雨的说法。她的演唱带着山野气息，副歌的重复像鸟鸣本身。",
+    "key_line_original": "When you hear them cuckoos hollerin'",
+    "key_line_zh": "当你听见那些杜鹃在叫",
+    "listening_note_zh": "副歌的重复本身就是拟声：听她如何用节奏模仿鸟鸣的催促感。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://cdss.org/publications/listen/song-of-the-month/august-2024-the-cuckoo/",
+      "https://en.wikipedia.org/wiki/The_Cuckoo_(song)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "英美传统“杜鹃歌”（Roud 413）家族的一员，底层为公有领域。贝兹版标题句写民间预兆：杜鹃叫预示下雨、猫头鹰叫预示有人死去。",
+      "verse_selection_note_zh": "传统歌无固定文本，各版本段落互不相同。以下译的是Country Dance & Song Society刊载的Clarence Ashley美国传统版本全文，与贝兹录音的选段（预兆副歌、上山看情人等）并不完全相同；此处作为同族传统文本的完整翻译呈现，不声称与贝兹演唱逐句一致，上线前建议对照录音另行核对贝兹版段落。",
+      "source_url": "https://cdss.org/publications/listen/song-of-the-month/august-2024-the-cuckoo/",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Gonna build me a log cabin",
+              "zh": "我要给自己盖一间小木屋，"
+            },
+            {
+              "original": "On a mountain so high,",
+              "zh": "盖在高高的山上，"
+            },
+            {
+              "original": "So I can see Willie",
+              "zh": "这样我就能看见威利"
+            },
+            {
+              "original": "As he goes on by.",
+              "zh": "从山下走过。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Oh, the coo-coo is a pretty bird,",
+              "zh": "啊，杜鹃是只美丽的鸟，"
+            },
+            {
+              "original": "She warbles as she flies.",
+              "zh": "她一边飞一边婉转歌唱。"
+            },
+            {
+              "original": "She never hollers coo-coo",
+              "zh": "她从不叫“咕咕”，"
+            },
+            {
+              "original": "Till the fourth day of July.",
+              "zh": "直到七月四日那一天。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I've played cards in England,",
+              "zh": "我在英格兰打过牌，"
+            },
+            {
+              "original": "I've played cards in Spain;",
+              "zh": "我在西班牙打过牌；"
+            },
+            {
+              "original": "I'll bet you ten dollars",
+              "zh": "我跟你赌十美元，"
+            },
+            {
+              "original": "I beat you next game.",
+              "zh": "下一局我一定赢你。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Jack-a-Diamonds, Jack-a-Diamonds,",
+              "zh": "方块杰克，方块杰克，"
+            },
+            {
+              "original": "I've known you from old;",
+              "zh": "我早就认识你了；"
+            },
+            {
+              "original": "Now, you've robbed my poor pocket",
+              "zh": "如今你掏空了我可怜的口袋，"
+            },
+            {
+              "original": "Of my silver and my gold.",
+              "zh": "抢走了我的银子和金子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节（第三节再现）",
+          "lines": [
+            {
+              "original": "I've played cards in England,",
+              "zh": "我在英格兰打过牌，"
+            },
+            {
+              "original": "I've played cards in Spain;",
+              "zh": "我在西班牙打过牌；"
+            },
+            {
+              "original": "I'll bet you ten dollars",
+              "zh": "我跟你赌十美元，"
+            },
+            {
+              "original": "I beat you next game.",
+              "zh": "下一局我一定赢你。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节（第二节再现）",
+          "lines": [
+            {
+              "original": "Oh, the coo-coo is a pretty bird",
+              "zh": "啊，杜鹃是只美丽的鸟，"
+            },
+            {
+              "original": "She warbles as she flies",
+              "zh": "她一边飞一边婉转歌唱。"
+            },
+            {
+              "original": "She never hollers coo-coo",
+              "zh": "她从不叫“咕咕”，"
+            },
+            {
+              "original": "Till the fourth day of July.",
+              "zh": "直到七月四日那一天。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "joan-baez-5::Birmingham Sunday": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "Birmingham Sunday",
+    "category": "B",
+    "songwriters": [
+      "Richard Fariña"
+    ],
+    "language": "en",
+    "theme_zh": "纪念1963年伯明翰教堂爆炸案中逝去的四个女孩",
+    "interpretation_zh": "1963年9月15日，阿拉巴马州伯明翰第十六街浸信会教堂遭种族主义者放置炸弹爆炸，四名非裔女孩——Addie Mae Collins、Denise McNair、Cynthia Wesley与Carol Robertson——不幸遇难。Richard Fariña为此写下这首歌，贝兹1964年的演唱后来被Spike Lee用作纪录片《4 Little Girls》的主题。歌曲以数数的方式逐一点名，用唱诗班仍在歌唱自由作结尾，让哀悼与坚持并存。聆听时请以纪念的心情对待这段历史。",
+    "key_line_original": "And the choir kept singing of freedom",
+    "key_line_zh": "而唱诗班仍在歌唱自由",
+    "listening_note_zh": "每段结尾同一句的重复，是全歌的脊梁：暴行之后，歌声没有停下。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://www.shazam.com/song/712172425/birmingham-sunday",
+      "https://en.wikipedia.org/wiki/Birmingham_Sunday"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者请听者靠近身边，她要轻声唱一首不会伤害任何人的歌：在伯明翰的那个星期日，鲜血如酒流淌，而唱诗班仍在歌唱自由。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "寒冷的秋日清晨不见阳光，Addie Mae Collins成为第一个名字；在那座老浸信会教堂里，本没有逃跑的理由，唱诗班仍在歌唱自由。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "乌云密布，秋风吹起，Denise McNair使数目变成二；死亡的猎鹰是她们认识的生灵，唱诗班仍在歌唱自由。"
+      },
+      {
+        "label_zh": "第四段",
+        "meaning_zh": "教堂里挤满了人，无人能看见Cynthia Wesley是第三个；她的祈祷与心意足以令你我羞愧，唱诗班仍在歌唱自由。"
+      },
+      {
+        "label_zh": "第五段",
+        "meaning_zh": "年幼的Carol Robertson走进门，凶手给她的号码是四；她只求一份祝福，别无所求，唱诗班仍在歌唱自由。"
+      },
+      {
+        "label_zh": "第六段",
+        "meaning_zh": "那个星期日，一声巨响震动大地，全世界的人都回过头来，因为无人记得更怯懦的声音；唱诗班仍在歌唱自由。"
+      },
+      {
+        "label_zh": "第七段",
+        "meaning_zh": "林中的人曾以谜语问歌者：蓝海里长多少黑莓？她含泪反问：森林里有多少艘黑船？荒诞的问题映照出无法用常理解释的罪行。"
+      },
+      {
+        "label_zh": "第八段",
+        "meaning_zh": "星期日来过又过去，歌者能做的只是再唱这首歌，唱得轻柔、不伤害任何人，而唱诗班仍在歌唱自由。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez版）",
+      "url": "https://www.shazam.com/song/712172425/birmingham-sunday",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez版",
+      "language": "en",
+      "notes": "已实际打开验证标题、演唱者与八段完整歌词。"
+    }
+  },
+  "joan-baez-5::So We'll Go No More A-Roving": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "So We'll Go No More A-Roving",
+    "category": "D",
+    "songwriters": [
+      "Lord Byron",
+      "Richard Dyer-Bennet"
+    ],
+    "language": "en",
+    "theme_zh": "拜伦诗篇：心仍年轻，身体却需要休息",
+    "interpretation_zh": "歌词来自拜伦1817年写给Thomas Moore的信中诗篇，拜伦时年二十九岁，自嘲放纵的生活已使自己疲惫。诗本身早已进入公有领域，但贝兹唱的是Richard Dyer-Bennet 1955年的谱曲版本（词句略有改动），该谱曲仍受保护，故本站按受保护处理，只作逐段大意。短短一分多钟里，贝兹把“不再夜游”的决定唱得既洒脱又惆怅，是专辑中最轻盈的一首告别。",
+    "key_line_original": "And love itself must rest",
+    "key_line_zh": "而爱本身也需要休息",
+    "listening_note_zh": "全歌只有三小节，听她如何在月光意象中把疲惫唱成一种体面的收场。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikipedia.org/wiki/So,_we%27ll_go_no_more_a_roving"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者说，我们不再在深夜里四处游荡了，尽管心依然多情、月亮依然明亮。欲望未减，决定却已作出。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她用剑与鞘作比：剑会磨穿鞘，灵魂会磨穿胸膛，心必须停下来呼吸，连爱本身也需要休息。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "夜晚本是为爱而设，白昼又回来得太快；但即便如此，我们也不再借着月光去游荡了。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "拜伦原诗全文（公有领域，Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/So,_we%27ll_go_no_more_a_roving",
+      "provider": "Wikipedia",
+      "version": "拜伦原诗文本（非Dyer-Bennet谱曲版歌词页）",
+      "language": "en",
+      "notes": "已实际打开验证：页面给出拜伦原诗三节全文并说明Dyer-Bennet谱曲词句略有改动。链接为公版诗文本，不冒充受保护谱曲版的歌词页。"
+    }
+  },
+  "joan-baez-5::O'Cangaceiro": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "O'Cangaceiro",
+    "category": "C",
+    "songwriters": [
+      "Alfredo Ricardo do Nascimento",
+      "Zé do Norte"
+    ],
+    "language": "pt",
+    "theme_zh": "巴西东北部匪帮之歌：《编织蕾丝的女人》",
+    "interpretation_zh": "这首歌原名《Mulher Rendeira》（编织蕾丝的女人），与巴西东北部传奇匪首Lampião及其cangaceiros匪帮有关，Zé do Norte将其改编用于1953年获戛纳大奖的电影《O Cangaceiro》，成为国际知名的巴西旋律；专辑署名为Alfredo Ricardo do Nascimento，即Zé do Norte本人。贝兹以葡萄牙语演唱，节奏明快，副歌反复呼唤编织蕾丝的女人，歌词带有东北部民间歌谣的质朴与挑逗。署名与来源说法不一，此处按专辑署名并注明原名。",
+    "key_line_original": "Olê, mulher rendeira",
+    "key_line_zh": "哦，编织蕾丝的女人",
+    "listening_note_zh": "听副歌呼唤式的重复与吉他节奏——这是全专辑最具舞曲感的一首。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikipedia.org/wiki/Lampião",
+      "https://www.allmusic.com/artist/z%C3%A9-do-norte-mn0001775156"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "歌者反复呼唤编织蕾丝的女人，语气亲昵而热烈，副歌的重复像民间舞曲的口号，把听众带进巴西东北部的集市与节庆气氛。"
+      },
+      {
+        "label_zh": "主歌",
+        "meaning_zh": "主歌以民间歌谣的方式表达倾慕与相邀，意象来自日常生活与手工劳作；蕾丝编织既是女子的手艺，也成为歌者借以接近她的由头。"
+      },
+      {
+        "label_zh": "整体",
+        "meaning_zh": "全歌结构简单、靠副歌推进，重点不在叙事而在节奏与呼唤感；贝兹的葡语发音与轻快的吉他，让这首匪帮之歌显得明亮而非凶悍。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null
+  },
+  "joan-baez-5::The Unquiet Grave": {
+    "album": "Joan Baez/5",
+    "album_year": 1964,
+    "title": "The Unquiet Grave",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "传统叙事歌（Child 78）：墓前守候一年零一天",
+    "interpretation_zh": "Child叙事歌第78号，又名《Cold Blows the Wind》，是英美传统中最动人的哀歌之一：恋人在墓前守候一年零一天，亡者终于开口，请生者不要再哭泣、让自己安睡；生者只求一吻，亡者警告说自己的嘴唇冰冷如泥土，吻了便命不久长。不同版本中逝者性别互换，结尾也有花朵凋零、等待春回等变体。贝兹以它为专辑收尾，哀伤而宁静。",
+    "key_line_original": "One only kiss from your lily-white lips",
+    "key_line_zh": "只要你百合般洁白嘴唇的一个吻",
+    "listening_note_zh": "听对话的推进：守候、亡者开口、求吻、警告——每一节都把生死之隔写得更清楚。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Baez/5",
+      "https://en.wikisource.org/wiki/Page:Folk_Songs_from_Somerset.djvu/40",
+      "https://archive.sacred-texts.com/neu/eng/child/ch078.htm"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "Child叙事歌第78号，底层为公有领域传统文本。生者在恋人墓前守候一年零一天，亡者开口请其离去，生者求一吻而被警告。",
+      "verse_selection_note_zh": "译的是《Folk Songs from Somerset》所载版本全文（逝者为女性）。贝兹录音的版本中逝者性别与选段可能不同，Child各版本亦互有出入；此处不声称与贝兹演唱逐句一致，上线前建议对照录音核对。",
+      "source_url": "https://en.wikisource.org/wiki/Page:Folk_Songs_from_Somerset.djvu/40",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Cold blows the wind to my true love,",
+              "zh": "寒风吹向我的真爱，"
+            },
+            {
+              "original": "And gently drops the rain.",
+              "zh": "雨点轻轻落下。"
+            },
+            {
+              "original": "I never had but one sweetheart,",
+              "zh": "我一生只有一个恋人，"
+            },
+            {
+              "original": "And in greenwood she lies slain.",
+              "zh": "她被杀害，躺在绿林之中。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I'll do as much for my sweetheart",
+              "zh": "我要为我的恋人做尽我所能，"
+            },
+            {
+              "original": "As any young man may;",
+              "zh": "如任何年轻人所能做的那样；"
+            },
+            {
+              "original": "I'll sit and mourn all on her grave,",
+              "zh": "我要坐在她的坟墓上哀悼，"
+            },
+            {
+              "original": "A twelvemonth and a day.",
+              "zh": "整整一年零一天。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "The twelvemonth and the day was past,",
+              "zh": "一年零一天过去了，"
+            },
+            {
+              "original": "The ghost began to speak:",
+              "zh": "亡魂开始说话："
+            },
+            {
+              "original": "What make you, sitting upon my grave,",
+              "zh": "你为何坐在我的坟墓上，"
+            },
+            {
+              "original": "And will not let me sleep?",
+              "zh": "不让我安睡？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "What is it that you want of me,",
+              "zh": "你想要我什么，"
+            },
+            {
+              "original": "And will not let me sleep?",
+              "zh": "为何不让我安睡？"
+            },
+            {
+              "original": "Your salted tears they trickle down",
+              "zh": "你咸涩的泪水滴落下来，"
+            },
+            {
+              "original": "And wet my winding sheet.",
+              "zh": "打湿了我的裹尸布。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "What dost thou want of me, true heart,",
+              "zh": "真心的人，你想要我什么，"
+            },
+            {
+              "original": "Of me what dost thou crave?",
+              "zh": "你向我求什么？"
+            },
+            {
+              "original": "One only kiss from your lily-white lips,",
+              "zh": "只要你百合般洁白嘴唇的一个吻，"
+            },
+            {
+              "original": "Then I'll go from your grave.",
+              "zh": "然后我就离开你的坟墓。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "My lips are cold as clay, sweetheart,",
+              "zh": "我的嘴唇冰冷如泥土，亲爱的，"
+            },
+            {
+              "original": "My breath smells earthy and strong,",
+              "zh": "我的气息带着浓重的土腥，"
+            },
+            {
+              "original": "And if you kiss my lily-white lips",
+              "zh": "你若吻我百合般洁白的嘴唇，"
+            },
+            {
+              "original": "Your time will not be long.",
+              "zh": "你的时日便不会长久。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第七节",
+          "lines": [
+            {
+              "original": "My time be short, my time be long,",
+              "zh": "我的时日无论短暂还是长久，"
+            },
+            {
+              "original": "To-morrow or to-day,",
+              "zh": "无论是明天还是今天，"
+            },
+            {
+              "original": "May Christ in Heaven have all my soul-",
+              "zh": "愿天上的基督收纳我的灵魂——"
+            },
+            {
+              "original": "But I'll kiss your lips of clay.",
+              "zh": "但我仍要吻你泥土般的嘴唇。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第八节",
+          "lines": [
+            {
+              "original": "When shall we meet again, sweetheart?",
+              "zh": "我们何时再相见，亲爱的？"
+            },
+            {
+              "original": "When shall we meet again?",
+              "zh": "我们何时再相见？"
+            },
+            {
+              "original": "When the oaken leaves that fall from the trees",
+              "zh": "当橡树上落下的叶子"
+            },
+            {
+              "original": "Are green—and spring again.",
+              "zh": "重新变绿、再次发芽之时。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  }
 };
