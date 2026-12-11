@@ -109,6 +109,9 @@ const Sidebar: React.FC<{
         <p className="mt-2 text-xs leading-relaxed text-stone-500">
           琼·贝兹歌词档案 · 完整收录公开发表{ALBUMS.length}张专辑 · {TOTAL_TRACKS}首歌
         </p>
+        <p className="mt-1 text-xs leading-relaxed text-stone-400">
+          已过版权保护期的歌曲提供完整中文翻译；其余歌曲提供逐段中文大意、关键句翻译，并附原文歌词链接。
+        </p>
         <button
           onClick={() => onSelectAlbum(FEATURED_ID)}
           className="mt-4 flex w-full items-center gap-2 rounded-xl bg-amber-800 px-4 py-3 text-left text-sm font-bold text-white shadow-sm transition hover:bg-amber-900"
@@ -242,6 +245,11 @@ const SiteFooter: React.FC = () => (
         专辑封面图片版权归原唱片公司及相关权利方所有，本站仅作介绍与识别之用，图片由 Apple Music、Cover Art Archive 等来源提供。
       </p>
       <p className="mt-4">
+        <span className="font-bold text-stone-700">站长：柏拉那</span>
+        <span className="mx-2 text-stone-300">·</span>
+        <span className="font-bold text-stone-700">共创伙伴：木木</span>
+      </p>
+      <p className="mt-2">
         <span className="font-bold text-stone-700">联系站长</span>
         <span className="mx-2 text-stone-300">·</span>
         <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:18208136@qq.com">18208136@qq.com</a>
