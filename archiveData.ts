@@ -1087,3 +1087,526 @@ export const TRIBUTE = {
   "content_zh": "是的，我深爱着你\n不像钻石与铁锈\n在现实中权衡得失\n如果过去不够清晰\n那是因为未来仍一片迷离\n我好想对你说\n对整个世界\n我多么怀念\n怀念那些美好时光\n如今，你头上覆满白雪\n你的声音\n不再如往日般闪亮\n那又如何？\n\n是的，我深爱着你\n你手中的吉他\n你曾经瀑布般的黑发 \n你灼灼的目光\n你深情的歌唱\n仿佛能让灵魂烫伤\n你轻柔地走上舞台\n像一个古老的喝彩\n你手中就那样流淌出月光\n如清泉洗涤纠缠的过往\n让所有沉重的昨天\n在风中抖落\n化作轻盈的传说\n\n那时我们多么热情\n像你那双宝石蓝的眼睛\n装得下整个世界的黎明\n是的，我深爱着你\n即便铁锈\n已经爬上了永恒的门框\n即使岁月腐蚀了琴弦\n只要你还在歌唱\n那一日，就永远自由",
   "content_en": "Eternity and a Day: For Joan Baez on Her 85th Birthday\n\nYes, I love you deeply —\nnot like diamonds and rust,\nweighing gain and loss in the real world.\nIf the past is not clear enough,\nit is because the future is still a mist.\nHow I want to tell you,\nto tell the whole world,\nhow much I miss —\nmiss those beautiful times.\nNow snow covers your head,\nand your voice\nno longer shines as it once did.\nSo what?\n\nYes, I love you deeply —\nthe guitar in your hands,\nyour hair once falling like a waterfall,\nyour burning gaze,\nyour tender singing,\nas if it could scorch the soul.\nYou walk gently onto the stage,\nlike an ancient ovation,\nand from your hands moonlight simply flows,\nlike a clear spring washing away the tangled past,\nletting every heavy yesterday\nshake loose in the wind\nand become a light legend.\n\nHow ardent we were then,\nlike your sapphire eyes,\nholding the dawn of the whole world.\nYes, I love you deeply —\neven if rust\nhas climbed onto the doorframe of eternity,\neven if the years have corroded the strings,\nas long as you are still singing,\nthat one day will be forever free."
 };
+
+export interface VerseSection { label_zh: string; meaning_zh: string; }
+export interface LyricsLink { label: string; url: string; provider: string; version: string; notes: string; }
+export interface TrackVerseMeaning { sections: VerseSection[]; structure_uncertainty_zh: string; lyrics_link: LyricsLink | null; }
+
+export const DIAMONDS_VERSE_MEANING: Record<string, TrackVerseMeaning> = {
+  "Diamonds & Rust": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "满月之夜，旧情人忽然打来电话。她半开玩笑地把他的声音比作又回来纠缠的幽灵；相隔仿佛光年，她握着听筒，明知回忆一打开，自己就会再次坠落。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她想起他蓝得像知更鸟蛋的眼睛，也想起他曾取笑她的诗写得差。十年前互赠的小礼物浮上心头，她由此点题：回忆带来的既有钻石般的珍贵，也有铁锈般的腐蚀。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "回望他初登场时，她形容他一出现便像传奇：不修边幅的奇才、漂泊的流浪者。他曾在她怀里停留，她像圣母或贝壳中的少女一样护着他，可那停留终究只是暂时的迷失。"
+      },
+      {
+        "label_zh": "桥段",
+        "meaning_zh": "画面转到华盛顿广场旁简陋旅馆的窗前：落叶、发间的雪、两人呼出的白气交融。她说就自己而言，那一刻幸福得仿佛死在那里也无憾，这是全歌最柔软也最刺痛的定格。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "回到电话里，她反问：你说自己并不怀旧，那请换个词吧——你最擅长用词，也最擅长含糊。她承认自己深爱过，并说若这就是钻石与铁锈，她早已为此付过代价。"
+      }
+    ],
+    "structure_uncertainty_zh": "此歌没有传统意义上反复出现的副歌，靠叙事段落推进；把华盛顿广场一段标为桥段是常见的听法，但不同资料的段落划分略有差异。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+    }
+  },
+  "Fountain of Sorrow": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者在抽屉里翻旧照片，被一张旧情人的照片留住。照片里对方回头大笑，像个孩子，可眼底有一丝藏不住的悲伤；正是这份不完美，比摆拍更显出她真实的性情。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "往事如今显得遥远而渺小，她意识到当年自己看见的有一半是想象。看穿爱情幻象最危险：曾经完美的恋人忽然显得可笑，人便逃去寻找下一个完美的陌生人，孤独却如泉涌。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌把孤独比作一口泉：既是“fountain of sorrow”，也是光的源泉。她理解对方曾听过自己逃亡的空洞脚步、曾躲藏，如今安好；能再看见对方的笑脸，她真心觉得好。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "她说实现梦想也许不难，难的是让心动长久；未来可以改变，人却总想改写过去。她自认在爱情的伤痛学校里比对方落后一两年，孤独仍会不时涌起，提醒她别太得意忘形。"
+      },
+      {
+        "label_zh": "副歌再现",
+        "meaning_zh": "副歌再次响起，意思也更清楚：悲伤不是要把人淹没，而是照亮人。她没有怨恨，只带着理解祝福对方，也承认自己的功课还没做完，只能继续在泉边学习。"
+      }
+    ],
+    "structure_uncertainty_zh": "贝兹的版本比杰克逊·布朗原版短，段落合并方式为编辑性划分；副歌位置明确，主歌内部的切分在不同资料中不完全一致。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/song/1469550666/fountain-of-sorrow",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "琼·贝兹版，1975-04-01，含完整英文歌词。"
+    }
+  },
+  "Never Dreamed You'd Leave in Summer": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "她从没想过对方会在夏天离开。她原以为对方出门后还会回家，寒冷会随夏天散去；结果安静的夜晚只剩下她一个人，温暖的季节反而衬得孤单更明显。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "对方曾许诺春天会有温暖的爱，可正是从那时起，对方的态度开始变冷。季节本该回暖，感情却在降温，这种错位让她措手不及，只能反复念着那句没想到。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "对方又说自己会是秋天里的生气、会为她指路。诺言一个接一个落空，夏天还没过去，爱已经走远；她发现自己不是在等一个季节，而是在面对彻底的失去。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "全歌最后只剩一句追问：“Why didn't you stay?”——你为什么没有留下来？没有解释，也没有和解，问题悬在空中，正是这首短歌最让人难受的地方。"
+      }
+    ],
+    "structure_uncertainty_zh": "此歌很短，没有独立副歌，标题句在每段中反复出现作为钩子；三段加结尾追问的划分较明确。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/en-gb/song/1469550675/never-dreamed-youd-leave-in-summer",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "页面注明为 Diamonds & Rust 专辑曲目，词曲署名 Stevie Wonder, Syreeta，含完整英文歌词。en-gb 为界面区域，歌词为英文。"
+    }
+  },
+  "Children and All That Jazz": {
+    "sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "开头像点名一样念出一长串孩子的名字，热闹得像一屋子小朋友在嬉闹。有人浑身湿透要洗澡，有人讨厌昵称，母亲在笑闹中招呼大家，爵士节奏把日常的忙乱变成了游戏。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "镜头转到她自己的儿子加布里埃尔。她形容他是生命之光、比新叶还嫩、爱她爱得像整个世界那么大；可转眼她又催他上床，因为已经快九点，她自己也累坏了。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "一天很难，玩的时间总不够，还有小伙伴生病。她让孩子坐在身边，讲一个有蛇和吓人情节的故事；孩子追问天空有多远，她困得快睡着，笑着承认孩子比她聪明，道了晚安。"
+      }
+    ],
+    "structure_uncertainty_zh": "此歌结构松散、近乎即兴小品，没有清晰的副歌；这里按场景分为开头、中段、结尾，孩子名字的完整名单未逐一列出，以免变成歌词复述。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/cs-cz/song/1425151620/children-and-all-that-jazz",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "琼·贝兹版，页面注明属 Diamonds & Rust，词曲署名 Joan Baez，含完整英文歌词。cs-cz 仅为界面语言（捷克语），歌词本身为英文；后续可留意是否有 zh-cn 界面版本可替换。"
+    }
+  },
+  "Simple Twist of Fate": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "傍晚的公园里，一男一女坐在一起，天色渐暗。她看他一眼，他浑身像被火花击中，却同时感到孤单，后悔没有径直走开、躲开命运那轻轻一扭。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "两人沿旧运河走，叙述者忽然以“我”的口吻说自己记得很清楚，暗示这其实是亲身经历。他们走进霓虹闪烁的陌生旅馆，夜的热气像货运列车一样撞上他。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "远处有萨克斯声，她走过游乐场，晨光透过破旧的遮帘照进他醒来的房间。她往门口盲人的杯子里投一枚硬币，便把那一夜和命运的转折抛在了脑后。"
+      },
+      {
+        "label_zh": "第四段",
+        "meaning_zh": "他醒来，房间空空荡荡，她已不见。他嘴上说不在乎，推开窗，却感到一种无法理解的空虚涌上来——那正是命运轻轻一扭留下的后劲。"
+      },
+      {
+        "label_zh": "第五段",
+        "meaning_zh": "他听着时钟滴答，带着一只会说话的鹦鹉在码头一带找她，那里是水手上岸的地方。他盼她再把他认出来，不知还要等多久，才能等到命运再扭一次。"
+      },
+      {
+        "label_zh": "第六段",
+        "meaning_zh": "最后叙述者完全现身：有人说感受太深是罪，他却仍相信她是自己的另一半，只是弄丢了戒指。她生于春天，他却生得太晚，只能把一切归咎于命运。"
+      }
+    ],
+    "structure_uncertainty_zh": "原曲为六段结构、每段以命运的转折收束，这一点有资料支持；贝兹版本段落顺序相同，中间有一段带幽默地模仿迪伦唱腔。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/en-us/song/1425151622/simple-twist-of-fate",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "琼·贝兹版完整英文歌词。未找到 Dylan 官方站的直接歌词页，故用琼版 Shazam 页，与本站演唱版本一致。"
+    }
+  },
+  "Blue Sky": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "歌者沿河散步，河水像摇篮曲一样流淌，不操心要流向哪里。她请蓝鸟别飞走，自己只是走在路上，清晨的阳光已经告诉她一切需要知道的答案。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌直接告白：你就是我的蓝天、我的晴天。对方把爱转向她时，她高兴得像飘起来，于是她一遍遍请求，请把你的爱转向我这边吧，不要走开。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "画面转到星期天早晨，教堂钟声处处响起。她说自己要去卡罗来纳，不久就会到达；那是南方故乡的方向，整段像在晴空下赶路，心里满是期待。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌的告白再次出现并收尾。这首歌原是迪基·贝茨写给女友的，她的姓氏意为晴空；他特意去掉性别指向，让它变成对美好一天与所爱之人的感恩。"
+      }
+    ],
+    "structure_uncertainty_zh": "主歌—副歌—主歌—副歌的基本结构明确；原版有较长的吉他独奏段落，贝兹版本的器乐段落长度与原版不同，这里只说明演唱部分。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam · 原唱版）",
+      "url": "https://www.shazam.com/song/1469585646/blue-sky",
+      "provider": "Shazam (Apple)",
+      "version": "The Allman Brothers Band（原唱版）",
+      "notes": "未找到可信的琼·贝兹版直接歌词页（Genius/Musixmatch/Apple 均无琼版直达页，搜索到的琼版多为来历不明的歌词站，已弃用）。改链原唱 The Allman Brothers Band 1972 年版 Shazam 歌词页，词曲 Dickey Betts，歌词文本与琼版基本一致；本站标注时应注明为原唱版歌词页。"
+    }
+  },
+  "Hello in There": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "老夫妻曾在城里有间公寓，孩子们长大后各奔东西：有的住在远方，有的在路上漂泊，小儿子死在朝鲜战争里。他说至今不懂那是为什么，如今也不再重要了。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌用自然作对比：老树越长越结实，老河越流越汹涌，老人却只是越来越孤单，等着有人对他们说一声“hello in there”——里面的人，你好啊。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "老两口如今很少说话，妻子隔着纱门发呆，新闻一遍遍重复，像两人共同做过的被遗忘的梦。他想给工厂的老同事打电话，却怕对方问起近况，只能答没什么可做的。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌重复后，歌者转向听众：如果哪天在街上看见空洞而苍老的眼睛，请不要假装不在乎地走过，停下来打声招呼吧。问候本身，就是对孤独最简单的抵抗。"
+      }
+    ],
+    "structure_uncertainty_zh": "两段主歌加副歌重复、最后一段呼吁的结构明确；副歌在第二段后会再出现，这里在结尾中一并说明，未单独重复列出。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/song/1469550920/hello-in-there",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "琼·贝兹版完整英文歌词，1975-04-01。"
+    }
+  },
+  "Jesse": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "她呼唤杰西回家：两人睡过的床上空出一块，正在变冷；炉火边曾经依偎的地方，如今只剩他的面孔悬在她心上。缺席不是抽象的，而是能摸到的寒意。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌里她说自己在楼梯上留着灯，声称并不害怕，只是在等他；可下一句便露了底：杰西，我很孤单，回家吧。留灯是希望，也是她不肯放弃的仪式。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "地板和木板还记得他的脚步，她也记得。照片在褪色、蒙上灰调，时间正在抹去痕迹，可她中午仍在餐桌上为他摆好一个位置，像他随时会推门进来。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "床罩保持着他离开时的样子，蓝绿的色彩刚洗过、新得像从前。她想象重逢后两人熄掉楼梯的灯、梳好头发、安心睡去，最后仍回到那句孤单的呼唤。"
+      }
+    ],
+    "structure_uncertainty_zh": "主歌与副歌交替、结尾副歌略有变化的结构较明确；杰西为何离开歌中始终不说，最初构思与等待越战老兵有关，后来被作者放宽为普遍的等待。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/zh-cn/song/1469551197/jesse",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "琼·贝兹版完整英文歌词，界面为简体中文，对中国歌迷最友好。注意专辑曲名拼写为 Jesse（个别站点误作 Jessie）。"
+    }
+  },
+  "Winds of the Old Days": {
+    "sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "她以第三人称写自己：一位女士漂泊异乡，唱着大小议题，十年一晃而过，她在报上读到那位“王子”重返舞台。朋友把她从危险的幻想边拉回，回忆却像罐子里的糖果滚落出来。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌说：带我去海港吧，夏天的葡萄垂在枝头，我的历史的幽灵会跟着我，旧日子的风会吹过我的头发。海港是告别与启程之地，风则把整个六十年代吹了回来。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "一点火星就足以想起那些雄辩的歌，它们曾让众人举着旗帜游行。她劝记者别再追问：那位蓝眼睛的儿子不愿被神化，六十年代已经结束，就放他自由吧。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "她反省自己为何像秋天的法官一样审判他，多年的自以为是难以撼动。做歌手还是救世主本该由他选择；偶像最好是石头做的，救世主住在家里只会添乱，英雄常无人歌颂。"
+      },
+      {
+        "label_zh": "第四段",
+        "meaning_zh": "于是她转为感谢：谢谢你写了最好的歌，谢谢你纠正了一些错误。你像一份野性的礼物，乘着任性的车，却曾下车为我们歌唱。失望至此变成了真诚的致谢。"
+      },
+      {
+        "label_zh": "结尾副歌",
+        "meaning_zh": "最后副歌换了对象：你也去海港吧，酸葡萄大多已从枝头消失，“Ghosts of Johanna”会去看你，旧日子的风会吹过你的头发。这是向迪伦名作的致意，也是放手。"
+      }
+    ],
+    "structure_uncertainty_zh": "主歌与副歌交替、结尾副歌改词的结构可由歌词版式确认；副歌在第二段后重复出现，这里未单独列出。“王子”“蓝眼睛的儿子”指迪伦是评论界的普遍解读。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/song/1469551214/winds-of-the-old-days",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "琼·贝兹版完整英文歌词。"
+    }
+  },
+  "Dida": {
+    "sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "这首歌几乎没有歌词，开头由贝兹用“dida”一类的音节唱出轻快的主题旋律，爵士乐队在下面推动节奏。听众不需要懂词，跟着旋律的起伏走就可以。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "中段琼妮·米切尔加入即兴人声，两个声音交替领唱、彼此应答，像两只鸟在空中盘旋追逐。这里的“内容”是音色与默契本身：清澈的颤音对上灵动的转音。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "结尾主题旋律回来，两个声音在欢快的节奏里收束。它在专辑后段像一次深呼吸，让人从前面的故事与告别中抬起头，单纯享受人声作为乐器的美。"
+      }
+    ],
+    "structure_uncertainty_zh": "无词即兴没有主歌副歌之分，开头、中段、结尾是按听感作的编辑性划分；米切尔参与即兴人声、由汤姆·斯科特与洛杉矶快车乐队伴奏有资料支持。",
+    "lyrics_link": {
+      "label": "无词哼唱 · 聆听链接（Apple Music）",
+      "url": "https://music.apple.com/us/album/diamonds-rust/1469550332",
+      "provider": "Apple Music（专辑页兜底）",
+      "version": "Joan Baez feat. Joni Mitchell",
+      "notes": "本曲基本无词：全曲为 di-da/la-la 式哼唱与人声即兴，1975 年黑胶内页亦未印歌词，因此不存在有意义的完整歌词页；搜索中出现的所谓歌词多为误配其他歌曲，已弃用。本站应直接说明无词哼唱，并以 Apple Music 专辑页作为聆听/曲目兜底链接，而非歌词链接。"
+    }
+  }
+};
+
+export const DIAMONDS_MEDLEY_FULL = {
+  "background_zh": "专辑以这首组曲收尾：前半是斯蒂芬·福斯特1854年的《浅棕色头发的珍妮》，写梦中故人如夏日轻烟般浮现又消散；后半是弗雷德里克·韦瑟利1913年配传统曲调《伦敦德里小调》的《丹尼男孩》，写送别、守候与墓前的重逢。唱片封面注明，此曲献给琼·贝兹的祖母芭芭拉·布里奇。两首老歌一为思念永别的爱人，一为目送亲人远行，合在一起，像把一生的告别轻轻唱完。",
+  "verse_selection_note_zh": "说明：以下译的是两首原作的标准公版全文——福斯特《浅棕色头发的珍妮》三节、韦瑟利《丹尼男孩》两节。贝兹组曲全长约4分13秒，很可能有所删节；本次查阅的可靠来源（专辑曲目与封面献词）未列明她实际唱了哪几节、以何种顺序衔接，因此不声称这就是贝兹录音的逐节顺序。正式上线前，建议对照录音听辨实际选段，再据此裁剪或标注。",
+  "spelling_note_zh": "拼写说明：贝兹专辑曲名作“I Dream of Jeannie”（双 n），福斯特原作标题与歌词作“Jeanie”（单 n）；英文原文保留原作拼写。",
+  "sections": [
+    {
+      "heading_zh": "梦见珍妮（浅棕色头发的珍妮）· 第一节",
+      "lines": [
+        {
+          "en": "I dream of Jeanie with the light brown hair,",
+          "zh": "我梦见浅棕色头发的珍妮，"
+        },
+        {
+          "en": "Borne, like a vapor, on the summer air;",
+          "zh": "她如一缕轻烟，被夏日的空气托起；"
+        },
+        {
+          "en": "I see her tripping where the bright streams play,",
+          "zh": "我看见她在明亮溪流嬉戏之处轻盈走过，"
+        },
+        {
+          "en": "Happy as the daisies that dance on her way.",
+          "zh": "快乐得像她路上起舞的雏菊。"
+        },
+        {
+          "en": "Many were the wild notes her merry voice would pour.",
+          "zh": "她欢快的歌声曾倾泻出多少奔放的音符，"
+        },
+        {
+          "en": "Many were the blithe birds that warbled them o'er:",
+          "zh": "又有多少快活的鸟儿把它们婉转重唱："
+        },
+        {
+          "en": "Oh! I dream of Jeanie with the light brown hair,",
+          "zh": "啊！我梦见浅棕色头发的珍妮，"
+        },
+        {
+          "en": "Floating, like a vapor, on the soft summer air.",
+          "zh": "她如一缕轻烟，漂浮在柔和的夏日空气里。"
+        }
+      ]
+    },
+    {
+      "heading_zh": "梦见珍妮 · 第二节",
+      "lines": [
+        {
+          "en": "I long for Jeanie with the daydawn smile,",
+          "zh": "我思念带着黎明般微笑的珍妮，"
+        },
+        {
+          "en": "Radiant in gladness, warm with winning guile;",
+          "zh": "她喜悦中光彩照人，温柔里带着动人的机敏；"
+        },
+        {
+          "en": "I hear her melodies, like joys gone by,",
+          "zh": "我听见她的旋律，如逝去的欢乐，"
+        },
+        {
+          "en": "Sighing round my heart o'er the fond hopes that die: —",
+          "zh": "在我的心头叹息，为那些死去的深情希望：——"
+        },
+        {
+          "en": "Sighing like the night wind and sobbing like the rain, —",
+          "zh": "如夜风般叹息，如雨声般呜咽，——"
+        },
+        {
+          "en": "Wailing for the lost one that comes not again:",
+          "zh": "为那再也不会回来的人哀哭："
+        },
+        {
+          "en": "Oh! I long for Jeanie, and my heart bows low,",
+          "zh": "啊！我思念珍妮，我的心低垂下来，"
+        },
+        {
+          "en": "Never more to find her where the bright waters flow.",
+          "zh": "再也无法在明亮流水边找到她。"
+        }
+      ]
+    },
+    {
+      "heading_zh": "梦见珍妮 · 第三节",
+      "lines": [
+        {
+          "en": "I sigh for Jeanie, but her light form strayed",
+          "zh": "我为珍妮叹息，可她轻盈的身影已远去，"
+        },
+        {
+          "en": "Far from the fond hearts round her native glade;",
+          "zh": "远离她故乡林间空地旁那些深爱她的心；"
+        },
+        {
+          "en": "Her smiles have vanished and her sweet songs flown,",
+          "zh": "她的微笑已经消失，她甜美的歌声已经飞散，"
+        },
+        {
+          "en": "Flitting like the dreams that have cheered us and gone.",
+          "zh": "如曾带给我们欢愉、如今已逝的梦一般掠过。"
+        },
+        {
+          "en": "Now the nodding wild flowers may wither on the shore",
+          "zh": "如今，岸边点头的野花或许会枯萎，"
+        },
+        {
+          "en": "While her gentle fingers will cull them no more:",
+          "zh": "而她温柔的手指再也不会采摘它们："
+        },
+        {
+          "en": "Oh! I sigh for Jeanie with the light brown hair,",
+          "zh": "啊！我为浅棕色头发的珍妮叹息，"
+        },
+        {
+          "en": "Floating, like a vapor, on the soft summer air.",
+          "zh": "她如一缕轻烟，漂浮在柔和的夏日空气里。"
+        }
+      ]
+    },
+    {
+      "heading_zh": "丹尼男孩 · 第一节",
+      "lines": [
+        {
+          "en": "Oh, Danny Boy, the pipes, the pipes are calling",
+          "zh": "啊，丹尼男孩，风笛，风笛正在召唤，"
+        },
+        {
+          "en": "From glen to glen, and down the mountain side,",
+          "zh": "从一道幽谷到另一道幽谷，沿着山坡向下，"
+        },
+        {
+          "en": "The summer's gone, and all the roses falling,",
+          "zh": "夏天已经过去，所有的玫瑰都在凋落，"
+        },
+        {
+          "en": "It's you, it's you must go and I must bide.",
+          "zh": "是你，是你必须离去，而我必须留下守候。"
+        },
+        {
+          "en": "But come ye back when summer's in the meadow,",
+          "zh": "但当夏天回到草甸时，请你回来，"
+        },
+        {
+          "en": "Or when the valley's hushed and white with snow,",
+          "zh": "或当山谷寂静、被雪染白时回来，"
+        },
+        {
+          "en": "It's I'll be here in sunshine or in shadow,",
+          "zh": "无论阳光灿烂还是阴影笼罩，我都会在这里，"
+        },
+        {
+          "en": "Oh, Danny Boy, oh Danny Boy, I love you so!",
+          "zh": "啊，丹尼男孩，啊，丹尼男孩，我是这样爱你！"
+        }
+      ]
+    },
+    {
+      "heading_zh": "丹尼男孩 · 第二节",
+      "lines": [
+        {
+          "en": "But when ye come, and all the flowers are dying,",
+          "zh": "但当你回来时，若所有的花都在凋零，"
+        },
+        {
+          "en": "If I am dead, as dead I well may be,",
+          "zh": "若我已经死去——我很可能已经死去——"
+        },
+        {
+          "en": "Ye'll come and find the place where I am lying,",
+          "zh": "你会来找到我长眠的地方，"
+        },
+        {
+          "en": "And kneel and say an Ave there for me;",
+          "zh": "跪在那里，为我念一遍《圣母经》；"
+        },
+        {
+          "en": "And I shall hear, though soft you tread above me,",
+          "zh": "我会听见，哪怕你在我上方走得那样轻，"
+        },
+        {
+          "en": "And all my grave will warmer, sweeter be,",
+          "zh": "我的整个坟墓都会变得更温暖、更甜美，"
+        },
+        {
+          "en": "For you will bend and tell me that you love me,",
+          "zh": "因为你会俯下身，告诉我你爱我，"
+        },
+        {
+          "en": "And I shall sleep in peace until you come to me!",
+          "zh": "而我将安然长眠，直到你来到我身边！"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jeanie with the Light Brown Hair — Original Text (Foster's Melodies, No. 26, 1854), Representative Poetry Online, University of Toronto Libraries",
+      "url": "https://rpo.library.utoronto.ca/content/jeanie-light-brown-hair",
+      "used_for": "Standard public-domain text of all three verses of Stephen Foster's 1854 song; source line cites the 1854 Firth, Pond & Co. publication."
+    },
+    {
+      "title": "Danny Boy — Wikisource (1913, Frederick/Frederic Weatherly)",
+      "url": "https://en.wikisource.org/wiki/Danny_Boy",
+      "used_for": "Standard public-domain text of both verses of the 1913 Danny Boy."
+    },
+    {
+      "title": "Diamonds & Rust — Wikipedia (album track listing and cover dedication note)",
+      "url": "https://en.wikipedia.org/wiki/Diamonds_%26_Rust",
+      "used_for": "Verifies closing medley title/order on the 1975 album (Side two, track 6, 4:13), credits Stephen Foster (arranged by Joan Baez) / Frederic Weatherly, and notes: 'Dedicated to my Grandmother, Barbara Bridge'."
+    },
+    {
+      "title": "Jeanie with the Light Brown Hair — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jeanie_with_the_Light_Brown_Hair",
+      "used_for": "Cross-check: parlor song by Stephen Foster (1826–1864), published by Firth, Pond & Co. in 1854; lyrics cross-checked against the Toronto text (minor punctuation/spelling variants only)."
+    },
+    {
+      "title": "Danny Boy — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Danny_Boy",
+      "used_for": "Cross-check: lyrics written by Frederic Weatherly in 1910, set to the traditional Irish melody 'Londonderry Air' in 1913, published 1913 by Boosey & Company; 1913 lyrics cross-checked against Wikisource."
+    }
+  ]
+};

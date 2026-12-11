@@ -4,6 +4,7 @@ import {
   BookOpen,
   ChevronRight,
   Disc,
+  ExternalLink,
   Gem,
   Heart,
   Library,
@@ -14,7 +15,7 @@ import {
   Sparkles,
   X,
 } from 'lucide-react';
-import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, TRIBUTE, ArchiveAlbum } from './archiveData';
+import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, DIAMONDS_VERSE_MEANING, DIAMONDS_MEDLEY_FULL, TRIBUTE, ArchiveAlbum } from './archiveData';
 
 type LanguageMode = 'en' | 'zh' | 'dual';
 type View = 'album' | 'tribute';
@@ -173,9 +174,31 @@ const TributePanel: React.FC = () => {
           )}
         </div>
       </article>
+      <SiteFooter />
     </main>
   );
 };
+
+
+const SiteFooter: React.FC = () => (
+  <footer className="mx-auto max-w-5xl px-5 pb-10 pt-2 text-xs leading-relaxed text-stone-500 md:px-10">
+    <div className="border-t border-stone-200 pt-6">
+      <p className="font-bold text-stone-700">关于本站</p>
+      <p className="mt-2">
+        本站为非盈利个人歌迷站，由一位中国歌迷出于喜爱自费维护，与 Joan Baez 本人及其唱片公司、出版社无任何关联，不出售任何商品，不投放广告。
+      </p>
+      <p className="mt-2">
+        站内中文内容为歌迷原创的歌曲背景介绍、逐段大意与少量关键句翻译，旨在帮助不懂英文/西班牙文的中国歌迷理解歌曲。受版权保护歌曲的完整原文歌词不在本站刊载，仅提供指向正规平台（Shazam/Apple Music 等）的外部链接，歌词版权归词曲作者及相关权利方所有。已进入公有领域的传统歌曲，本站提供完整中文翻译。
+      </p>
+      <p className="mt-2">
+        如您是相关权利方，认为本站任何内容侵犯了您的权益，请通过
+        <a className="mx-1 underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="https://github.com/dazhuang025-png/joan-baez" target="_blank" rel="noreferrer">本站 GitHub 仓库</a>
+        联系，我们将在收到通知后尽快核实并删除或更正相关内容。
+      </p>
+      <p className="mt-4 text-center text-stone-400">一个中国小迷弟，为喜欢了很多年的琼·贝兹做的档案。</p>
+    </div>
+  </footer>
+);
 
 export default function App() {
   const [view, setView] = useState<View>('album');
@@ -337,13 +360,71 @@ export default function App() {
                     <p className="leading-loose text-stone-700">{detail.interpretation_zh}</p>
                   </div>
 
+                  {DIAMONDS_VERSE_MEANING[detail.title] && (
+                    <div>
+                      <h3 className="mb-4 text-xs font-black uppercase tracking-[0.25em] text-amber-800">逐段中文大意</h3>
+                      <div className="space-y-4">
+                        {DIAMONDS_VERSE_MEANING[detail.title].sections.map((section) => (
+                          <section key={section.label_zh} className="rounded-2xl bg-stone-50 p-5">
+                            <h4 className="mb-2 font-bold text-amber-900">{section.label_zh}</h4>
+                            <p className="leading-loose text-stone-700">{section.meaning_zh}</p>
+                          </section>
+                        ))}
+                      </div>
+                      {DIAMONDS_VERSE_MEANING[detail.title].structure_uncertainty_zh && (
+                        <p className="mt-3 text-xs leading-relaxed text-stone-400">{DIAMONDS_VERSE_MEANING[detail.title].structure_uncertainty_zh}</p>
+                      )}
+                      {DIAMONDS_VERSE_MEANING[detail.title].lyrics_link && (
+                        <a
+                          href={DIAMONDS_VERSE_MEANING[detail.title].lyrics_link!.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="mt-5 inline-flex items-center gap-2 rounded-full bg-amber-800 px-6 py-3 text-sm font-bold text-white shadow transition hover:bg-amber-900"
+                        >
+                          <ExternalLink className="h-4 w-4" />
+                          {DIAMONDS_VERSE_MEANING[detail.title].lyrics_link!.label}
+                        </a>
+                      )}
+                      {detail.title === 'Blue Sky' && (
+                        <p className="mt-2 text-xs text-stone-400">未找到可信的琼·贝兹版歌词直达页，此链接为原唱版歌词页，歌词文本与琼版基本一致。</p>
+                      )}
+                      {detail.title === 'Dida' && (
+                        <p className="mt-2 text-xs text-stone-400">这首基本无词，是哼唱与人声即兴，所以链接是聆听页，不是歌词页。</p>
+                      )}
+                    </div>
+                  )}
+
+                  {detail.title === 'I Dream of Jeannie / Danny Boy (Medley)' && (
+                    <div>
+                      <h3 className="mb-4 text-xs font-black uppercase tracking-[0.25em] text-amber-800">完整中文翻译（公有领域原作）</h3>
+                      <p className="leading-loose text-stone-700">{DIAMONDS_MEDLEY_FULL.background_zh}</p>
+                      <p className="mt-3 rounded-2xl bg-amber-50 p-4 text-sm leading-relaxed text-stone-600">{DIAMONDS_MEDLEY_FULL.verse_selection_note_zh}</p>
+                      <div className="mt-6 space-y-8">
+                        {DIAMONDS_MEDLEY_FULL.sections.map((section) => (
+                          <section key={section.heading_zh}>
+                            <h4 className="mb-3 font-bold text-amber-900">{section.heading_zh}</h4>
+                            <div className="space-y-3">
+                              {section.lines.map((line, index) => (
+                                <div key={index} className="grid gap-1 md:grid-cols-2 md:gap-6">
+                                  <p className="serif-font italic leading-relaxed text-stone-500">{line.en}</p>
+                                  <p className="leading-relaxed text-stone-800">{line.zh}</p>
+                                </div>
+                              ))}
+                            </div>
+                          </section>
+                        ))}
+                      </div>
+                      <p className="mt-4 text-xs leading-relaxed text-stone-400">{DIAMONDS_MEDLEY_FULL.spelling_note_zh}</p>
+                    </div>
+                  )}
+
                   <div className="rounded-2xl border border-stone-200 bg-stone-50 p-5">
                     <h3 className="mb-2 text-xs font-black uppercase tracking-[0.25em] text-amber-800">聆听提示</h3>
                     <p className="leading-relaxed text-stone-700">{detail.listening_note_zh}</p>
                   </div>
 
                   <p className="text-xs leading-relaxed text-stone-400">
-                    本页为中文解读与短句引用，不收录完整歌词。背景来源：
+                    本页为中文解读、逐段大意与短句引用；受保护歌曲不收录完整歌词，完整原文请点上方正规平台链接。背景来源：
                     {detail.sources.map((source, index) => (
                       <span key={source}>
                         {index > 0 ? ' · ' : ' '}
@@ -371,6 +452,7 @@ export default function App() {
                 </article>
               )}
             </div>
+            <SiteFooter />
           </main>
         ) : (
           <main className="flex-1 overflow-y-auto">
@@ -427,9 +509,7 @@ export default function App() {
                   </button>
                 ))}
               </div>
-              <p className="mt-6 text-center text-xs text-stone-400">
-                一个中国小迷弟，为喜欢了很多年的琼·贝兹做的档案。
-              </p>
+              <SiteFooter />
             </div>
           </main>
         )}
