@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1633,6 +1633,10 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "farewell-angelina": "《Farewell, Angelina》是琼·贝兹1965年10月由 Vanguard 发行的录音室专辑，原版共11首。它是她从纯传统民谣走向当代创作的重要转折：首次加入布鲁斯·兰霍恩的电吉他，全碟收录四首鲍勃·迪伦的歌，其中两首当时迪伦自己的版本尚未正式发行；同时还有伍迪·格思里、皮特·西格、多诺万的作品，法语香颂与德语反战歌，以及两首传统歌曲。封面照片由理查德·阿韦登拍摄。专辑在美国 Billboard 榜单最高达第10位。本站处理方式：A类公有领域歌曲提供完整中文翻译；B/C/D类提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
   "noel": "《Noël》（1966）是琼·贝兹的第六张录音室专辑、第一张圣诞专辑，由Peter Schickele编曲指挥，首次离开吉他民谣的编制，以羽管键琴、鲁特琴、竖笛与弦乐营造巴洛克式的肃穆氛围。原版LP共17首，其中5首是短小的器乐间奏（《Good King Wenceslas》《Bring a Torch, Jeanette, Isabella》《Angels We Have Heard on High》《Deck the Halls》《Adeste Fidelis》），贝兹并未演唱，本站仍附上这些颂歌的公有领域文本中文译文供对照。她避开轻快商业的圣诞歌，选的多是传统颂歌：从将临期的呼唤、伯利恒婴孩的屠杀，到玛利亚寻找受难的儿子，降生与十字架始终同框。《Ave Maria》与《Cantique de Noël》以德语演唱，《Mary's Wandering》亦为德语，《The Carol of the Birds》献给大提琴家Pablo Casals。版权处理：14首A类（公有领域）给完整中文翻译并注明所据文本与版本差异——其中《The Carol of the Birds》与《Cantique de Noël》她所唱的译词译者未核实，故改据加泰罗尼亚语、法语原词译；2首C类与1首D类只给逐节大意、关键句与外链，不刊载完整原文。",
   "joan": "《Joan》是琼·贝兹1967年8月发行的第七张录音室专辑，由Peter Schickele编曲指挥。她走出早期一人一吉他的民谣格式，以管弦乐重新诠释当时的流行与摇滚歌曲：Donovan、披头士、Paul Simon、Tim Hardin、Jacques Brel与坡的诗并置，另有她与Nina Dusheck合作的两首歌，以及向亡故妹夫Richard Fariña致意的《Children of Darkness》。反战是全碟的暗线，从《La Colombe》到收尾的《Saigon Bride》；传统民谣《The Greenwood Side》则提醒听众，她的根仍在古老的叙事歌里。"
+,
+  "any-day-now": "《Any Day Now》是琼·贝兹1968年12月由Vanguard发行的双张LP，16首歌全部出自鲍勃·迪伦，1968年9月在纳什维尔Columbia录音室与当地一流乐手录制，次年获金唱片并登上《Billboard》流行专辑榜第30位。贝兹曾是迪伦的恋人与最早的引路人之一，此时两人已分开，她却以整张专辑向他致意。发行时有六首尚未出现在迪伦自己的正式唱片上，其中包括“地下室录音带”时期的作品；与Richard Manuel合写的《Tears of Rage》也在其中。《Love Is Just a Four-Letter Word》更是迪伦从未正式发行、也未公开演唱过，几乎只靠贝兹流传下来。",
+  "david-s-album": "《David's Album》是琼·贝兹第十张录音室专辑，1968年9月在纳什维尔哥伦比亚录音室与迪伦歌曲集《Any Day Now》同批录制，1969年5月发行，美国公告牌专辑榜最高第36位、加拿大第33位。专辑是送给丈夫大卫·哈里斯的礼物：这位喜爱乡村音乐的反战活动者因拒绝入伍被判三年联邦监禁，1969年7月入狱，实际服刑约二十个月，封面素描正是贝兹亲手画的他。Pete Drake的踏板钢吉他、Johnny Gimble等纳什维尔乐手把圣歌、乡村经典与新作织在一起；表面是情歌与归乡歌，底下全是离别、囚禁与重聚的盼望。",
+  "one-day-at-a-time": "《One Day at a Time》（一次过一天）是琼·贝兹1970年1月由 Vanguard 发行的第十一张录音室专辑，1969年10月在田纳西州芒特朱丽叶的 Bradley's Barn 录制，延续前一年《David's Album》的纳什维尔乡村探索。此时丈夫大卫·哈里斯因拒绝征兵入狱，专辑的选曲与气氛都笼罩在等待与坚持之中；它也是贝兹首次在专辑中收录自己创作的歌——写给妹妹米米的《Sweet Sir Galahad》与写给哈里斯的《A Song for David》。滚石乐队、威利·纳尔逊、史蒂夫·扬与老左翼歌曲并置，杰弗里·舒特勒夫在三首歌中与她合唱。专辑在美国 Billboard 200 最高第80位、加拿大第35位。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -10149,6 +10153,2093 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "version": "Joan Baez",
       "language": "en",
       "notes": "已打开验证：Saigon Bride by Joan Baez，1967，时长3:15，页面标题标注 Song with Lyrics；歌词正文在Apple Music应用内显示。"
+    }
+  },
+  "any-day-now::Love Minus Zero/No Limit": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Love Minus Zero/No Limit",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "以一连串悖论描绘一位安静而坚定的爱人：她不靠誓言证明忠诚，爱也不受世俗成败衡量。",
+    "interpretation_zh": "这是迪伦1965年《Bringing It All Back Home》中的情歌，题目像一道算术题，答案却拒绝计算。歌中人来人往谈局势、读引文、下结论，她只是轻声说话；失败与成功在她那里互相翻转。贝兹把这首歌放在全碟开头，像先声明：她唱迪伦不是模仿他的粗粝，而是以清澈咬字把复杂意象一字字照亮。纳什维尔乐手的乡村色彩，也让情歌有了新的呼吸。",
+    "key_line_original": "she knows too much to argue or to judge",
+    "key_line_zh": "她懂得太多，无须争辩，也无须评判。",
+    "listening_note_zh": "留意电西塔琴与钢棒吉他营造的异域感，以及贝兹收起颤音、近乎透明的咬字。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/love-minus-zero-no-limit/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "爱人说话像沉默本身，没有口号与暴力；她不必宣称忠诚，却真实得像冰也像火。别人抱着玫瑰、按小时许诺，她的笑像花，情人节的礼物买不动她。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "车站与廉价商店里，人们谈局势、读书、重复引文，在墙上得出结论；有人谈未来，她却轻声说，世上没有哪种成功像失败，失败也不是成功。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "阴谋的匕首悬着，仪式与烛光环绕，连棋盘上的小卒也心怀怨恨；火柴搭成的雕像彼此倒塌。她只眨眨眼，不争辩也不评判，因为她看得太透。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "午夜的桥颤动，乡间医生徘徊，银行家的侄女追求完美，期待智者带来礼物。风像锤子呼啸，夜冷雨急，她像一只折翼的乌鸦停在叙述者窗前。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/love-minus-zero-no-limit/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::North Country Blues": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "North Country Blues",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一位矿工妻子讲述北方铁矿小镇从繁荣到关闭的半生：亲人死于矿井，丈夫最终离去，孩子也将离开。",
+    "interpretation_zh": "迪伦以女性第一人称写经济衰退，贝兹来唱便不再是借来的声音，而像亲历者的自述。矿场关闭不是抽象新闻：它先夺走父亲与哥哥，再缩短工时，最后让丈夫在沉默中消失。歌里没有控诉的呐喊，只有窗边等待、酒气与日渐空荡的街道。正因如此，它成为全碟最沉重的一首社会叙事，也显出贝兹叙事歌的功力——她不煽情，只让事实逐年累积，听众自己感到窒息。",
+    "key_line_original": "there ain't nothing here now to hold them",
+    "key_line_zh": "如今这里已没有什么能留住他们了。",
+    "listening_note_zh": "听她压低声线、放慢叙述的速度；每一段结尾的停顿都像小镇又熄了一盏灯。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/north-country-blues/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头与童年（合并）",
+        "meaning_zh": "叙述者请朋友围坐，讲述红铁矿曾经丰盛、如今小镇空荡的往事。她在镇的另一头长大，母亲早病，由哥哥带大，童年一开始就蒙着丧失。"
+      },
+      {
+        "label_zh": "矿难与婚事（合并）",
+        "meaning_zh": "铁矿石年复一年运出，挖掘机轰鸣，直到哥哥像父亲一样没能回家。漫长冬日后她辍学，嫁给矿工John Thomas，以为生活能就此安定。"
+      },
+      {
+        "label_zh": "繁荣转衰（合并）",
+        "meaning_zh": "几年里日子还过得去，饭盒每季装满，三个孩子相继出生；随后工时无故减半，矿井关闭，空气里的火也像冻住了，衰败一步步逼近家门。"
+      },
+      {
+        "label_zh": "关矿的理由",
+        "meaning_zh": "来人宣布十一号矿井一周内关闭：东方抱怨矿石太贵，南美矿工几乎不要工钱。资本的算盘一拨，整个小镇的生计便被判定不值得继续。"
+      },
+      {
+        "label_zh": "丈夫离去（合并）",
+        "meaning_zh": "矿门上锁，红铁锈蚀，屋里酒气沉重，沉默让时间加倍漫长。她守在窗边，某天清晨床已空了，只剩她独自带着三个孩子。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "夏天过去，地面转冷，商店一家家关门。她预见孩子长大后都会离开，因为这里已没有什么能留住他们；个人命运与小镇命运合而为一。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/north-country-blues/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::You Ain't Goin' Nowhere": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "You Ain't Goin' Nowhere",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "冬日困局中的一首轻快小调：哪儿也去不了，反而等着新娘到来、坐进安乐椅里飞翔。",
+    "interpretation_zh": "这是迪伦与The Hawks在1967年“地下室录音带”时期写下的歌，贝兹录制时迪伦自己尚未正式发行，The Byrds的版本同年先走红。歌词故意荒诞——成吉思汗、长号般的意象与安乐椅并置——核心却是一种放下：信寄得再多、帐篷收得再好，冬天不走，人就走不了。贝兹唱得松弛俏皮，是全碟少有的阳光，也提醒人迪伦的荒诞里常藏着最朴素的安慰：走不了，就先坐下来。",
+    "key_line_original": "you ain't goin' nowhere",
+    "key_line_zh": "你哪儿也去不了。",
+    "listening_note_zh": "多布罗吉他领着松散的律动，小提琴在旁点缀；听副歌里她近乎嬉笑的上扬。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/you-aint-goin-nowhere/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节与副歌",
+        "meaning_zh": "乌云疾驰、雨不肯停、门关不上、栏杆结冰，叙述者劝人别再想冬天，因为反正哪儿也去不了。副歌却欢呼起来：明天新娘要来，两人要坐进安乐椅里飞。"
+      },
+      {
+        "label_zh": "第二节与副歌",
+        "meaning_zh": "他不在乎寄来多少封信，清晨来了又去；收起钱、打包帐篷，结论仍是走不了。副歌的安乐椅幻想再次升起，把被困写成了心甘情愿的等待。"
+      },
+      {
+        "label_zh": "第三节与副歌",
+        "meaning_zh": "他要一支长笛、一把能开枪的枪，还有各种替代品，甚至把自己绑在有根的树上。荒诞的购物单越列越长，越显出行动的无望与幽默。"
+      },
+      {
+        "label_zh": "第四节与副歌",
+        "meaning_zh": "连成吉思汗也无法让他的国王们都睡个好觉；至于那座陡山，等走到跟前再爬。宏大历史被拉回日常，副歌最后一次把困局唱成庆典。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/you-aint-goin-nowhere/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Drifter's Escape": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Drifter's Escape",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一名流浪者在法庭上不知自己何罪，审判陷入闹剧，最后靠一道闪电劈开法院而逃脱。",
+    "interpretation_zh": "出自迪伦1967年底的《John Wesley Harding》，是他寓言式写作的典型：罪名不明、法官落泪、陪审团起哄，司法程序越庄严越荒谬。闪电既是天意也是笑点——人间的法庭无法给出公正，只能由自然来打断。贝兹唱得紧凑明快，多布罗与鼓点推着故事跑，让这首短歌像一出三分钟的黑色喜剧，笑完之后，问题仍留在原地：他到底犯了什么罪？",
+    "key_line_original": "I still do not know what I've done wrong",
+    "key_line_zh": "我仍不知道自己做错了什么。",
+    "listening_note_zh": "留意鼓点的机灵与多布罗的穿插；结尾闪电落下时，贝兹的收束干净利落。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/drifters-escape/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "流浪者被从法庭带走时求助，说自己的旅途并不愉快、时间也不多了，而他至今不知道自己究竟做错了什么。无罪与有罪从一开始就悬而未决。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "法官脱下法袍，眼含泪水，反问他为何还要试图理解。门外人群骚动，门内法官走下席位，陪审团却喊着要更多，秩序在同情与看热闹之间崩解。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "服务员与护士喊着制止陪审团，说审判已经够糟，如今更是糟上十倍。法庭彻底变成闹剧，没有人还在关心流浪者本人的命运。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "就在此时，一道闪电把法院劈得变了形；众人跪下祈祷之际，流浪者趁乱逃走。公正没有到来，自由却以最荒诞的方式降临。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/drifters-escape/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::I Pity the Poor Immigrant": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "I Pity the Poor Immigrant",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "叙述者反复说“我怜悯那可怜的移民”：他作恶、说谎、贪恋财富，最终一无所有、孤独终老。",
+    "interpretation_zh": "同出《John Wesley Harding》，这首歌的“移民”更像一种道德寓言：一个背井离乡、把灵魂押在财富上的人。怜悯不是宽恕——他用手指行骗、每口气都在说谎——而是看穿其空虚后的悲哀。贝兹以钢琴为底、唱得庄重克制，让谴责听起来像悼词；1968年的美国正为移民与战争撕裂，这首歌因此格外刺耳——它问的不是他从哪里来，而是他把自己卖给了什么。",
+    "key_line_original": "who falls in love with wealth itself",
+    "key_line_zh": "他爱上了财富本身。",
+    "listening_note_zh": "钢琴主导的编配很素净；听每段开头“我怜悯”四字如何一次比一次沉。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/i-pity-poor-immigrant/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他希望自己当初留在故乡，竭尽全力作恶，最后总是孤身一人；他用手指行骗、每口气都在说谎，热烈地憎恨自己的生活，又同样恐惧死亡。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他的力气白白耗尽，天堂坚硬如铁甲，泪水像雨；他吃却不饱，听却不见，爱上财富本身，并转身背弃了叙述者。欲望越满，内心越空。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他在泥泞中践踏，满口大笑，用鲜血筑起自己的城镇；他的一切幻象终将如玻璃碎裂。叙述者在他欢欣到来之时怜悯他，因为那欢欣注定崩塌。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/i-pity-poor-immigrant/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Tears of Rage": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Tears of Rage",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan",
+      "Richard Manuel"
+    ],
+    "language": "en",
+    "theme_zh": "以父亲的口吻质问女儿：我们曾把你抱在怀里，如今你却把我们抛在一边——愤怒之泪也是悲伤之泪。",
+    "interpretation_zh": "这是全碟唯一合写曲，迪伦作词、The Band的Richard Manuel谱曲，源于1967年“地下室录音带”，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的父女关系常被读作代际决裂，乃至对美国本身的质问。贝兹大胆地以清唱演绎，没有乐队托底，全靠气息与音准撑起质问与哀求，是全碟最令人屏息的时刻之一。",
+    "key_line_original": "tears of rage, tears of grief",
+    "key_line_zh": "愤怒之泪，悲伤之泪。",
+    "listening_note_zh": "全曲清唱；特别听她唱到“thief”一词时陡然拔起的长音，愤怒与脆弱同时抵达。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/tears-rage/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节与副歌",
+        "meaning_zh": "独立日那天我们把你抱在怀里，如今你却要把我们全抛开、打发上路。世上哪个女儿会这样对待父亲，让他侍候左右、得到的永远是拒绝？副歌追问：为何我总成了窃贼？"
+      },
+      {
+        "label_zh": "第二节与副歌",
+        "meaning_zh": "我们为你指路、在沙上刻下你的名字，你却只当那是站立之处；当你发现无人可信时，旁人只觉得那是孩子气。副歌再起，孤独与人生短暂成为唯一的底牌。"
+      },
+      {
+        "label_zh": "第三节与副歌",
+        "meaning_zh": "你去接受那些虚假的教导时毫无痛苦，我们却从未相信；如今心像装满金子的钱包。这样的爱为何每况愈下？副歌最后一次落下，质问没有答案。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/tears-rage/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Sad Eyed Lady of the Lowlands": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Sad Eyed Lady of the Lowlands",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一首十一分钟的长歌，以层层叠叠的意象凝视一位“低地悲眼女士”，叙述者只问：我该等候，还是把一切留在你门前？",
+    "interpretation_zh": "这是迪伦《Blonde on Blonde》的压轴长曲，通常认为写给妻子Sara，也有人猜测与贝兹有关，贝兹本人曾以为写的是她。她以几乎与原版等长的十一分钟完整唱完，不删节、不讨好，让这首歌成为双张专辑第二面的重心。女性声音唱这首凝视女性的歌，目光由占有转为体认：她既是被歌唱者，也像在替那位女士回答。",
+    "key_line_original": "should I leave them by your gate",
+    "key_line_zh": "我该把它们留在你门前吗？",
+    "listening_note_zh": "不要快进：听细腻的器乐点缀如何托住长句，以及副歌每次回来时她语气的微妙变化。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/sad-eyed-lady-lowlands/",
+      "https://en.wikipedia.org/wiki/Sad_Eyed_Lady_of_the_Lowlands"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一至二节（合并）",
+        "meaning_zh": "她有水银般的嘴、烟雾般的眼睛、韵文般的祈祷与银十字，声音如钟；口袋终于受到保护，电车般的幻象铺在草地上，肌肤如丝、面庞如玻璃。叙述者问：他们以为谁能埋葬她、谁又能承载她？"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "推罗的国王们拿着罪犯名单排队等候一吻，她不会料到事情变成这样；童年的火焰、西班牙式的举止、母亲的药物与牛仔的嘴并置，叙述者问：谁能抵挡她？"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "农夫与商人决定向她展示藏起的死天使，选她来同情他们一方，又希望她为农场认罪；她脚边是海，怀里抱着流氓的孩子，叙述者问：他们怎能说服她？"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "她有罐头厂街的铁皮记忆、终究离去的杂志丈夫，以及藏不住的温柔；如今她与自己的窃贼站在一起，手指折着圣牌，面庞如圣徒、灵魂如幽灵，谁又能摧毁她？"
+      },
+      {
+        "label_zh": "副歌（贯穿全曲）",
+        "meaning_zh": "低地的悲眼女士啊，悲眼先知说没有人会来那里。叙述者带着仓库般的眼睛与阿拉伯鼓，问自己该把一切留在她门前，还是继续等候——这问题在每节之后重现，从未得到回答。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/sad-eyed-lady-lowlands/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Love Is Just a Four-Letter Word": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Love Is Just a Four-Letter Word",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "叙述者辗转多年才明白：所谓“爱不过是个四字母词”，陷阱原来都是自己设下的。",
+    "interpretation_zh": "迪伦约在1965年写下此歌，自己从未正式发行、也未公开演唱；1965年纪录片《Dont Look Back》里，贝兹在酒店房间哼唱未完成的片段，说他写完她就录。三年后她真的录了，还发行单曲登上Hot 100第86位。这首歌几乎只靠贝兹活在世上，因此听来格外像两人的私语：她唱的既是迪伦的词，也是她守了多年的约定。",
+    "key_line_original": "traps are only set by me",
+    "key_line_zh": "陷阱原来都是我自己设下的。",
+    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
+      "https://en.wikipedia.org/wiki/Love_Is_Just_a_Four-Letter_Word"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "仿佛就在昨天，叙述者在吉普赛咖啡馆把心落在身后；朋友的朋友膝上抱着孩子，却谈着最自由的生活，眼里没有苦难。他第一次从她那里听见：爱不过是个四字母词。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "破晓时分，临街橱窗外猫叫不停，他闭口不言，因为经验浅薄、无话可说；她与孩子的父亲说话，以为他没听见，他却听见她说出那句话。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他悄然告别，投入自己的游戏，在一个个无名的生命之间漂流，寻找自己的分身与彻底的消融；找不到任何门时，他以为没有比那句话更荒谬的事了。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他从不懂她对自己的男人说话时的意思，只能从自己出发，如今才明白：本该永恒的圣吻会化作烟雾，命运落在陌生人身上自由远行；陷阱都是自己设的。"
+      },
+      {
+        "label_zh": "贝兹版末段（官方迪伦页未收）",
+        "meaning_zh": "多年后与你并肩、时局倒转，奇怪得令人难以置信；听见“永远”之类的词，船队般的思绪涌过脑海。她无话可说，只能重复听来的那句：爱不过是个四字母词。此段见于贝兹演唱版本，迪伦官方歌词页未收录。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已打开验证；官方文本只有四段，贝兹演唱版本另有末段（见逐段大意），上站时应注明此差异，勿标为贝兹版完整歌词。"
+    }
+  },
+  "any-day-now::I Dreamed I Saw St. Augustine": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "I Dreamed I Saw St. Augustine",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "梦见圣奥古斯丁活生生地寻找已被出卖的灵魂，醒来却发现自己也在杀害他的人之中。",
+    "interpretation_zh": "同出《John Wesley Harding》。标题呼应工会歌曲《I Dreamed I Saw Joe Hill》，迪伦把烈士换成圣徒，梦境由控诉转为自省：圣徒高喊无人可称殉道者，你们并不孤单；叙述者却梦见自己参与了他的死亡。贝兹唱得朴素近乎平直，反而让结尾的恐惧更真实——这不是布道，而是一个人在玻璃前低头哭泣。",
+    "key_line_original": "I bowed my head and cried",
+    "key_line_zh": "我低下头，哭了起来。",
+    "listening_note_zh": "听最后一段她如何收紧声音；醒来的惊恐不在高音，而在突然的安静里。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/i-dreamed-i-saw-st-augustine/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者梦见圣奥古斯丁像你我一样活着，腋下夹着毯子、身穿纯金外衣，在极度的苦难中穿行，寻找那些早已被出卖的灵魂。圣徒的出现先是一种搜寻。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "圣徒高声呼喊，要有天赋的国王与王后出来听他的悲诉：你们中间已没有可称自己的殉道者，你们尽管上路，但要知道自己并不孤单。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "叙述者又梦见圣奥古斯丁呼吸如火，而自己正是把他置于死地的人之一。他在愤怒中醒来，孤独而恐惧，手指抵着玻璃，低下头哭了。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/i-dreamed-i-saw-st-augustine/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Walls of Red Wing": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Walls of Red Wing",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "以少年犯的口吻描写明尼苏达州Red Wing感化院的高墙：十二到十七岁的孩子被当作强盗与罪犯关押。",
+    "interpretation_zh": "迪伦1963年写下此歌，自己录过两次都未采用，直到1991年《The Bootleg Series》才正式发表；贝兹1968年的版本因此是它最早广为人知的录音之一。歌词用华尔兹的摇晃写囚禁，食堂、铁门、电网、守卫的棍棒逐一掠过，最后预言有人进监狱、有人当律师。贝兹唱得像民谣叙事，温柔与残酷并存，仿佛在替那些少年把名字一个个念出来。",
+    "key_line_original": "inside the walls of Red Wing",
+    "key_line_zh": "在Red Wing的高墙之内。",
+    "listening_note_zh": "小提琴与踏板钢棒吉他带出德州舞厅的华尔兹感；听副歌般的重复如何像墙一再合拢。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/walls-red-wing/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者清楚记得囚犯的年龄：不小于十二岁、不大于十七岁。他们像强盗一样被扔进来，像罪犯一样被抛弃，关在Red Wing的高墙之内。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "从肮脏的食堂列队走向砖墙，累得说不出话、也唱不出歌；整个下午只能想起自己的家乡。日常的疲惫比刑罚更能消磨少年。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "大门是铸铁的，墙上是带电的铁丝网，必须远离围栏、低着头、守着自己的编号。规矩细密到姿态，自由被压缩成不触电的距离。"
+      },
+      {
+        "label_zh": "第四至五节（合并）",
+        "meaning_zh": "他向阴暗的地牢、通往银幕的木板路、被威胁的分钟告别；守卫们笑着站岗，手握棍棒像国王，盼着在木柴堆后逮住谁。权力在这里带着笑意。"
+      },
+      {
+        "label_zh": "第六至八节（合并）",
+        "meaning_zh": "夜里影子穿过十字窗，风把墙板吹得歌唱，他假装睡着；雨打棚屋、耳朵轰鸣，直到守卫的钥匙敲响清晨。最后他预言：有人进St. Cloud监狱，有人当律师，有人会在十字路口与你相遇。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/walls-red-wing/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Dear Landlord": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Dear Landlord",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "向“房东”恳求不要给灵魂标价：我负担沉重、梦想失控，但请不要低估我，我也不会低估你。",
+    "interpretation_zh": "同出《John Wesley Harding》，常被解读为迪伦写给经纪人Albert Grossman的歌，但歌词本身更普遍：任何掌握他人生计与评价的人都是“房东”。它罕见地不愤怒，而是谈判——承认对方也受过苦，提出互不低估的契约。贝兹的民谣摇滚编配让恳求带了几分倔强，像站在门前不肯搬走的人，礼貌之下是寸步不让的自尊。",
+    "key_line_original": "please don't put a price on my soul",
+    "key_line_zh": "请不要给我的灵魂标价。",
+    "listening_note_zh": "听她唱副歌式呼告时的克制；这首歌的力量不在爆发，而在不退让的礼貌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/dear-landlord/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者请房东不要给他的灵魂标价：他的负担沉重，梦想不受控制；汽船汽笛响起时，他会把能给的都给，只希望对方能好好接受，取决于对方如何看待自己的生活。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他请房东听他说话：他知道对方受过许多苦，但这并不独特；人人有时都太拼命，想太快拥有太多，把生活塞满看得见却摸不着的东西。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他请房东不要驳回他的案子：他不打算争辩，也不打算搬走；人人都有自己的天赋，若对方不低估他，他也不会低估对方。契约以尊严收尾。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/dear-landlord/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::One Too Many Mornings": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "One Too Many Mornings",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "分手之后多熬了一个清晨、落后了一千英里：你从你的角度是对的，我从我的角度也是。",
+    "interpretation_zh": "出自迪伦1964年《The Times They Are A-Changin'》，是他最温柔的告别歌之一。没有指责，只有疲惫：狗吠、夜幕、门阶的十字路口，以及一句近乎谅解的判语——双方都对，也都已太迟。贝兹在1968年重唱它，听来像对与迪伦那段关系的事后注脚；但歌本身克制得不指向任何人，这正是它的体面。",
+    "key_line_original": "one too many mornings",
+    "key_line_zh": "多熬了一个清晨。",
+    "listening_note_zh": "听她把每段末尾的重复唱得越来越轻，像脚步声渐渐远去。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/one-too-many-mornings/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "街上狗在吠，天色渐暗，夜幕落下后狗也会安静；寂静的夜将被他脑海中的声响震碎，因为他多熬了一个清晨，落后了一千英里。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "站在门阶的十字路口，他的目光渐渐黯淡，转头望向曾与爱人躺卧的房间，又望回街道、人行道与招牌；距离在目光的往返中被量出来。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "那是一种不安而饥渴的感觉，并不意味着谁对谁不好；他说的每句话，她都能说得同样好。你从你的角度是对的，我从我的角度也是——两人只是一起太迟了。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/one-too-many-mornings/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::I Shall Be Released": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "I Shall Be Released",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "囚徒望见自西向东的光，相信“就在这一两天，我将被释放”——专辑标题即取自此歌副歌。",
+    "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。",
+    "key_line_original": "any day now, I shall be released",
+    "key_line_zh": "就在这一两天，我将被释放。",
+    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/i-shall-be-released/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节与副歌",
+        "meaning_zh": "人们说一切都能被替代，却不是所有距离都近；叙述者记得每一个把他送到这里的人的脸。他看见自己的光自西向东照来，相信就在这一两天，他将被释放。"
+      },
+      {
+        "label_zh": "第二节与副歌",
+        "meaning_zh": "人们说人人需要保护、人人终将跌倒；他却发誓看见自己的倒影，在高墙之上的某处。副歌再起，释放的盼望越过墙头，照向墙外。"
+      },
+      {
+        "label_zh": "第三节与副歌",
+        "meaning_zh": "孤独人群中站在他身旁的人发誓自己无辜，整天高喊自己被陷害。叙述者不评判，只再次望见那道光，把个人的冤屈汇入共同的等待。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/i-shall-be-released/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Boots of Spanish Leather": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Boots of Spanish Leather",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一对恋人以书信与对话告别：她远航他乡，他不要金银星钻，最后只请她寄回一双西班牙皮靴。",
+    "interpretation_zh": "出自《The Times They Are A-Changin'》，常被认为与迪伦当时的恋人Suze Rotolo赴意大利有关。歌以对话体推进：她问要寄什么，他说只要她平安归来；来信却说归期未定。结尾要一双皮靴，是尊严的挽回——既然心已不在，至少留一件能穿着走路的东西。贝兹一人分饰两角，唱得含蓄而决绝，是全碟最动人的情歌之一。",
+    "key_line_original": "Spanish boots of Spanish leather",
+    "key_line_zh": "一双西班牙皮革的靴子。",
+    "listening_note_zh": "留意她在对话两端语气的细微差别；最后一句落下时，像门轻轻关上。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/boots-spanish-leather/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她说自己清晨就要远航，问有什么可以从海对岸寄给他；他说没有什么想要的，只愿她毫发无损地回到他身边，越过那片孤寂的海洋。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她说也许他想要银或金做的精美之物，来自马德里的群山或巴塞罗那的海岸；他说即便拥有最暗夜的星与最深海的钻，也愿全部换她一个吻。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她说自己可能去很久，只想问寄什么能让他好过些、让时光容易些；他说别再问了，那只带来悲伤，今天想要的，明天仍会想要。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他在孤寂的日子收到她的来信，说不知何时回来，要看自己的心情。等待的性质在此改变：归期不再由航程决定，而由感情决定。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他说若她必须这样想，心思一定在漂泊，心已不在他这里，而在她要去的国度；请她留意西风与暴风雨，并寄回一双西班牙皮靴。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/boots-spanish-leather/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Walkin' Down the Line": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Walkin' Down the Line",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一首轻快的走路歌：钱从口袋破洞漏光、整夜没睡，脚步飞快，只为诉说烦乱的心。",
+    "interpretation_zh": "迪伦1963年为出版商录了小样，自己多年未正式发行，贝兹的版本是它流传较广的早期录音之一。歌词是布鲁斯式的重复与自嘲：姑娘病了、钱来了又去、看见晨光不是因为早起而是没睡。放在沉重的双张专辑末段，它像一次喘息；贝兹唱得明快俏皮，证明她不只会唱挽歌，也会唱小调的幽默——轻快本身也是一种生存姿态，穷困与失眠都被脚步声带了过去。",
+    "key_line_original": "to tell about my troubled mind",
+    "key_line_zh": "只为诉说我烦乱的心。",
+    "listening_note_zh": "听副歌重复时她的律动感；这首歌的妙处在脚步声一般的推进。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/walkin-down-line/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌与第一节",
+        "meaning_zh": "他沿着路走，脚步飞快，只为诉说烦乱的心；他的姑娘心情沉重、身体不适，何时好转只有时间知道。烦恼以最轻快的节奏被唱出来。"
+      },
+      {
+        "label_zh": "第二节与副歌",
+        "meaning_zh": "他的钱来了又去，在衣服口袋的破洞里流淌漏光。贫穷被写成物理现象：不是花掉的，是漏掉的。副歌再起，脚步不停。"
+      },
+      {
+        "label_zh": "第三节与副歌",
+        "meaning_zh": "他看见晨光，不是因为早起，而是整夜没睡。失眠与赶路合而为一，副歌的“诉说烦乱的心”在此有了具体的夜晚。"
+      },
+      {
+        "label_zh": "第四节与副歌",
+        "meaning_zh": "他穿上走路鞋，发誓不会输，相信自己得了走路布鲁斯。结尾不是抵达，而是继续走——这正是这首小歌的全部哲学。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/walkin-down-line/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "any-day-now::Restless Farewell": {
+    "album": "Any Day Now",
+    "album_year": 1968,
+    "title": "Restless Farewell",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "借爱尔兰民歌《The Parting Glass》的旋律告别：钱花光了、酒喝完了、打烊时间到，我要上路了。",
+    "interpretation_zh": "迪伦1963年10月写下此歌，放在《The Times They Are A-Changin'》结尾，常被读作他向民谣圈与媒体凝视的独立宣言；贝兹也把它放在全碟最后，与迪伦当年的安排呼应。由她来唱这首“告别”别有意味：她既是那个圈子的中心人物，也是目送他离开的人。她唱得庄重明亮，把决绝唱成了祝福，也为整张向迪伦致意的专辑画上句号。",
+    "key_line_original": "bid farewell and not give a damn",
+    "key_line_zh": "道一声告别，毫不在乎。",
+    "listening_note_zh": "作为全碟收尾听：五段告别逐层推进，最后一句落下时不要急着换歌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/restless-farewell/",
+      "https://en.wikipedia.org/wiki/Restless_Farewell"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他一生花掉的钱，无论正当与否，都乐意从朋友手中滑过，用来牢牢系住时光；如今酒瓶空了、桌子满溢、街角招牌说打烊了，他要告别上路。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他触碰过的每个姑娘，都不是出于伤害；他伤害过的，也不是出于故意。但要做朋友、弥补过错，需要时间与停留，而他的脚已指向远离过去的方向。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他面对的每个敌人，起因都在他们相遇之前；他为之奋斗的每个事业，都全力以赴、无悔无愧。黑暗终将消退，幕布拉开时总有人要迎接黎明，而他要在夜里告别。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "每个在他心中打结的念头，若解不开他会发疯；但他唱歌不是为了在无知的目光下赤裸，而是为自己与朋友。线虽被切断，却不是真正的终点，只是告别到再见。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "一只假钟试图敲出他的时间来羞辱他，流言的尘土扑面而来；但箭若笔直、箭头若锋利，便能穿透再厚的尘土。他要坚守立场、保持本色，道别而毫不在乎。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/restless-farewell/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "david-s-album::If I Knew": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "If I Knew",
+    "category": "D",
+    "songwriters": [
+      "Nina Dusheck (lyrics)",
+      "Pauline Marden (music)"
+    ],
+    "language": "en",
+    "theme_zh": "开篇情歌把“不勇敢”重新定义为温柔：她愿把野鸽与花的秘密只告诉那个不肯伤害生灵的人。",
+    "interpretation_zh": "这是专辑的题献式开篇。世人说他不是勇敢的男子、甚至算不上男子，因为他不像秋天猎手那样射杀野物；歌者却反过来说，正因如此，她才愿把野鸽飞向何处、稀有的卡利普索兰开在哪里，只告诉他一个人。放在哈里斯即将因拒服兵役入狱的背景下听，“懦弱”的指控与贝兹的辩护几乎不言自明：拒绝杀戮不是怯懦，而是另一种勇气。末段剑悬在两人之间，她的歌全为他而唱，私人情话与反战立场合而为一。",
+    "key_line_original": "my songs are all for you",
+    "key_line_zh": "我的歌全都是为你而唱",
+    "listening_note_zh": "听每节末尾轻哼的拖腔，像耳语；纳什维尔伴奏很克制，让辩护显得亲密而非宣言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David%27s_Album",
+      "https://www.shazam.com/song/711943534/if-i-knew"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "若知道野鸽飞往何处，她不会告诉猎人，只会告诉他。人们说他不勇敢、甚至不像个男子，因为他不肯像秋天的猎手那样射杀野物；她却把这份不忍心看作值得信任的理由。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "若知道卡利普索兰在哪里开放，她不会告诉女士们，只告诉他。他不会为金钱或爱情摘花、伤一片花瓣，正如他不会射下鸽子；秘密只托付给懂得珍惜生灵的人。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "若知道两人的绿色爱情生长在哪里，她不会告诉旁人，只告诉他。世人称他怯懦，她知道那不是真的；即便一把剑悬在两人之间，她的歌也全是为他而唱。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，琼·贝兹版）",
+      "url": "https://www.shazam.com/song/711943534/if-i-knew",
+      "provider": "Shazam",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已核：Shazam琼·贝兹版歌词页，词曲署名Nina Dusheck、Pauline Marden。"
+    }
+  },
+  "david-s-album::Rock Salt and Nails": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Rock Salt and Nails",
+    "category": "C",
+    "songwriters": [
+      "Bruce \"Utah\" Phillips"
+    ],
+    "language": "en",
+    "theme_zh": "被谎言辜负的人在无眠之夜里，把怨恨推到近乎暴力的幻想边缘。",
+    "interpretation_zh": "犹他·菲利普斯1961年写下这首苦涩的情歌，据说醉后唱给朋友听便再不肯唱，因为太愤怒。河岸柳树、野鸟低鸣的开场越美，后面的背叛越刺人：信写满羞耻，良心仍回响着她的名字，夜长得睡不着，孤单到唱不出、哭不出。末节把女子比作黑鸟、画眉与松鼠，扬言往猎枪里装岩盐和钉子——民间歌谣式的报复幻想。贝兹以清亮嗓音唱这份怨毒，反差本身就是张力；她后来在2003年又重录了它。",
+    "key_line_original": "too lonesome to sing",
+    "key_line_zh": "孤单得唱不出声，空虚得哭不出来",
+    "listening_note_zh": "听末节重复装枪一句时她的咬字：不咆哮，冷静得更令人不安。",
+    "sources": [
+      "https://extrachill.com/the-meaning-of-utah-phillips-rock-salt-and-nails/",
+      "https://www.shazam.com/song/1404738275/rock-salt-and-nails-live",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "河岸边柳树低垂，野鸟低声啼鸣，洼地里水流冰冷；正是在那里，她第一次听信了对方的谎言。美景成为背叛的坐标，往事一想起便带着寒意。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "如今她躺在床上仍看见那张甜美的脸，过去无法被时间抹去；对方的来信写满羞耻，她相信其良心仍在回响着自己的名字，怨与念纠缠不清。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "夜晚漫长，忧伤深重，没有什么比无眠之夜更难熬；她独自走出去望着天空，孤单得唱不出声，空虚得哭不出来，情绪被压到临界点。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "她发出民间歌谣式的狠话：若女子是黑鸟或画眉，她愿在寒冷沼泽里久久埋伏；若是尾巴蓬松的松鼠，她就往猎枪里装满岩盐和钉子，报复幻想喷薄而出。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Tyler Childers现场版）",
+      "url": "https://www.shazam.com/song/1404738275/rock-salt-and-nails-live",
+      "provider": "Shazam",
+      "version": "Tyler Childers (live)",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页；此为Tyler Childers版，词曲署名Bruce Duncan \"Utah\" Phillips，段落与贝兹版大体相同，须标注版本。"
+    }
+  },
+  "david-s-album::Glad Bluebird of Happiness": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Glad Bluebird of Happiness",
+    "category": "D",
+    "songwriters": [
+      "Darryl Skrabak"
+    ],
+    "language": "en",
+    "theme_zh": "孤独的流浪者追随一只蓝鸟越洋远行，把幸福理解为一场至死方休的追逐。",
+    "interpretation_zh": "这首1969年的新作是全碟最飘忽的一首。背着重包、满心孤寂的人在路上遇见蓝鸟，鸟说愿做他的快乐，随即飞向大洋彼岸无人认识他的地方。他决定跟随，思绪被风吹散，从一岸追到另一岸，见过沙漠落日与乞力马扎罗的融雪。末段他说要追到鸟死、自己也随之而去，再把鸟从海里捞起晾干，包好送给听者。幸福不是占有，而是追随与转赠；在这张离别专辑里，它像一封寄往远方的信。",
+    "key_line_original": "my bluebird of happiness",
+    "key_line_zh": "我的幸福蓝鸟",
+    "listening_note_zh": "听副歌里蓝鸟远飞的旋律线，轻快中带怅惘，与歌词的至死追随形成对照。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David%27s_Album",
+      "http://ww.traditionalmusic.co.uk/baez/pdf/glad_bluebird_of_happiness-joan-baez.pdf"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他背着沉重的包在路上走，不在乎去向何方，心里满是孤寂；一只蓝鸟飞来，说见他如此悲伤，愿试着成为他的快乐，幸福以一只鸟的形象出现。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "蓝鸟飞向蓝色大洋的远方，去往无人认识他的地方。副歌每次回来，都把距离拉得更远：快乐始终在前方飞行，追逐者只能望着它远去。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他决定跟随蓝鸟，思绪渐渐模糊，被风吹散，从一岸追到另一岸、从一地迁到一地；他见过炎热的月亮、寒冷的星星、沙漠落日与乞力马扎罗的融雪。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他要追随这只鸟直到它死去，那时自己也将随之而去，人生注定改变；他会把鸟身从海里捞起，在信风中晾干，包好送给对方——把幸福转赠出去。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《David's Album》专辑页兜底）",
+      "url": "https://music.apple.com/ca/album/davids-album-bonus-track/711943518",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的Shazam/Musixmatch/Genius单曲歌词页，暂链Apple Music专辑页（已核：Joan Baez，1969，含此曲）；上站须标注为专辑页兜底，不要标成完整歌词页。"
+    }
+  },
+  "david-s-album::Green, Green Grass of Home": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Green, Green Grass of Home",
+    "category": "C",
+    "songwriters": [
+      "Curly Putman"
+    ],
+    "language": "en",
+    "theme_zh": "归乡的美梦醒来是死囚牢房：他只能以被埋葬的方式回到故乡的绿草之下。",
+    "interpretation_zh": "Curly Putman的乡村经典1965年由Porter Wagoner唱红，次年Tom Jones版风靡全球。前半段是完美的归乡图：火车停下，父母相迎，金发樱唇的玛丽跑来，老屋与童年橡树都在，触摸故乡绿草何等美好。随后叙述转为独白——他醒在四面灰墙的牢房里，意识到只是做梦；黎明时守卫与神父将陪他走向刑场。贝兹版结尾改得更温柔：大家将在橡树荫下相聚，在绿草之下重逢。放在丈夫入狱前夕的专辑里，囚禁与归乡的主题令人心惊。",
+    "key_line_original": "the green, green grass of home",
+    "key_line_zh": "能触摸故乡的绿草，真好",
+    "listening_note_zh": "留意梦醒处伴奏与语气的转折，前半越温暖，后半的灰墙越冰冷。",
+    "sources": [
+      "https://www.shazam.com/song/1744030987/green-green-grass-of-home",
+      "https://www.chimesfreedom.com/2013/05/02/the-end-of-marylands-death-penalty-and-green-green-grass-of-home/",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "故乡小镇看起来毫无变化，他走下火车，父母前来迎接，金发、樱唇的玛丽沿路跑来；能触摸故乡的绿草真好，归乡的喜悦被写得具体而温暖。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "老屋仍在，只是油漆开裂干枯，童年攀爬过的橡树还在；他与玛丽沿小路散步，众人伸着手臂、微笑着迎他，故乡仿佛从未失去他。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他忽然醒来，看见四面灰墙，才明白刚才只是梦：守卫与悲伤的老神父将在黎明陪他同行，他是等待处决的死囚，归乡原来遥不可及。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他将再次触摸故乡绿草——众人会在橡树荫下相见。贝兹版把埋葬改写成重逢：即便以死亡的方式回家，绿草之下仍有团聚的盼望。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Tom Jones版）",
+      "url": "https://www.shazam.com/song/1744030987/green-green-grass-of-home",
+      "provider": "Shazam",
+      "version": "Tom Jones",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页；此为Tom Jones版，结尾与贝兹版不同（贝兹版作重逢），须标注版本。"
+    }
+  },
+  "david-s-album::Will the Circle Be Unbroken": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Will the Circle Be Unbroken",
+    "category": "A",
+    "songwriters": [
+      "Ada R. Habershon (lyrics)",
+      "Charles H. Gabriel (music)"
+    ],
+    "language": "en",
+    "theme_zh": "1907年的福音圣歌追问：离散的家人，终有一天能否在天上重新围成完整的圆。",
+    "interpretation_zh": "这首圣歌1907年由Ada R. Habershon作词、Charles H. Gabriel作曲，副歌后来被卡特家族1935年改写成葬礼名曲，流传更广。原作的视角是劝勉：亲人已在荣耀中，童年听过的圣歌还在耳边，炉边的座位却一个个空了——圆圈还会完整吗？贝兹在纳什维尔以乡村乐队唱它，放在丈夫即将入狱、家庭面临离散的时刻，副歌的追问既是信仰问题，也是她自己的问题。此处全译1907年原作，卡特版歌词为另一版本，未在此译出。",
+    "key_line_original": "will the circle be unbroken",
+    "key_line_zh": "这圆圈会不会完整无缺",
+    "listening_note_zh": "听副歌每次回来时和声的加入，像家人一个个回到炉边，追问却始终没有答案。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Will_the_Circle_Be_Unbroken",
+      "https://www.ibiblio.org/jimmy/folkden-wp/?p=8388",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "1907年福音圣歌，Ada R. Habershon作词、Charles H. Gabriel作曲，已进入公有领域。卡特家族1935年的改写版是另一文本（副歌大体相同、主歌重写），不在此译；贝兹演唱的段落选择与顺序可能与原作不同。",
+      "verse_selection_note_zh": "以下按1907年原作五节加副歌全译；副歌在演唱中每节后重复，此处只译一次。",
+      "source_url": "https://en.wikipedia.org/wiki/Will_the_Circle_Be_Unbroken",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "There are loved ones in the glory",
+              "zh": "有亲爱的人已在荣耀之中，"
+            },
+            {
+              "original": "Whose dear forms you often miss",
+              "zh": "你常常想念他们亲切的身影；"
+            },
+            {
+              "original": "When you close your earthly story",
+              "zh": "当你结束尘世的故事，"
+            },
+            {
+              "original": "Will you join them in their bliss?",
+              "zh": "你会加入他们的极乐吗？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Will the circle be unbroken",
+              "zh": "这圆圈会不会完整无缺，"
+            },
+            {
+              "original": "By and by, by and by?",
+              "zh": "在不久的将来，在不久的将来？"
+            },
+            {
+              "original": "Is a better home awaiting",
+              "zh": "是否有一个更美好的家在等待，"
+            },
+            {
+              "original": "In the sky, in the sky?",
+              "zh": "在天上，在天上？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "In the joyous days of childhood",
+              "zh": "在童年快乐的日子里，"
+            },
+            {
+              "original": "Oft they told of wondrous love",
+              "zh": "他们常讲述奇妙的爱，"
+            },
+            {
+              "original": "Pointed to the dying Saviour",
+              "zh": "指向那位为世人而死的救主；"
+            },
+            {
+              "original": "Now they dwell with Him above",
+              "zh": "如今他们与祂同住在高天之上。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "You remember songs of heaven",
+              "zh": "你还记得天堂的歌吗，"
+            },
+            {
+              "original": "Which you sang with childish voice",
+              "zh": "那是你用稚嫩嗓音唱过的；"
+            },
+            {
+              "original": "Do you love the hymns they taught you",
+              "zh": "你爱他们教你的圣歌吗，"
+            },
+            {
+              "original": "Or are songs of earth your choice?",
+              "zh": "还是你选择了尘世的歌？"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "You can picture happy gath'rings",
+              "zh": "你能想见欢乐的聚会，"
+            },
+            {
+              "original": "Round the fireside long ago",
+              "zh": "很久以前围在炉火旁；"
+            },
+            {
+              "original": "And you think of tearful partings",
+              "zh": "你也想起含泪的离别，"
+            },
+            {
+              "original": "When they left you here below",
+              "zh": "当他们把你留在这尘世之下。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "One by one their seats were emptied",
+              "zh": "他们的座位一个一个空了，"
+            },
+            {
+              "original": "One by one they went away",
+              "zh": "他们一个一个离去了；"
+            },
+            {
+              "original": "Now the family is parted",
+              "zh": "如今这个家已经离散，"
+            },
+            {
+              "original": "Will it be complete one day?",
+              "zh": "有一天它会重新完整吗？"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "david-s-album::The Tramp on the Street": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "The Tramp on the Street",
+    "category": "C",
+    "songwriters": [
+      "Grady Cole",
+      "Hazel Cole"
+    ],
+    "language": "en",
+    "theme_zh": "街头流浪汉、拉撒路与耶稣被并置：被抛弃死在街上的人，也曾是某位母亲的宝贝。",
+    "interpretation_zh": "Grady与Hazel Cole 1939年首录的乡村福音歌，借《路加福音》拉撒路在富人门前乞讨的比喻开篇，随即把流浪汉与受难的耶稣叠合：两人都被任由死在街上。副歌是最刺人的一笔——他曾是某位母亲的宝贝、曾经俊美年轻、曾被摇着入睡。贝兹版换上新写的末节：战争结束、胜利甜美，穷人的儿子却被留在街上死去；红白蓝的旗帜与街头尸体并置，在1969年直指越南战争。AllMusic称此曲为全碟杰作，清唱开场后福音风琴与乐队才进入。",
+    "key_line_original": "left him to die like a tramp",
+    "key_line_zh": "他们任他像街头流浪汉一样死去",
+    "listening_note_zh": "听开头近乎清唱的段落与风琴进入的时机，庄重感层层叠起。",
+    "sources": [
+      "https://thestreetspirit.org/2018/08/05/they-left-him-to-die-like-a-tramp-on-the-street-2/",
+      "https://bushbanjo.net/hymns/images/tramp_on_street_song.pdf",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "拉撒路不过是个流浪汉，躺在富人门前，乞求一点面包屑充饥，却被任由像街头流浪汉一样死去。圣经比喻被直接搬到现实的街道上。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他曾是某位母亲的宝贝、某位母亲的儿子，曾经俊美、曾经年轻，曾被母亲摇着哄睡；如今却被任由死在街上。每个无家可归者都曾被人深爱。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "在髑髅地死去的耶稣为世人流尽宝血，肋旁、手脚被刺穿，也被任由像街头流浪汉一样死去——流浪汉的命运与耶稣的受难被画上等号。"
+      },
+      {
+        "label_zh": "第三节（贝兹版末节）",
+        "meaning_zh": "贝兹版换上的末节写战争结束、胜利赢得，人人哀悼穷人的儿子；红白蓝与甜美的胜利之下，他们仍被任由死在街上，矛头直指战争的代价。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《David's Album》专辑页兜底）",
+      "url": "https://music.apple.com/ca/album/davids-album-bonus-track/711943518",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的Shazam/Musixmatch/Genius单曲歌词页，暂链Apple Music专辑页（已核：Joan Baez，1969，含此曲）；贝兹版末节与Hank Williams等版本不同，上站须标注为专辑页兜底。"
+    }
+  },
+  "david-s-album::Poor Wayfaring Stranger": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Poor Wayfaring Stranger",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "传统灵歌把人生写成穿行悲苦世界的远行，渡过约旦河便是回家与亲人重聚。",
+    "interpretation_zh": "这首美国传统灵歌1858年首次见于印刷，作者不详。歌者自称贫穷的远行异乡人，穿行悲苦世界，乌云与陡路在前，却坚信前方有美丽田野、没有疾病与危险；渡过约旦河不是死亡的恐惧，而是回家见父亲、见母亲。在非裔美国人灵歌传统里，渡约旦河也曾暗喻逃向自由。贝兹以小调的哀婉唱它，与全碟的离别主题相扣：远行的人终将回家，只是家在河的另一边。此处按传统文本全译。",
+    "key_line_original": "I'm only going over home",
+    "key_line_zh": "我只是渡河回家",
+    "listening_note_zh": "听小调旋律的下行与副歌的舒展，像乌云散开一线；她的颤音让“回家”既哀伤又安慰。",
+    "sources": [
+      "https://efolkMusic.org/songs/wayfaring-stranger/",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "美国传统灵歌，1858年首次印刷于Joseph Bever的《Christian Songster》，作者不详，已进入公有领域。歌手常增删见兄弟、见救主等段落，贝兹演唱的段落选择可能与此文本不同。",
+      "verse_selection_note_zh": "以下按传统文本两节加两段副歌全译；其他版本常见的增补段落未收入。",
+      "source_url": "https://efolkMusic.org/songs/wayfaring-stranger/",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I am a poor wayfaring stranger",
+              "zh": "我是个贫穷的远行异乡人，"
+            },
+            {
+              "original": "While travelling through this world of woe",
+              "zh": "正穿行这悲苦的世界；"
+            },
+            {
+              "original": "Yet there's no sickness, toil or danger",
+              "zh": "然而在我前往的那个光明世界里，"
+            },
+            {
+              "original": "In that bright world to which I go",
+              "zh": "没有疾病、劳苦与危险。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌（见父亲）",
+          "lines": [
+            {
+              "original": "I'm going there to see my father",
+              "zh": "我要去那里见我的父亲，"
+            },
+            {
+              "original": "I'm going there no more to roam",
+              "zh": "我要去那里，不再漂泊；"
+            },
+            {
+              "original": "I'm only going over Jordan",
+              "zh": "我只是渡过约旦河，"
+            },
+            {
+              "original": "I'm only going over home",
+              "zh": "我只是渡河回家。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I know dark clouds will gather round me",
+              "zh": "我知道乌云将聚集在我周围，"
+            },
+            {
+              "original": "I know my way is rough and steep",
+              "zh": "我知道我的路崎岖陡峭；"
+            },
+            {
+              "original": "Yet beauteous fields lie just before me",
+              "zh": "然而美丽的田野就在我前方，"
+            },
+            {
+              "original": "Where God's redeemed their vigils keep",
+              "zh": "上帝所救赎的人在那里守夜。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌（见母亲）",
+          "lines": [
+            {
+              "original": "I'm going there to see my mother",
+              "zh": "我要去那里见我的母亲，"
+            },
+            {
+              "original": "She said she'd meet me when I come",
+              "zh": "她说我到时她会来迎我；"
+            },
+            {
+              "original": "I'm only going over Jordan",
+              "zh": "我只是渡过约旦河，"
+            },
+            {
+              "original": "I'm only going over home",
+              "zh": "我只是渡河回家。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "david-s-album::Just a Closer Walk with Thee": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Just a Closer Walk with Thee",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "传统福音圣歌的祈求朴素至极：软弱的人只愿日日与主走得更近，直到渡到彼岸。",
+    "interpretation_zh": "这首圣歌源于十九世纪美国南方非裔教会，作者不详，1940年经Kenneth Morris整理出版后广为流传，如今已是新奥尔良爵士葬礼的标志曲目。歌词呼应《哥林多后书》“凭信心行走”：我软弱而祢刚强，穿行劳苦与网罗的世界，跌倒时谁分担重担？唯有祢。没有宏大神学，只有“走得更近”的日日祈求。贝兹在纳什维尔乐队伴奏下唱它，福音的亲近感与全碟的分离之痛形成对照——人会分离，与主同行却可日日亲近。",
+    "key_line_original": "just a closer walk with Thee",
+    "key_line_zh": "只愿与祢走得更近",
+    "listening_note_zh": "听她把副歌唱得像日常祈祷而非表演，踏板钢吉他的滑音如陪伴的脚步。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee",
+      "https://hymnlyrics.org/mostpopularhymns/just_a_closer_walk_with_thee.php",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统福音圣歌，作者不详，源于十九世纪美国南方教会，已进入公有领域。不同圣歌集段落顺序略有差异，贝兹演唱的顺序可能与此文本不同。",
+      "verse_selection_note_zh": "以下按通行圣歌文本三节加副歌全译；副歌在演唱中每节后重复，此处只译一次。",
+      "source_url": "https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I am weak, but Thou art strong",
+              "zh": "我软弱，但祢刚强；"
+            },
+            {
+              "original": "Jesus, keep me from all wrong",
+              "zh": "耶稣，求祢保守我远离一切过犯；"
+            },
+            {
+              "original": "I'll be satisfied as long",
+              "zh": "只要我行走时能走在祢身旁，"
+            },
+            {
+              "original": "As I walk, let me walk close to Thee",
+              "zh": "我就心满意足。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Just a closer walk with Thee",
+              "zh": "只愿与祢走得更近，"
+            },
+            {
+              "original": "Grant it, Jesus, is my plea",
+              "zh": "耶稣，这就是我的祈求；"
+            },
+            {
+              "original": "Daily walking close to Thee",
+              "zh": "日日与祢亲近同行，"
+            },
+            {
+              "original": "Let it be, dear Lord, let it be",
+              "zh": "愿如此成就，亲爱的主，愿如此成就。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Through this world of toil and snares",
+              "zh": "穿行这劳苦与网罗的世界，"
+            },
+            {
+              "original": "If I falter, Lord, who cares?",
+              "zh": "主啊，我若跌倒，谁会在意？"
+            },
+            {
+              "original": "Who with me my burden shares?",
+              "zh": "谁与我分担重担？"
+            },
+            {
+              "original": "None but Thee, dear Lord, none but Thee",
+              "zh": "唯有祢，亲爱的主，唯有祢。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "When my feeble life is o'er",
+              "zh": "当我脆弱的生命终结，"
+            },
+            {
+              "original": "Time for me will be no more",
+              "zh": "时间对我不再存在；"
+            },
+            {
+              "original": "Guide me gently, safely o'er",
+              "zh": "求祢温柔地引领我平安渡过，"
+            },
+            {
+              "original": "To Thy kingdom's shore, to Thy shore",
+              "zh": "到达祢国度的彼岸，祢的彼岸。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "david-s-album::Hickory Wind": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "Hickory Wind",
+    "category": "C",
+    "songwriters": [
+      "Gram Parsons",
+      "Bob Buchanan"
+    ],
+    "language": "en",
+    "theme_zh": "远离故乡的人在异乡城市里，靠想象山核桃风吹过南卡罗来纳松林来慰藉乡愁。",
+    "interpretation_zh": "Gram Parsons与Bob Buchanan 1968年初在从佛罗里达开往洛杉矶的火车上写成此曲，同年由飞鸟乐队收入《Sweetheart of the Rodeo》，成为Parsons的标志作；贝兹次年翻唱，是极早的致敬。歌里南卡罗来纳的高松、童年攀爬的橡树，与远方城市的陌生感对照：年少时什么都有，富贵享乐却填不满，唯有想象山核桃风吹来、唤他回家，才稍感好受。在这张写给即将入狱丈夫的专辑里，“风唤我回家”听来格外切肤。",
+    "key_line_original": "callin' me home, hickory wind",
+    "key_line_zh": "山核桃风啊，唤我回家",
+    "listening_note_zh": "听踏板钢吉他如何模拟风声，贝兹的长音像风穿过松林。",
+    "sources": [
+      "https://www.gramparsons.com/index.php?page=lyrics",
+      "https://en.wikipedia.org/wiki/Hickory_Wind",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "南卡罗来纳有许多高大的松树，他记得童年攀爬过的橡树；如今孤单时，他总假装感受到山核桃风吹过，靠想象把故乡带到身边。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他年少时几乎拥有一切，富贵与享乐应有尽有，却仍不满足；每当山核桃风开始吹、唤他回家，他才觉得好受一些，物质填不满乡愁。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "在遥远的城市里以艰难方式明白麻烦是真的，异乡感无处不在；但山核桃风一吹、唤他回家，他便得到慰藉，风成了与故乡的纽带。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Gram Parsons官方网站）",
+      "url": "https://www.gramparsons.com/index.php?page=lyrics",
+      "provider": "Gram Parsons official site",
+      "version": "Gram Parsons (songwriter)",
+      "language": "en",
+      "notes": "已核：Gram Parsons官方网站歌词页含Hickory Wind全文；为词曲作者版，贝兹版段落大体相同，须标注版本。"
+    }
+  },
+  "david-s-album::My Home's Across the Blue Ridge Mountains": {
+    "album": "David's Album",
+    "album_year": 1969,
+    "title": "My Home's Across the Blue Ridge Mountains",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "A.P. Carter (claim)",
+      "Tom Ashley (claim)"
+    ],
+    "language": "en",
+    "theme_zh": "收尾的传统离别歌反复唱着：家在蓝岭山那边，而我再也不指望见到你。",
+    "interpretation_zh": "这首阿巴拉契亚传统歌最早可溯至1909年的采集，1925年Kelly Harrell以北卡罗来纳为题首录，卡罗来纳山雀乐队与卡特家族的版本让它定型为蓝岭山；A.P. Carter与Tom Ashley都曾登记为己作，版权归属至今含混，故按不确定类处理。歌词极简：家在山那边、周一清晨离开、怎能不哭、摇着宝宝喂糖、再见了小宝贝，每句重复三遍，末句永远是再也不指望见到你。作为专辑收尾，它把哈里斯入狱的离别唱成山民的古老告别，重复本身就是不舍。",
+    "key_line_original": "I never expect to see you anymore",
+    "key_line_zh": "我再也不指望见到你",
+    "listening_note_zh": "听每句三遍重复的催眠感与末句的决绝，告别被唱得越平静越痛。",
+    "sources": [
+      "http://balladindex.org/Ballads/Wa124.html",
+      "https://secondhandsongs.com/work/222034/all",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他的家在蓝岭山那边，一遍遍重复着同一句话，末尾落到决绝的告别：再也不指望见到你。山的阻隔既是地理，也是命运的距离。"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他将在周一清晨离开这里，重复的宣告像在说服自己；离开的日子定得越具体，末句的永别就越沉重，日常细节与诀别并置。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他问自己怎能忍住不哭，又唱摇着宝宝、喂她吃糖的画面；亲昵的家庭日常与永别交叠，越是温柔的记忆，越衬出离别的残酷。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他向小宝贝道再见，一遍遍重复，仍以再也不指望见到你收束。作为全碟最后一首，古老的山歌告别与哈里斯入狱的现实重叠在一起。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "暂无正规单曲歌词页（Apple Music《David's Album》专辑页兜底）",
+      "url": "https://music.apple.com/ca/album/davids-album-bonus-track/711943518",
+      "provider": "Apple Music",
+      "version": "Joan Baez album",
+      "language": "en",
+      "notes": "未找到可信的Shazam/Musixmatch/Genius单曲歌词页，暂链Apple Music专辑页（已核：Joan Baez，1969，含此曲）；上站须标注为专辑页兜底。"
+    }
+  },
+  "one-day-at-a-time::Sweet Sir Galahad": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Sweet Sir Galahad",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹写给妹妹米米·法里尼亚的歌：丧夫之后，新的爱人如骑士般出现，悲伤未消，黎明已至。",
+    "interpretation_zh": "这是贝兹最早广为人知的自创曲之一，1969年已在伍德斯托克演唱。米米的第一任丈夫、作家理查德·法里尼亚1966年死于摩托车事故；后来音乐制作人米兰·梅尔文追求她，夜里从窗户进入她的房间，两人1968年在 Big Sur 民谣节结婚。贝兹把这段真实求爱写成中世纪骑士故事，却始终把目光放在妹妹身上：她白天强颜欢笑、夜里哭泣，担心自己生得太晚、什么都做不好。骑士并不拯救谁，只是陪伴；副歌向“他们日子的黎明”举杯，祝福的是她重新开始的权利。",
+    "key_line_original": "here's to the dawn of their days",
+    "key_line_zh": "为他们日子的黎明干杯。",
+    "listening_note_zh": "听贝兹指弹吉他如何像流水一样托着叙事，以及副歌的哼唱如何把祝福唱得轻而不煽情。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sweet_Sir_Galahad",
+      "https://faroutmagazine.co.uk/joan-baez-wedding-gift-sister/",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "月夜里，“加拉哈德”从窗户进来，握住她的手，说她工作得太辛苦了。自从亡夫离世，她白天与人说笑，到了晚上却总忍不住哭泣，强撑与悲伤并存。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "叙述者为两人的新日子举杯，祝愿黎明到来。祝福出现得很早，像姐姐先一步替妹妹相信：生活还可以重新开始。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她靠在他膝边放下笑容，诉说三年的悲伤与自我怀疑：怕命运迟到，怕自己生得太晚，怕做什么都会失败。他的回应不是劝慰，而是倾听。"
+      },
+      {
+        "label_zh": "第三节与结尾",
+        "meaning_zh": "八个月后叙述者再见到她，他的手臂环着她，泪痕被笑意抚平，笑容终于能停留。两人如新婚伴侣走向新生活，副歌的黎明至此落到实处。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "one-day-at-a-time::No Expectations": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "No Expectations",
+    "category": "C",
+    "songwriters": [
+      "Mick Jagger",
+      "Keith Richards"
+    ],
+    "language": "en",
+    "theme_zh": "一首蓝调式的告别：爱与财富都已失去，叙述者只求被送上火车或飞机，不再指望重回此地。",
+    "interpretation_zh": "这是滚石乐队1968年专辑《Beggars Banquet》中的歌，由贾格尔与理查兹创作，布莱恩·琼斯的滑棒吉他是原版的灵魂；琼斯次年去世后，歌词更像一首挽歌。贝兹在纳什维尔把它唱成乡村民谣：没有摇滚的颓废姿态，只有清亮嗓音与克制的伴奏，反而让“不再期待”显得更决绝。放在丈夫入狱的专辑里，它不只是失恋歌，也像对一个时代的告别——爱如音乐，来过又消失，人只能带着空空的心继续上路。",
+    "key_line_original": "I've got no expectations",
+    "key_line_zh": "我已不再抱任何期待。",
+    "listening_note_zh": "留意贝兹如何把滚石的蓝调拖腔收成平稳的民谣线条，钢弦与踏板钢吉他替代了原版滑棒的哭腔。",
+    "sources": [
+      "https://americansongwriter.com/the-1968-rolling-stones-ballad-covered-by-johnny-cash-a-decade-later/",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者请人把他送到车站、送上火车，因为他不再指望还会经过这里。开场即是告别，没有挽留的余地。火车的方向不重要，重要的是离开本身。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他说自己曾经富有，如今一贫如洗，却从未像现在这样难受。失去的不只是钱，更是曾经拥有过的人生。贫穷在这里更多是心灵的空荡。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他形容对方的心像钻石，却把珍珠抛给不懂珍惜的人；看着她离开，连他的安宁也被一并带走。责备里仍藏着未熄的眷恋。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "爱被比作溅在石头上的水、又比作音乐：来过，响过，然后消失。短暂本身成了这段关系的全部真相。消失得越干净，回忆越刺痛。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他改请人把他送到机场、送上飞机，重复“不再期待”。交通工具换了，决心没变：离开，不回头。期待归零，反而成了自由。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/no-expectations/712176313?i=712176455&uo=4",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到滚石官方单曲歌词页；此为贝兹版单曲页。"
+    }
+  },
+  "one-day-at-a-time::Long Black Veil": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Long Black Veil",
+    "category": "C",
+    "songwriters": [
+      "Marijohn Wilkin",
+      "Danny Dill"
+    ],
+    "language": "en",
+    "theme_zh": "一名男子宁愿被处死也不肯说出不在场证明，因为那晚他与最好的朋友的妻子在一起；她此后披着长黑纱夜访他的坟墓。",
+    "interpretation_zh": "这首1959年的乡村叙事歌由丹尼·迪尔与玛丽约翰·威尔金创作，莱夫蒂·弗里泽尔首唱并打入乡村榜第6位。作者把一桩未破的谋杀案新闻、蒙面女子探访瓦伦蒂诺墓地的传说与福音歌的庄严感拼在一起，写出一首“瞬间民谣”——听起来像流传百年，其实是精心制作的新歌。贝兹早在1963年现场专辑中就唱过它，1970年以纳什维尔编曲重录。她的女声让这个男人的沉默更显怪异而动人：荣誉、欲望与死亡缠在一起，黑纱女子成了唯一守墓的人。",
+    "key_line_original": "she walks these hills in a long black veil",
+    "key_line_zh": "她披着长长的黑纱走过这些山丘。",
+    "listening_note_zh": "听副歌里踏板钢吉他如何像夜风一样呜咽，与贝兹平稳的叙述形成对照。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long%20Black%20Veil",
+      "https://americansongwriter.com/the-meaning-behind-the-song-long-black-veil-lefty-frizzell/",
+      "https://balladindex.org/Ballads/DTlgblve.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "十年前一个寒冷的夜晚，镇公所灯下有人被杀，目击者都说逃走的凶手长得很像叙述者。他从坟墓里开口讲这个故事。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "法官给他活命的机会：只要说出不在场证明就能免死。他一言不发，因为那晚他正与最好的朋友的妻子在一起。沉默是他最后的忠诚。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她披着长黑纱走过山丘，在夜风哀号时探访他的坟墓。没有人知道、没有人看见，只有死去的他知道。黑纱成了她无声的告白。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "绞刑架高高耸立，她站在人群中没有流泪；但深夜寒风呜咽时，她披着黑纱在他骨骸上哭泣，秘密至死未泄。秘密与他一起入土。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "one-day-at-a-time::Ghetto": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Ghetto",
+    "category": "C",
+    "songwriters": [
+      "Homer Banks",
+      "Bonnie Bramlett",
+      "Bettye Crutcher"
+    ],
+    "language": "en",
+    "theme_zh": "从贫民窟内部看生活：日常的声响与争吵、出生即被限定的命运，以及“再也不要贫民窟”的决心。",
+    "interpretation_zh": "这首歌出自孟菲斯 Stax 唱片的创作圈：霍默·班克斯、贝蒂·克鲁彻与邦妮·布拉姆利特署名（部分版本还列德莱尼·布拉姆利特），Staple Singers 与 Delaney & Bonnie 都录过。贝兹把它带进纳什维尔乡村编曲，是一次大胆的跨界——当时乡村乐常被联想为保守政治，民谣歌手唱灵魂乐的贫民窟叙事，本身就是表态。她不模仿黑人歌手的唱腔，而是以民谣叙述者的克制讲述：贫穷不是背景板，而是从出生起就替人划定边界的制度。",
+    "key_line_original": "there won't be no more ghetto for me",
+    "key_line_zh": "对我来说，再也不会有贫民窟了。",
+    "listening_note_zh": "听乡村乐器如何托起一首灵魂乐歌曲，贝兹的克制与原版的福音式爆发形成鲜明对照。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bettye_Crutcher",
+      "https://www.udiscovermusic.com/news/stax-staffer-pioneering-songwriter-bettye-crutcher-dies/",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "歌从贫民窟的日常声景写起：一天将尽时前廊传来点唱机与邻里咖啡馆的声音，正午有邻居争吵、孩子打破玻璃，贫困有具体的声音与气味。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "叙述者点破命运的荒谬：只因生为穷人的孩子，人们便说贫民窟是你唯一该待的地方。出身被当成判决，人生还没开始就被限定。"
+      },
+      {
+        "label_zh": "副歌与结尾",
+        "meaning_zh": "他反复宣告：再也不会有贫民窟了。这不是对现状的描述，而是决心与预言——拒绝接受出生地即命运的安排，要走出去，也要让它消失。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，The Staple Singers 版）",
+      "url": "https://music.apple.com/gb/song/the-ghetto/1488849996",
+      "provider": "Apple Music",
+      "version": "The Staple Singers 版（原唱之一）",
+      "language": "en",
+      "notes": "贝兹版歌词与原版大体相同；署名在该页还包括 Delaney Bramlett，与本专辑署名略有出入。"
+    }
+  },
+  "one-day-at-a-time::Carry It On": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Carry It On",
+    "category": "D",
+    "songwriters": [
+      "Gil Turner"
+    ],
+    "language": "en",
+    "theme_zh": "一首民权运动的坚持之歌：身边有人同行、心里有声音催促、有些话必须说出口——把火炬传下去。",
+    "interpretation_zh": "作者吉尔·特纳（1933—1974）是格林尼治村的民谣歌手、《Broadside》杂志共同编辑，也是第一个演唱迪伦《Blowin' in the Wind》的人。《Carry It On》是他最知名的歌，被视为民权颂歌，朱迪·柯林斯与贝兹都唱过；1970年关于贝兹与哈里斯的纪录片也以此为名。需注意署名出入：本专辑曲目表列“Pete Seeger, Gil Turner”，但纪录片原声专辑、AFI 目录与特纳传记资料均只署特纳一人，西格更可能是演唱者而非作者。本站按特纳一人署名，并在此注明。",
+    "key_line_original": "carry it on",
+    "key_line_zh": "把它传下去，坚持下去。",
+    "listening_note_zh": "听小提琴与踏板钢吉他如何把一首街头合唱的歌带进纳什维尔录音室，副歌的重复本身就是口号。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gil_Turner",
+      "https://catalog.afi.com/Film/20694-CARRY-IT-ON",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者感到身边有人并肩而行、心里有声音在说话、有一句话必须说出口，于是号召把这份坚持传下去。行动始于内心的催促。"
+      },
+      {
+        "label_zh": "中间段落",
+        "meaning_zh": "歌曲以近乎圣歌的重复推进：无论面对什么阻力，都要继续走、继续说。具体的敌人没有被点名，因为这首歌要适用于每一次抗争。"
+      },
+      {
+        "label_zh": "副歌与结尾",
+        "meaning_zh": "“把它传下去”反复回响，既是给同行者的鼓励，也是给后来者的托付。火炬不属于某一个人，传下去本身就是胜利的一部分。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "one-day-at-a-time::Take Me Back to the Sweet Sunny South": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Take Me Back to the Sweet Sunny South",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "离乡者对南方故土的怀念：想回到出生地，看看还剩下什么，哪怕亲人多已长眠地下。",
+    "interpretation_zh": "与此歌相关的早期版本见于1853年，署名布鲁姆菲尔德（同名老歌的源流有争议），后在民间流传中成为传统歌曲，蓝草与民谣歌手世代传唱。贝兹1969年在伍德斯托克唱过它，专辑中与杰弗里·舒特勒夫合唱。歌的表面是思乡：橘子树、模仿鸟、河边花香；底里却是死亡——小路长草、老屋无存、童年好友所剩无几，归乡更像赴一场与亡者的约。歌中“主人”一词留下奴隶制时代的痕迹，提醒听者：这份乡愁来自一个并不甜美的南方。本站提供完整中文翻译。",
+    "key_line_original": "take me back to the sweet sunny south",
+    "key_line_zh": "带我回到那甜美的阳光南方。",
+    "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像老式乡村二重唱一样交叠，轻快的节奏与歌词的哀伤形成反差。",
+    "sources": [
+      "https://balladindex.org/Ballads/LA23.html",
+      "https://www.deaddisc.com/songs/Sweet_Sunny_South.htm",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "与此歌相关的早期版本可追溯到1853年，署名威廉·利奇·布鲁姆菲尔德（William Leach Bloomfield）；民谣索引提醒，同名的两首老歌在流传中常被混淆，确切源流仍有争议，后成为流传甚广的传统歌曲，贝兹在专辑中署为 Traditional，并与杰弗里·舒特勒夫合唱。歌词以离乡者的口吻怀念南方故土：橘子树、模仿鸟、已故的亲人。需注意，歌中提及“主人”（massa）的段落带有奴隶制时代的印记，是理解这首老歌历史语境时不应回避的部分。本站译文依据下方公开流传的传统文本，与贝兹演唱版本在个别词句与段落顺序上可能略有出入。",
+      "verse_selection_note_zh": "译文按公开传统文本的段落顺序完整译出，包括提及“主人”的末段，以保留原歌的历史面貌；贝兹版演唱时段落取舍与个别用词可能不同（如 wife and children / dear ones 等异文）。",
+      "source_url": "https://www.deaddisc.com/songs/Sweet_Sunny_South.htm",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Take me back to the place where I first saw the light",
+              "zh": "带我回到我第一次看见光明的地方"
+            },
+            {
+              "original": "To the sweet sunny south, take me home",
+              "zh": "回到那甜美的阳光南方，带我回家"
+            },
+            {
+              "original": "Where the mocking birds sing me to rest every night",
+              "zh": "那里模仿鸟每夜唱着歌哄我安睡"
+            },
+            {
+              "original": "Oh why was I tempted to roam",
+              "zh": "啊，我为什么曾被诱惑去漂泊"
+            },
+            {
+              "original": "I think with regret of the dear home I left",
+              "zh": "我满怀悔意想起离开的亲爱家园"
+            },
+            {
+              "original": "Of the warm hearts that sheltered me there",
+              "zh": "想起曾庇护我的那些温暖的心"
+            },
+            {
+              "original": "Of wife and of dear ones of whom I'm bereft",
+              "zh": "想起妻子和亲人，我已与他们失散"
+            },
+            {
+              "original": "For the old place again I do sigh",
+              "zh": "我为那旧地方再次叹息"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Take me back to the place where the orange trees grow",
+              "zh": "带我回到橘子树生长的地方"
+            },
+            {
+              "original": "To my cot in the evergreen shade",
+              "zh": "回到常青树荫下的小屋"
+            },
+            {
+              "original": "Where the flowers from the river's green margin do grow",
+              "zh": "河边绿岸上的花儿在那里开放"
+            },
+            {
+              "original": "And spread their sweet scent through the glade",
+              "zh": "把甜香洒满林间空地"
+            },
+            {
+              "original": "Oh the path to our cottage they say has grown green",
+              "zh": "听说通往我们小屋的小路已长满青草"
+            },
+            {
+              "original": "And the place is quite lonely around",
+              "zh": "那地方四周已十分冷清"
+            },
+            {
+              "original": "I know that the smiles and the forms that I've seen",
+              "zh": "我知道我曾见过的笑容与身影"
+            },
+            {
+              "original": "Now lie in the dark mossy ground",
+              "zh": "如今都躺在幽暗的苔藓地里"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Take me back, let me see, what is left that I knew",
+              "zh": "带我回去，让我看看还剩下什么熟悉的"
+            },
+            {
+              "original": "Can it be that the old house is gone",
+              "zh": "难道老房子已经不在了吗"
+            },
+            {
+              "original": "Dear friends of my childhood indeed must be few",
+              "zh": "童年的好友想必已所剩无几"
+            },
+            {
+              "original": "And I must face death all alone",
+              "zh": "而我必须独自面对死亡"
+            },
+            {
+              "original": "But yet I'll return to the place of my birth",
+              "zh": "但我仍要回到出生的地方"
+            },
+            {
+              "original": "Where the children have played round the door",
+              "zh": "孩子们曾在门边玩耍"
+            },
+            {
+              "original": "And they gathered wild blossoms that grew round the path",
+              "zh": "采摘小路边生长的野花"
+            },
+            {
+              "original": "That'll echo our footsteps no more",
+              "zh": "那小路再也不会回响我们的脚步"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Take me back to the place where my little one sleeps",
+              "zh": "带我回到我的孩子安睡的地方"
+            },
+            {
+              "original": "For old massa lies buried close by",
+              "zh": "老主人就埋在不远处"
+            },
+            {
+              "original": "Oh the graves of my loved ones I long for to weep",
+              "zh": "啊，我渴望在亲人的坟前哭泣"
+            },
+            {
+              "original": "And among them to rest when I die",
+              "zh": "死后与他们一起安息"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "one-day-at-a-time::Seven Bridges Road": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Seven Bridges Road",
+    "category": "C",
+    "songwriters": [
+      "Steve Young"
+    ],
+    "language": "en",
+    "theme_zh": "南方月夜下的一条路与一段爱：星空、苔藓、七座桥，和一个总想离开又回望的人。",
+    "interpretation_zh": "史蒂夫·扬1969年发表此歌，写的是阿拉巴马州蒙哥马利城外的伍德利路——一条穿过七座桥的乡间土路，他年轻时常与朋友夜里去那里。扬说自己只是写“一个女孩和南阿拉巴马的一条路”，却也承认数字七带有神秘意味。这首歌后来被伊恩·马修斯与老鹰乐队唱成多声部和声名曲；贝兹与舒特勒夫的版本更早，也更朴素：两个声音、一把吉他，像在月夜里边走边唱。爱在这里有两种形态——温顺的与野性的，而叙述者心里总有一部分想转身逃走。",
+    "key_line_original": "there are stars in the southern sky",
+    "key_line_zh": "南方天空中有星星。",
+    "listening_note_zh": "听两人和声如何模拟夜路的开阔感；与老鹰乐队后来的五声部版本对比，更能听出贝兹版的私密。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seven_Bridges_Road",
+      "https://www.alancackett.com/steve-young-cmi-cult-corner",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "南方的天空有星星，越往南走越明亮；月光下树上垂着苔藓，路就通向七座桥。风景先于人物登场，爱意被安放在这片夜色里。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "叙述者说自己爱过对方：像爱婴儿、像爱孤单的孩子，既温顺又野性。两种爱并存，亲密里始终带着不安分。爱意因此始终带着张力。"
+      },
+      {
+        "label_zh": "桥段",
+        "meaning_zh": "他承认自己心里总有一部分想转身离开，像孩子一样在温暖星空下奔跑。逃离的冲动与留恋同样真实。这正是歌中最诚实的一刻。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他再次望向南方的星星，说若对方决定离开，这条路仍留着蜂蜜般的甜味。告别被说得很轻，像一句祝福。甜味留在路的尽头。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "one-day-at-a-time::Jolie Blonde": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Jolie Blonde",
+    "category": "D",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "fr",
+    "theme_zh": "卡真法语传统华尔兹“漂亮的金发姑娘”：她离开了他、回到家人身边、投入另一个人的怀抱；贝兹版为器乐演奏。",
+    "interpretation_zh": "《Jolie Blonde》（又作 Jole Blon）被誉为“卡真国歌”，旋律源于1900年之前。1929年布鲁兄弟以《Ma blonde est partié》录下最早版本；阿梅代·布鲁通常被署为作者，但妹妹克莱奥玛据说写了歌词，丹尼斯·麦吉则称安热拉斯·勒热纳在一战时已有更早的《寡妇的女儿》。1946年哈里·肖特的法语版使它风靡全美。重要更正：贝兹在本专辑中的版本是器乐曲——她并不演唱，纳什维尔乐手以小提琴等乐器欢快地演奏这首华尔兹，这在她的专辑里颇为罕见。因此本站按法语原歌介绍其大意，并链接法语原文。",
+    "key_line_original": "jolie blonde, jolie fille",
+    "key_line_zh": "漂亮的金发姑娘，漂亮的女孩。",
+    "listening_note_zh": "这首没有贝兹的歌声：听小提琴如何领奏这首三拍子华尔兹，它是全碟最轻快的一次喘息。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jole_Blon",
+      "https://64parishes.org/entry/jolie-blonde",
+      "https://efolkMusic.org/songs/jolie-blonde/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "法语原歌·第一节",
+        "meaning_zh": "歌手呼唤“漂亮的金发姑娘、亲爱的小姑娘”，说她离开了他、跟另一个人去了路易斯安那乡下，语气既埋怨又不舍。"
+      },
+      {
+        "label_zh": "法语原歌·第二节",
+        "meaning_zh": "他问她怎能这样对待“可怜的爸爸”（亲昵的自称），把他独自留下；他自问还能有什么希望、什么未来。华尔兹的轻快与词意形成反差。"
+      },
+      {
+        "label_zh": "法语原歌·结尾",
+        "meaning_zh": "他再次呼唤她，说她终将为自己的选择感到可怜。传统版本各异，有的版本最后转为洒脱：世上不止她一个漂亮姑娘。"
+      },
+      {
+        "label_zh": "贝兹版说明",
+        "meaning_zh": "贝兹版为器乐演奏，无演唱歌词；以上大意对应卡真法语传统唱词，并非她在本曲中唱出的内容。听者可对照法语唱词想象旋律中的故事。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "法语原文歌词（Early Cajun Music，Harry Choates 1946 年版）",
+      "url": "https://earlycajunmusic.blogspot.com/2014/11/jole-blon-harry-choates.html",
+      "provider": "Early Cajun Music",
+      "version": "Harry Choates 法语版（传统唱词）",
+      "language": "fr",
+      "notes": "贝兹版为器乐曲，无歌词；此链接为卡真法语传统唱词，供了解原歌内容。"
+    }
+  },
+  "one-day-at-a-time::Joe Hill": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "Joe Hill",
+    "category": "C",
+    "songwriters": [
+      "Alfred Hayes",
+      "Earl Robinson"
+    ],
+    "language": "en",
+    "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
+    "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。",
+    "key_line_original": "I never died, says he",
+    "key_line_zh": "他说：我从未死去。",
+    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
+      "https://www.songofamerica.net/song/joe-hill",
+      "http://www.historylink.org/File/2029"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者梦见乔·希尔活生生站在面前，惊讶地说你已死了十年；乔·希尔回答：我从未死去。梦境与现实的界线被一句话打破。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他提起盐湖城的审判：他们以谋杀罪陷害你。乔·希尔平静地否认死亡，仿佛判决从未真正生效。法庭的判决被梦境推翻。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "叙述者说铜矿老板们枪杀了你；他回答，杀死一个人需要的远不止枪炮。肉体可以被消灭，信念不能。这句话是全歌的信条。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他站在那里微笑着说，他们忘记杀死的东西，后来继续组织工人。他的死反而成了运动的种子。组织工作成为他的复活。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "从圣地亚哥到缅因，每座矿山与工厂里，只要工人在罢工与组织，就能找到乔·希尔；梦境首尾呼应，他仍活着。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/1425153663/joe-hill",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "one-day-at-a-time::A Song for David": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "A Song for David",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹写给狱中丈夫大卫·哈里斯的歌：抱着婴儿在石门边等待，相信同一片星空下两人都是生活的囚徒。",
+    "interpretation_zh": "哈里斯因拒绝征兵被判三年、实际服刑二十个月；贝兹在1969年底生下儿子加布里埃尔，独自抱着婴儿等待。这首歌是她最早的自创曲之一，1969年已在 Big Sur 民谣节演唱。歌里没有控诉，只有等待的日常：月亮升起、季节流转、花会在他归来那天开放。她把自己也称为囚徒——“你天空的星星也是我天空的星星，我们都是这生活的囚徒”——监狱的墙因此被写成所有人共同的处境，而等待成为一种主动的忠诚。",
+    "key_line_original": "both prisoners of this life are we",
+    "key_line_zh": "我们都是这生活的囚徒。",
+    "listening_note_zh": "听全碟最长的一首如何以摇篮曲般的律动推进，贝兹的嗓音在“星星”一段轻轻打开。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)",
+      "https://www.smithsonianmag.com/arts-culture/folk-icon-joan-baez-sings-a-song-of-herself-180983010/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她说自己会在心里守在石门边，怀中的小婴儿安睡；月亮一次次升起，岁月变晚，但两人的爱会守住。朋友会来、纽带会断，季节照常流转。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她望向星空：你天空的星星也是我的星星，我们都是这生活的囚徒，在同一片动荡的水域里度过时光——你、囚犯们和我。重要的是知道自己是谁，而非身在何处。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她许诺山丘与小柳树都会为他留着，过去种下的花将在他归来那天开放。她对玩耍的婴儿说，父亲会乘风回到他们心里；在此之前，她会坐在石门边等待，孩子在树下起舞。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "one-day-at-a-time::(I Live) One Day at a Time": {
+    "album": "One Day at a Time",
+    "album_year": 1970,
+    "title": "(I Live) One Day at a Time",
+    "category": "C",
+    "songwriters": [
+      "Willie Nelson"
+    ],
+    "language": "en",
+    "theme_zh": "威利·纳尔逊的处世哲学：一次过一天、一次做一个梦，昨天已死、明天盲目，只活在今天。",
+    "interpretation_zh": "这首歌由威利·纳尔逊创作，收录于他1965年的专辑《Country Willie》，贝兹与舒特勒夫合唱的版本为专辑收尾并成为标题来源。需澄清一个常见混淆：玛丽约翰·威尔金与克里斯·克里斯托弗森1974年另有一首同名福音歌《One Day at a Time》，与本曲无关，本曲作者只有纳尔逊一人。在丈夫入狱、独自育儿的处境里，这首歌对贝兹想必不只是乡村小调：不问要等多久、不计划停留多久，把漫长的刑期切成一天一天来过。燕子追逐阳光的意象，让坚持带上了一点自由的影子。",
+    "key_line_original": "I live one day at a time",
+    "key_line_zh": "我一次只过一天。",
+    "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像对话一样交替，副歌的重复正是歌词所说的活法。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "叙述者宣告自己的活法：一次过一天、一次做一个梦；昨天已经死去，明天一片盲目，所以只活在今天。这正是专辑标题的由来。"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他回到家，惊讶于对方的惊讶，说你不知道你不在时我多想你；不要问我打算停留多久，我从未想过——因为我一次只过一天。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "一只燕子飞过阴云密布的天空，寻找高处的一片阳光；不要问我要跟随它多久，也许我来不及，但我仍一次只过一天。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
     }
   }
 };
