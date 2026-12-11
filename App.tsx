@@ -231,7 +231,7 @@ const SiteFooter: React.FC = () => (
         本站为非盈利个人歌迷站，由一位中国歌迷出于喜爱自费维护，与 Joan Baez 本人及其唱片公司、出版社无任何关联，不出售任何商品，不投放广告。
       </p>
       <p className="mt-2">
-        站内中文内容为歌迷原创的歌曲背景介绍、逐段大意与少量关键句翻译，旨在帮助不懂英文/西班牙文的中国歌迷理解歌曲。受版权保护歌曲的完整原文歌词不在本站刊载，仅提供指向正规平台（Shazam/Apple Music 等）的外部链接，歌词版权归词曲作者及相关权利方所有。已进入公有领域的传统歌曲，本站提供完整中文翻译。
+        站内中文内容为歌迷原创的歌曲背景介绍、逐段大意与少量关键句翻译，旨在帮助不懂英文/西班牙文的中国歌迷理解歌曲。受版权保护歌曲的完整原文歌词不在本站刊载；能找到正规原文页时，本站会提供指向 Shazam、Apple Music 等平台的外部链接，歌词版权归词曲作者及相关权利方所有。已进入公有领域的传统歌曲，本站提供完整中文翻译。
       </p>
       <p className="mt-2">
         如您是相关权利方，认为本站任何内容侵犯了您的权益，请发邮件到
@@ -473,6 +473,15 @@ export default function App() {
                       {detail.lyrics_link?.notes && (
                         <p className="mt-2 text-xs leading-relaxed text-stone-400">{detail.lyrics_link.notes}</p>
                       )}
+                      {!detail.lyrics_link && (
+                        <p className="mt-5 rounded-2xl bg-stone-50 p-4 text-sm leading-relaxed text-stone-500">
+                          {album.id === 'baptism-a-journey-through-our-time'
+                            ? '这首诗暂时没有找到正规的原文页面，先看上面的中文大意。'
+                            : detail.theme_zh.startsWith('现场口白') || detail.theme_zh.startsWith('口述段落')
+                              ? '这段是现场口白，没有歌词页面，先看上面的中文概述。'
+                              : '这首歌暂时没有找到正规的歌词页面，先看上面的中文大意。'}
+                        </p>
+                      )}
                       {detail.title === 'Blue Sky' && (
                         <p className="mt-2 text-xs text-stone-400">未找到可信的琼·贝兹版歌词直达页，此链接为原唱版歌词页，歌词文本与琼版基本一致。</p>
                       )}
@@ -511,6 +520,20 @@ export default function App() {
                           。传统歌曲版本众多，选节可能与琼的录音不完全一致。
                         </p>
                       )}
+                      {detail.lyrics_link && (
+                        <a
+                          href={detail.lyrics_link.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="mt-5 inline-flex items-center gap-2 rounded-full bg-amber-800 px-6 py-3 text-sm font-bold text-white shadow transition hover:bg-amber-900"
+                        >
+                          <ExternalLink className="h-4 w-4" />
+                          {detail.lyrics_link.label}
+                        </a>
+                      )}
+                      {detail.lyrics_link?.notes && (
+                        <p className="mt-2 text-xs leading-relaxed text-stone-400">{detail.lyrics_link.notes}</p>
+                      )}
                     </div>
                   )}
 
@@ -520,7 +543,12 @@ export default function App() {
                   </div>
 
                   <p className="text-xs leading-relaxed text-stone-400">
-                    完整原文歌词请点上方链接到正规平台查看。背景来源：
+                    {detail.lyrics_link &&
+                    /歌词|原文|原诗|诗原文|口述文本/.test(detail.lyrics_link.label) &&
+                    !/整张专辑|聆听/.test(detail.lyrics_link.label)
+                      ? '完整原文请点上方链接查看。'
+                      : ''}
+                    背景来源：
                     {detail.sources.map((source, index) => (
                       <span key={source}>
                         {index > 0 ? ' · ' : ' '}
@@ -594,9 +622,11 @@ export default function App() {
                         {isFeatured
                           ? `词曲：${DIAMONDS_TRACKS[index].songwriters.join('、')}`
                           : EARLY_TRACK_CONTENT[`${album.id}::${track}`]
-                            ? EARLY_TRACK_CONTENT[`${album.id}::${track}`].category === 'A'
+                            ? EARLY_TRACK_CONTENT[`${album.id}::${track}`].full_translation
                               ? '完整中文翻译'
-                              : '逐段中文大意 · 原文链接'
+                              : EARLY_TRACK_CONTENT[`${album.id}::${track}`].lyrics_link
+                                ? '逐段中文大意 · 原文链接'
+                                : '逐段中文大意'
                             : ''}
                       </span>
                     </span>
