@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1649,7 +1649,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "speaking-of-dreams": "《Speaking of Dreams》是 Joan Baez 1989 年 11 月由 Gold Castle 发行、Alan Abrahams 制作的录音室专辑，是 Gold Castle 时期的收官之作。全碟在政治与个人之间摆荡：开场《China》为天安门广场学生而写，专辑亦题献给他们；《El Salvador》与 Jackson Browne 合唱声援中美洲，《Rambler Gambler/Whispering Bells》由 Paul Simon 制作合唱，收尾与 Gipsy Kings 以西班牙语欢唱《A Mi Manera》。标题曲写巴黎的年轻恋人，显示她开始把音乐置于多年行动主义之前。九首歌均按受保护处理，本站只给中文大意与外链。",
   "play-me-backwards": "1992年10月，琼·贝兹在Virgin唱片推出《Play Me Backwards》，这是她时隔二十年重返纳什维尔录音的作品，由Wally Wilson与Kenny Greenberg共同制作，并获格莱美最佳当代民谣录音提名。八十年代她更多投身人道工作，这张专辑因此被视为一次温暖的回归：声音比年轻时更深沉，编曲带民谣流行与乡村色彩。她一面与制作人合写直面童年创伤、信仰与父女之情的歌，一面挑选Janis Ian、Mary Chapin Carpenter、John Hiatt等新一代词作者的作品，唱给儿子，也唱给走过半生的人。整张专辑不喊口号，而是在回望中寻找和解与继续前行的力气。",
   "gone-from-danger": "《Gone from Danger》是琼·贝兹1997年9月23日由Guardian唱片发行的录音室专辑，在纳什维尔录制，Wally Wilson与Kenny Greenberg制作。五十六岁的琼坦言已写不出歌，索性回归诠释者本行，选唱年轻一代作者的作品：Richard Shindell三首、Dar Williams与Sinéad Lohan各两首，另有Betty Elders与Mark Addison各一首，唯一有她署名的是《Lily》。她还带Shindell与Williams巡演提携后辈。专辑未登上主要排行榜，却被BBC乐评称为她九十年代最好的录音室专辑；2009年再版附赠1997年现场碟，原作者同台助阵。十首歌证明她的选歌眼光与歌声一样未老。",
-  "dark-chords-on-a-big-guitar": "《Dark Chords on a Big Guitar》是琼·贝兹相隔六年的录音室专辑，2003年9月9日由Koch唱片发行，Mark Spector制作。六十二岁的贝兹没有回望黄金年代，而是整张翻唱比她年轻一代的另类乡村与Americana作者，如布朗、亚当斯、韦尔奇、默钱特、里特、亨利与厄尔。专辑名取自布朗《Rexroth's Daughter》中的一句歌词，整张唱片也献给纪录片导演迈克尔·摩尔。电吉他的阴郁氛围与她沉稳的嗓音相遇，歌曲多写失去与对国家的失望——在“9·11”之后、伊拉克战争爆发之年听来，别有重量。专辑曾登美国独立专辑榜第39位、英国独立专辑榜第29位，乐评普遍肯定她选歌的眼光与日渐深沉的诠释。"
+  "dark-chords-on-a-big-guitar": "《Dark Chords on a Big Guitar》是琼·贝兹相隔六年的录音室专辑，2003年9月9日由Koch唱片发行，Mark Spector制作。六十二岁的贝兹没有回望黄金年代，而是整张翻唱比她年轻一代的另类乡村与Americana作者，如布朗、亚当斯、韦尔奇、默钱特、里特、亨利与厄尔。专辑名取自布朗《Rexroth's Daughter》中的一句歌词，整张唱片也献给纪录片导演迈克尔·摩尔。电吉他的阴郁氛围与她沉稳的嗓音相遇，歌曲多写失去与对国家的失望——在“9·11”之后、伊拉克战争爆发之年听来，别有重量。专辑曾登美国独立专辑榜第39位、英国独立专辑榜第29位，乐评普遍肯定她选歌的眼光与日渐深沉的诠释。",
+  "day-after-tomorrow": "《Day After Tomorrow》是琼·贝兹2008年9月9日发行的录音室专辑，欧洲由Proper、北美由Razor & Tie发行，2007年12月至2008年3月在纳什维尔录制，Steve Earle制作并贡献三首歌，其中两首专为她而写。这是她五年来的首张录音室专辑，六十七岁的她选唱Tom Waits、Elvis Costello、Patty Griffin、Eliza Gilkyson、Diana Jones与Thea Gilmore等当代作者，主题围绕信仰、战争、死亡与归家。专辑登上Billboard 200第128名，是她二十九年来首张上榜专辑，并获格莱美最佳当代民谣专辑提名。AllMusic称Earle的目标是按六十年代经典的传统做一张现代的琼·贝兹专辑。",
+  "whistle-down-the-wind": "《Whistle Down the Wind》是琼·贝兹2018年3月2日发行的最后一张录音室专辑，美国由Bobolink/Razor & Tie发行，英国等地由Proper发行；距上一张《Day After Tomorrow》近十年。Joe Henry在洛杉矶用十天录制并制作，十首全是翻唱：Waits与Brennan、Josh Ritter、Anohni、Mary Chapin Carpenter、Zoe Mulford、Eliza Gilkyson与Tim Eriksen。Fare Thee Well告别巡演2018至2019年，此后她退出巡演；她说嗓音越来越难控制，猜想这也是最后一张专辑，希望它与首专构成书挡。专辑登Billboard相关榜第18与第4，为1975年以来最佳，并获第61届格莱美最佳民谣专辑提名。告别而不煽情，是这张唱片的底色。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -18848,5 +18850,984 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "language": "en",
           "notes": "原唱者版本歌词页；已打开验证标题与艺人。"
       }
+  },
+  "day-after-tomorrow::God Is God": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "God Is God",
+    "category": "C",
+    "songwriters": [
+      "Steve Earle"
+    ],
+    "language": "en",
+    "theme_zh": "信仰、谦卑与不把自己当上帝",
+    "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。",
+    "key_line_original": "I believe in God, and God ain't me",
+    "key_line_zh": "我信上帝，而上帝不是我",
+    "listening_note_zh": "听副歌三次落点的变化：从“不是我”到“不是我们”，最后只剩“上帝就是上帝”，谦卑一层层扩大。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.allmusic.com/album/mw0000794535",
+      "https://americansongwriter.com/7-songs-you-didnt-know-steve-earle-wrote-for-other-artists/",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/godisgodlyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·预言与奇迹",
+        "meaning_zh": "有人能看见常人看不见的，并偶尔把秘密传给我们；神圣如火焰藏在草木之中，人人都能学唱天使的歌，但上帝并不等于歌者自己。"
+      },
+      {
+        "label_zh": "第二段·走遍世界",
+        "meaning_zh": "他登高望远，却没见过沙地上的界线或尘土里的钻石；命运展开时他愈发不确定，钱币也提醒他真正该信靠的不是自己或群体。"
+      },
+      {
+        "label_zh": "桥段·名字",
+        "meaning_zh": "以他有限的理解，上帝不在乎他用什么名字呼唤，他信与不信也不改变上帝；这把信仰从宗派争执中解放出来。"
+      },
+      {
+        "label_zh": "尾段·微光",
+        "meaning_zh": "他仍领受祝福：活着的每一天都是把事情做对的新机会，要让小小的光亮起、向黑夜抗争；至于自己为何在此，也许有答案，也许没有。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Lyrics On Demand：God Is God（Joan Baez版，非官方转录）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/godisgodlyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版，内容可复用。"
+    }
+  },
+  "day-after-tomorrow::Rose of Sharon": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Rose of Sharon",
+    "category": "C",
+    "songwriters": [
+      "Eliza Gilkyson"
+    ],
+    "language": "en",
+    "theme_zh": "借《雅歌》意象写成熟的爱",
+    "interpretation_zh": "Eliza Gilkyson借《圣经·雅歌》的花与果园意象写爱情，琼说若不知来历，会以为是古老的英国民歌。歌中女子自称沙仑的玫瑰、谷中的百合，在荆棘中被爱找到；爱人如森林中的苹果树，充满生命与欢愉。雨已停，她邀请爱人起身同去，因为他的爱是她最黑暗日子结出的果实。后半的亲密拥抱与“我是属我良人的”都来自雅歌传统，却被唱得温暖坦然，没有矫饰，只有历经风雨后仍愿意相爱的笃定。",
+    "key_line_original": "Rise up my love and come away",
+    "key_line_zh": "起来吧，我的爱人，与我同去",
+    "listening_note_zh": "留意琼嗓音里的明亮感：这不是少女的初恋，而是走过漫长岁月后仍相信爱的歌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.allmusic.com/album/mw0000794535",
+      "https://www.doubleveeconcerts.nl/artists/joan-baez/",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/roseofsharonlyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·花与树",
+        "meaning_zh": "她以沙仑玫瑰、谷中百合自喻，说自己在荆棘之间被爱找到；爱人如林中苹果树，形体美好、生命力旺盛。"
+      },
+      {
+        "label_zh": "副歌·雨后同去",
+        "meaning_zh": "她呼唤爱人起身同行，因为雨季已经过去；他的爱是她最黑暗的日子里结出的果实，她愿做他的玫瑰。"
+      },
+      {
+        "label_zh": "第二段·拥抱",
+        "meaning_zh": "爱人的手托着她的头、肩膀转向她，她不愿惊动这份拥抱；酒也不能安慰她，只有爱人可以。"
+      },
+      {
+        "label_zh": "尾段·彼此属于",
+        "meaning_zh": "她宣告自己属于爱人、爱人也属于她，渴望彼此亲近；副歌再起，雨后的邀请成为全歌的归宿。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Lyrics On Demand：Rose of Sharon（Joan Baez版，非官方转录）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/roseofsharonlyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+    }
+  },
+  "day-after-tomorrow::Scarlet Tide": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Scarlet Tide",
+    "category": "C",
+    "songwriters": [
+      "Elvis Costello",
+      "T Bone Burnett"
+    ],
+    "language": "en",
+    "theme_zh": "战争、丧偶与血色的潮汐",
+    "interpretation_zh": "Elvis Costello与T Bone Burnett为2003年内战电影《冷山》而写，原由Alison Krauss演唱，并获奥斯卡与格莱美提名。歌以等待丈夫的女子口吻发问：是接受他的命运，还是离开此地？黑钟与小鸟的意象预示死亡，人因为想要一切而别无选择。副歌的“猩红潮汐”如血水顺山而下，把寡妇与新娘分开——战争制造的正是这种分离。后段把矛头指向如国王般的骗子与破坏一切的中间人，黎明将至，她却怕重逢只是再次失去。",
+    "key_line_original": "We'll rise above the scarlet tide",
+    "key_line_zh": "我们将越过那猩红的潮汐",
+    "listening_note_zh": "全曲只有两分多钟，听琼如何把副歌唱得像祈祷：不是胜利，而是熬过血潮的愿望。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://en.wikipedia.org/wiki/The_Scarlet_Tide",
+      "https://www.shazam.com/song/1440955593/the-scarlet-tide"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·离别的话",
+        "meaning_zh": "她想起爱人临别之言，不知该接受他的命运还是远走他乡；黑钟声与鸟鸣像不祥的预兆，人因贪求一切而失去选择。"
+      },
+      {
+        "label_zh": "副歌·猩红潮汐",
+        "meaning_zh": "她愿众人能越过顺山流下的血色潮汐——那潮汐把寡妇与新娘分隔开，正是战争对家庭的撕裂。"
+      },
+      {
+        "label_zh": "第二段·骗子与掮客",
+        "meaning_zh": "人越过自己的决定，被卷入如国王般行事的骗子与破坏一切的中间人所操纵的机制，个体在其中无能为力。"
+      },
+      {
+        "label_zh": "尾段·黎明",
+        "meaning_zh": "夜色迅速退去、黎明将至，她反问为何要盼他回来、只为再次失去他；副歌两次重复，祈祷意味更浓。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Shazam：The Scarlet Tide（Alison Krauss原唱版）",
+      "url": "https://www.shazam.com/song/1440955593/the-scarlet-tide",
+      "provider": "Shazam",
+      "version": "Alison Krauss（原唱版）",
+      "language": "en",
+      "notes": "琼版题名为Scarlet Tide；此为《冷山》原唱版，歌词与琼版一致。已打开核实歌名、演唱者与作者。"
+    }
+  },
+  "day-after-tomorrow::Day After Tomorrow": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Day After Tomorrow",
+    "category": "C",
+    "songwriters": [
+      "Tom Waits",
+      "Kathleen Brennan"
+    ],
+    "language": "en",
+    "theme_zh": "士兵的家书与反战之问",
+    "interpretation_zh": "Tom Waits与Kathleen Brennan的作品，出自Waits 2004年专辑，琼只用自己的吉他伴奏，唱得像一封从战场寄回伊利诺伊的家书。年轻士兵数着日子，怀念铲雪、耙叶这样的日常，梦想抱住家人；随后他识破关于“士兵意义”的谎言，追问敌我向同一位上帝祈祷时，上帝如何选择、拒绝谁的祈祷。他说自己不是为正义或自由而战，只是为活命、为再多活一天；幸运的人才能在“后天”回家。标题因此既是盼望，也是残酷的悬念。",
+    "key_line_original": "Only the lucky ones come home",
+    "key_line_zh": "只有幸运的人才能回家",
+    "listening_note_zh": "听琼独唱独奏的克制：没有煽情，问题一句比一句重，最后落在二十一岁生日的平静里。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.allmusic.com/album/mw0000794535",
+      "https://americansongwriter.com/tom-waits-doesnt-write-many-protest-songs-but-these-lyrics-qualify/",
+      "https://www.shazam.com/song/1443521871/day-after-tomorrow"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·来信",
+        "meaning_zh": "他收到家信，想念家人、数着日子，仍相信世界尽头有金子，盼着后天回到伊利诺伊的家。"
+      },
+      {
+        "label_zh": "第二段·寒冷与日常",
+        "meaning_zh": "异乡又苦又冷，他厌倦听命，怀念故乡小镇，更怀念铲雪耙叶的平凡生活，盼飞机后天降落。"
+      },
+      {
+        "label_zh": "第三段·谎言",
+        "meaning_zh": "他夜夜梦见拥抱家人，却意识到他们被灌输了关于士兵意义的谎言，不知该如何面对已流的血。"
+      },
+      {
+        "label_zh": "第四段·向谁祈祷",
+        "meaning_zh": "他指出对面的人同样不想死、也向同一位上帝祈祷，于是追问上帝如何抉择、谁转动命运之轮。"
+      },
+      {
+        "label_zh": "尾段·为活命而战",
+        "meaning_zh": "他坦言不是为正义或自由而战，只是为自己的命；士兵如路上的碎石，只有幸运者能回家，季节更替中他迎来二十一岁。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Shazam：Day After Tomorrow（Joan Baez版）",
+      "url": "https://www.shazam.com/song/1443521871/day-after-tomorrow",
+      "provider": "Shazam",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开核实歌名与演唱者，为琼版完整歌词页。"
+    }
+  },
+  "day-after-tomorrow::Henry Russell's Last Words": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Henry Russell's Last Words",
+    "category": "C",
+    "songwriters": [
+      "Diana Jones"
+    ],
+    "language": "en",
+    "theme_zh": "矿难遗书与至死不渝的爱",
+    "interpretation_zh": "Diana Jones根据真实事件写成：1927年西弗吉尼亚Everettville矿难中，苏格兰移民矿工Henry Russell被困井下，用煤块在水泥袋纸上给妻子Mary写下遗言，纸条后来在他饭盒里被发现。歌几乎逐句取自遗书，每句后都重复对Mary的爱。他说空气越来越差、已与上帝和好；下矿是为孩子与更好的日子；请妻子留在美国、给孩子一个家、可以再嫁不要孤单；他将被埋在穷人墓里，请转告父亲他的灵魂已得救，并约在天堂相见。琼的演唱让私人遗书成为对劳动者的纪念。",
+    "key_line_original": "Oh how I love you Mary",
+    "key_line_zh": "哦，我多么爱你，玛丽",
+    "listening_note_zh": "每句遗言后重复的呼唤是全歌的心跳；听琼如何唱得平稳，让悲伤自己涌上来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://news.lib.wvu.edu/2018/04/30/everettville-mine-disaster-in-their-own-words/",
+      "https://theartsdesk.com/new-music/diana-jones-lexington-review-crossroads-folk-and-country",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/henryrussellslastwordslyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开场·空气变差",
+        "meaning_zh": "他说自己还活着，但空气越来越差；已经与上帝和好，每一句后都重复对Mary的爱。"
+      },
+      {
+        "label_zh": "第二段·为何下矿",
+        "meaning_zh": "Mary从未问他为何下矿，他回答：是为了孩子，也是为了更好的日子——劳动者的牺牲被一语道尽。"
+      },
+      {
+        "label_zh": "第三段·嘱托",
+        "meaning_zh": "他请妻子留在美国、给孩子们一个家，并劝她再嫁、不要孤单；此时他们渐渐虚弱、心跳加快，却想着家人而不觉痛苦。"
+      },
+      {
+        "label_zh": "尾段·天堂之约",
+        "meaning_zh": "他预知自己会被埋在穷人墓里，请转告父亲他的灵魂已得救，并说在天堂等她；最后只剩对Mary的呼唤。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Lyrics On Demand：Henry Russell's Last Words（Joan Baez版，非官方转录）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/henryrussellslastwordslyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+    }
+  },
+  "day-after-tomorrow::I Am a Wanderer": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "I Am a Wanderer",
+    "category": "C",
+    "songwriters": [
+      "Steve Earle"
+    ],
+    "language": "en",
+    "theme_zh": "流浪者、难民、劳工与囚徒",
+    "interpretation_zh": "Steve Earle为琼而写，据说在一次录音前夜连夜完成，后来他自己也录了。歌用四个身份轮换第一人称：脚踏实地、心在袖口、头在云端的流浪者；被迫离开故土、再也见不到群山的难民；脖子上挂着牌子、只求尊严信任与尊重的劳工；以及在牢房里踱步、钥匙被吞掉的囚徒。四者其实是同一个人——被世界抛下的人。结尾回到流浪者，远方海岸上空的星星归他所有：他一无所有，却仍在漂泊中保有自由与记忆。",
+    "key_line_original": "I am a wanderer, feet on the ground",
+    "key_line_zh": "我是个流浪者，双脚踏着大地",
+    "listening_note_zh": "四段身份如四张面孔，听琼用同一副嗓音把他们唱成同一个人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.allmusic.com/album/mw0000794535",
+      "https://www.doubleveeconcerts.nl/artists/joan-baez/",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/iamawandererlyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·流浪者",
+        "meaning_zh": "他双脚踏地、心袒露在外、头在云端，宣称远方海岸上空的星星归他所有，要永远漂泊下去。"
+      },
+      {
+        "label_zh": "第二段·难民",
+        "meaning_zh": "他被从故土撕开、被抛向世界尽头，再也见不到引以为傲的群山，却始终记得它们。"
+      },
+      {
+        "label_zh": "第三段·劳工",
+        "meaning_zh": "他脖子上挂着牌子，只求以工作换取尊严、信任与尊重，站在街角提醒人们：他还没有得到这些。"
+      },
+      {
+        "label_zh": "第四段·囚徒与归返",
+        "meaning_zh": "他在牢房里三步一回头，钥匙被吞掉，却相信终有一天自由；结尾回到流浪者的自画像，漂泊成为尊严本身。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Lyrics On Demand：I Am a Wanderer（Joan Baez版，非官方转录）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/iamawandererlyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。SonicHits有一页误题为I AM A NOISE、内容实为本曲，故未采用。"
+    }
+  },
+  "day-after-tomorrow::Mary": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Mary",
+    "category": "C",
+    "songwriters": [
+      "Patty Griffin"
+    ],
+    "language": "en",
+    "theme_zh": "圣母与所有留下来收拾残局的母亲",
+    "interpretation_zh": "Patty Griffin 1998年专辑《Flaming Red》中的作品，写的既是圣母玛利亚，也是所有母亲。玛丽身上覆盖着玫瑰与灰烬、雨水、婴儿与伤口、荒野与污渍——美与痛同时存在。她掀开床单与裹尸布，迎接一个儿子、又失去一个儿子，却始终留下来。耶稣说不能再多留一天，飞过时在她脸上留下一吻，天使在荣耀中歌唱，玛丽却留下来收拾残局。这一笔把神圣叙事拉回日常：伟大不在升天，而在事后默默打扫的人。她如影随形，指纹无处不在。",
+    "key_line_original": "Mary stays behind and starts cleaning up",
+    "key_line_zh": "玛丽留下来，开始收拾残局",
+    "listening_note_zh": "听“留下来收拾”一句：琼唱得极轻，却是全歌最重的地方。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.liveabout.com/patty-griffins-best-songs-1322679",
+      "https://sonichits.com/video/Patty_Griffin_and_Natalie_Maines/Mary_(Live)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·覆盖",
+        "meaning_zh": "玛丽被玫瑰、灰烬、雨、婴儿、伤口、荒野与污渍覆盖；她掀开床单与裹尸布，迎接又失去儿子，却始终留下。"
+      },
+      {
+        "label_zh": "副歌·告别",
+        "meaning_zh": "耶稣说不能再多留一天，飞过时亲吻她的脸；天使在荣耀中歌唱，玛丽留下来收拾残局。"
+      },
+      {
+        "label_zh": "第二段·如影随形",
+        "meaning_zh": "她在歌者身后移动，指纹无处不在；无论雪飘、沙移、夜幕退去，她总在那里。"
+      },
+      {
+        "label_zh": "尾段·玫瑰与废墟",
+        "meaning_zh": "她又被玫瑰、废墟、秘密、树梢与无言歌唱的鸟覆盖；迎接与失去的循环重现，最后只剩呼唤她的名字。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "SonicHits：Mary（Patty Griffin与Natalie Maines现场版，LyricFind授权）",
+      "url": "https://sonichits.com/video/Patty_Griffin_and_Natalie_Maines/Mary_(Live)",
+      "provider": "SonicHits",
+      "version": "Patty Griffin and Natalie Maines（词曲作者现场版）",
+      "language": "en",
+      "notes": "未找到琼版可靠页；此为作者本人现场版，歌词与琼版一致，页脚标注LyricFind授权。已打开核实。"
+    }
+  },
+  "day-after-tomorrow::Requiem": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Requiem",
+    "category": "C",
+    "songwriters": [
+      "Eliza Gilkyson"
+    ],
+    "language": "en",
+    "theme_zh": "为逝者与流离失所者的安魂祈祷",
+    "interpretation_zh": "Eliza Gilkyson出自2005年专辑《Paradise Hotel》的作品，常被理解为对海啸等灾难后流离失所者的祈祷。歌向圣母玛利亚呼求：家园已毁、亲人被大海夺走，人们在泪海中溺亡，世界被震碎，只能在被遗弃的故土上漂泊。她求玛利亚安抚恐惧、怜悯众人，在灵魂的暗夜里带来安慰，把众人抱在怀中面对悲伤；求她把杯斟满、照亮前路，让葬礼火焰中破碎的梦想者重新完整，让跌出恩典的人被带往更高之处。琼与风琴的极简编配如教堂里的低语。",
+    "key_line_original": "Illuminate the path where we are going",
+    "key_line_zh": "照亮我们前行的道路",
+    "listening_note_zh": "听Steve Earle的风琴如何像教堂管风琴一样托住琼的祈祷，全曲没有高潮，只有恳求。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.doubleveeconcerts.nl/artists/joan-baez/",
+      "https://www.shazam.com/en-us/song/74472755/requiem"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开场·家园已毁",
+        "meaning_zh": "她呼唤充满恩典的圣母醒来：家园不在了，亲人被大海夺走；求她安抚恐惧、怜悯在泪海中溺亡的人。"
+      },
+      {
+        "label_zh": "第二段·暗夜",
+        "meaning_zh": "世界被震碎，人们在被遗弃的故土上漂泊；她求圣母在灵魂的暗夜带来安慰，把众人抱入怀中面对悲伤。"
+      },
+      {
+        "label_zh": "第三段·斟满与照亮",
+        "meaning_zh": "她求玛利亚把杯斟至满溢、照亮前路、怜悯众人；葬礼火焰燃烧，每簇火都回到神秘之中。"
+      },
+      {
+        "label_zh": "尾段·使之完整",
+        "meaning_zh": "她求圣母让破碎的梦想者与破碎的心重新完整，找到跌出恩典的人、带往更高之处，让众人看见她温柔的脸。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Shazam：Requiem（Eliza Gilkyson原唱版）",
+      "url": "https://www.shazam.com/en-us/song/74472755/requiem",
+      "provider": "Shazam",
+      "version": "Eliza Gilkyson（原唱/词曲作者版）",
+      "language": "en",
+      "notes": "歌词与琼版一致。已打开核实歌名、演唱者与作者。"
+    }
+  },
+  "day-after-tomorrow::The Lower Road": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "The Lower Road",
+    "category": "C",
+    "songwriters": [
+      "Thea Gilmore"
+    ],
+    "language": "en",
+    "theme_zh": "交棒、告别与继续滚动向前",
+    "interpretation_zh": "英国歌手Thea Gilmore的作品，她的专辑《Liejacker》里琼与她对唱，本专辑则由Gilmore为琼和声。歌以告别开场：把念珠埋在海边小镇外，把戒指交给Emily，告诉她自己已安宁、已被释放，要继续滚动向前。随后是熟悉的梦魇——孤独的声音变成丧钟，火花长出火焰之舌。歌者说自己已演完自己的角色、要回家了；从杨树果实到金戒指的瘀痕、从远方的血到变老的战争，人们走在孤独寒冷的低路上，却仍要滚动向前，因为每个午夜之后都有日出。",
+    "key_line_original": "We will keep rolling on",
+    "key_line_zh": "我们将继续滚动向前",
+    "listening_note_zh": "听琼与Gilmore两代歌者的声音交叠：这首歌本身就是一次交棒。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://Pennyblackmusic.co.uk/Home/Details?id=15812",
+      "https://www.shazam.com/song/1688011739/the-lower-road"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·告别",
+        "meaning_zh": "她请人把念珠埋在城外海边，把戒指交给Emily，告诉她自己已安宁、已被释放，要继续滚动向前。"
+      },
+      {
+        "label_zh": "第二段·梦魇",
+        "meaning_zh": "她太熟悉那个梦：从孤独的声音变成丧钟，如雨落尘土、枯井里的小骨，火花长出火焰之舌舔向地狱。"
+      },
+      {
+        "label_zh": "第三段·低路",
+        "meaning_zh": "她说自己已演完角色、要回家了；无论事情如何发展，从果实到瘀痕、从远方的血到变老的战争，人们走在孤独寒冷的低路上。"
+      },
+      {
+        "label_zh": "尾段·日出",
+        "meaning_zh": "众人说已演完各自的角色、要回家了，却仍要滚动向前，因为每个午夜时分之后，总有升起的太阳。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Shazam：The Lower Road（Thea Gilmore原唱版）",
+      "url": "https://www.shazam.com/song/1688011739/the-lower-road",
+      "provider": "Shazam",
+      "version": "Thea Gilmore（原唱/词曲作者版）",
+      "language": "en",
+      "notes": "Gilmore原版中琼参与对唱；歌词与琼版基本一致，个别词有异（如drill/dream、lower/long）。已打开核实。"
+    }
+  },
+  "day-after-tomorrow::Jericho Road": {
+    "album": "Day After Tomorrow",
+    "album_year": 2008,
+    "title": "Jericho Road",
+    "category": "C",
+    "songwriters": [
+      "Steve Earle"
+    ],
+    "language": "en",
+    "theme_zh": "在耶利哥路上遇见家人与宽恕",
+    "interpretation_zh": "Steve Earle出自2007年专辑《Washington Square Serenade》的作品，琼以无伴奏加拍手与和声收尾全专辑，像六十年代她唱的灵歌。歌者走在耶利哥路上，每一里都留下痕迹，夕阳染红金色田野；约书亚攻陷耶利哥、城墙倒塌的故事早已结束，他却还在走。路上他遇见含泪低头的母亲、背负重担的父亲——父亲劝他回头；遇见双手沾血却面容干净的兄弟；遇见抱着陌生婴儿的姐妹，她说要把这孤儿养大，他将来会宽恕所有人。救赎不在城墙倒塌，而在继续走与收留孤儿。",
+    "key_line_original": "I'll raise him as my own",
+    "key_line_zh": "我会把他当作自己的孩子养大",
+    "listening_note_zh": "无伴奏与拍手让全专辑在行走的节奏中结束；听最后逐一呼唤家人的收束。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+      "https://www.allmusic.com/album/mw0000794535",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/jerichoroadlyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开场·行走",
+        "meaning_zh": "他走在耶利哥路上，走过的每一里都留下痕迹；夕阳在金色田野上沉落，他仍继续走。"
+      },
+      {
+        "label_zh": "第二段·城墙",
+        "meaning_zh": "约书亚攻打耶利哥、城墙倒塌的故事人人皆知，但他仍在路上行走——奇迹之后，生活还要继续。"
+      },
+      {
+        "label_zh": "第三段·父母",
+        "meaning_zh": "他遇见含泪低头的母亲与背负重担的父亲；他请父亲放下负担，父亲却摇头劝他回头，继续走自己的路。"
+      },
+      {
+        "label_zh": "尾段·兄妹与孤儿",
+        "meaning_zh": "兄弟双手沾血却面容干净，姐妹抱着路边捡来的孤儿，说要把他养大、他将来会宽恕所有人；最后逐一呼唤家人。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Lyrics On Demand：Jericho Road（Joan Baez版，非官方转录）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/jerichoroadlyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+    }
+  },
+  "whistle-down-the-wind::Whistle Down the Wind": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "Whistle Down the Wind",
+    "category": "C",
+    "songwriters": [
+      "Tom Waits",
+      "Kathleen Brennan"
+    ],
+    "language": "en",
+    "theme_zh": "困守故乡与向风出发",
+    "interpretation_zh": "Tom Waits与Kathleen Brennan合写的同名曲，原出自Waits 1992年《Bone Machine》。叙述者一生住在同一地方，梦想远方自由的河流与音乐，却始终没有走远；留下来会生锈，离开又害怕。琼说Waits和她一样阴郁得精致，雨的马车、湿如海的路、永不散场的马戏团等意象直抵她心。作为告别专辑开篇，它既是小镇人物的自画像，也像七十七岁歌者对自己发问：不能再停留，也舍不得离开，最后只能向着风吹口哨上路。",
+    "key_line_original": "I can't stay here and I'm scared to leave",
+    "key_line_zh": "我不能留在这里，却又害怕离开",
+    "listening_note_zh": "听锯琴般的颤音与风琴如何把小镇的停滞感拉长；琼的嗓音比Waits原版柔和，恐惧里多了认命与温情。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind",
+      "https://music.apple.com/au/song/whistle-down-the-wind/1327889193"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·故乡与远梦",
+        "meaning_zh": "他在此长大，一生梦想去有自由河流与音乐的地方，却承认自己没活成想象的样子，最远只到小镇路口，像冻在地上。"
+      },
+      {
+        "label_zh": "副歌·两难",
+        "meaning_zh": "他说不能留下、又怕离开，请爱人吻他一次；哪怕前路如地狱，也要顺风吹着口哨走。"
+      },
+      {
+        "label_zh": "第二段·停滞的小镇",
+        "meaning_zh": "街角巴士、墙上时钟、坏掉的风车拼出无风的日常；他骂过喊过，觉得再待下去会生锈，像尘土里的沉船。"
+      },
+      {
+        "label_zh": "第三段·燃烧的世界",
+        "meaning_zh": "红天、比人高的玉米、系在雨马车上的狗、湿如海的道路，世界荒诞而辽阔，反衬他的渺小。"
+      },
+      {
+        "label_zh": "尾段·远方的脸",
+        "meaning_zh": "舞曲声越过平原，梦想之地只梦见爱人的脸；他决定乘上那辆通往不眠之城的马车，向风而去。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music：Whistle Down the Wind（Joan Baez版，含歌词）",
+      "url": "https://music.apple.com/au/song/whistle-down-the-wind/1327889193",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开核实歌名、演唱者与作词者Tom Waits、Kathleen Brennan；页面含完整歌词。"
+    }
+  },
+  "whistle-down-the-wind::Be of Good Heart": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "Be of Good Heart",
+    "category": "C",
+    "songwriters": [
+      "Josh Ritter"
+    ],
+    "language": "en",
+    "theme_zh": "无怨无悔的温柔告别",
+    "interpretation_zh": "Josh Ritter为琼而写的新歌之一。琼称它是比较温柔体贴的告别歌：没有暗暗指责，没有自以为是，只劝离去的爱人不要背负罪疚、怀着善意上路。叙述者承认自己没有水晶球，看不透对方的秘密与伤疤，也猜想自己可能只是对方人生的一站；即便如此，这段相遇仍值得此后所有孤单。放在告别巡演的专辑里，它不只对恋人说，也像琼对听众说的：若真要告别，就彼此怀着好心，永远如此安好。",
+    "key_line_original": "Be of good heart evermore",
+    "key_line_zh": "愿你永远怀着一颗好心",
+    "listening_note_zh": "注意每段末尾同一句祝福如何从挽留变成放手；风琴与曼陀林衬得告别不苦涩。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·没有水晶球",
+        "meaning_zh": "他从未声称看透一切，只知道这段感情前所未有；若对方真要走，请永远怀着好心。"
+      },
+      {
+        "label_zh": "第二段·夜里的风声",
+        "meaning_zh": "野狗与松林的风让他想起远行，任何旅程都会穿过他的思念；对方眼中映着伸向远方的路。"
+      },
+      {
+        "label_zh": "第三段·秘密与伤疤",
+        "meaning_zh": "他不知道对方去向，也不必知道；彼此都有秘密与读不懂的伤，过去仍在敲门。"
+      },
+      {
+        "label_zh": "第四段·人生一站",
+        "meaning_zh": "他也许只是对方消磨时光的一站，对方也是他的一站；但即便如此，仍值得承受随之而来的孤单。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Pisnicky Akordy：Be Of Good Heart（Josh Ritter版，非官方转录）",
+      "url": "https://pisnicky-akordy.cz/josh-ritter/be-of-good-heart?format=pdf",
+      "provider": "Pisnicky Akordy",
+      "version": "Josh Ritter（原作者）",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与作者。"
+    }
+  },
+  "whistle-down-the-wind::Another World": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "Another World",
+    "category": "C",
+    "songwriters": [
+      "Anohni"
+    ],
+    "language": "en",
+    "theme_zh": "生态哀歌与另一个世界",
+    "interpretation_zh": "Anohni（原Antony Hegarty）2008年的作品。歌词极简：我需要另一个地方、另一个世界，这个世界快没了；还有太多梦想没见过光。随后是一串告别清单——海、雪、蜜蜂、树木、太阳、动物、鸟鸣与长久亲吻她的风。琼说它黑暗得与美丽等量，若不是这么美，几乎唱不下去；她也自承基本悲观，正学着相信悲观是浪费时间。在告别专辑中，这既是生态警告，也是老人对将要离开的世界逐一说再见，克制得令人心碎。",
+    "key_line_original": "I need another world",
+    "key_line_zh": "我需要另一个世界",
+    "listening_note_zh": "只有吉他与儿子Gabriel Harris的轻敲打击；听她在清单末尾加上“每一个人”时的停顿。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind",
+      "https://www.nprillinois.org/2018-12-28/joan-baezs-music-keeps-providing-the-soundtrack-for-political-struggles"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·需要另一个世界",
+        "meaning_zh": "她需要另一个有和平的地方，因为这个世界快要消逝，而许多梦想还没见过光。"
+      },
+      {
+        "label_zh": "第二段·告别自然",
+        "meaning_zh": "她将想念海、雪、蜜蜂与一切生长之物，想念树、太阳、动物，以及所有人。"
+      },
+      {
+        "label_zh": "第三段·重述渴望",
+        "meaning_zh": "渴望再次出现：需要另一个地方、另一个世界；这个世界已近尾声。"
+      },
+      {
+        "label_zh": "尾段·鸟与风",
+        "meaning_zh": "她将想念鸟儿歌唱、想念长久轻吻她的风，最后只反复呼唤另一个世界。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Pisnicky Akordy：Another World（Joan Baez版，非官方转录）",
+      "url": "https://pisnicky-akordy.cz/joan-baez/another-world?format=pdf",
+      "provider": "Pisnicky Akordy",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+    }
+  },
+  "whistle-down-the-wind::Civil War": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "Civil War",
+    "category": "C",
+    "songwriters": [
+      "Joe Henry"
+    ],
+    "language": "en",
+    "theme_zh": "内战隐喻下的分裂与日常",
+    "interpretation_zh": "制作人Joe Henry自己的歌，原出自他2007年《Civilians》。它并非直写1860年代南北战争，而是把“内战”变成个人与社会共同的分裂状态：桌上陌生的帽子、圣诞与新年的梦、来扎营的战士、把小小暴民团伙叫作城镇的人们。琼坦言并非每句都懂，但帽子的画面与情感的涌动已足够。NPR说她唱出了疲惫、严峻、愤怒与认命。每一句真理都背着责备、每道光都揭露羞耻——这是告别之年对撕裂美国的冷峻注脚。",
+    "key_line_original": "Every truth carries blame",
+    "key_line_zh": "每一句真理都背着责备",
+    "listening_note_zh": "钢琴推进如缓慢涨潮；不必逐句求解，听意象如何从家庭日常滑向整个国家的对峙。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind",
+      "https://www.smithsonianmag.com/arts-culture/dynamic-and-immersive-interpretation-joan-baezs-civil-war-180968731/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·桌上的帽子",
+        "meaning_zh": "他晚归看见一顶不属于对方习惯的帽子，对方起身示范帽子的用途——在内战中活下去的人才懂。"
+      },
+      {
+        "label_zh": "第二段·节日与洪水",
+        "meaning_zh": "圣诞清晨与新年被梦淹没又漂走，人们抱着木头与柜门，熬过这场内战。"
+      },
+      {
+        "label_zh": "第三段·战士扎营",
+        "meaning_zh": "战士来扎营，全镇都去围观；胜负早已内定，人们仍从两边下注、发誓。"
+      },
+      {
+        "label_zh": "第四段·我们的小镇",
+        "meaning_zh": "人们建了又拆，把小小团伙叫作城镇，在门上钉牌祝福自家的小内战。"
+      },
+      {
+        "label_zh": "尾段·真理与羞耻",
+        "meaning_zh": "夜船上三只狗的荒诞画面后，她唱每一句真理都背责备、每道光都揭羞耻，进步与偷渡者同行。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "SonicHits：Civil War（Joe Henry原作者版）",
+      "url": "https://sonichits.com/video/Henry_(Joe)/Civil_War",
+      "provider": "SonicHits",
+      "version": "Joe Henry（原作者）",
+      "language": "en",
+      "notes": "已打开核实歌名、作者Joseph Lee Henry与完整歌词；为原作者版本，与琼版歌词基本一致。"
+    }
+  },
+  "whistle-down-the-wind::The Things That We Are Made Of": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "The Things That We Are Made Of",
+    "category": "C",
+    "songwriters": [
+      "Mary Chapin Carpenter"
+    ],
+    "language": "en",
+    "theme_zh": "记忆、过去与构成我们的事物",
+    "interpretation_zh": "Mary Chapin Carpenter 2016年同名专辑的主打歌。琼2017年与她同台时第一次听到，被词、吉他与歌声击倒，几乎不敢翻唱，怕原版已是定本。歌从深夜驾车、夏月如车灯的记忆写起：若过去是另一个国家，我带着证件站在边境；心不在体内又在哪里，家与爱又在哪里。她没有答案，却被放行。副歌反复呼唤亲爱的，最终落到标题——这些记忆、孤独、伤疤与呼吸，正是我们被构成的材料。琼唱得像在清点一生。",
+    "key_line_original": "If the past's another country",
+    "key_line_zh": "如果过去是另一个国家",
+    "listening_note_zh": "十二弦吉他、贝斯与钢琴近乎华尔兹；听副歌每次回来时，亲爱的呼唤如何变得更像自问。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·夏夜驾车",
+        "meaning_zh": "她记得深夜在坑洼路上驾车，追着亮如车灯的夏月；风吹在脸上，那一刻的记忆依然牢固。"
+      },
+      {
+        "label_zh": "副歌·我们由什么构成",
+        "meaning_zh": "她反复呼唤亲爱的、我的爱，最后说：这就是构成我们的事物。"
+      },
+      {
+        "label_zh": "第二段·边境与证件",
+        "meaning_zh": "她记得活着且不需要救世主的感觉；若过去是另一个国家，她带着证件站在边境，追问心、家与爱在哪里，没有答案却被放行。"
+      },
+      {
+        "label_zh": "第三段·影子与伤疤",
+        "meaning_zh": "黄昏时影子的沉默、按步伐认出她的孤独、手肘的伤疤与自己的呼吸，都是构成她的碎片。"
+      },
+      {
+        "label_zh": "尾段·另一种人生",
+        "meaning_zh": "她曾渴望换一种人生，直到看见那张脸、夏夜与敞开的门，虽已黯淡却未抹去，终于明白这些记忆的用途。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Shazam：The Things That We Are Made Of（Mary Chapin Carpenter原作者版）",
+      "url": "https://www.shazam.com/id-id/song/1082570276/the-things-that-we-are-made-of",
+      "provider": "Shazam",
+      "version": "Mary Chapin Carpenter（原作者）",
+      "language": "en",
+      "notes": "已打开核实歌名、原作者与完整歌词；为原作者版本，与琼版歌词基本一致。"
+    }
+  },
+  "whistle-down-the-wind::The President Sang Amazing Grace": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "The President Sang Amazing Grace",
+    "category": "C",
+    "songwriters": [
+      "Zoe Mulford"
+    ],
+    "language": "en",
+    "theme_zh": "查尔斯顿枪击与总统唱圣诗",
+    "interpretation_zh": "Zoe Mulford的现代作品，不是圣诗《奇异恩典》本身，而是记述2015年6月查尔斯顿黑人教堂九名信徒遇害后，奥巴马总统在悼念中唱起那首圣诗。歌词以民谣叙事推进：陌生年轻人被迎进祈祷之屋，却拔枪杀人；哀悼者聚集，总统来讲话，镜头转动，全国倾听；但言语无法说尽生者与死者的哀痛，于是那一天、在那个地方，总统唱了《奇异恩典》。琼在电台听到时哭着把车停下。她说奥巴马没有虚张声势或陈词滥调，只是唱了歌。",
+    "key_line_original": "No words could say what must be said",
+    "key_line_zh": "没有言语能说尽必须说的话",
+    "listening_note_zh": "钢琴如圣诗伴奏却极克制；注意最后一次副歌从总统变成我的总统，私人情感悄然加重。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind",
+      "https://www.khsu.org/regional-interests/2021-01-22/the-enduring-power-of-amazing-grace-and-what-it-says-about-american-unity"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·祈祷之屋",
+        "meaning_zh": "一个年轻人来到祈祷之屋，人们不问来意便开门迎他；他坐了一小时看似祈祷，却拔枪杀死九位老少。"
+      },
+      {
+        "label_zh": "第二段·哀悼与镜头",
+        "meaning_zh": "六月的查尔斯顿，哀悼者聚集，总统来致辞，镜头转动，全国都在听。"
+      },
+      {
+        "label_zh": "副歌·言语不够",
+        "meaning_zh": "没有言语能说尽必须对生者与死者说的话，于是那一天、在那个地方，总统唱起《奇异恩典》。"
+      },
+      {
+        "label_zh": "第三段·责备之争",
+        "meaning_zh": "人们争论该怪一个人的仇恨、国家的羞耻，还是心灵的疾病，以及伤口如何愈合。"
+      },
+      {
+        "label_zh": "尾段·我的总统",
+        "meaning_zh": "副歌重现，最后一句变成我的总统唱了《奇异恩典》，把公共事件收进个人记忆。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Town Common Songs：The President Sang Amazing Grace（Zoe Mulford，非官方）",
+      "url": "http://towncommonsongs.org/songs/presidentsang.html",
+      "provider": "Town Common Songs",
+      "version": "Zoe Mulford（原作者）",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple等更可靠的完整歌词页；此为非官方转录，已打开核实歌名与作者。注意该页在Mulford歌词后附了圣诗《奇异恩典》全文，琼版并不唱那部分。"
+    }
+  },
+  "whistle-down-the-wind::Last Leaf": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "Last Leaf",
+    "category": "C",
+    "songwriters": [
+      "Tom Waits",
+      "Kathleen Brennan"
+    ],
+    "language": "en",
+    "theme_zh": "最后一片叶子与不肯退场",
+    "interpretation_zh": "Waits与Brennan的另一首，琼说它浪漫怀旧，也让她想到此时的自己。叙述者是树上最后一片叶子：秋天带走了其余的，却带不走我；她见过世间一切，迎接新来的绿叶；自艾森豪威尔时代就在此，甚至活得比他久；抗雪抗雹，像一条退化的尾巴；若树被砍倒，她还会出现在一首歌里。幽默与倔强并存，正是告别巡演中的琼：承认季节已到，却拒绝被秋天收走。NPR称这是她尚未准备交棒的宣言。",
+    "key_line_original": "The autumn took the rest but they won't take me",
+    "key_line_zh": "秋天带走了其余的，却带不走我",
+    "listening_note_zh": "听艾森豪威尔那句的喜剧停顿，以及最后一节退化尾巴的自嘲；笑意之后是宣言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·最后一片叶子",
+        "meaning_zh": "她是树上最后一片叶子，秋天带走了其余的，却带不走她。"
+      },
+      {
+        "label_zh": "第二段·秋风与新绿",
+        "meaning_zh": "秋风吹时别的叶子已飘落地面、抓不住枝头；她什么都见过，并迎接新来的绿叶。"
+      },
+      {
+        "label_zh": "第三段·艾森豪威尔以来",
+        "meaning_zh": "人们说她有耐力；她自艾森豪威尔时代就在树上，甚至活得比他更久。"
+      },
+      {
+        "label_zh": "尾段·抗雪抗雹",
+        "meaning_zh": "她抵挡雪与雹，像一条退化的尾巴；她会留到永恒，若树被砍倒，她还会出现在一首歌里。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "SonicHits：Last Leaf（Joan Baez版）",
+      "url": "https://sonichits.com/video/Joan_Baez/Last_Leaf",
+      "provider": "SonicHits",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开核实歌名、演唱者、作词者Kathleen Brennan与Thomas Alan Waits及完整歌词。"
+    }
+  },
+  "whistle-down-the-wind::Silver Blade": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "Silver Blade",
+    "category": "C",
+    "songwriters": [
+      "Josh Ritter"
+    ],
+    "language": "en",
+    "theme_zh": "银刃、复仇与六十年书挡",
+    "interpretation_zh": "Ritter应琼之请写的民谣式叙事歌，琼称它与首张专辑的《Silver Dagger》构成近六十年生涯的书挡：1960年少女听母亲警告、决定独身；这次少女自己握刃。年轻女仆被贵族青年以爱情与珠宝诱走，在城堡中遭侵犯并被剪下一绺头发羞辱驱赶；她记清银刃位置，趁他转身刺入肋下，亲手掘墓掩埋，夜夜回去看尸骨散尽。最后她只剩记忆：曾把小偷误作爱情，却得到一把银刃。琼唱得冷静，复仇因此更寒。",
+    "key_line_original": "Who mistook a thief for love",
+    "key_line_zh": "她曾把一个小偷误作爱情",
+    "listening_note_zh": "与1960年《Silver Dagger》对照听：刃从母亲手中转到少女自己手中；注意中段吉他间奏。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind",
+      "https://www.nprillinois.org/2018-12-28/joan-baezs-music-keeps-providing-the-soundtrack-for-political-struggles"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·我有一把银刃",
+        "meaning_zh": "她有一把骨柄银刃，刃口锋利，如今是她仅有的东西；从前她认识一位骑马吹口哨的贵族青年，马蹄金光闪闪。"
+      },
+      {
+        "label_zh": "第二段·骑马私奔",
+        "meaning_zh": "他邀她上马、做他的夫人、远走高飞，以亲吻许诺爱情与少女的幸福，她便跟他走了。"
+      },
+      {
+        "label_zh": "第三段·城堡与羞辱",
+        "meaning_zh": "他以承诺与珠宝带她进城堡，却强占了她，又用银刃剪下一绺黑发，命她穿衣离开。"
+      },
+      {
+        "label_zh": "第四段·刺杀与掘墓",
+        "meaning_zh": "她记清银刃放处，趁他转身刺入肋下，用匕首在荆棘与丁香处掘墓，埋在连上帝都不知道的地方。"
+      },
+      {
+        "label_zh": "尾段·只剩记忆",
+        "meaning_zh": "她夜夜回去，直到尸身化虫、野狗散骨；她只剩女仆的记忆——误把小偷作爱情，却得到一把银刃。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Pisnicky Akordy：Silver Blade（Joan Baez版，非官方转录）",
+      "url": "https://pisnicky-akordy.cz/joan-baez/silver-blade?format=pdf",
+      "provider": "Pisnicky Akordy",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+    }
+  },
+  "whistle-down-the-wind::The Great Correction": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "The Great Correction",
+    "category": "C",
+    "songwriters": [
+      "Eliza Gilkyson"
+    ],
+    "language": "en",
+    "theme_zh": "大纠正、审判与希望",
+    "interpretation_zh": "Eliza Gilkyson 2008年《Beautiful World》中的歌。叙述者站在毁灭与恩典的街角，举灯照每个人的脸寻找诚实的人；人们被绑在转动的轮子上，躲避自己的感受。特权之子有他们的神、枪、军队与被选者，但所有人终将在同一个大太阳下燃烧。琼说没有一句没有意义：即使不确定光是否在最暗时最亮，也要伸手开灯、喊到墙倒塌。末段时间将尽，她仍怀希望，为儿女的未来与众人一起扭转列车方向。",
+    "key_line_original": "The light burns brightest in the darkest times",
+    "key_line_zh": "光在最黑暗的时刻燃烧得最亮",
+    "listening_note_zh": "乡村摇摆的节奏托着沉重歌词；听副歌大纠正来临时从审判转为盼望的语气变化。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://www.northcountrypublicradio.org/news/npr/586183696/first-listen-joan-baez-whistle-down-the-wind"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·毁灭与恩典的街角",
+        "meaning_zh": "她站在毁灭与恩典的街角，厌倦了人类，举灯照每个人的脸寻找诚实的人；人人被绑在轮子上、躲避感受，阴影笼罩大地。"
+      },
+      {
+        "label_zh": "第二段·美国梦的受害者",
+        "meaning_zh": "这里的人不懂在美国梦手中受苦的滋味，对特权之子造成的惨景转过身去；他们有神、枪与军队，但所有人将在同一太阳下燃烧。"
+      },
+      {
+        "label_zh": "第三段·历代诗人与圣贤",
+        "meaning_zh": "历代热爱奥秘者、诗人与圣贤都说让爱发光，光在最暗时最亮；这是苦涩的终点与针眼，但终点也可能是新开始。"
+      },
+      {
+        "label_zh": "尾段·时间将尽仍怀希望",
+        "meaning_zh": "时间快用完，她心里仍有希望，未来在地平线上等着儿女；她不知列车开往何方，但许多人正努力扭转它，要喊到墙倒塌。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "SonicHits：The Great Correction（Joan Baez版）",
+      "url": "https://sonichits.com/video/Joan_Baez/The_Great_Correction",
+      "provider": "SonicHits",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开核实歌名、演唱者与完整歌词。"
+    }
+  },
+  "whistle-down-the-wind::I Wish the Wars Were All Over": {
+    "album": "Whistle Down the Wind",
+    "album_year": 2018,
+    "title": "I Wish the Wars Were All Over",
+    "category": "C",
+    "songwriters": [
+      "Tim Eriksen"
+    ],
+    "language": "en",
+    "theme_zh": "波莉、比利与愿战争结束",
+    "interpretation_zh": "署名Tim Eriksen，但根源古老：同类歌可追溯到18世纪，美国革命时期被囚于英国普利茅斯的Timothy Connor手稿中已有相关文本，Roud编号2036；Eriksen自述作了曲、把歌词由碎片拼成，最大一块来自Connor。琼版内页称新词与改编，评论指出歌词与Eriksen版基本相同。因此不能当纯公版处理：传统素材虽旧，Eriksen的曲调与编排、拼贴仍受保护，本站按C类只给大意。深水边波莉哭唱比利为国王出征，她愿女扮男装去寻他，只盼战争全都结束。",
+    "key_line_original": "I wish the wars were all over",
+    "key_line_zh": "我愿战争全都结束",
+    "listening_note_zh": "肠弦吉他如鲁特琴般古老；作为全专辑与录音生涯的收尾，听副歌如何一句比一句轻、却更重。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whistle_Down_the_Wind_(album)",
+      "https://sacksco.com/notes/joan_baez.html",
+      "https://mainlynorfolk.info/eliza.carthy/songs/iwishthatthewarswereallover.html",
+      "https://www.timeriksenmusic.com/soulofthejanuaryhills"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·深水边的波莉",
+        "meaning_zh": "深水边菩提树下，漂亮的波莉绞着手歌唱，歌声让整片树林回响：比利离她去为国王打仗，她愿战争全都结束。"
+      },
+      {
+        "label_zh": "第二段·生死相随",
+        "meaning_zh": "旁观者惊讶地听她说，无论比利生死都要跟随他；她的歌声如夜莺，云雀与朱顶雀也随之鸣啭。"
+      },
+      {
+        "label_zh": "第三段·拒绝挽留",
+        "meaning_zh": "有人劝波莉留下、许她幸福，她说绝不可能，不见到比利永不快乐，只愿战争结束。"
+      },
+      {
+        "label_zh": "尾段·女扮男装寻人",
+        "meaning_zh": "她要离开父母，穿上年轻男子的装束，逢人便问比利在哪里、或他躺在哪里，愿战争全都结束。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Pisnicky Akordy：I Wish the Wars Were All Over（Joan Baez版，非官方转录）",
+      "url": "https://pisnicky-akordy.cz/joan-baez/i-wish-the-wars-were-all-over?format=pdf",
+      "provider": "Pisnicky Akordy",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "未找到官方/Shazam/Apple等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。传统素材古老，但Eriksen的曲调与拼贴编排受保护，故仍按C类处理。"
+    }
   }
 };
