@@ -55,7 +55,7 @@ const Sidebar: React.FC<{
           Joan Baez Archive
         </h1>
         <p className="mt-2 text-xs leading-relaxed text-stone-500">
-          琼·贝兹歌词档案 · {ALBUMS.length} 张专辑 · {TOTAL_TRACKS} 首歌
+          琼·贝兹歌词档案 · 完整收录公开发表{ALBUMS.length}张专辑 · {TOTAL_TRACKS}首歌
         </p>
         <button
           onClick={() => onSelectAlbum(FEATURED_ID)}
