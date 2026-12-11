@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1638,7 +1638,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "david-s-album": "《David's Album》是琼·贝兹第十张录音室专辑，1968年9月在纳什维尔哥伦比亚录音室与迪伦歌曲集《Any Day Now》同批录制，1969年5月发行，美国公告牌专辑榜最高第36位、加拿大第33位。专辑是送给丈夫大卫·哈里斯的礼物：这位喜爱乡村音乐的反战活动者因拒绝入伍被判三年联邦监禁，1969年7月入狱，实际服刑约二十个月，封面素描正是贝兹亲手画的他。Pete Drake的踏板钢吉他、Johnny Gimble等纳什维尔乐手把圣歌、乡村经典与新作织在一起；表面是情歌与归乡歌，底下全是离别、囚禁与重聚的盼望。",
   "one-day-at-a-time": "《One Day at a Time》（一次过一天）是琼·贝兹1970年1月由 Vanguard 发行的第十一张录音室专辑，1969年10月在田纳西州芒特朱丽叶的 Bradley's Barn 录制，延续前一年《David's Album》的纳什维尔乡村探索。此时丈夫大卫·哈里斯因拒绝征兵入狱，专辑的选曲与气氛都笼罩在等待与坚持之中；它也是贝兹首次在专辑中收录自己创作的歌——写给妹妹米米的《Sweet Sir Galahad》与写给哈里斯的《A Song for David》。滚石乐队、威利·纳尔逊、史蒂夫·扬与老左翼歌曲并置，杰弗里·舒特勒夫在三首歌中与她合唱。专辑在美国 Billboard 200 最高第80位、加拿大第35位。",
   "blessed-are": "《Blessed Are...》是琼·贝兹1971年由Vanguard发行的双张专辑，也是她与这家合作了十一年的唱片公司的最后一张录音室专辑，次年她转投A&M。专辑在纳什维尔Quadrafonic录音室录制，制作人Norbert Putnam，乡村气息浓厚；原版另附一张7英寸赠片，收西语歌《Maria Dolores》与伍迪·格思里的《Plane Wreck at Los Gatos (Deportee)》。她自己的创作占了近半，其余是The Band、滚石、披头士、克里斯·克里斯托弗森与米基·纽伯里等人的歌。翻唱The Band的《The Night They Drove Old Dixie Down》打到美国流行榜第3位，是她最大的单曲成功；专辑登上Billboard 200第11位并获金唱片。本站对这22首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
-  "come-from-the-shadows": "《Come from the Shadows》（走出阴影）是琼·贝兹1972年在A&M发行的首张专辑，离开合作十余年的Vanguard后，她尝试稍偏商业的方向，政治色彩却依旧鲜明。专辑由贝兹本人制作、Norbert Putnam联合制作，在纳什维尔Quadrafonic录音室与当地一流乐手录制；封面是一对老年夫妇在反战抗议中被捕、手牵手比出和平手势。标题取自《The Partisan》英文版结尾“我们将走出阴影”。她自己的歌写囚徒、写陌生人、写给迪伦的《To Bobby》，也唱妹妹米米为贾尼斯·乔普林写的《In the Quiet Morning》、列侬的《Imagine》与孟加拉国的苦难。专辑在美国Billboard最高第48位、加拿大第41位。本站对这12首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。"
+  "come-from-the-shadows": "《Come from the Shadows》（走出阴影）是琼·贝兹1972年在A&M发行的首张专辑，离开合作十余年的Vanguard后，她尝试稍偏商业的方向，政治色彩却依旧鲜明。专辑由贝兹本人制作、Norbert Putnam联合制作，在纳什维尔Quadrafonic录音室与当地一流乐手录制；封面是一对老年夫妇在反战抗议中被捕、手牵手比出和平手势。标题取自《The Partisan》英文版结尾“我们将走出阴影”。她自己的歌写囚徒、写陌生人、写给迪伦的《To Bobby》，也唱妹妹米米为贾尼斯·乔普林写的《In the Quiet Morning》、列侬的《Imagine》与孟加拉国的苦难。专辑在美国Billboard最高第48位、加拿大第41位。本站对这12首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
+  "where-are-you-now-my-son": "《Where Are You Now, My Son?》是琼·贝兹1973年由A&M发行的专辑，制作人署名为贝兹、Norbert Putnam与Henry Lewy，Billboard 200最高第138位。1972年12月她随和平代表团赴河内给美国战俘送圣诞邮件与礼物，恰逢美军对河内、海防的“圣诞轰炸”，她在酒店防空洞里用便携录音机录下警报、爆炸与人声。回国后她于1973年1月在纳什维尔录制第一面的七首歌：多首自创曲、妹妹米米·法里尼亚的两首，以及霍伊特·埃克斯顿的《Less Than the Song》；第二面整面是约21分42秒的标题曲，把演唱、朗诵与河内实地录音剪接成一份见证。她在封套上写道，印度支那的战争尚未结束，反对暴力的战争才刚刚开始。",
+  "gracias-a-la-vida": "《Gracias a la Vida》（副题“琼·贝兹用西班牙语歌唱”）是贝兹1974年由A&M发行的专辑，几乎全以西班牙语演唱，只有一首加泰罗尼亚语的《El Rossinyol》和一首无词的《Dida》。1973年9月智利政变推翻阿连德、歌手维克托·哈拉遇害之后，她说这张唱片是“给在皮诺切特统治下受苦的智利人的一则希望讯息”；唱片同时献给生于墨西哥普埃布拉的父亲，感谢他给了她拉丁姓氏与对生活的乐观。曲目横跨智利、墨西哥、古巴与西班牙：帕拉与哈拉的歌、墨西哥传统与ranchera、古巴的《Guantanamera》、埃尔南德斯的诗。它在美国反响平平、未见重要榜单名次，在拉丁美洲却广受欢迎；西班牙佛朗哥末期的首版中，两首抗议歌曲曾被审查删去。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -13857,6 +13859,1107 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "version": "John Lennon 原唱版",
       "language": "en",
       "notes": "未找到贝兹版单曲歌词页；此为列侬原唱版，歌词与贝兹版相同。"
+    }
+  },
+  "where-are-you-now-my-son::Only Heaven Knows": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是贝兹自创的开场小曲，完整题名常作《Only Heaven Knows (Ah, the Sad Wind Blows)》，也曾作单曲发行。她以“亲爱的”反复呼唤对方，承认自己迷失方向，请对方讲讲两人如何相遇。年龄差被坦然说出：她年长许多，对方年轻许多，夏日的花丛里她偏偏摘了那朵玫瑰。结尾的请求很卑微——抱住我，告诉我疼痛会离开；若疼痛真能离开，只有上天知道。悲风的副歌句像叹息，把私密的情歌吹得清冷。",
+    "key_line_original": "only heaven knows",
+    "key_line_zh": "只有上天知道。",
+    "language": "en",
+    "listening_note_zh": "听“悲伤的风”一句如何像副歌的叹息反复回来，短短两分半把迷路感收束在标题句上。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://en.m.wikipedia.org/wiki/Where_Are_You_Now,_My_Son%3F",
+      "https://www.onamrecords.com/artists/joan-baez/discography?page=1"
+    ],
+    "theme_zh": "副标题“啊，悲伤的风在吹”：一段曾如上天堂的恋情迷了路，年长者爱上年少者，只求疼痛离去。",
+    "title": "Only Heaven Knows",
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "她说两人仿佛去过天堂，如今她却迷了路；雾气升起时，她请对方讲讲他们如何相遇、把知道的都告诉她。甜蜜的记忆与当下的迷失并置，悲风在每句间吹过。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "她坦承自己年长许多、对方年轻许多，事情就是这样；两人站在一起曾经很好看，夏日繁花之中她摘下的是玫瑰。年龄差不被掩饰，反而成为这段感情的注脚。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她请对方在悲风中抱住自己，告诉她疼痛会离开、事情会如何发展。若疼痛真有离开的一天，那答案不在人间——只有上天知道，请求因此带着认命。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::Less Than the Song": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "霍伊特·埃克斯顿是与贝兹同属A&M的词曲作者，以《Joy to the World》《The Pusher》等歌闻名；他自己的同名专辑也在1973年发行。歌名本身就是一句自白：人不及歌伟大，却比自以为的更有潜力。童年白日梦、青年航海的人生被压缩进主歌，副歌则转向同行者——站在我身边，我跌倒时拉住我的手；成长中分享的力量，正是他最需要的东西。贝兹唱它时少了埃克斯顿的粗粝，多了清亮的恳切，像把谦卑唱成一种力量。",
+    "key_line_original": "I am less than the song I am singing",
+    "key_line_zh": "我不及我正在唱的这首歌。",
+    "language": "en",
+    "listening_note_zh": "听贝兹如何把自谦的开场唱得昂扬，副歌的邀请因此不显软弱，反而像并肩同行的承诺。",
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Hoyt Axton 原作者版）",
+      "language": "en",
+      "notes": "未找到贝兹版单曲歌词页；此为作者本人版本，歌词与贝兹版大体相同。",
+      "provider": "Apple Music",
+      "url": "http://music.apple.com/ca/song/less-than-the-song/1452817443",
+      "version": "Hoyt Axton 版（词曲作者本人）"
+    },
+    "songwriters": [
+      "Hoyt Axton"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hoyt_Axton",
+      "https://en.m.wikipedia.org/wiki/Where_Are_You_Now,_My_Son%3F"
+    ],
+    "theme_zh": "歌者自谦“不及我所唱的歌”，却也发现自己比原以为的更能成长，并请爱人并肩扶持。",
+    "title": "Less Than the Song",
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他说自己不及所唱的歌，却比原以为的自己更多；童年曾在白日梦里度过，青年时曾出海航行。谦卑与自信在同一句里并存，成长的线索就此展开。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他请对方站在他要去的方向旁，在他踉跄跌倒时拉住他的手；人在成长中彼此分享的力量，正是他最需要的东西。陪伴被写成比才华更重要的支撑。"
+      },
+      {
+        "label_zh": "后段",
+        "meaning_zh": "不同的头脑、不同的变化接踵而至，梦想被肯定为真实。歌曲在人生阅历与亲密关系之间往返，最后回到开头的自白：不及歌，却仍在长大。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::A Young Gypsy": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "AllMusic称这是贝兹最好的自创曲之一，旋律是传统的民谣叙事腔。歌里的小流浪者四处漂泊，寻找善意与栖身之所，喝酒、跳舞，遇见让她感到安全的人；听者很容易把她想成一位少女或成年女子，直到最后一句才揭晓：她独自一人，年仅两岁。这个反转既俏皮又心酸——有乐评认为灵感来自贝兹年幼的儿子，也有人把它读作对流浪儿童与无家者的普遍关怀。可靠的二手解读不多，本站只按已核实的故事梗概介绍，不编造细节。",
+    "key_line_original": "a young gypsy",
+    "key_line_zh": "一个年轻的吉普赛人。",
+    "language": "en",
+    "listening_note_zh": "听叙事如何一路轻快推进，直到最后一句揭晓年龄，整首歌的意味在结尾被重新照亮。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://en.m.wikipedia.org/wiki/Where_Are_You_Now,_My_Son%3F",
+      "https://www.musicindustryhowto.com/songs-about-being-2-years-old/",
+      "https://www.grunge.com/2135231/flop-songs-1973-can-not-help-but-love/"
+    ],
+    "theme_zh": "一个年轻的吉普赛流浪者四处寻找善意与家，喝酒跳舞、被人收留，结尾才揭晓她只有两岁。",
+    "title": "A Young Gypsy",
+    "verse_sections": [
+      {
+        "label_zh": "故事前段（概括）",
+        "meaning_zh": "年轻的吉普赛人四处流浪，寻找善意与一个家。她喝酒、跳舞，在旅途中遇见让她感到安全的人。叙事的口吻轻快，像一首传统的流浪者民谣，听者自然把她想成年长者。"
+      },
+      {
+        "label_zh": "故事后段（概括）",
+        "meaning_zh": "流浪与被收留的片段继续累积，家的渴望始终未被真正满足。歌曲的温情来自陌生人的善意，而非任何固定的归宿，漂泊感因此一直悬在歌里。"
+      },
+      {
+        "label_zh": "结尾揭晓",
+        "meaning_zh": "最后一句给出反转：这位年轻的吉普赛人独自一人，只有两岁。前文的喝酒跳舞瞬间变成孩童的游戏与想象，流浪的浪漫被拉回现实——一个需要被照顾的孩子。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::Mary Call": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是妹妹米米·法里尼亚的作品，姐妹俩在本碟共同演绎，米米多年后在个人专辑《Solo》中重录。玛丽·考尔是“群山的珍宝”：父母都不在了，生活待她残酷，可某种精神从一开始就给了她勇气与心；她与兄弟姐妹一起辛勤劳作，大地以鼠尾草、野百里香与芸香回报她，让她挣得生计、熬过难关。当她终于遇见绝望，一位好心人把她抱在怀里安慰。副歌反复说她从不踉跄、从不跌倒，银星与百合为这个年轻人的渴望而呼唤。",
+    "key_line_original": "you never stumble, you never fall",
+    "key_line_zh": "你从不踉跄，你从不跌倒。",
+    "language": "en",
+    "listening_note_zh": "听姐妹的和声如何托起副歌的呼唤，山野植物的意象让坚韧带着泥土与草药的气息。",
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "language": "en",
+      "notes": "已打开验证，页面标题为 Song with Lyrics by Joan Baez；抓取文本未显示歌词全文，请在 Apple Music 内查看。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/song/mary-call/1442853187",
+      "version": "Joan Baez 版"
+    },
+    "songwriters": [
+      "Mimi Fariña"
+    ],
+    "sources": [
+      "https://mimiandrichardfarina.com/mimi-discography.html",
+      "https://faroutmagazine.co.uk/mimi-farina-the-reluctant-folk-icon/"
+    ],
+    "theme_zh": "山里的孤女玛丽·考尔父母双亡、靠劳作自立，绝望时遇见好心人，歌颂她从不跌倒的坚韧。",
+    "title": "Mary Call",
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "歌者呼唤玛丽·考尔：她从不踉跄、从不跌倒，银星与百合为这个年轻人的渴望而呼唤。她是群山的珍宝，是所有人中最亲爱的，赞美先于苦难登场。"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "父母都已不在，生活待她十分残酷，但某种精神从一开始就带走了她，给她勇气与心。她与兄弟姐妹并肩劳作，努力到大地都为之骄傲，苦难被写得具体而克制。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "大地回报她鼠尾草、野百里香与芸香，让她挣得生计、熬过难关。副歌再起时，她站得笔直高大，风会扫过、河流会落下，坚韧与自然同律。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "当她终于遇见绝望，一位好心人来到她身边，把她抱在怀里说话。她累得无力争辩，只意识到自己已尽了力；总会有个地方，让她把鲜亮的丝带系进头发。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::Rider, Pass By": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这首自创曲在专辑发行前的1972年12月已进入她的现场歌单。关于它的可靠二手资料很少：一位乐评人称它是一首“过于隐晦的、为同性恋权利辩护”的歌，并把它与《Love Song to a Stranger》并列为贝兹写爱情与男女角色的作品；这一读法只有单一来源，本站标注为一家之言。仅从标题与主题看，歌的核心姿态是请骑手路过——不挽留、不占有，让来者继续前行。逐段结构无可靠来源可核，本站用较宽泛的分段概括，不编造具体情节。",
+    "key_line_original": "rider, pass by",
+    "key_line_zh": "骑手，请路过吧。",
+    "language": "en",
+    "listening_note_zh": "听标题句的反复如何像一道送别的手势，留意它与前后两首米米作品之间的情绪转换。",
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "language": "en",
+      "notes": "搜索结果已核对标题、演唱者与时长；页面歌词全文请在 Apple Music 内查看。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/song/rider-pass-by/1425148681",
+      "version": "Joan Baez 版"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://www.eruditorumpress.com/blog/queen-shit-the-case-for-joan-baez",
+      "https://www.moshpit.com/joan-baez-gannon-college-dec-10-1972/"
+    ],
+    "theme_zh": "贝兹自创曲，以“骑手，请路过”的呼唤写放手与边界；有乐评读作隐晦地为同性恋权利辩护。",
+    "title": "Rider, Pass By",
+    "verse_sections": [
+      {
+        "label_zh": "主题概括（结构待核）",
+        "meaning_zh": "歌曲以“骑手，请路过”的呼唤为核心：面对来者，歌者选择的不是挽留或占有，而是放行。这一姿态与贝兹同期写爱情的歌相通——亲密不等于束缚，尊重对方的路。"
+      },
+      {
+        "label_zh": "一种读法（单一乐评来源）",
+        "meaning_zh": "有乐评人把这首歌读作隐晦地为同性恋权利辩护，认为它的隐晦正是1973年语境下的自我保护。此说未见其他来源印证，本站只作为参考读法呈现，不作定论。"
+      },
+      {
+        "label_zh": "结尾意味（概括）",
+        "meaning_zh": "路过而非停留的意象贯穿全歌：骑手终将远去，歌者留在原地目送。放手在这里不是冷漠，而是一种克制的祝福，与专辑整体的见证与告别主题相呼应。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::Best of Friends": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "米米·法里尼亚的这首歌与《Mary Call》原是她一张未发行个人专辑的曲目，由姐妹俩在本碟录制，后来米米在1985年《Solo》中重录。歌的命题简单而成熟：两人未必是最好的恋人，但若由她说了算，他们会永远是最好的朋友。她想象自己年老时坐在门廊上、膝边堆着针织活，遇见对方时问一句“你不就是那个人吗，当年多好玩”；也想象对方一年后重现，她会张开双臂拥抱，看他再笑一会儿。告别不带怨气，友谊成为爱情的延续。",
+    "key_line_original": "we'll always be the best of friends",
+    "key_line_zh": "我们永远会是最好的朋友。",
+    "language": "en",
+    "listening_note_zh": "听副歌的轻快与“啦啦啦”如何把告别唱得明亮，姐妹和声让友谊的承诺显得可信。",
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Mimi Farina 原作者版）",
+      "language": "en",
+      "notes": "已打开验证，为词曲作者本人1985年版本；歌词与贝兹版大体相同。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/1444053727/best-of-friends",
+      "version": "Mimi Farina 版（Solo, 1985）"
+    },
+    "songwriters": [
+      "Mimi Fariña"
+    ],
+    "sources": [
+      "https://mimiandrichardfarina.com/solo.html",
+      "https://faroutmagazine.co.uk/mimi-farina-the-reluctant-folk-icon/"
+    ],
+    "theme_zh": "我们未必是最好的恋人，却会永远是最好的朋友——米米写给旧爱的温柔告别。",
+    "title": "Best of Friends",
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她说两人未必总是最好的恋人，但若由她来判断，他们会永远是最好的朋友。命题一开始就摆明：爱情可以退场，友谊不必，关系被重新命名而非终结。"
+      },
+      {
+        "label_zh": "第一节·年老想象",
+        "meaning_zh": "她想象自己年老时坐在门廊上，膝边围着针织活，遇见对方时礼貌地问：你不就是那个人吗，当年我们多开心。重逢被写得家常而温暖，没有戏剧性的纠缠。"
+      },
+      {
+        "label_zh": "第二节·一年后想象",
+        "meaning_zh": "她也想象对方一年后重新出现；若真如此，她会张开双臂抱住他，看他再笑一会儿。两种未来——远年的偶遇与近年的重逢——都被温柔接纳。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌再起，命题被重复确认，随后是轻松的哼唱。告别在哼唱里收尾，像把一段感情轻轻放下，又把朋友留在身边。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::Windrose": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "《Windrose》是贝兹的钢琴小品，没有歌词——多份资料明确标注它为器乐曲，1980年Pickwick的黑胶再版甚至删去了它。标题“风玫瑰”是地图与罗盘上指示方位的星形图，放在一面关于流浪、告别与友谊的歌之后，像一次停顿与定向：听者从纳什维尔的歌声里抬起头，准备翻面进入河内的轰炸声。没有词句可译，本站按器乐曲介绍，只谈它的位置与意象，不虚构歌词内容。",
+    "key_line_original": "Windrose (instrumental)",
+    "key_line_zh": "《风玫瑰》（器乐曲，无歌词）。",
+    "language": "en",
+    "listening_note_zh": "把它当作翻面前的呼吸：钢琴的宁静与第二面开头的轰炸录音形成全碟最强烈的对照。",
+    "lyrics_link": {
+      "label": "试听外链（Apple Music 合辑页，器乐曲无歌词）",
+      "language": "en",
+      "notes": "本曲为无歌词钢琴器乐，此链接仅供试听定位，诚实标注为合辑页兜底。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://www.richardhess.com/joan/joan200.htm",
+      "https://groups.google.com/g/rec.music.folk/c/BI4N4kmWiCg"
+    ],
+    "theme_zh": "无歌词的钢琴器乐曲，“风玫瑰”指罗盘上的风向图，是第一面收尾的静默过渡。",
+    "title": "Windrose",
+    "verse_sections": [
+      {
+        "label_zh": "器乐曲说明",
+        "meaning_zh": "本曲为钢琴器乐，没有演唱与歌词，因此没有逐段歌词大意。标题“风玫瑰”指罗盘方位图，暗示方向与远行，与本面多首流浪、路过、告别的歌在意象上相连。"
+      },
+      {
+        "label_zh": "在专辑中的位置",
+        "meaning_zh": "它排在第一面最后、标题曲之前，起过渡作用：前面的歌是私密的情歌与友谊，翻面后是河内轰炸的实地录音。这段无词的宁静让听者先安静下来，再进入见证。"
+      },
+      {
+        "label_zh": "版本说明",
+        "meaning_zh": "1980年Pickwick黑胶再版删去了本曲，因此部分再版听不到它；《The Complete A&M Recordings》合辑则完整收录。寻找本曲时请认准完整版本。"
+      }
+    ]
+  },
+  "where-are-you-now-my-son::Where Are You Now, My Son?": {
+    "album": "Where Are You Now, My Son?",
+    "album_year": 1973,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "1972年12月，贝兹与巴里·罗莫、迈克尔·艾伦、律师特尔福德·泰勒赴河内送圣诞邮件，赶上美军为期十一天的“圣诞轰炸”。她在统一酒店（今索菲特传奇大都会酒店）的防空洞里录下十五小时磁带，剪成这首约21分42秒、占满整面的作品：她自称这是“一首由我写作、朗诵并演唱的民谣”，其间叠入孩子笑声、警报、炸弹落下、妇女歌唱、防空洞里的谈话、被击落飞行员的记者会，以及平安夜被爆炸打断的礼拜。标题来自一位母亲在轰炸后寻找儿子的反复呼喊。1974年她还录了法语版。",
+    "key_line_original": "where are you now, my son?",
+    "key_line_zh": "你现在在哪里，我的儿子？",
+    "language": "en",
+    "listening_note_zh": "请整段听完：演唱段落与实地声音的交替本身就是结构，警报与爆炸声不是效果，而是证据。",
+    "lyrics_link": {
+      "label": "试听/歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页；本曲含大量朗诵与实地录音，歌词页通常只收演唱部分。故诚实标注为合辑页兜底，请在合辑内点开本曲查看。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://en.m.wikipedia.org/wiki/Where_Are_You_Now,_My_Son%3F",
+      "https://www.britannica.com/topic/Where-Are-You-Now-My-Son",
+      "https://faroutmagazine.co.uk/behind-joan-baez-vietnam-war-project/"
+    ],
+    "theme_zh": "整面黑胶的见证：演唱、朗诵与河内轰炸实地录音交织，标题来自一位寻找儿子的母亲的呼喊。",
+    "title": "Where Are You Now, My Son?",
+    "verse_sections": [
+      {
+        "label_zh": "实地录音·开场",
+        "meaning_zh": "作品以战争的声音开场：飞机轰鸣与远处爆炸的闷响先于歌声到来。贝兹在封套上说明，这些声音录自她的便携录音机，包括警报、炸弹落下与防空洞里共享的时刻，听者被直接放进河内的夜里。"
+      },
+      {
+        "label_zh": "演唱段·母亲与废墟",
+        "meaning_zh": "歌声唱起走向战场总让人落泪：黎明泛红，年轻女孩用自行车载着给死者的花；一位老妇人在弹坑与瓦砾间拾捡布片与鞋，唯一的儿子昨夜已被埋在她脚下。人们说战争结束了，她却问：你现在在哪里，我的儿子？"
+      },
+      {
+        "label_zh": "演唱段·老人与孩子",
+        "meaning_zh": "她扶住一位步履蹒跚、白须的老人，对方微笑落泪，用德语轻声道谢。村镇路边的孩子围着他们笑，丧带标明昨夜失去的亲人，孩子们仅会的英文是几位美国领导人的名字。副歌的追问再次响起。"
+      },
+      {
+        "label_zh": "朗诵与防空洞声音",
+        "meaning_zh": "演唱之间叠入朗诵与实地人声：警报响起时人们带孩子与毯子躲进混凝土防空洞，在里面唱歌、说笑、在墙上画画，谈论恐惧与死亡。录音里还有同行者迈克尔·艾伦的叙述声与各国避难者的交谈。"
+      },
+      {
+        "label_zh": "演唱段·飞行员与平安夜",
+        "meaning_zh": "歌中写到六名被击落的美国飞行员的记者会，也写到平安夜众人在酒店大堂庆祝、礼拜被爆炸打断后退回防空洞。施暴者与受难者被放进同一首歌，追问因此指向所有人的儿子。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌的问句在结尾收束全曲：听说战争结束了，那么你现在在哪里，我的儿子？问题没有答案。贝兹在封套上写，她把这份因偶然身处历史现场而得的礼物，尽可能清晰有力地传递给听者。"
+      }
+    ]
+  },
+  "gracias-a-la-vida::Gracias a la Vida": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Gracias a la Vida",
+    "category": "B",
+    "songwriters": [
+      "Violeta Parra"
+    ],
+    "language": "es",
+    "theme_zh": "逐一感谢生活赐予的眼睛、耳朵、语言、双脚、心与笑泪，最后把自己的歌汇入众人的歌。",
+    "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。",
+    "key_line_original": "Gracias a la vida que me ha dado tanto",
+    "key_line_zh": "感谢生活，它给了我这么多。",
+    "listening_note_zh": "听每节开头同一句感恩如何层层推进，到结尾由“我”扩大为“我们所有人”。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
+      "https://faroutmagazine.co.uk/joan-baez-theme-song/",
+      "https://www.letras.com/baez-joan/362016/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·眼睛",
+        "meaning_zh": "她感谢生活给了她一双眼睛：睁开时能分辨黑与白，望见高空的星辰，也能在人群中找到所爱之人。观看既是认识世界，也是认出爱人的能力。"
+      },
+      {
+        "label_zh": "第二节·耳朵",
+        "meaning_zh": "她感谢听觉能收纳广阔的声音，从夜里的虫鸣、鸟叫到锤子、涡轮、犬吠与暴雨，最后落到爱人温柔的嗓音。世界先以嘈杂进入，再被亲密的声音安放。"
+      },
+      {
+        "label_zh": "第三节·语言",
+        "meaning_zh": "声音与字母让她能思考、能宣告，能说出母亲、朋友、兄弟这些关系之名；语言像光，照亮她所爱之人灵魂要走的路。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      },
+      {
+        "label_zh": "第四节·双脚",
+        "meaning_zh": "她感谢疲惫的双脚带她走过城市、水洼、海滩、荒漠、山岭与平原，也走进爱人的房子、街道和院子。人生阅历被写成脚步的累积。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "第五节·心",
+        "meaning_zh": "心脏在胸中震动，是因为她看见人类智慧的成果，看见善与恶相距多远，也看见爱人清澈眼睛的深处。感受与判断在这里合而为一。短短几句，把全歌的情绪又往深处推了一步。"
+      },
+      {
+        "label_zh": "第六节·笑与泪",
+        "meaning_zh": "生活给了她笑，也给了她哭，使她能分辨幸福与破碎；两者是构成她歌声的两种材料，而她的歌最终与听众、与所有人的歌成为同一首。这一段与前后段落呼应，合起来才是完整的画面。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362016/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+    }
+  },
+  "gracias-a-la-vida::Llegó Con Tres Heridas": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Llegó Con Tres Heridas",
+    "category": "C",
+    "songwriters": [
+      "Miguel Hernández",
+      "Joan Manuel Serrat"
+    ],
+    "language": "es",
+    "theme_zh": "一个人带着三处伤口而来：爱情之伤、死亡之伤、生命之伤，三者彼此轮换、无法分开。",
+    "interpretation_zh": "歌词出自西班牙诗人米格尔·埃尔南德斯：他站在共和国一边参加内战，战后被佛朗哥政权囚禁，1942年在狱中病逝，年仅31岁。加泰罗尼亚歌手霍安·曼努埃尔·塞拉特后来为他的诗谱曲，让被压制的诗重新被唱出来。全诗极短，只把爱、死、生三处伤口反复排列，顺序每节不同，像伤口在身体里轮流发作。贝兹唱得克制而缓慢，在专辑里紧接感恩之歌之后，提醒听者：肯定生活的人，身上也带着伤。放在政变后的专辑里，西班牙内战的旧伤与智利的新伤彼此映照，听者很难只把它当情诗。",
+    "key_line_original": "la del amor, la de la muerte, la de la vida",
+    "key_line_zh": "爱情之伤，死亡之伤，生命之伤。",
+    "listening_note_zh": "留意三处伤口每节顺序的变化，旋律的重复让它像一句无法摆脱的判词。",
+    "sources": [
+      "http://www.britannica.com/eb/article-9040178/Miguel-Hernandez",
+      "https://chords.lacuerda.net/joan_baez/llego_con_tres_heridas",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他带着三处伤口来到世上，先说爱情，再说死亡，最后是生命本身。爱与死被并置，仿佛相爱从一开始就包含失去。民间歌谣的直白，正是这一段打动人的地方。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他带着三处伤口走来，这次顺序变成生命、爱情、死亡。活着先于一切，爱在中间，死亡收尾，是更接近人生次序的排列。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "最后说话者把伤口认到自己身上：我带着生命、死亡与爱情三处伤。旁观的“他”变成亲历的“我”，诗也从描述变成自白，贝兹重复演唱使这份自认更沉重。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（LaCuerda，Joan Baez 版）",
+      "url": "https://chords.lacuerda.net/joan_baez/llego_con_tres_heridas",
+      "provider": "LaCuerda",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。Letras贝兹页抓取时正文为空，故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
+    }
+  },
+  "gracias-a-la-vida::La Llorona": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "La Llorona",
+    "category": "D",
+    "songwriters": [
+      "Traditional Mexican"
+    ],
+    "language": "es",
+    "theme_zh": "对“哭泣的女人”倾诉：自嘲如青辣椒般辛辣却可口，哀叹昨日风光今日成影，仍誓言爱到生命尽头。",
+    "interpretation_zh": "这是墨西哥特万特佩克地峡的传统歌曲，与亡灵节的氛围相连，但歌词本身更像一首情歌挽歌，而非直接讲述溺子传说的故事。1941年前后作家安德烈斯·埃内斯特罗萨在当地听到此歌并加以推广，可能还添写过歌节；此后版本众多，歌手各自挑选段落。贝兹只选了四节：自嘲、荣光消逝、无声的哀痛与至死不渝的誓言。她以缓慢的华尔兹节奏唱出，像在夜里对着一个既是爱人又是亡魂的身影说话。贝兹没有渲染传说中的恐怖，而是把哀伤唱得亲密，使亡魂与爱人几乎重叠。",
+    "key_line_original": "aunque la vida me cueste, no dejaré de quererte",
+    "key_line_zh": "哪怕付出生命，我也不会停止爱你。",
+    "listening_note_zh": "听每节末尾呼唤“llorona”时的拖长音，哀伤与亲昵在同一个称呼里。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Llorona_(song)",
+      "https://www.letras.com/baez-joan/362938/",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "众人叫他“黑人”，他却说自己虽然黑，却多情；他把自己比作青辣椒，辛辣却可口。这段自嘲带着民间歌谣的幽默，也先把说话者的身份亮出来。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他哀叹昨日的自己曾如奇迹般耀眼，如今连影子都不是。荣光与衰败对照，是这首歌最刺痛的一节：失去的不只是爱人，还有从前的自己。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "别人以为他没有哀痛，因为看不见他哭；他回答，有些死者不发出声响，痛苦反而更大。沉默在这里不是无情，而是痛到无声。短短几句，把全歌的情绪又往深处推了一步。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "最后他向天蓝色的“哭泣女人”发誓，哪怕付出生命也不会停止爱她。誓言把挽歌推向极端：爱被说成比命更重的东西。这一段与前后段落呼应，合起来才是完整的画面。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362938/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版歌词，共四节；此歌版本极多，外链只对应贝兹所选段落，并非所谓完整定本。"
+    }
+  },
+  "gracias-a-la-vida::El Preso Número Nueve": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "El Preso Número Nueve",
+    "category": "C",
+    "songwriters": [
+      "Roberto Cantoral"
+    ],
+    "language": "es",
+    "theme_zh": "九号囚犯黎明前将被处决，他向神父坦承杀了妻子与不忠的朋友，却毫无悔意，誓言来世还要追杀他们。",
+    "interpretation_zh": "此歌由墨西哥词曲作者Roberto Cantoral创作（有些资料署名Cantoral兄弟），是ranchera传统中的名曲。贝兹1960年首张专辑已唱过它，1974年在这张西语专辑中重录，由Mariachi Uclatlan乐队伴奏，号角与弦乐更显墨西哥风味。叙事采用倒叙：先写囚室告解，再回溯他撞见爱人在情敌怀中、怒火酿成命案，最后行刑队列队，他仍重复不悔的誓言。告解本应带来忏悔，他却把告解当作宣战书。以现代眼光看，它歌颂的是危险的占有欲，听时宜保持距离。",
+    "key_line_original": "Padre, no me arrepiento",
+    "key_line_zh": "神父，我不后悔。",
+    "listening_note_zh": "与1960年版对照听：这一版墨西哥乐队更饱满，听副歌誓言与结尾走向刑场的步伐感。",
+    "sources": [
+      "https://www.letras.com/baez-joan/362004/",
+      "https://agreenmanreview.com/music-2/joan-baez-gracias-a-la-vida/",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "九号囚犯将被听取告解，他在囚室里与监狱神父祈祷；黎明之前他将被处死，因为他杀了妻子和一个不忠的朋友。开场即交代死刑的时限，告解的场景因此格外紧迫。"
+      },
+      {
+        "label_zh": "告白",
+        "meaning_zh": "他在告解中直言：人是我杀的，没错；若能重生，我还会再杀他们。这不是忏悔，而是当着神父的面重申杀意，把告解仪式变成了对自己行为的再次确认。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他对神父说自己不后悔，也不惧怕永恒；他相信天上的至高者自会审判，而他要追随那两人的脚步，到阴间去寻找他们。复仇的执念甚至超越了死亡本身。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "回溯往事：九号囚犯本是个很正派的人，那夜他满心欢喜地回到小屋，却看见爱人躺在情敌怀里，胸中怒火燃起，再也无法忍耐。命案的缘由至此交代清楚。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "号角响起，行刑队列队，他走向刑场时仍重复那段誓言：不后悔、不惧永恒、要到阴间追寻他们。歌在走向死亡的步伐中结束，没有救赎，也没有动摇。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras，琼·贝兹版）",
+      "url": "https://www.letras.com/baez-joan/362004/",
+      "provider": "Letras.com",
+      "version": "Joan Baez",
+      "language": "es",
+      "notes": "已重新打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词，与1974年重录版段落一致。沿用1960年批次已验证链接。"
+    }
+  },
+  "gracias-a-la-vida::Guantanamera": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Guantanamera",
+    "category": "C",
+    "songwriters": [
+      "Joseíto Fernández",
+      "José Martí",
+      "Julián Orbón"
+    ],
+    "language": "es",
+    "theme_zh": "借关塔那摩姑娘的副歌，唱一个真诚的人愿把灵魂的诗句献出，并与大地上的穷人共命运。",
+    "interpretation_zh": "旋律来自古巴歌手何塞伊托·费尔南德斯1930年代在哈瓦那电台走红的《Guajira Guantanamera》，原先歌节常随节目即兴更换。1950年代西班牙作曲家胡利安·奥尔冯把古巴独立先驱何塞·马蒂《朴素的诗句》中的段落配上这支曲调，1962年经埃克托尔·安古洛传给皮特·西格，从此成为世界知名的古巴象征。贝兹选唱三节：真诚者的自白、诗如受伤的鹿、与穷人共命运。副歌的轻快与诗句的庄重并存，正是它能被万人合唱的原因。",
+    "key_line_original": "con los pobres de la tierra quiero yo mi suerte echar",
+    "key_line_zh": "我要与大地上的穷人共命运。",
+    "listening_note_zh": "听副歌每次回来时的人群感，与主歌独白式的诗句形成对照。",
+    "sources": [
+      "https://www.thecubanhistory.com/2018/05/he-always-will-be-the-king-of-the-melody-joseito-fernandez-video-el-siempre-sera-el-rey-de-la-melodia-joseito-fernandez-video/",
+      "https://www.letras.com/baez-joan/362018/",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "副歌反复呼唤“关塔那摩的乡下姑娘”，这是全歌最易记的部分，原是电台节目的标志性叠句，后来成为古巴的音乐名片。民间歌谣的直白，正是这一段打动人的地方。"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "说话者自称是棕榈生长之地来的真诚的人，在死之前想把灵魂深处的诗句倾吐出来。开场即交代：这首歌是遗言式的真心话。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他的诗被比作浅绿与深红的色彩，又像一头受伤的鹿，在山里寻找庇护。诗既鲜明脆弱，也带着伤，需要自然的怀抱。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他说要与大地上的穷人把命运拴在一起，山间溪流比大海更合他的心意。个人抒情到此转为立场：站在穷人一边，亲近故土的山水。短短几句，把全歌的情绪又往深处推了一步。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362018/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词（三节加副歌）；个别拼写有小误，不影响理解。"
+    }
+  },
+  "gracias-a-la-vida::Te Recuerdo Amanda": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Te Recuerdo Amanda",
+    "category": "B",
+    "songwriters": [
+      "Víctor Jara"
+    ],
+    "language": "es",
+    "theme_zh": "阿曼达冒雨跑向工厂，只为与曼努埃尔相见五分钟；后来曼努埃尔去了山区，再也没有回来。",
+    "interpretation_zh": "维克托·哈拉是智利新歌运动的代表人物，1973年政变后被军方拘押、折磨并杀害。贝兹在政变次年唱他的歌，本身就是纪念与抗议。歌里阿曼达与工厂工人曼努埃尔只能在休息的五分钟里相见，哈拉把这五分钟写成永恒：雨水、笑容、汽笛声都成为爱情的刻度。后来曼努埃尔去了山区，五分钟内被摧毁，汽笛再响时许多人没有回来。爱情故事与政治暴力在同一句“五分钟”里相撞，是全专辑最令人心碎的一首。因此听这首歌时，工厂汽笛既是日常的时间表，也是历史暴力的回声。",
+    "key_line_original": "la vida es eterna en cinco minutos",
+    "key_line_zh": "生命在五分钟里成为永恒。",
+    "listening_note_zh": "听汽笛意象两次出现时的情绪落差：第一次是催人回去，第二次是噩耗。",
+    "sources": [
+      "https://www.elijahwald.com/songblog/te-recuerdo-amanda/",
+      "https://www.letras.com/baez-joan/368276/",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者记得阿曼达：街道湿漉漉，她跑向曼努埃尔工作的工厂，笑容灿烂，雨落在头发上也毫不在意，因为她正要去见他。开场是纯然的欢喜。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "相见只有五分钟，但生命在这五分钟里成为永恒。汽笛催人回去工作，她走过之处却把一切照亮，这五分钟使她如花绽放。这一段与前后段落呼应，合起来才是完整的画面。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "曼努埃尔后来去了山区，他从未伤害过任何人，却在五分钟内被摧毁。先前象征永恒的五分钟，此刻变成夺走生命的短暂时间。民间歌谣的直白，正是这一段打动人的地方。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "汽笛再次响起，催人回去工作，许多人没有回来，曼努埃尔也没有。歌在名单般的陈述中结束，个人的失去被放进一代人的失去里。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/368276/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词；贝兹版段落顺序与哈拉原版略有出入，以录音为准。"
+    }
+  },
+  "gracias-a-la-vida::Dida": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Dida",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "es",
+    "theme_zh": "一首几乎无词的歌：贝兹与琼妮·米切尔用哼唱音节即兴交织，没有故事，只有声音本身。",
+    "interpretation_zh": "《Dida》是贝兹自己的作品，1974年版先出现在这张西语专辑里，琼妮·米切尔已加入人声即兴；次年《Diamonds & Rust》中更明快的版本更为人熟知。全曲没有可翻译的歌词，只有“dida”一类音节与哼唱，因此本站不提供歌词外链，只给聆听入口。在一张满载哀伤与抗议的专辑中段，这首无词歌像一次呼吸：语言暂时退场，两个以嗓音著称的歌手彼此应答，提醒听者贝兹最根本的乐器就是她的声音。它也预告了次年她更流行化的方向：声音本身就是编曲的中心。",
+    "key_line_original": "Dida",
+    "key_line_zh": "嘀嗒（无词的吟唱音节）",
+    "listening_note_zh": "分清两个声音如何交替领唱，米切尔的即兴像水纹一样绕着主旋律。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
+      "https://agreenmanreview.com/music-2/joan-baez-gracias-a-la-vida/",
+      "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "贝兹用无词音节唱出主题旋律，听众不需要懂任何语言，跟着旋律的起伏走即可。这是全专辑唯一不靠词义打动人的一首。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "琼妮·米切尔的即兴人声加入，两个声音交替、应答、缠绕，像两只鸟在空中盘旋。这里的“内容”是音色与默契本身。短短几句，把全歌的情绪又往深处推了一步。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "主题旋律回来，哼唱在轻快的律动中收束。它让听众从前面的伤痛中抬起头，也为下半张专辑的墨西哥风情作了过渡。这一段与前后段落呼应，合起来才是完整的画面。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "聆听入口（Apple Music 合辑页，兜底；本曲无词）",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "provider": "Apple Music",
+      "version": "Joan Baez 1974年版（收于合辑）",
+      "language": "es",
+      "notes": "本曲为无词哼唱，不存在有意义的完整歌词页；此链接为含1974年版《Dida》的Apple Music合辑页兜底，请在合辑内找到本曲聆听，勿当作歌词链接。"
+    }
+  },
+  "gracias-a-la-vida::Cucurrucucú Paloma": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Cucurrucucú Paloma",
+    "category": "C",
+    "songwriters": [
+      "Tomás Méndez"
+    ],
+    "language": "es",
+    "theme_zh": "一个男人为爱夜夜哭泣、借酒消愁，死后化作悲伤的鸽子，清晨飞回空屋呼唤爱人。",
+    "interpretation_zh": "墨西哥词曲作者托马斯·门德斯1954年写下这首华潘戈风格的歌，标题模仿哀鸽的叫声。歌词以“人们说”“人们发誓”的民间传说口吻讲述相思病：男人不吃不睡、只哭只喝，连上天都被他的哭声震动；死后他的灵魂变成鸽子，仍在等那个不幸的女子回来。贝兹这一版由墨西哥乐队伴奏，哭腔式的“ay”与鸽鸣副歌交替，把夸张的悲情唱得既戏剧化又真挚，是她墨西哥血统最直接的流露之一。夸张的悲情经她清澈的嗓音过滤，反而显出民间歌谣的真诚。",
+    "key_line_original": "cucurrucucú, paloma, ya no llores",
+    "key_line_zh": "咕咕咕，鸽子，别再哭了。",
+    "listening_note_zh": "听副歌鸽鸣拟声与主歌叙事的切换，以及乐队小号式的烘托。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Cucurrucucú_paloma",
+      "https://www.letras.com/baez-joan/361997/",
+      "https://agreenmanreview.com/music-2/joan-baez-gracias-a-la-vida/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "人们说他夜里只顾哭泣，不吃东西、只顾喝酒；人们发誓连上天听见他的哭声都为之震动。他为她受尽折磨，临死还在呼唤她。民间歌谣的直白，正是这一段打动人的地方。"
+      },
+      {
+        "label_zh": "副歌一",
+        "meaning_zh": "一连串“ay”的哭唱之后点明：他死于无可救药的激情。拟声的哭喊代替了叙述，把相思病推到极致。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "一只悲伤的鸽子清晨飞来空荡荡的小屋歌唱，屋门敞开。人们发誓那鸽子正是他的灵魂，还在等那个不幸的女子归来。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "副歌二",
+        "meaning_zh": "鸽鸣般的呼唤劝鸽子不要哭，并感叹石头永远不懂爱情。无情之物与痴情之魂对照，歌在鸽鸣中渐渐远去。短短几句，把全歌的情绪又往深处推了一步。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/361997/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词；页面重音符号多有省略。"
+    }
+  },
+  "gracias-a-la-vida::Paso Río": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Paso Río",
+    "category": "D",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "es",
+    "theme_zh": "短短数句田园小调：总在河边泉边遇见她洗去脸上的颜色，又警告泉水已被她的眼睛毒化。",
+    "interpretation_zh": "这是全专辑最短的一首，不足一分钟，标注为传统歌曲，确切来源与流传路径不详，网上能查到的也多是贝兹这一版的转录。歌词只有寥寥数句，意象却很奇特：说话者渡河、过泉，总遇见女子在洗脸，脸上的颜色被水带走；接着他警告不要喝泉水，因为她的“青蛙眼睛”已把水毒化。赞美与戏谑、迷恋与戒备混在一起，像一句民间情话的碎片。贝兹近乎清唱地把它放在两首长歌之间，如田野间的一声招呼。这种碎片感正是民谣的魅力：来历不明，意象却在耳边停留很久。",
+    "key_line_original": "si vas a la fuente, no bebas el agua",
+    "key_line_zh": "如果你去泉边，不要喝那里的水。",
+    "listening_note_zh": "全曲不足一分钟，留意它作为间奏的轻盈，以及结尾意象的突然转折。",
+    "sources": [
+      "https://www.letras.com/baez-joan/363223/",
+      "https://agreenmanreview.com/music-2/joan-baez-gracias-a-la-vida/",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "说话者渡过河流、走过泉水，总遇见她在那里洗去脸上的颜色，水把颜色一点点带走。画面是清晨水边的偶遇，带着田园歌谣的象征意味。这一段与前后段落呼应，合起来才是完整的画面。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他转而警告：去泉边也不要喝水，因为她的眼睛已把泉水毒化。迷恋被说成毒性，赞美与玩笑在一句里完成，歌也戛然而止。民间歌谣的直白，正是这一段打动人的地方。"
+      },
+      {
+        "label_zh": "说明",
+        "meaning_zh": "此歌来源不详、版本极少，以上大意仅据贝兹录音的转录文本；“青蛙眼睛”等措辞在不同转录中可能有出入，不宜过度解读。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/363223/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版西班牙语歌词（全曲仅数句）；传统来源不详，页面转录可能与演唱有细微出入。"
+    }
+  },
+  "gracias-a-la-vida::El Rossinyol": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "El Rossinyol",
+    "category": "A",
+    "songwriters": [
+      "Traditional Catalan"
+    ],
+    "language": "ca",
+    "theme_zh": "被父亲嫁给牧人的女子托飞往法国的夜莺向母亲问好，却对父亲心怀怨意，愿以吻与拥抱酬谢信使。",
+    "interpretation_zh": "这是全专辑唯一一首加泰罗尼亚语歌，传统民谣，讲述一个被父亲许配给牧人的女子：她要看守羊群、弄丢了铃铛，只能托能飞越边境的夜莺带话给母亲。夜莺象征自由与故乡，女子对母亲的思念与对父亲的怨意形成对照，结尾以吻和拥抱作报酬，又添了民间歌谣的俏皮。此歌版本众多，节次与措辞不一；贝兹选唱的段落与加泰罗尼亚歌本中流传的文本基本一致。佛朗哥时期加泰罗尼亚语曾受压制，1974年唱它本身也有分量。本站为它提供完整中文翻译，读者可逐行对照加泰罗尼亚原文。",
+    "key_line_original": "encomana'm a la mare, rossinyol",
+    "key_line_zh": "请替我向母亲问好，夜莺。",
+    "listening_note_zh": "听每节末尾“d'un vol”（一飞而去）的收束，夜莺的飞行感就在那里。",
+    "sources": [
+      "https://www.catorze.cat/acords/el-rossinyol-acords_1232282_102.html",
+      "http://scripta-dialectologia.ub.edu/textos/rossinyol-que-vas-a-franca/",
+      "https://www.letras.com/baez-joan/362005/"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "加泰罗尼亚传统民谣，讲述被父亲嫁给牧人的女子托夜莺向母亲带话。文本属公有领域传统歌谣；版本众多，早期方言文本（如巴塞罗那大学Scripta所收）与今日通行文本在节次、措辞上均有差异，有的版本还有讨还山羊、奶酪作报酬等段落。",
+      "verse_selection_note_zh": "以下按贝兹演唱所选段落翻译，原文据加泰罗尼亚歌本Catorze所载通行文本，并与贝兹版转录核对一致；不声称这是唯一版本，贝兹是否增删个别词句以录音为准。boscatge指小树林、林荫地；esquellada指羊群颈铃之声，此处译作铃铛。",
+      "source_url": "https://www.catorze.cat/acords/el-rossinyol-acords_1232282_102.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Rossinyol, que vas a França, rossinyol,",
+              "zh": "夜莺啊，你要飞往法国，夜莺，"
+            },
+            {
+              "original": "encomana'm a la mare, rossinyol,",
+              "zh": "请替我向母亲问好，夜莺，"
+            },
+            {
+              "original": "d'un bell boscatge, rossinyol, d'un vol.",
+              "zh": "从一片美丽的树林里，夜莺，一飞而去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Encomana'm a la mare, rossinyol,",
+              "zh": "请替我向母亲问好，夜莺，"
+            },
+            {
+              "original": "i a mon pare, no pas gaire, rossinyol,",
+              "zh": "至于我父亲，就不必太惦记了，夜莺，"
+            },
+            {
+              "original": "d'un bell boscatge, rossinyol, d'un vol.",
+              "zh": "从一片美丽的树林里，夜莺，一飞而去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Perquè m'ha mal maridada, rossinyol,",
+              "zh": "因为他把我嫁得不好，夜莺，"
+            },
+            {
+              "original": "a un pastor me n'ha dada, rossinyol,",
+              "zh": "把我许给了一个牧人，夜莺，"
+            },
+            {
+              "original": "d'un bell boscatge, rossinyol, d'un vol.",
+              "zh": "从一片美丽的树林里，夜莺，一飞而去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Que em fa guardar la ramada, rossinyol,",
+              "zh": "他让我去看守羊群，夜莺，"
+            },
+            {
+              "original": "he perduda l'esquellada, rossinyol,",
+              "zh": "我把羊群的铃铛弄丢了，夜莺，"
+            },
+            {
+              "original": "d'un bell boscatge, rossinyol, d'un vol.",
+              "zh": "从一片美丽的树林里，夜莺，一飞而去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Jo t'he de donar per paga, rossinyol,",
+              "zh": "我该付你报酬，夜莺，"
+            },
+            {
+              "original": "un petó i una abraçada, rossinyol,",
+              "zh": "一个吻和一个拥抱，夜莺，"
+            },
+            {
+              "original": "d'un bell boscatge, rossinyol, d'un vol.",
+              "zh": "从一片美丽的树林里，夜莺，一飞而去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "结尾（重唱第一节）",
+          "lines": [
+            {
+              "original": "Rossinyol, que vas a França, rossinyol,",
+              "zh": "夜莺啊，你要飞往法国，夜莺，"
+            },
+            {
+              "original": "encomana'm a la mare, rossinyol,",
+              "zh": "请替我向母亲问好，夜莺，"
+            },
+            {
+              "original": "d'un bell boscatge, rossinyol, d'un vol.",
+              "zh": "从一片美丽的树林里，夜莺，一飞而去。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "gracias-a-la-vida::De Colores": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "De Colores",
+    "category": "D",
+    "songwriters": [
+      "Traditional Spanish"
+    ],
+    "language": "es",
+    "theme_zh": "以缤纷色彩歌唱春天的田野、远来的小鸟、彩虹与农家禽鸟的叫声，并说因此喜爱多彩的伟大爱情。",
+    "interpretation_zh": "这首西班牙传统歌曲来源年代不详，20世纪经天主教“基督徒进修运动”（Cursillo）传遍西班牙语世界，后来又成为美国农场工人工会游行时爱唱的歌，色彩也因此被赋予尊严与多元的含义。贝兹选唱两节：春日田野、小鸟与彩虹一节，公鸡、母鸡、小鸡拟声一节；其他版本还有晨光、钻石乃至不同肤色人群等段落，她没有唱。旋律明快如儿歌，放在专辑后段，是哀伤之后难得的明亮，也呼应她与墨西哥裔农场工人的长期连结。在满是哀伤的专辑里，它的明亮不是逃避，而是生活仍在继续的证明。",
+    "key_line_original": "los grandes amores de muchos colores me gustan a mí",
+    "key_line_zh": "我喜爱多彩的伟大爱情。",
+    "listening_note_zh": "听禽鸟拟声段的俏皮，以及副歌句每次回来时的上扬。",
+    "sources": [
+      "https://www.letras.com/baez-joan/362000/",
+      "https://www.language-passage.com/es/blog/de-colores-lyrics-meaning-history",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "春天的田野披上缤纷色彩，远方飞来的小鸟也是彩色的，彩虹在天上闪耀。自然界的一切都被“颜色”一词串联起来，喜悦层层累积。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "副歌句",
+        "meaning_zh": "正因如此，她说自己喜爱多彩的伟大爱情。色彩从自然意象转为情感与价值的象征：爱不该是单一颜色的。短短几句，把全歌的情绪又往深处推了一步。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "公鸡、母鸡与小鸡轮流以拟声鸣叫，农家清晨的声响被编进歌里。这一节近乎儿歌，贝兹唱得轻快，与前面的沉重形成对照。这一段与前后段落呼应，合起来才是完整的画面。"
+      },
+      {
+        "label_zh": "说明",
+        "meaning_zh": "此歌版本众多，另有晨光、钻石、人群肤色等段落流传；贝兹版只唱以上两节，大意以她的录音为准，不把其他版本的段落算进来。民间歌谣的直白，正是这一段打动人的地方。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362000/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版西班牙语歌词（两节）；其他版本段落更多，外链对应贝兹所选文本。"
+    }
+  },
+  "gracias-a-la-vida::Las Madres Cansadas": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Las Madres Cansadas",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "es",
+    "theme_zh": "疲惫的母亲终将安息，农民、工人也将放下重担，士兵烧掉军装，将军被自己的部队遗忘。",
+    "interpretation_zh": "这是贝兹自己写的歌，英文版《All the Weary Mothers of the Earth》先出现在1972年专辑《Come from the Shadows》，1974年她把它译成西班牙语重唱。四节分别写母亲、农民、工人与士兵：母亲的孩子由众人抱着安睡，农民额头沾上商人悔恨的泪，工人唱起不再贫穷、不再为奴的歌，士兵离开岗哨、烧掉军装，将军发现部队已把他遗忘。它是贝兹和平主义最完整的宣言之一；西班牙佛朗哥末期的首版唱片中，这首与《No Nos Moverán》曾被审查删去。",
+    "key_line_original": "cada madre agobiada ya descansará",
+    "key_line_zh": "每一位疲惫的母亲都将得到安息。",
+    "listening_note_zh": "听四节如何从家庭扩大到整个世界，结尾“世人终将安息”的收束。",
+    "sources": [
+      "https://www.letras.com/baez-joan/362939/",
+      "https://agreenmanreview.com/music-2/joan-baez-gracias-a-la-vida/",
+      "https://es.wikipedia.org/wiki/Gracias_a_la_vida_(%C3%A1lbum_de_Joan_Baez)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·母亲",
+        "meaning_zh": "每一位被压得喘不过气的母亲终将安息，众人抱着她的孩子，当夕阳落在田野上，以爱与音乐陪伴她们。安息不是死亡，而是有人分担。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      },
+      {
+        "label_zh": "第二节·农民",
+        "meaning_zh": "赶着拖拉机与犁的农民，额头将感到一种陌生的清凉，那是商人们悔恨的泪水。剥削者落泪，耕作者才得以安息，因果写得很直白。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "第三节·工人",
+        "meaning_zh": "受苦的劳动者将再次唱起响亮的圣歌：我们不再是穷人，不再活在奴役中。这一节把安息换成歌唱，尊严以合唱的形式回来。短短几句，把全歌的情绪又往深处推了一步。"
+      },
+      {
+        "label_zh": "第四节·士兵",
+        "meaning_zh": "士兵将离开岗哨，在战壕里烧掉军装；将军啊，你忠诚的部队已经把你遗忘，世人终将安息。和平的画面以军队的自我解散收尾。这一段与前后段落呼应，合起来才是完整的画面。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362939/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词。"
+    }
+  },
+  "gracias-a-la-vida::No Nos Moverán": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "No Nos Moverán",
+    "category": "D",
+    "songwriters": [
+      "Traditional spiritual",
+      "Pablo Neruda (recited poem)"
+    ],
+    "language": "es",
+    "theme_zh": "先朗诵聂鲁达“与我一同重生吧，兄弟”，再唱“他们动摇不了我们”：团结在斗争与罢工中，如河边坚固的树。",
+    "interpretation_zh": "旋律源自美国黑人灵歌《I Shall Not Be Moved》，经劳工与民权运动成为《We Shall Not Be Moved》，1960年代传入西班牙反佛朗哥的学生运动，又流传到智利。贝兹版的独特之处是开头长长的朗诵：她念聂鲁达《马丘比丘之巅》中的段落，呼唤死者与她一同重生、借她的口说话，在1973年政变与哈拉遇害的背景下，这段朗诵几乎是为智利亡者而念。随后合唱进入，个人哀悼转为集体誓言。西班牙首版中此曲曾被审查删去。",
+    "key_line_original": "como un árbol firme junto al río, no nos moverán",
+    "key_line_zh": "如河边坚固的树，他们动摇不了我们。",
+    "listening_note_zh": "先听朗诵部分背景里隐隐的旋律，再听合唱如何涌入，哀悼转为誓言。",
+    "sources": [
+      "https://faculty.trinity.edu/dspener/no-nos-moveran/ch6_en.html",
+      "https://www.letras.com/baez-joan/363069/",
+      "https://es.wikipedia.org/wiki/Gracias_a_la_vida_(%C3%A1lbum_de_Joan_Baez)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "朗诵·聂鲁达诗（上）",
+        "meaning_zh": "她呼唤兄弟与她一同重生，从散布的痛苦深处伸出手来；死者不会从岩石深处、地下时光中回来，坚硬的嗓音与被刺穿的眼睛也不会回来。先承认失去不可挽回。"
+      },
+      {
+        "label_zh": "朗诵·聂鲁达诗（下）",
+        "meaning_zh": "她说自己来为死者的嘴说话，请沉默的嘴唇聚集起来整夜诉说，把藏起的刀磨利、放到她胸前与手中；请给她沉默、水与希望，给她斗争、铁与火山，借她的血管与嘴说话。"
+      },
+      {
+        "label_zh": "合唱·副歌",
+        "meaning_zh": "合唱唱道：不，他们动摇不了我们，如河边坚固的树。灵歌的意象在此成为抵抗的姿态，扎根而非逃离。民间歌谣的直白，正是这一段打动人的地方。"
+      },
+      {
+        "label_zh": "合唱·团结",
+        "meaning_zh": "团结在斗争中，他们动摇不了我们；团结在罢工中，他们动摇不了我们。两个场景把誓言落到具体的集体行动上，歌在反复中结束。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/363069/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语文本，含聂鲁达朗诵段与合唱段。"
+    }
+  },
+  "gracias-a-la-vida::Esquinazo Del Guerrillero": {
+    "album": "Gracias a la Vida",
+    "album_year": 1974,
+    "title": "Esquinazo Del Guerrillero",
+    "category": "C",
+    "songwriters": [
+      "Rolando Alarcón",
+      "Fernando Alegría"
+    ],
+    "language": "es",
+    "theme_zh": "游击队员凌晨五点打了胜仗归来，在街角为爱人唱小夜曲，黎明与枪声同时逼近。",
+    "interpretation_zh": "词作者费尔南多·阿莱格里亚、曲作者罗兰多·阿拉尔孔都是智利新歌运动人物，此歌1970年前后已在智利流传。“Esquinazo”是智利民间在街角为心上人唱小夜曲的传统，歌里游击队员把情歌与战斗写在一起：凌晨五点、刚赢了一场仗、太阳带伤升起，他来敲爱人的门；鸽子、花朵、晨星都是情话的意象，结尾却传来武器的声响与枪声，云雀被风抱着飞。贝兹以它为专辑收尾，浪漫与危险同在，正是1974年智利的写照。此歌后来在阿根廷军政府时期被列入禁播名单。",
+    "key_line_original": "ábreme la puerta, mi alma",
+    "key_line_zh": "为我开门吧，我的灵魂。",
+    "listening_note_zh": "听结尾枪声意象出现时旋律是否仍保持小夜曲的温柔，张力正在于此。",
+    "sources": [
+      "https://www.letras.com/baez-joan/362008/",
+      "https://scielo.cl/scielo.php?pid=S0716-27902019000200185&script=sci_arttext&tlng=pt",
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "凌晨五点将至，他请爱人为他开门，因为他刚赢了一场战斗；太阳带伤升起，他在黎明中寻找她，请她把胸怀给他，如鸽子般依偎。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他请她不要忘记：花若不向主人开放，就会在黎明中熄灭；街角的锋芒处，她如枕边的晨星，他愿把鸽子般的她抱在怀里。情话里仍带着战场的锋利。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她在他怀中，黎明正拨弦而来，却传来武器的声响与枪声。他请她听他的心意：云雀不是徒然飞翔，因为风把她抱在怀里。歌在爱与危险未分胜负时结束。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362008/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词；个别重音与标点与通行文本略有出入。"
     }
   }
 };
