@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1642,7 +1642,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "where-are-you-now-my-son": "《Where Are You Now, My Son?》是琼·贝兹1973年由A&M发行的专辑，制作人署名为贝兹、Norbert Putnam与Henry Lewy，Billboard 200最高第138位。1972年12月她随和平代表团赴河内给美国战俘送圣诞邮件与礼物，恰逢美军对河内、海防的“圣诞轰炸”，她在酒店防空洞里用便携录音机录下警报、爆炸与人声。回国后她于1973年1月在纳什维尔录制第一面的七首歌：多首自创曲、妹妹米米·法里尼亚的两首，以及霍伊特·埃克斯顿的《Less Than the Song》；第二面整面是约21分42秒的标题曲，把演唱、朗诵与河内实地录音剪接成一份见证。她在封套上写道，印度支那的战争尚未结束，反对暴力的战争才刚刚开始。",
   "gracias-a-la-vida": "《Gracias a la Vida》（副题“琼·贝兹用西班牙语歌唱”）是贝兹1974年由A&M发行的专辑，几乎全以西班牙语演唱，只有一首加泰罗尼亚语的《El Rossinyol》和一首无词的《Dida》。1973年9月智利政变推翻阿连德、歌手维克托·哈拉遇害之后，她说这张唱片是“给在皮诺切特统治下受苦的智利人的一则希望讯息”；唱片同时献给生于墨西哥普埃布拉的父亲，感谢他给了她拉丁姓氏与对生活的乐观。曲目横跨智利、墨西哥、古巴与西班牙：帕拉与哈拉的歌、墨西哥传统与ranchera、古巴的《Guantanamera》、埃尔南德斯的诗。它在美国反响平平、未见重要榜单名次，在拉丁美洲却广受欢迎；西班牙佛朗哥末期的首版中，两首抗议歌曲曾被审查删去。",
   "gulf-winds": "《Gulf Winds》是琼·贝兹1976年11月由A&M发行的专辑，制作人David Kershenbaum，Billboard 200最高第62位。它是她为A&M录制的最后一张新歌专辑，也是她全部作品中唯一一张没有翻唱、九首歌全由自己创作的专辑。她在自传中说，多数歌曲写于随鲍勃·迪伦的Rolling Thunder Revue巡演期间；封套内页里她把创作比作夜里醒来写歌、散步时哼出旋律、在旧金山酒吧记下“无意识的溪流”。因此这张碟既有迪伦的影子——《O Brother!》直接回应他的《Oh, Sister》——也有很私人的部分：为萨拉·迪伦写的《Still Waters at Night》、近八分钟的《Kingdom of Childhood》，以及收尾十分半钟、只用一把木吉他自弹自唱的标题曲，回忆童年、父母与墨西哥血脉。其余曲目是1970年代中期的流行摇滚乐队伴奏。商业上它远不及前一年金唱片《Diamonds & Rust》（第11位），乐评也多认为歌曲不如前作整齐；但作为贝兹唯一的全原创专辑，它是理解她作为词曲作者最完整的一张唱片。",
-  "blowin-away": "《Blowin' Away》是琼·贝兹1977年6月发行的专辑，也是她离开A&M、转投CBS新成立的Portrait厂牌后的第一张唱片，制作人是大卫·克尔申鲍姆，Billboard 200最高第54位。前作《Gulf Winds》全是自创曲，这一张回到自创与翻唱各半：五首自己的歌，加上罗德·斯图尔特唱红的《Sailing》、Traffic的《Many a Mile to Freedom》、史蒂夫·古德曼的《Yellow Coat》、埃里克·卡兹的标题来源曲与标准曲《Cry Me a River》。制作是她当时最光滑主流的一次，乐评褒贬不一；她在自传里自嘲这是“一张好专辑配一幅糟糕封面”——封面上的她戴着飞行头盔、穿着银色飞行服。专辑的焦虑感本身成了主题：《Time Rag》直接唱销量下滑与媒体采访，而《Luba the Baroness》《Altar Boy and the Thief》则显示她写人物的功力正值巅峰。"
+  "blowin-away": "《Blowin' Away》是琼·贝兹1977年6月发行的专辑，也是她离开A&M、转投CBS新成立的Portrait厂牌后的第一张唱片，制作人是大卫·克尔申鲍姆，Billboard 200最高第54位。前作《Gulf Winds》全是自创曲，这一张回到自创与翻唱各半：五首自己的歌，加上罗德·斯图尔特唱红的《Sailing》、Traffic的《Many a Mile to Freedom》、史蒂夫·古德曼的《Yellow Coat》、埃里克·卡兹的标题来源曲与标准曲《Cry Me a River》。制作是她当时最光滑主流的一次，乐评褒贬不一；她在自传里自嘲这是“一张好专辑配一幅糟糕封面”——封面上的她戴着飞行头盔、穿着银色飞行服。专辑的焦虑感本身成了主题：《Time Rag》直接唱销量下滑与媒体采访，而《Luba the Baroness》《Altar Boy and the Thief》则显示她写人物的功力正值巅峰。",
+  "honest-lullaby": "《Honest Lullaby》是琼·贝兹1979年7月由CBS旗下Portrait发行的专辑，制作人是马斯尔肖尔斯键盘手巴里·贝克特，Billboard 200最高第113位。它是她在Portrait的最后一张专辑，此后她在美国多年没有新专辑，直到1987年的《Recently》；她在自传中猜测被CBS放弃与同总裁的政治分歧有关。继《Blowin' Away》之后，这张碟延续主流流行制作，却装着她最私人的自创歌：写给儿子加布里埃尔的标题曲、回望初恋与民谣生涯的《Michael》、在德国想起大屠杀的《For Sasha》。翻唱横跨贝拉米兄弟、马利、珍妮丝·伊恩、杰克逊·布朗与1934年爵士标准曲，收尾是悼念马丁·路德·金的福音短歌。专辑献给前一年去世的乐评人沃瑟曼，封面出自卡什。未发现格莱美提名记录。",
+  "recently": "《Recently》是琼·贝兹1987年7月由Gold Castle发行的专辑，制作人Alan Abrahams，在好莱坞Capitol录制。它是她自1979年《Honest Lullaby》以来、八年间第一张在美国发行的新歌专辑；其间她有只在美国以外发行的作品。九首歌里两首为贝兹原创，其余翻唱Dire Straits、Johnny Clegg、Jimmy Webb、U2、Peter Gabriel等后辈——这些人的政治意识不少受她早期唱片影响。专辑核心是反种族隔离：为狱中曼德拉而唱的《Asimbonanga》获格莱美最佳当代民谣录音提名，收尾《Biko》悼念史蒂夫·比科，中间还有给马丁·路德·金的摇篮曲《MLK》与福音灵歌串联。专辑未登上主要排行榜，但乐评称赞她嗓音更深沉、带摇滚粗粝感。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -15860,6 +15862,1059 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "version": "Julie London 版（1955年成名版，非琼版）",
       "notes": "未找到可信的琼版单曲歌词页；此为使本歌成为标准曲的伦敦版，已打开验证页面含完整歌词且作者标注为 Arthur Hamilton，歌词与琼版大体相同（琼版个别词句略有出入）。",
       "language": "en"
+    }
+  },
+  "honest-lullaby::Let Your Love Flow": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Let Your Love Flow",
+    "category": "C",
+    "songwriters": [
+      "Larry E. Williams"
+    ],
+    "language": "en",
+    "theme_zh": "让爱像山溪一样流淌、像飞鸟一样展开：晴空与烛光都有原因，那就是爱的季节到了。",
+    "interpretation_zh": "词曲作者拉里·E·威廉姆斯的这首歌由贝拉米兄弟于1976年唱红，成为他们出道单曲并登上Billboard Hot 100冠军。贝兹把它放在专辑开场，等于先把听众带进阳光里：歌词几乎没有情节，只有反复的劝告——别把感情藏起来，让它流动、生长、飞翔，并把人同一切生灵连在一起。放在一张后来要唱大屠杀记忆与马丁·路德·金之死的专辑开头，这份明亮既是主流流行制作的门面，也像她先提醒自己：爱仍是出发点。",
+    "key_line_original": "let your love flow",
+    "key_line_zh": "让你的爱流淌。",
+    "listening_note_zh": "听副歌里山溪、梦想、飞鸟三个意象如何层层放大，贝兹的清亮高音把乡村流行歌唱得像晨祷。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://www.shazam.com/song/192660913/let-your-love-flow"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·晴空的原因",
+        "meaning_zh": "她说晴朗的天空自有原因，自己心情高扬也有原因：这是爱之光照耀四周的季节。别压抑那份感觉，让它抓住内心，带人在月夜里与恋人同行。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她劝人让爱像山间溪流一样流淌、随最小的梦想生长、坦然显露；也让爱像飞鸟展开翅膀，把人同一切生灵相连。季节与原因两个词反复收束，像一句简单的答案。"
+      },
+      {
+        "label_zh": "第二节·温暖的夜晚",
+        "meaning_zh": "温暖甜蜜的夜晚与烛光同样自有原因。她请人让惊奇把自己带入辽阔、安放在爱的怀抱里，感受雷声般的暖意拂过脸庞——这样的时刻无法退缩。"
+      },
+      {
+        "label_zh": "结尾·副歌重复",
+        "meaning_zh": "副歌两度回来，劝告不再推进情节，只是加深确信：爱要流动、生长、飞翔并照耀。歌曲在明亮的重复中结束，为整张专辑定下先爱后哀的次序。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/192660913/let-your-love-flow",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开验证，页面标题、演唱者、词曲作者与歌词对应无误。"
+    }
+  },
+  "honest-lullaby::No Woman No Cry": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "No Woman No Cry",
+    "category": "C",
+    "songwriters": [
+      "Vincent Ford"
+    ],
+    "language": "en",
+    "theme_zh": "女人，别哭：回忆特伦奇镇政府院子里的贫穷与友谊，擦干眼泪，一切都会好起来。",
+    "interpretation_zh": "这首歌1974年由鲍勃·马利与哭泣者乐队发表于《Natty Dread》，1975年现场版使它成为雷鬼经典。署名作者是文森特·福特，马利在金斯敦特伦奇镇贫民区长大时的朋友，他在当地经营施粥厨房；普遍看法认为歌实际出自马利之手，署名既为让版税支持福特的慈善工作，也可能为避开旧出版合约，此事后来涉讼，1987年法院判归马利遗产方。标题是牙买加土语，意为“女人，别哭”，并非“没有女人就不哭”。贝兹的版本收起雷鬼律动，把它唱成一首安慰歌。",
+    "key_line_original": "dry your tears, I say",
+    "key_line_zh": "我说，擦干你的眼泪。",
+    "listening_note_zh": "听贝兹如何把原版的摇摆感放慢，让副歌的安慰更像对一位具体女子的低语。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://en.wikipedia.org/wiki/No_Woman,_No_Cry",
+      "https://en.wikipedia.org/wiki/Vincent_Ford",
+      "https://www.shazam.com/song/1469575886/no-woman-no-cry"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌·别哭",
+        "meaning_zh": "副歌反复劝一位女子不要哭、不要落泪。语气不是命令，而是陪伴：先把眼泪止住，再慢慢回想走过的路。"
+      },
+      {
+        "label_zh": "第一节·政府院子",
+        "meaning_zh": "他记得两人曾坐在特伦奇镇的政府院子里，看着伪善者混在善良人中间；好朋友有的还在，有的已在途中失去。他说在光明的未来里不能忘记过去，所以请她擦干眼泪。"
+      },
+      {
+        "label_zh": "第二节·玉米粥",
+        "meaning_zh": "他又想起乔治生起火光、木柴整夜燃烧，两人煮玉米粥分着吃。他的双脚是唯一的车马，只能继续向前走；临行前他留下保证。"
+      },
+      {
+        "label_zh": "桥段与结尾",
+        "meaning_zh": "桥段反复说一切都会好起来，像一句必须说很多遍才敢相信的话。副歌最后回来，安慰的对象也从“小亲爱的”变成“小妹妹”，私人记忆扩成了对所有受苦者的劝慰。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Bob Marley & The Wailers 原版）",
+      "url": "https://www.shazam.com/song/1469575886/no-woman-no-cry",
+      "provider": "Shazam",
+      "version": "Bob Marley & The Wailers 版（原版，非琼版）",
+      "language": "en",
+      "notes": "未找到可信的琼版单曲歌词页；此为原版页，已打开验证标题、演唱者与歌词，歌词与琼版大体相同。"
+    }
+  },
+  "honest-lullaby::Light a Light": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Light a Light",
+    "category": "C",
+    "songwriters": [
+      "Janis Ian"
+    ],
+    "language": "en",
+    "theme_zh": "为我点一盏灯，带我回家：一个曾经骄傲响亮的人，如今谦卑沉默，只等恋人开口。",
+    "interpretation_zh": "珍妮丝·伊恩写于1970年代中期，收在她1975年专辑《Between the Lines》——那张碟凭《At Seventeen》赢得格莱美。贝兹此前已在《Diamonds & Rust》唱过伊恩的《Jesse》，这次再选一首更私密的。歌中人四处听见恋人的声音、看见他的脸，连星空里都有他的眼睛；她自问是否还能回家。点灯的意象既是等候的信号，也是求救：你不在，太阳就不发光。贝兹唱得克制，把伊恩的自省放大成一种年长者的坦白——骄傲过的人，低头并不容易。",
+    "key_line_original": "light a light for me",
+    "key_line_zh": "为我点一盏灯。",
+    "listening_note_zh": "听每节末尾同一句疑问的语气：从试探到几乎恳求，灯始终没有点亮。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://janisian.com/songs/light-a-light/",
+      "https://en.wikipedia.org/wiki/Between_the_Lines_(Janis_Ian_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·无处不在",
+        "meaning_zh": "她在每条走廊听见恋人的声音，在每个相框看见他的脸，在每片星空感到他的眼睛，于是问：恋人，我是不是又要回家了？思念先以幻觉的形式出现。"
+      },
+      {
+        "label_zh": "第二节·谦卑与沉默",
+        "meaning_zh": "曾经骄傲的她如今谦卑，曾经响亮的她如今沉默，只等着听见对方开口说一句话。姿态的转变说明这段关系里她已退到被动的一端。"
+      },
+      {
+        "label_zh": "副歌·点灯",
+        "meaning_zh": "她说你不在时太阳都不发光，请为我点一盏灯、带我回家。灯是黑暗中的坐标，也是对方是否还愿意接纳她的信号。"
+      },
+      {
+        "label_zh": "后段·旧歌与旧错",
+        "meaning_zh": "她回忆两人相爱时岁月如日、笑声化开眼泪，如今时光开始褪色。老歌里有智慧，重复旧错里有悲伤，有些功课她其实早已懂得，却仍要再问一次能否回家。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Janis Ian 官方站，作者版）",
+      "url": "https://janisian.com/songs/light-a-light/",
+      "provider": "Janis Ian 官方网站",
+      "version": "Janis Ian 版（词曲作者本人，非琼版）",
+      "language": "en",
+      "notes": "未找到可信的琼版单曲歌词页；此为作者官方歌词页，已打开验证标题、歌词与版权标注，歌词与琼版大体相同。"
+    }
+  },
+  "honest-lullaby::Song at the End of the Movie": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Song at the End of the Movie",
+    "category": "C",
+    "songwriters": [
+      "Pierce Pettis"
+    ],
+    "language": "en",
+    "theme_zh": "像电影散场时响起的那首歌：故事已经结束，音乐还在替人把情绪送出场外。",
+    "interpretation_zh": "皮尔斯·佩蒂斯是阿拉巴马州词曲作者，当时在马斯尔肖尔斯录音室做无薪驻场作者，这首歌被贝兹选中成为他职业生涯的起点；他后来为加斯·布鲁克斯、达尔·威廉姆斯等人写歌。佩蒂斯回忆说，《Diamonds & Rust》大卖之后人人都想挤进贝兹的下一张专辑，他能与杰克逊·布朗等作者并列已是大事。这首歌以电影片尾曲作喻：正片讲完之后，仍有一首歌陪观众坐着，把没说完的话唱完。贝兹版有查理·麦考伊的口琴与弦乐，是全碟最具画面感的小品之一；本站未能找到可信的完整歌词页，逐段大意据歌名意象与聆听印象概括，细节待核。",
+    "key_line_original": "song at the end of the movie",
+    "key_line_zh": "电影结束时的那首歌。",
+    "listening_note_zh": "听口琴与小提琴、大提琴如何营造散场氛围，像影院灯光亮起前最后的几分钟。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://www.piercepettis.com/about",
+      "https://en.wikipedia.org/wiki/Pierce_Pettis"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头·散场时刻",
+        "meaning_zh": "歌曲把人生或一段感情比作一场电影：情节已经走到尽头，字幕将起，只剩下片尾的歌还在响。开场即是告别，语气却并不激烈。"
+      },
+      {
+        "label_zh": "中间段·回望故事",
+        "meaning_zh": "歌中人回望已经演完的故事，那些曾经以为重要的场面如今只剩回声。电影的比喻让遗憾有了距离感——可以观看，却不能改写。"
+      },
+      {
+        "label_zh": "副歌·歌还在",
+        "meaning_zh": "片尾曲的意义在于陪伴：观众起身离席时，音乐替他们把情绪带出影院。歌里反复的正是这份不舍与体贴。"
+      },
+      {
+        "label_zh": "结尾·走出影院",
+        "meaning_zh": "歌曲在散场的余韵中收尾，没有给出续集的承诺。它承认结束，同时相信一首歌能让结束不那么孤单。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "url": "https://www.shazam.com/id-id/artist/-/53225",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（艺人页兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+    }
+  },
+  "honest-lullaby::Before the Deluge": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Before the Deluge",
+    "category": "C",
+    "songwriters": [
+      "Jackson Browne"
+    ],
+    "language": "en",
+    "theme_zh": "洪水来临之前：一代理想主义者曾想回到自然，最终却在疲惫与妥协中被洪水卷走。",
+    "interpretation_zh": "杰克逊·布朗1974年专辑《Late for the Sky》的收尾曲，写于水门事件与环保运动兴起之时；布朗说灵感来自作家保罗·埃利希。歌里的一代人怀着天真收集工具、想重返自然，却在青春的翅膀破损后，用爱明亮脆弱的光换来浮华的胭脂。贝兹四年前唱过布朗的《Fountain of Sorrow》，这次在马斯尔肖尔斯乐队的伴奏下唱得更开阔；两人后来多次同台合唱此歌。副歌的祈愿——让音乐振奋精神、让房屋护住孩子——是全碟最接近她公共身份的一刻。",
+    "key_line_original": "let the music keep our spirits high",
+    "key_line_zh": "让音乐使我们的精神高昂。",
+    "listening_note_zh": "听副歌两次出现时编曲的推进，末段的幸存者意象让祈愿带上末世感。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://www.shazam.com/en-us/song/192660961/before-the-deluge",
+      "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·梦想者与傻瓜",
+        "meaning_zh": "有些人是梦想者，有些人是傻瓜，他们以天真者的精力计划未来、收集重返自然所需的工具。沙粒在指缝流走，他们伸手去够金环，在动荡的岁月里彼此的心成为避难所。"
+      },
+      {
+        "label_zh": "第二节·疲惫的翅膀",
+        "meaning_zh": "有些人尝过欢愉，有些人尝过痛苦，他们乘着青春勇敢疯狂的翅膀在雨中飞翔，羽毛渐渐破损。最终他们用疲惫的翅膀换来生活带来的认命，用爱的光芒换来浮华，转瞬被洪水卷走。"
+      },
+      {
+        "label_zh": "副歌·祈愿",
+        "meaning_zh": "她祈愿音乐使精神高昂、房屋护住孩子干燥，造物终将揭示秘密——当我们内心失落的光抵达天空。洪水之后，歌声成了方舟。"
+      },
+      {
+        "label_zh": "后段·愤怒与幸存",
+        "meaning_zh": "有些人因大地被滥用而愤怒，奋力保护她，却被她最后时刻的狂怒震慑。沙漏流尽、黎明赤裸时只剩少数人幸存，他们相信自己注定要在洪水之后活下去。副歌再次响起。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/en-us/song/192660961/before-the-deluge",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开验证，页面标题、演唱者与歌词对应无误。"
+    }
+  },
+  "honest-lullaby::Honest Lullaby": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Honest Lullaby",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "一首诚实的摇篮曲：母亲曾这样唱给她听，如今她唱给儿子加布里埃尔，承诺陪他飞或目送他远去。",
+    "interpretation_zh": "标题曲是贝兹写给儿子加布里埃尔·哈里斯的自传歌，她与孩子父亲大卫·哈里斯在1970年代初分开后主要独自抚养他；1980年她还在《布偶秀》上唱过这首歌。歌里先回望自己的少女时代——衬裙、棉布裙、涂得危险的嘴唇，一边虔诚祈祷一边迷恋橄榄球英雄——再追问自己如何熬过那团矛盾，答案是母亲唱过一首诚实的摇篮曲。最后她转向儿子：别人陪你玩时，我希望能找到与你相处的方式，你飞翔时我接住你，若我够格做母亲，就挥手目送你经过。",
+    "key_line_original": "an honest lullaby",
+    "key_line_zh": "一首诚实的摇篮曲。",
+    "listening_note_zh": "听最后一节语气的变化：从回忆母亲转为对儿子说话，摇篮曲完成了两代人的传递。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://somethingelsereviews.com/2017/12/01/joan-baez-gimme-five/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头·少女时代",
+        "meaning_zh": "她回望自己青春的年月：衬裙与棉布裙、摇曳的腰肢、涂得危险的嘴唇。这不是被美化的纯真，而是一个少女真实的矛盾迷宫。"
+      },
+      {
+        "label_zh": "中间段·祈祷与迷恋",
+        "meaning_zh": "她一边以耶稣之名虔诚祈祷，一边迷恋橄榄球英雄，把全部精力用在守住自己的贞洁上。虔诚与欲望在同一颗心里拉扯，正是她所谓诚实的来源。"
+      },
+      {
+        "label_zh": "副歌·母亲的歌",
+        "meaning_zh": "她问自己如何熬过那一切，答案简单而诚实：她有一位母亲，曾为她唱一首诚实的摇篮曲。歌曲随即化作对母爱的赞歌。"
+      },
+      {
+        "label_zh": "结尾·唱给儿子",
+        "meaning_zh": "最后她转向渐渐长大的儿子：别人陪你玩时，我希望找到与你相处的方式，偶尔陪你一整天；你飞翔时我接住你，若我配得上母亲这个称呼，就挥手目送你远去。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "url": "https://www.shazam.com/id-id/artist/-/53225",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（艺人页兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+    }
+  },
+  "honest-lullaby::Michael": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Michael",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "迈克尔划船靠岸：她把民谣里所有悲伤的女子与负心的男子一一数过，等一个能渡她过河的人。",
+    "interpretation_zh": "传记资料说，迈克尔·纽是贝兹在波士顿大学时的初恋男友，来自特立尼达，1979年这首歌的灵感来自他；但歌词本身更像一幅民谣拼贴画——雾露、乌鸦、斑鸠、玛丽·汉密尔顿、约翰·赖利、乔迪、芭芭拉·艾伦等传统歌谣人物轮番出现，几乎囊括她二十年演唱生涯的全部悲剧女主角。而迈克尔同时也是灵歌《Michael, Row the Boat Ashore》中渡人过约旦河的摆渡者。两种读法并不冲突：初恋的名字被她放进民谣的长河里，私人记忆由此获得了救赎的意象。全碟最长的一首，近六分钟。",
+    "key_line_original": "Michael, row the boat ashore",
+    "key_line_zh": "迈克尔，把船划向岸边。",
+    "listening_note_zh": "听她如何像报幕一样念出一串民谣人名，老歌迷会在每个名字里听见她早年的专辑。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://lyricstranslate.com/en/joan-baez-michael-lyrics.html",
+      "https://www.ladyslipper.org/archive/rel/v2_viewupc3ecb.html?storenr=53&upc=79301830282"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头·悲伤的女子们",
+        "meaning_zh": "歌曲以传统歌谣的意象开场：雾露、乌鸦、为真爱哀鸣的斑鸠、赤脚的寡妇。她把民谣里受苦的女子一一唤到台前，像在清点自己唱过的全部悲伤。"
+      },
+      {
+        "label_zh": "中间段·负心的男子",
+        "meaning_zh": "随后出现的是民谣中的男子：试探忠贞的约翰·赖利、浪荡的铁路男孩、海豹化身的塞尔基、冷酷的爱。女子的悲伤都有来由，歌里并不替谁开脱。"
+      },
+      {
+        "label_zh": "转折·河岸与迈克尔",
+        "meaning_zh": "河岸在传统歌里常是谋杀与背叛之地，但迈克尔的到来使它变成约旦河——渡过去便是救赎与自由。他划船靠岸的意象来自灵歌，摆渡者成了这首歌的希望。"
+      },
+      {
+        "label_zh": "结尾·野花与晨露",
+        "meaning_zh": "她以野花、晨露中消逝的爱等意象收束：爱会变老变冷，但歌声把这些女子都留了下来。迈克尔的名字最后一次响起，像把整条民谣长河渡向对岸。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "url": "https://www.shazam.com/id-id/artist/-/53225",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（艺人页兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+    }
+  },
+  "honest-lullaby::For Sasha": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "For Sasha",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "在德国的清晨窗边，她想起大屠杀：为萨莎而唱，也为所有被撕裂的家庭与失去的孩子而唱。",
+    "interpretation_zh": "这是贝兹自创曲中最沉重的一首，写于她在德国巡演的见闻：清晨的鸟翼上仿佛有黄色星标，工厂亮着灯，椴树挂着霜，她忽然意识到自己身在何处。歌中有一幕想象的场景——重伤的年轻德国士兵躺在床上，向集中营囚犯求宽恕，坦白自己曾下令焚烧一栋楼，眼看着一位父亲抱着儿子从火中跃下。最后她望向海德堡的落日与大学城的往昔，年轻人的记忆在烛光中闪亮。萨莎的具体身份没有可靠来源说明，本站不作指认；可以确定的是，她把这首歌献给一个名字所代表的全部逝者。她自传中有一章即以此歌为题。",
+    "key_line_original": "I sing of it now for Sasha",
+    "key_line_zh": "我如今为萨莎唱起它。",
+    "listening_note_zh": "听副歌三次回来时主语的变化：从我记得，到我们一起唱，记忆变成了共同的责任。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://www.shazam.com/song/192661131/for-sasha",
+      "https://louisehaynes.substack.com/p/for-sasha-by-joan-baez"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·德国的清晨",
+        "meaning_zh": "她站在德国的窗边，一只晨鸟飞近，翼上仿佛有一颗黄星；工厂亮着灯，椴树挂满霜。她忽然想起自己身在何处，想起大屠杀、想起失去的一切——家庭被撕裂、边境被穿越，她为萨莎唱起这首歌。"
+      },
+      {
+        "label_zh": "第二节·士兵的忏悔",
+        "meaning_zh": "一位年轻的德国士兵浑身缠着绷带躺在床上，集中营的囚犯走近。他说若你是亚伯、我是该隐，请从我的病床边宽恕我；他坦白是自己下令焚烧那栋楼，转身时看见一位父亲抱着儿子困在高处的火焰中，一跃而下，父子俱亡。"
+      },
+      {
+        "label_zh": "副歌·孩子们",
+        "meaning_zh": "副歌再次响起，这次失去的是孩子们。忏悔没有换来赦免的宣告，只有记忆本身被再次确认。"
+      },
+      {
+        "label_zh": "结尾·海德堡",
+        "meaning_zh": "落日低垂在海德堡上空，往昔的年轻人以言语成形，过去的幽灵是仁慈的。那曾是他的大学，岁月漫长而精神自由，河流奔向莱茵；烟雾弥漫的酒馆、古堡下的啤酒花园，记忆在烛光中闪亮。最后副歌变成我们一起为萨莎而唱。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/192661131/for-sasha",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开验证，页面标题、演唱者、词曲作者与歌词对应无误。"
+    }
+  },
+  "honest-lullaby::For All We Know": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "For All We Know",
+    "category": "C",
+    "songwriters": [
+      "Sam M. Lewis",
+      "J. Fred Coots"
+    ],
+    "language": "en",
+    "theme_zh": "谁知道呢，我们也许再也不会相见：所以今晚爱我吧，明天未必会来。",
+    "interpretation_zh": "这是1934年发表的爵士标准曲，词作者萨姆·M·刘易斯、曲作者J·弗雷德·库茨，同年已有热门版本，后来比莉·哈乐黛、妮娜·西蒙、纳京高都唱过，1972年唐尼·海瑟薇的版本尤为动人。注意它与卡朋特乐队1971年的同名歌不是同一首。歌词极短：谁知道我们会不会再见，临别前让这一刻甜美些，不要太早说晚安；人生如溪流的涟漪来去，明天是为某些人准备的，却未必会为我们而来。贝兹把它放在专辑尾声，像经历了大屠杀记忆之后，对身边人的一句轻声提醒。",
+    "key_line_original": "tomorrow may never come",
+    "key_line_zh": "明天也许永远不会来。",
+    "listening_note_zh": "听贝兹在标准曲里收起民谣的棱角，唱得像爵士歌手一样贴近麦克风。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://en.wikipedia.org/wiki/For_All_We_Know_(1934_song)",
+      "https://www.rosemaryclooney.com/LyricPages/forallweknow.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·也许不再相见",
+        "meaning_zh": "她说谁知道呢，我们也许再也不会相见；临走之前，让这一刻再甜美一次。不要太早说晚安，她伸出手，心就在手心里。告别的克制里全是不舍。"
+      },
+      {
+        "label_zh": "第二节·溪流的涟漪",
+        "meaning_zh": "谁知道呢，这一切也许只是一场梦；我们如溪流上的涟漪来来去去。所以今晚爱我吧，明天是为某些人准备的，明天也许永远不会来。"
+      },
+      {
+        "label_zh": "结尾·重复的劝告",
+        "meaning_zh": "最后一句劝告被重复一次：今晚爱我，明天未必会来。短歌在重复中结束，像把同一句话说两遍，生怕对方没有听清。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Rosemary Clooney 官方站歌词页）",
+      "url": "https://www.rosemaryclooney.com/LyricPages/forallweknow.html",
+      "provider": "Rosemary Clooney 官方网站",
+      "version": "Rosemary Clooney 版歌词页（非琼版）",
+      "language": "en",
+      "notes": "未找到可信的琼版单曲歌词页；此页已打开验证标题、词曲作者与歌词，歌词与琼版大体相同。"
+    }
+  },
+  "honest-lullaby::Free at Last": {
+    "album": "Honest Lullaby",
+    "album_year": 1979,
+    "title": "Free at Last",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "George Jackson"
+    ],
+    "language": "en",
+    "theme_zh": "终于自由：她唱一位登上山顶、为众人而死的人，仇恨的捆绑被解开，灵魂得自由。",
+    "interpretation_zh": "收尾曲署名贝兹与乔治·杰克逊。需要澄清：这位杰克逊不是1971年死于圣昆廷监狱的黑豹党人乔治·杰克逊——专辑演职员表里他同时担任和声歌手，应是马斯尔肖尔斯的词曲作者乔治·亨利·杰克逊（1945–2013），写过《Old Time Rock and Roll》等热门歌，1977年后回到马斯尔肖尔斯录音室工作，正与制作人巴里·贝克特同处一地；本站据此推断，尚无直接文献证实，标注为不确定。歌词本身指向马丁·路德·金：登上山顶、声音呼唤、夜幕降临、他为众人活过爱过唱过布道过并死去，标题正是金《我有一个梦想》结尾的呼喊。贝兹与金在1960年代多次同行，这首福音式的短歌是她迟到的悼念。",
+    "key_line_original": "free at last",
+    "key_line_zh": "终于自由了。",
+    "listening_note_zh": "听和声如何层层叠起，把两分多钟的短歌唱成教堂里的合唱，专辑在自由的呼喊中落幕。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honest_Lullaby",
+      "https://en.wikipedia.org/wiki/George_Jackson_(songwriter)",
+      "https://www.amoeba.com/ajax/album_credits.php?id=781428"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌·终于自由",
+        "meaning_zh": "副歌反复宣告终于自由：脱离世界与一切罪，登上山顶。自由在这里既是灵魂的解脱，也是民权运动的口号。"
+      },
+      {
+        "label_zh": "第一节·仇恨的捆绑",
+        "meaning_zh": "她唱仇恨曾把她捆绑、拖住、弄得迷失方向，直到有人与她同行、释放她的灵魂，陪她和家人走过漫长的公路。个人得救与集体行进被叠在一起。"
+      },
+      {
+        "label_zh": "第二节·不会忘记",
+        "meaning_zh": "她说永远不会忘记声音呼唤的时刻、夜幕降临的时刻、他回应呼唤的时刻——他为众人活过、爱过、唱过、布道过，并为众人而死。这是对马丁·路德·金的直接悼念。"
+      },
+      {
+        "label_zh": "结尾·副歌重复",
+        "meaning_zh": "副歌一遍遍回来，自由的宣告从个人扩散到所有人。专辑以这首福音短歌结束，像把前面所有私人与历史的悲伤都交给了同一个词：自由。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "url": "https://www.shazam.com/id-id/artist/-/53225",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（艺人页兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+    }
+  },
+  "recently::Brothers in Arms": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "Brothers in Arms",
+    "category": "C",
+    "songwriters": [
+      "Mark Knopfler"
+    ],
+    "language": "en",
+    "theme_zh": "垂死士兵向战友告别：雾山是暂时的家，低地才是故乡，人类终究不该向自己的兄弟开战。",
+    "interpretation_zh": "Mark Knopfler为Dire Straits1985年同名专辑写的收尾曲，常与1982年福克兰战争联系在一起，写的却不止一场战争。歌中人困在雾气弥漫的异乡山地，盼战友有朝一日回到山谷与农场，不再渴望做“武装的兄弟”；他亲历毁灭与炮火洗礼，感激战友在恐惧中没有抛弃他。贝兹把它放在专辑开场，等于先立下全碟的反战基调：世界被分成许多个，人却只有一个。她的唱法收起原版的电吉他光泽，让告别更像悼词。",
+    "key_line_original": "We're fools to make war",
+    "key_line_zh": "我们向兄弟开战，真是愚蠢。",
+    "listening_note_zh": "听她如何把最后一节唱得几乎不加装饰，审判感全在停顿里。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recently_(album)",
+      "https://www.shazam.com/track/5165362/brothers-in-arms"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·雾山与低地",
+        "meaning_zh": "士兵说雾气笼罩的山成了他暂时的家，但真正的家永远在低地；他盼战友将来回到自己的山谷和农场，再也不必以并肩作战为荣。"
+      },
+      {
+        "label_zh": "第二节·炮火洗礼",
+        "meaning_zh": "穿过毁灭的原野、经历炮火的洗礼，他目睹战友受苦；即便自己也被伤得厉害，战友在恐惧与警报中始终没有抛弃他。"
+      },
+      {
+        "label_zh": "第三节·只有一个世界",
+        "meaning_zh": "世上有许多不同的世界、许多不同的太阳，人类却只有一个世界，只是活在彼此隔绝的版本里——分裂是人为的。"
+      },
+      {
+        "label_zh": "结尾·告别与审判",
+        "meaning_zh": "太阳沉落、月亮高升，他向战友告别，说人终有一死；星光与掌纹都写着同一句话：向自己的兄弟开战是愚蠢的。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，原唱版）",
+      "url": "https://www.shazam.com/track/5165362/brothers-in-arms",
+      "provider": "Shazam",
+      "version": "Dire Straits 原唱版",
+      "language": "en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页，改链原唱版；歌词与琼版基本一致。已打开核实标题、演唱者与完整歌词。"
+    }
+  },
+  "recently::Recently": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "Recently",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹回望六十年代，回应把理想写成幻灭的前夫与八十年代的修正主义者：她说自己是幸存者。",
+    "interpretation_zh": "标题曲是贝兹两首原创之一。AllMusic乐评指出，她在歌里正面回应前夫David Harris描写六十年代的低沉回忆录《Dreams Die Hard》，也回应八十年代一股把那个年代的理想全盘改写成天真与失败的风气。贝兹不否认伤痛与代价，却拒绝让别人替她给一生下结论；她曾在采访中把这首歌的核心概括为：最近她忽然意识到，自己是一个幸存者。放在复出专辑里，这既是自传，也是宣言——她回来不是怀旧，而是继续唱。",
+    "key_line_original": "that I'm a survivor",
+    "key_line_zh": "我是一个幸存者。",
+    "listening_note_zh": "留意副歌里“幸存者”三字唱得并不悲壮，更像平静地确认事实。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recently_(album)",
+      "https://www.davegott.com/music/artist/joan_baez/index.html",
+      "https://folking.com/tag/joan-baez/page/4/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "主题一·回望",
+        "meaning_zh": "她回望自己走过的年代：运动、婚姻、牢狱与分离都真实发生过，理想并非没有付出代价。"
+      },
+      {
+        "label_zh": "主题二·回应改写者",
+        "meaning_zh": "面对把六十年代写成幻灭故事的人——包括前夫的回忆录与八十年代的修正主义论调——她拒绝接受那种一笔勾销的叙述。"
+      },
+      {
+        "label_zh": "主题三·幸存者",
+        "meaning_zh": "落点不是胜利宣言，而是确认：她活了下来，声音还在，仍要继续唱下去。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版（收于 The Complete Gold Castle Masters）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。"
+    }
+  },
+  "recently::Asimbonanga": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "Asimbonanga",
+    "category": "C",
+    "songwriters": [
+      "Johnny Clegg"
+    ],
+    "language": "zu/en",
+    "theme_zh": "祖鲁语副歌反复唱“我们还没见到他”——曼德拉仍在狱中，人民隔海望着罗本岛。",
+    "interpretation_zh": "Johnny Clegg与Savuka1986年先以单曲、1987年收入《Third World Child》的反种族隔离歌曲。祖鲁语“Asimbonanga”意为“我们还没见到他”，指当时仍被囚禁的曼德拉；歌中还点名史蒂夫·比科、Victoria Mxenge与Neil Aggett等已逝的反种族隔离者。英文主歌写冰冷的海与灰色的天：人人都是孤岛，直到有一天渡过燃烧的水。贝兹用祖鲁语唱副歌，此曲为她赢得格莱美最佳当代民谣录音提名，也是全碟的政治心脏。",
+    "key_line_original": "Asimbonanga",
+    "key_line_zh": "我们还没见到他。",
+    "listening_note_zh": "听祖鲁语副歌的合唱感：它不是独唱的抒情，而是一群人在点名等待。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asimbonanga",
+      "https://en.wikipedia.org/wiki/Recently_(album)",
+      "https://music.apple.com/cv/song/asimbonanga-mandela/1616159172"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌·我们还没见到他",
+        "meaning_zh": "祖鲁语副歌反复呼唤曼德拉的名字：我们还没见到他，在他所在的地方、在他被关押的地方——缺席本身就是控诉。"
+      },
+      {
+        "label_zh": "第一节·孤岛",
+        "meaning_zh": "海是冷的，天是灰的，隔着海湾望向岛屿；我们所有人都是孤岛，直到有一天渡过燃烧的水，彼此相连。"
+      },
+      {
+        "label_zh": "第二节·海鸥与距离",
+        "meaning_zh": "海鸥掠过海面，歌者梦见打破沉默，却问：谁有词语能弥合你我之间的距离？"
+      },
+      {
+        "label_zh": "结尾·点名逝者",
+        "meaning_zh": "歌中逐一点名比科等已逝者，仍用同一句“我们还没见到我们的兄弟/姐妹”，最后呼喊：我们何时才能抵达目的地？"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music，原唱版）",
+      "url": "https://music.apple.com/cv/song/asimbonanga-mandela/1616159172",
+      "provider": "Apple Music",
+      "version": "Johnny Clegg & Savuka 原唱版",
+      "language": "zu/en",
+      "notes": "未找到可信的琼·贝兹版单曲歌词页，改链原唱版（祖鲁语/英文）。已打开核实标题与演唱者。"
+    }
+  },
+  "recently::The Moon Is a Harsh Mistress": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "The Moon Is a Harsh Mistress",
+    "category": "C",
+    "songwriters": [
+      "Jimmy Webb"
+    ],
+    "language": "en",
+    "theme_zh": "月亮如一位严苛的情人：看似金黄温暖，靠近了才知寒冷，难以真正拥有。",
+    "interpretation_zh": "Jimmy Webb借用Robert A. Heinlein1966年科幻小说的书名写成这首歌，内容却与科幻无关，是一首关于可望而不可即之爱的歌。Joe Cocker1974年首录，Glen Campbell、Judy Collins、Linda Ronstadt都唱过，成为从未打榜却广为翻唱的标准曲。全曲三节加尾声，第三节转调，情绪随之坠落。贝兹在政治歌曲之间放进这首纯粹的情歌，像提醒听者：她首先是一个歌手，月光下也有私人的寒冷。",
+    "key_line_original": "The moon's a harsh mistress",
+    "key_line_zh": "月亮是一位严苛的情人。",
+    "listening_note_zh": "听第三节的转调，歌声像从她的眼中、心中一层层跌落。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Moon_Is_a_Harsh_Mistress_(song)",
+      "https://www.udiscovermusic.com/stories/songs-about-the-moon-20-essential-tracks/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·金黄而寒冷",
+        "meaning_zh": "她在天上飞翔，金帆掠过天空，近得仿佛伸手可触，却要小心；她看似温暖如金，月亮却可以冷得刺骨。"
+      },
+      {
+        "label_zh": "第二节·黑暗降临",
+        "meaning_zh": "曾经阳光明媚，月亮如幻影从群山与松林间升起，随后黑暗落下；爱她，是一件很难做好的事。"
+      },
+      {
+        "label_zh": "第三节·跌落",
+        "meaning_zh": "歌者从她的眼中跌出、从她的心中跌出，摔倒在地、错过了自己的起点，独自一再坠落。"
+      },
+      {
+        "label_zh": "尾声·石头的天空",
+        "meaning_zh": "月亮是严苛的情人，天空如石头般坚硬；她难以被任何人真正拥有。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版（收于 The Complete Gold Castle Masters）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。"
+    }
+  },
+  "recently::James & the Gang": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "James & the Gang",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "母亲写给十八岁儿子的歌：他曾跟James一伙人放浪形骸，她伸手相劝，也承认自己十六岁时同样疯狂过。",
+    "interpretation_zh": "这是贝兹的另一首原创，写的不是Jesse Jackson，而是她的儿子Gabe。八十年代Gabe还是少年时，结交了本地青年James一伙，抽大麻、喝酒、辍学漂泊；贝兹常年在外巡演，自认陪伴不够。她在歌里劝儿子告别夏天的浪荡朋友，戏谑地提到Belushi的电影与Grateful Dead，又坦白自己十六岁时也曾坐在哈雷摩托后座上飞驰。责备里全是理解：她怕的不是儿子叛逆，而是他把青春耗在别人的人生里。",
+    "key_line_original": "You and James and the gang",
+    "key_line_zh": "你、James和那一伙人。",
+    "listening_note_zh": "听副歌把少年时光唱得像圣经故事，母亲的忧虑藏在幽默后面。",
+    "sources": [
+      "https://www.elsewhere.co.nz/fromthevaults/7928/joan-baez-james-and-the-gang-1987/",
+      "https://folking.com/tag/joan-baez/page/4/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·夏末告别",
+        "meaning_zh": "母亲问儿子能否找到另一颗星星去梦想：夏天将尽，该向那些十六岁时共享梦想的浪荡朋友与恋人告别了。"
+      },
+      {
+        "label_zh": "副歌·荣耀的沙滩",
+        "meaning_zh": "回想他与James一伙走在“荣耀的沙滩”上，那时他们像一个了不起的故事，头发与眼神都带着神秘色彩。"
+      },
+      {
+        "label_zh": "第二节·幻象与星星",
+        "meaning_zh": "当幻象都握在掌心、极限只有天空与流沙时，他以为这个夏天会被永远铭记；母亲借儿歌发问：你可曾想过自己是谁？"
+      },
+      {
+        "label_zh": "结尾·母亲的十六岁",
+        "meaning_zh": "她哄孩子般坦白：妈妈十六岁时也曾坐在哈雷摩托后座，男友一边喊着耶稣一边飙车——她懂那种疯狂，所以才劝他。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版（收于 The Complete Gold Castle Masters）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。"
+    }
+  },
+  "recently::Let Us Break Bread Together/Freedom": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "Let Us Break Bread Together/Freedom",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "theme_zh": "两首传统灵歌串联：跪下掰饼、求主怜悯，转入宁死不做奴隶的自由宣言。",
+    "interpretation_zh": "全碟最长的一曲，把圣餐灵歌与自由之歌接在一起：前半是跪姿的谦卑祈祷——掰饼、饮酒、赞美，脸朝着初升的太阳求怜悯；后半陡然转为不屈的宣言，宁可进坟墓也不做奴隶。贝兹1963年就在华盛顿大游行唱过《Oh Freedom》，二十四年后与福音合唱团重唱，等于把民权运动的记忆带进反种族隔离的专辑里：美国的自由账，南非的自由账，是同一本账。合唱的层层推进让这首串联成为全碟的情感枢纽，前后两半的政治歌曲都被它照亮。",
+    "key_line_original": "Let us break bread together",
+    "key_line_zh": "让我们一同掰饼。",
+    "listening_note_zh": "听转折处：祈祷的跪姿如何变成站立的宣言，合唱团把气势推满。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Let_us_break_bread_together",
+      "https://en.wikipedia.org/wiki/Oh_Freedom",
+      "https://www.deepriver.site/spirituals/oh-freedom",
+      "https://www.alanabrahams.com/joanbaez"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "两首都是非裔美国人传统灵歌。《Let Us Break Bread Together》作者佚名，源于南卡罗来纳沿海Gullah-Geechee文化，1925年已有刊本，1926年收入《The Second Book of Negro Spirituals》后广传；有说法认为它曾是奴隶秘密聚会的暗号歌。《Oh Freedom》源于灵歌《Before I'd Be a Slave》，内战后成形，二十世纪成为民权运动之歌；贝兹1963年在华盛顿大游行上唱过它。本碟版本有福音合唱团参与，气势如教堂现场。",
+      "verse_selection_note_zh": "以下按传统文本中常唱的节次翻译：前半三节（掰饼、饮酒、赞美），后半《Oh Freedom》以“自由”起头，再唱不再呻吟、不再哭泣、将有歌唱与欢呼。贝兹的编曲、节次选择与重复方式可能与此不同，不声称与录音逐字完全一致。底层传统文本已入公有领域。",
+      "source_url": "https://en.wikipedia.org/wiki/Let_us_break_bread_together",
+      "sections": [
+        {
+          "heading_zh": "前半·第一节（掰饼）",
+          "lines": [
+            {
+              "original": "Let us break bread together on our knees",
+              "zh": "让我们跪下，一同掰饼，"
+            },
+            {
+              "original": "Let us break bread together on our knees",
+              "zh": "让我们跪下，一同掰饼；"
+            },
+            {
+              "original": "When I fall on my knees with my face to the rising sun",
+              "zh": "当我跪下，脸朝着初升的太阳，"
+            },
+            {
+              "original": "O Lord, have mercy on me",
+              "zh": "主啊，求你怜悯我。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "前半·第二节（饮酒）",
+          "lines": [
+            {
+              "original": "Let us drink wine together on our knees",
+              "zh": "让我们跪下，一同饮酒，"
+            },
+            {
+              "original": "Let us drink wine together on our knees",
+              "zh": "让我们跪下，一同饮酒；"
+            },
+            {
+              "original": "When I fall on my knees with my face to the rising sun",
+              "zh": "当我跪下，脸朝着初升的太阳，"
+            },
+            {
+              "original": "O Lord, have mercy on me",
+              "zh": "主啊，求你怜悯我。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "前半·第三节（赞美）",
+          "lines": [
+            {
+              "original": "Let us praise God together on our knees",
+              "zh": "让我们跪下，一同赞美上帝，"
+            },
+            {
+              "original": "Let us praise God together on our knees",
+              "zh": "让我们跪下，一同赞美上帝；"
+            },
+            {
+              "original": "When I fall on my knees with my face to the rising sun",
+              "zh": "当我跪下，脸朝着初升的太阳，"
+            },
+            {
+              "original": "O Lord, have mercy on me",
+              "zh": "主啊，求你怜悯我。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "后半·Oh Freedom（自由）",
+          "lines": [
+            {
+              "original": "Oh freedom, oh freedom",
+              "zh": "哦，自由，哦，自由，"
+            },
+            {
+              "original": "Oh freedom over me",
+              "zh": "哦，自由临到我；"
+            },
+            {
+              "original": "And before I'd be a slave",
+              "zh": "我宁可不做奴隶，"
+            },
+            {
+              "original": "I'll be buried in my grave",
+              "zh": "宁可被埋进坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free",
+              "zh": "回到我主那里，得自由。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "后半·不再呻吟",
+          "lines": [
+            {
+              "original": "No more moaning, no more moaning",
+              "zh": "不再呻吟，不再呻吟，"
+            },
+            {
+              "original": "No more moaning over me",
+              "zh": "不再有呻吟临到我；"
+            },
+            {
+              "original": "And before I'd be a slave",
+              "zh": "我宁可不做奴隶，"
+            },
+            {
+              "original": "I'll be buried in my grave",
+              "zh": "宁可被埋进坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free",
+              "zh": "回到我主那里，得自由。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "后半·不再哭泣",
+          "lines": [
+            {
+              "original": "No more weeping, no more weeping",
+              "zh": "不再哭泣，不再哭泣，"
+            },
+            {
+              "original": "No more weeping over me",
+              "zh": "不再有哭泣临到我；"
+            },
+            {
+              "original": "And before I'd be a slave",
+              "zh": "我宁可不做奴隶，"
+            },
+            {
+              "original": "I'll be buried in my grave",
+              "zh": "宁可被埋进坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free",
+              "zh": "回到我主那里，得自由。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "后半·将有歌唱",
+          "lines": [
+            {
+              "original": "There'll be singing, there'll be singing",
+              "zh": "将有歌唱，将有歌唱，"
+            },
+            {
+              "original": "There'll be singing over me",
+              "zh": "将有歌声临到我；"
+            },
+            {
+              "original": "And before I'd be a slave",
+              "zh": "我宁可不做奴隶，"
+            },
+            {
+              "original": "I'll be buried in my grave",
+              "zh": "宁可被埋进坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free",
+              "zh": "回到我主那里，得自由。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "后半·将有欢呼",
+          "lines": [
+            {
+              "original": "There'll be shouting, there'll be shouting",
+              "zh": "将有欢呼，将有欢呼，"
+            },
+            {
+              "original": "There'll be shouting over me",
+              "zh": "将有欢呼临到我；"
+            },
+            {
+              "original": "And before I'd be a slave",
+              "zh": "我宁可不做奴隶，"
+            },
+            {
+              "original": "I'll be buried in my grave",
+              "zh": "宁可被埋进坟墓，"
+            },
+            {
+              "original": "And go home to my Lord and be free",
+              "zh": "回到我主那里，得自由。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null
+  },
+  "recently::MLK": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "MLK",
+    "category": "C",
+    "songwriters": [
+      "Bono",
+      "The Edge",
+      "Larry Mullen Jr.",
+      "Adam Clayton"
+    ],
+    "language": "en",
+    "theme_zh": "U2为马丁·路德·金写的摇篮曲式悼歌：睡吧，愿你的梦想实现，雨落下来也无妨。",
+    "interpretation_zh": "U2在1984年《The Unforgettable Fire》结尾放了这首短歌，与同碟《Pride (In the Name of Love)》同为致敬马丁·路德·金之作。歌词极简，近乎无词：同一段祝愿重复两遍，中间是哼唱，伴奏只有持续的低鸣。贝兹把它接在灵歌串联之后，效果像教堂散场后的低声祷告——金博士的“梦想”一词被轻轻放回摇篮里。她唱得克制，不煽情，让悼念停留在祝福而非口号。",
+    "key_line_original": "may your dreams be realized",
+    "key_line_zh": "愿你的梦想实现。",
+    "listening_note_zh": "全曲只有一段话重复，听她如何在第二次重复时把语气放得更轻。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MLK_(song)",
+      "https://www.shazam.com/song/1815628400/mlk"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "结构·一段祝愿",
+        "meaning_zh": "全曲歌词极短：先祝对方今夜安睡、梦想实现，再说若雷雨云带来雨，就让雨落下吧——顺服中带着祝福。"
+      },
+      {
+        "label_zh": "重复与哼唱",
+        "meaning_zh": "同一段祝愿重复一遍，中间穿插无词哼唱与“就这样吧”的叹息，伴奏如持续低鸣，近乎摇篮曲。"
+      },
+      {
+        "label_zh": "意义·给金的摇篮曲",
+        "meaning_zh": "标题MLK即马丁·路德·金姓名缩写；不写刺杀、不写演讲，只祝他安睡、梦想成真，悼念因此格外温柔。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，琼·贝兹版）",
+      "url": "https://www.shazam.com/song/1815628400/mlk",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核实：标题、演唱者、词曲作者与完整歌词对应；页面所示为再版合辑收录同一录音。"
+    }
+  },
+  "recently::Do Right Woman, Do Right Man": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "Do Right Woman, Do Right Man",
+    "category": "C",
+    "songwriters": [
+      "Dan Penn",
+      "Chips Moman"
+    ],
+    "language": "en",
+    "theme_zh": "女人要求对等的尊重：想要一个全天做对事的女人，先做一个整夜做对事的男人。",
+    "interpretation_zh": "Dan Penn与Chips Moman在孟菲斯写成的灵魂乐经典，Aretha Franklin1967年在Muscle Shoals录制、作为单曲B面发行，后来也成乡村热门。歌词把两性关系写成对等契约：女人也是血肉之躯，不是玩物；被理所当然地对待会让意志变弱、诱惑成群。制作人回忆，贝兹是洗澡时哼唱被他听见，才临时决定录下并以清唱开场。她早在1971年就唱过这首歌，1987年重唱，嗓音更沉，理直气壮。",
+    "key_line_original": "A woman's only human",
+    "key_line_zh": "女人也只是凡人。",
+    "listening_note_zh": "听开头的清唱如何一句句立起规矩，再让乐队进来。",
+    "sources": [
+      "https://nashvillesongwritersfoundation.com/Site/inductee?entry_id=7759",
+      "https://www.alanabrahams.com/joanbaez",
+      "https://www.shazam.com/song/712071075/do-right-woman-do-right-man"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·不要理所当然",
+        "meaning_zh": "她说：把我放在心上，我便全心爱你，没人能让我做错事；但若把我视为理所当然、让爱无从显现，意志就会变弱，诱惑成群而来。"
+      },
+      {
+        "label_zh": "副歌·对等的契约",
+        "meaning_zh": "女人也只是凡人，不是玩物，是和男人一样的血肉之躯；想要一个全天做对事的女人，你得先做一个整夜做对事的男人。"
+      },
+      {
+        "label_zh": "第二节·尊重",
+        "meaning_zh": "都说这是男人的世界，但她无法从自己身上得到证明；只要两人在一起，就请给她一点尊重。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，琼·贝兹版）",
+      "url": "https://www.shazam.com/song/712071075/do-right-woman-do-right-man",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（1971年 Carry It On 收录）",
+      "language": "en",
+      "notes": "已打开核实完整歌词与词曲作者；此为贝兹较早版本，歌词与1987年版基本一致，标注清楚以免混淆。"
+    }
+  },
+  "recently::Biko": {
+    "album": "Recently",
+    "album_year": 1987,
+    "title": "Biko",
+    "category": "C",
+    "songwriters": [
+      "Peter Gabriel"
+    ],
+    "language": "en/xh",
+    "theme_zh": "悼念1977年死于南非警方拘押的史蒂夫·比科：你可以吹灭蜡烛，却吹不灭火焰。",
+    "interpretation_zh": "Peter Gabriel在新闻里得知黑人意识运动领袖史蒂夫·比科1977年9月死于伊丽莎白港警方拘押后写下此歌，1980年发行。歌词如新闻播报般冷静：天气晴好，一切如常，在619号警务室；副歌反复呼唤他的名字，穿插科萨语葬礼吟唱。贝兹以此收尾全碟，并加入风笛声，与开场的反战歌、中间的曼德拉之歌构成完整的反种族隔离叙事。最后一句是警告：全世界的眼睛都在看着。",
+    "key_line_original": "You can blow out a candle",
+    "key_line_zh": "你可以吹灭一支蜡烛。",
+    "listening_note_zh": "听结尾的风笛与反复呼唤，葬礼感与警告感同时达到顶点。",
+    "sources": [
+      "https://petergabriel.com/video/peter-gabriel-biko/",
+      "https://en.wikipedia.org/wiki/Recently_(album)",
+      "https://www.alanabrahams.com/joanbaez"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·619号警务室",
+        "meaning_zh": "1977年9月，伊丽莎白港天气晴好，一切照常——在619号警务室里，比科死了。冷静的播报语气让暴行更刺耳。"
+      },
+      {
+        "label_zh": "副歌·呼唤名字",
+        "meaning_zh": "副歌反复呼唤“比科”，穿插科萨语吟唱，宣告“那个人死了”——名字被一遍遍念出，不许被抹去。"
+      },
+      {
+        "label_zh": "第二节·红色的梦",
+        "meaning_zh": "歌者夜里无法入睡，只能梦见红色；外面的世界黑白分明，只有一种颜色死了。"
+      },
+      {
+        "label_zh": "第三节·蜡烛与火焰",
+        "meaning_zh": "你可以吹灭一支蜡烛，却吹不灭一场火；火焰一旦燃起，风只会把它吹得更高。"
+      },
+      {
+        "label_zh": "结尾·世界的眼睛",
+        "meaning_zh": "全世界的眼睛都在注视着——这是给种族隔离政权的警告，也是全碟的最后一句话。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Peter Gabriel 官方站，原唱版）",
+      "url": "https://petergabriel.com/video/peter-gabriel-biko/",
+      "provider": "PeterGabriel.com",
+      "version": "Peter Gabriel 原唱版",
+      "language": "en/xh",
+      "notes": "官方页面含完整歌词，已打开核实；歌词与琼版基本一致。"
     }
   }
 };
