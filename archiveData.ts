@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks; live batch 1962-1964: 39 tracks; live batch 1969-1976 (In Italy/From Every Stage): 35 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks; live batch 1962-1964: 39 tracks; live batch 1969-1976 (In Italy/From Every Stage): 35 tracks; special batch 1959/1968: 41 tracks; live/soundtrack batch 1971-1984 (Carry It On/European Tour/Live Europe '83): 38 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1660,6 +1660,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "from-every-stage": "《From Every Stage》是琼·贝兹1976年1月由A&M发行的双张现场专辑，录于1975年7月25日至8月10日的美国巡演，登上Billboard 200第34位。上半部是她一人一琴的独唱，下半部加入电声乐队，Larry Carlton、James Jamerson、Jim Gordon等乐手在列。曲目像一次生涯回顾：民权自由歌开场，科恩、迪伦五首、她自己的《Blessed Are...》与刚发行的《Diamonds & Rust》并置，收尾是灵歌与《Amazing Grace》；其中《Blowin' in the Wind》现场版后来被收入电影《阿甘正传》原声，《Natalya》献给俄国诗人、异见者纳塔利娅·戈尔巴涅夫斯卡娅。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链。",
   "folksingers-round-harvard-square": "《Folksingers 'Round Harvard Square》是琼·贝兹的唱片首秀，却不是她的个人专辑：1959年5月，十八岁的贝兹与哈佛广场的两位民谣朋友——比尔·伍德与泰德·阿列维佐斯——在波士顿一间朋友的地下室录音室里录下这十八首歌，由小厂牌Veritas发行。发行年份各来源不一，有作1959年，也有作1960年初（本站按1959年归档）。全碟分工清楚：贝兹独唱六首，与伍德二重唱三首，伍德与阿列维佐斯各独唱四首，最后三人合唱一首。曲目从谋杀叙事歌、灵歌、船歌唱到法语幽默歌与希腊摇篮曲，正是1950年代末剑桥民谣圈的日常。1963年它曾被未经授权以《The Best of Joan Baez》之名再版，贝兹诉诸法律后撤回。本站处理方式：A类公有领域歌曲给完整中文翻译并注明版本差异；D类待核实歌曲只给中文大意、关键句与经验证的外链，不刊完整原文。",
   "baptism-a-journey-through-our-time": "《Baptism: A Journey Through Our Time》（洗礼：穿越我们时代的旅程）是琼·贝兹1968年6月由 Vanguard 发行的第八张录音室专辑，也是她最特别的一张：没有一首常规的民谣，而是把诗唱出来、念出来。构想来自 Vanguard 创始人之一梅纳德·所罗门，贝兹亲自选诗、编辑，彼得·希克勒（Peter Schickele）作曲并指挥——这是他继《Noël》（1966）、《Joan》（1967）之后第三次与贝兹合作。内页说，这张专辑筹备了近两年，想用诗歌与音乐的结合说出“单靠歌曲已不容易说出的话”：战争的恐怖、痛苦与悲伤，以及回到童年或展望未来以超越当下的梦想。第一面几乎全是战争：惠特曼的战场、《诗经·祈父》士兵的控诉、普列维尔的血、格尔尼卡的孩子、布莱克的伦敦，最后以邓恩“没有人是一座孤岛”收束；第二面从乔伊斯的童年、摇篮曲、日本短歌、叶夫图申科的情诗，走到欧文的祭坛与卡伦的墓志铭，开场特里斯的《威尔士古歌》在结尾重现。诗人横跨两千多年与多个大陆：布莱克、邓恩、惠特曼、乔伊斯、洛尔迦、兰波、卡明斯、欧文、卡伦，还有《诗经》与日本古典短歌。专辑在 Billboard 榜最高第84位。处理方式：公有领域诗作（布莱克、邓恩、惠特曼、欧文、卡明斯、卡伦、乔伊斯小说选段与传统摇篮曲）给完整中文翻译；其余因原诗或英译仍受保护，只给中文大意、关键句与外链。希克勒的配乐另有权利，本站译文只针对诗文本。",
+  "carry-it-on": "《Carry It On》（继续下去）是琼·贝兹1971年由Vanguard唱片（VSD-79313）发行的原声专辑，也是她第一张电影原声专辑，制作人为Christopher Knight。同名纪录片1970年8月26日在纽约上映，记录1969年她与当时的丈夫、反征兵运动领袖大卫·哈里斯（David Harris）在他入狱前几个月的生活：哈里斯因拒绝入伍被判三年（实际服刑约20个月），怀着身孕的琼仍继续夏季巡演。专辑共13轨，把现场演唱与夫妻二人的口述、对话交织在一起——既有《Oh Happy Day》《Hickory Wind》《Joe Hill》《Suzanne》《We Shall Overcome》等歌曲，也有《In Forty Days》《Life Is Sacred》《Idols and Heroes》这样的口述段落。它不像一张整齐的录音室专辑，更像一封从那个动荡年代寄出的家书：歌声之外，你能听见两个人如何在分离临近时，仍然选择把信念继续下去。",
+  "european-tour": "《European Tour》（亦作 Live in Concert: European Tour）是琼·贝兹1980年的现场专辑，由 CBS/Portrait 发行，最初只在欧洲与拉丁美洲发行、未在美国上市；AllMusic 标注其时长约37分49秒。本站采用英国版曲目：共11首，依次为 The Boxer、Don't Cry For Me Argentina、Gracias A La Vida (Here's To Life)、The Rose、Donna Donna、Diamonds & Rust、Jari Ya Hamouda、Cambodia、Soyuz Druzyei (Circle Of Friends)、Here's To You 与 Blowin' In The Wind。不同地区与后来的再版曲目并不一致——例如1997年的 CD 版《Live》以 For Sasha 与 Kinder (Sind So Kleine Haende) 替代了 Donna Donna 与 Jari Ya Hamouda，个别资料还把发行年份记作1981年。这张唱片像一幅1980年欧洲巡演的速写：英语名曲、西班牙语、突尼斯阿拉伯语与俄语歌曲并置，抗议与抒情交替，正是贝兹当时作为“世界公民”歌手的写照。本批只处理其中7首新曲，其余4首已在其他专辑批次中完成。",
+  "live-europe-83": "《Live Europe '83》（副题常作 Children of the Eighties）是琼·贝兹1984年1月发行的现场专辑，素材取自她1983年欧洲巡演的多个场次，由 Gerard Tempesti 制作、Ariola 发行，全长约50分42秒。当时她没有美国唱片合约，专辑未在美国正式发行，加拿大 Gamma 版成为许多美国歌迷买到的进口版；它在法国获白金认证。曲目把迪伦旧作等歌迷熟悉的歌，与她为六十年代之后出生的孩子而写的自创曲《(For the) Children of the Eighties》等新歌并置，显示她开始更新形象。地区版本有别：法国、加拿大、荷兰、葡萄牙、阿根廷、澳大利亚、意大利等版收法语歌《A Tous Les Enfants》与《Prendre Un Enfant》；德国版则以 Udo Lindenberg 的《Wozu sind Kriege da》和 Konstantin Wecker 的《Wenn unsere Brüder kommen》替换这两首。本批只处理其中8首新曲。",
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -29359,5 +29362,1794 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     },
     "lyrics_link": null,
     "uncertainty_zh": null
+  },
+  "carry-it-on::Oh Happy Day": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "category": "D",
+    "full_translation": null,
+    "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以本站只作大意并外链歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。",
+    "key_line_original": "Oh happy day, when Jesus washed my sins away",
+    "key_line_zh": "哦，快乐的日子，耶稣洗去了我的罪",
+    "language": "en",
+    "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "lyrics_link": {
+      "label": "在 Apple Music 查看歌词（The Edwin Hawkins Singers）",
+      "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故外链其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/gb/song/oh-happy-day/1492500492",
+      "version": "The Edwin Hawkins Singers 现代福音版（1969年热门录音）"
+    },
+    "songwriters": [
+      "Edwin Hawkins",
+      "Philip Doddridge"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://www.classical-music.com/articles/o-happy-day-lyrics",
+      "https://music.apple.com/gb/song/oh-happy-day/1492500492"
+    ],
+    "theme_zh": "福音歌：罪被洗净的快乐日子",
+    "title": "Oh Happy Day",
+    "verse_sections": [
+      {
+        "label_zh": "主歌：快乐的日子",
+        "meaning_zh": "反复高唱“哦，快乐的日子”，庆祝耶稣洗去歌者罪孽的那一刻；呼应式的重复本身就是福音歌的喜乐表达。"
+      },
+      {
+        "label_zh": "桥段：学会警醒与祷告",
+        "meaning_zh": "他教导歌者如何警醒、奋斗与祷告，并从此每日喜乐地生活——信仰不只是一次性的感动，而是日常的功课。"
+      },
+      {
+        "label_zh": "呼应段：罪被洗净",
+        "meaning_zh": "领唱与应答交替确认同一件事：耶稣洗去了歌者的罪。这段反复是全曲的情感核心，也是现场听众最容易跟唱的部分。"
+      },
+      {
+        "label_zh": "主歌重现与收束",
+        "meaning_zh": "“快乐的日子”一再回环、层层推高，在现场合唱般的氛围中结束；整首歌靠重复与律动而非叙事打动人。"
+      }
+    ]
+  },
+  "carry-it-on::Carry It On": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "Carry It On",
+    "category": "D",
+    "songwriters": [
+      "Gil Turner"
+    ],
+    "language": "en",
+    "theme_zh": "一首民权运动的坚持之歌：身边有人同行、心里有声音催促、有些话必须说出口——把火炬传下去。",
+    "interpretation_zh": "作者吉尔·特纳（1933—1974）是格林尼治村的民谣歌手、《Broadside》杂志共同编辑，也是第一个演唱迪伦《Blowin' in the Wind》的人。《Carry It On》是他最知名的歌，被视为民权颂歌，朱迪·柯林斯与贝兹都唱过；1970年关于贝兹与哈里斯的纪录片也以此为名。需注意署名出入：本专辑曲目表列“Pete Seeger, Gil Turner”，但纪录片原声专辑、AFI 目录与特纳传记资料均只署特纳一人，西格更可能是演唱者而非作者。本站按特纳一人署名，并在此注明。",
+    "key_line_original": "carry it on",
+    "key_line_zh": "把它传下去，坚持下去。",
+    "listening_note_zh": "听小提琴与踏板钢吉他如何把一首街头合唱的歌带进纳什维尔录音室，副歌的重复本身就是口号。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gil_Turner",
+      "https://catalog.afi.com/Film/20694-CARRY-IT-ON",
+      "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者感到身边有人并肩而行、心里有声音在说话、有一句话必须说出口，于是号召把这份坚持传下去。行动始于内心的催促。"
+      },
+      {
+        "label_zh": "中间段落",
+        "meaning_zh": "歌曲以近乎圣歌的重复推进：无论面对什么阻力，都要继续走、继续说。具体的敌人没有被点名，因为这首歌要适用于每一次抗争。"
+      },
+      {
+        "label_zh": "副歌与结尾",
+        "meaning_zh": "“把它传下去”反复回响，既是给同行者的鼓励，也是给后来者的托付。火炬不属于某一个人，传下去本身就是胜利的一部分。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "carry-it-on::In Forty Days": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这不是一首唱出来的歌，而是琼与大卫·哈里斯的一段口述对话，专辑署名为“Joan & David”，流媒体资料也将其标为口述作品。放在纪录片的语境里听，标题里的“四十天”像一个不断逼近的期限：哈里斯因拒绝征兵即将入狱，三年刑期悬在头顶，而琼怀着孩子仍要继续巡演。两个人谈的与其说是政治口号，不如说是一个小家庭怎样面对被拆散的日常——等待、玩笑、故作轻松，以及明知分别将至仍要把日子过下去的倔强。它让整张专辑的抗议主题落回具体的人身上，听来格外亲近，也格外心酸。",
+    "key_line_original": "In forty days",
+    "key_line_zh": "再过四十天",
+    "language": "English",
+    "listening_note_zh": "请把它当作纪录片里的一幕来听：不必追每个词，先感受两人说话的语气与停顿，再回头看专辑背景，倒计时的压力自然会浮现。",
+    "lyrics_link": null,
+    "songwriters": [
+      "Joan Baez",
+      "David Harris"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Carry_It_On",
+      "https://catalog.afi.com/Film/20694-CARRY-IT-ON",
+      "https://www.deezer.com/en/artist/972",
+      "https://vietnamwarsongproject.com/list/mexican-american-hispanic-songs"
+    ],
+    "theme_zh": "口述段落：入狱倒计时下的夫妻对话与分离",
+    "title": "In Forty Days",
+    "uncertainty_zh": "未找到可信的完整逐字转录页（Shazam、Apple Music、Genius、Musixmatch均未检得本段文本），故不提供外链；以上分段为结合纪录片背景的聆听导读，并非逐句对应，关键句取自标题短语，待日后核对原声转录后再修订。作者琼·贝兹在世、大卫·哈里斯2023年去世，按保守原则列为C类受保护。",
+    "verse_sections": [
+      {
+        "label_zh": "口述开场",
+        "meaning_zh": "琼与大卫以日常对话的口吻进入话题，气氛并不悲壮，反而带着夫妻间的熟稔与幽默；这种平静与即将到来的分离形成对照。"
+      },
+      {
+        "label_zh": "倒计时与处境",
+        "meaning_zh": "对话围绕哈里斯入狱期限临近的处境展开：拒绝征兵的代价不再是抽象的理念，而是具体的日期、刑期和被打断的生活。"
+      },
+      {
+        "label_zh": "分别前的态度",
+        "meaning_zh": "两人没有把自己塑造成悲剧人物，而是以近乎平常的语气谈论接下来要面对的事，显出一种不退让、也不自怜的姿态。"
+      },
+      {
+        "label_zh": "段落收束",
+        "meaning_zh": "段落在日常感中收尾，随后专辑转回歌声；这种剪辑让听众意识到，抗议歌曲背后是真实的人在过真实的日子。"
+      }
+    ]
+  },
+  "carry-it-on::Hickory Wind": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "Hickory Wind",
+    "category": "C",
+    "songwriters": [
+      "Gram Parsons",
+      "Bob Buchanan"
+    ],
+    "language": "en",
+    "theme_zh": "远离故乡的人在异乡城市里，靠想象山核桃风吹过南卡罗来纳松林来慰藉乡愁。",
+    "interpretation_zh": "Gram Parsons与Bob Buchanan 1968年初在从佛罗里达开往洛杉矶的火车上写成此曲，同年由飞鸟乐队收入《Sweetheart of the Rodeo》，成为Parsons的标志作；贝兹次年翻唱，是极早的致敬。歌里南卡罗来纳的高松、童年攀爬的橡树，与远方城市的陌生感对照：年少时什么都有，富贵享乐却填不满，唯有想象山核桃风吹来、唤他回家，才稍感好受。在这张写给即将入狱丈夫的专辑里，“风唤我回家”听来格外切肤。",
+    "key_line_original": "callin' me home, hickory wind",
+    "key_line_zh": "山核桃风啊，唤我回家",
+    "listening_note_zh": "听踏板钢吉他如何模拟风声，贝兹的长音像风穿过松林。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://www.gramparsons.com/index.php?page=lyrics",
+      "https://en.wikipedia.org/wiki/Hickory_Wind",
+      "https://en.wikipedia.org/wiki/David%27s_Album"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "南卡罗来纳有许多高大的松树，他记得童年攀爬过的橡树；如今孤单时，他总假装感受到山核桃风吹过，靠想象把故乡带到身边。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他年少时几乎拥有一切，富贵与享乐应有尽有，却仍不满足；每当山核桃风开始吹、唤他回家，他才觉得好受一些，物质填不满乡愁。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "在遥远的城市里以艰难方式明白麻烦是真的，异乡感无处不在；但山核桃风一吹、唤他回家，他便得到慰藉，风成了与故乡的纽带。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Gram Parsons官方网站）",
+      "url": "https://www.gramparsons.com/index.php?page=lyrics",
+      "provider": "Gram Parsons official site",
+      "version": "Gram Parsons (songwriter)",
+      "language": "en",
+      "notes": "已核：Gram Parsons官方网站歌词页含Hickory Wind全文；为词曲作者版，贝兹版段落大体相同，须标注版本。"
+    }
+  },
+  "carry-it-on::The Last Thing on My Mind": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是汤姆·帕克斯顿1964年首录于《Ramblin' Boy》的代表作，后来被无数歌手翻唱。歌里的人眼看爱人要走，才明白自己疏于照料这段感情：杂草在花园里悄悄长高，歌声在胸口还没出生就死去。他没有指责对方，只一遍遍问“你真的要不告而别吗”，并承认自己本可以爱得更好、从未想过要刻薄待人——那恰恰是他最没想到的事。放在这张关于分离的原声专辑里，它与哈里斯入狱的背景轻轻共振：有些告别不是出于不爱，而是来得太突然，让人来不及好好说再见。琼的演唱克制而清澈，把悔意唱得像一声叹息。",
+    "key_line_original": "that was the last thing on my mind",
+    "key_line_zh": "那是我最没想到的事",
+    "language": "English",
+    "listening_note_zh": "留意副歌每次回来时语气的变化：从挽留、认错到近乎自言自语，像一个人站在门口，话越说越轻。",
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Joan Baez演唱版）",
+      "language": "English",
+      "notes": "已核实该页为本歌完整歌词；同站Woodstock版页面标注歌词由LyricFind授权提供、词曲为Tom Paxton。未检得Shazam/Apple Music的琼·贝兹版歌词页。",
+      "provider": "SonicHits",
+      "url": "https://sonichits.com/video/Joan_Baez/Last_Thing_On_My_MInd",
+      "version": "Joan Baez演唱版（非本专辑现场版次标注）"
+    },
+    "songwriters": [
+      "Tom Paxton"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Carry_It_On",
+      "https://classicsongoftheday.com/the-last-thing-on-my-mind-tom-paxton/",
+      "https://americansongwriter.com/the-last-thing-on-my-mind-tom-paxton-behind-the-song/",
+      "https://sonichits.com/video/Joan_Baez/Last_Thing_On_My_MInd"
+    ],
+    "theme_zh": "离别在即的悔意：我本可以爱得更好",
+    "title": "The Last Thing on My Mind",
+    "uncertainty_zh": "词曲作者汤姆·帕克斯顿1964年首录此歌，作品仍在保护期内，列为C类。外链为琼·贝兹演唱版歌词页，未标注是否为《Carry It On》同一次现场录音，段落顺序以该页为准。",
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "唱者说这是一堂学得太晚的课，感情脆弱得像沙子；转瞬之间，自己的心仿佛被握在对方手里，任其去留。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他问对方是否要不告而别、是否连一点痕迹都不留下；他承认自己本可以爱得更好，也从未想过要刻薄——伤害对方，是他最没想到的事。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "他知道对方有充分的理由离开：被忽视的感情像杂草一样在暗处生长。他只能低声请求：请不要走。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "清晨独自躺在床上，没有了对方，连心里刚要诞生的歌也随之死去；孤单让悔意变得具体而日常。"
+      },
+      {
+        "label_zh": "副歌再现与收尾",
+        "meaning_zh": "副歌反复出现，最后一句被轻轻重复，像挽留无果后只剩下对自己说的话。"
+      }
+    ]
+  },
+  "carry-it-on::Life Is Sacred": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这一轨是大卫·哈里斯的一段口述演讲，专辑只署名“David”。他先平静地说，自己将要在监狱里度过三年，但这其实很小；因为我们生活的社会所做的，远不止把人送进监狱——它让世界各地的人挨饿，制造人类有史以来最可怕的毁灭工具，掠夺整片大地，几乎成了“死亡”本身的同义词。在他看来，问题不只是违不违法，而是有一条更根本的原则被践踏了：每个人的生命就是他本人，人人生来有权活着、行使自己的生命。最后他说，没有退路、没有藏身之处，唯一的出路是亲手去建造我们想看见的世界，哪怕过程痛苦——理由很简单，因为生命是神圣的。",
+    "key_line_original": "the simple reason is that life is sacred",
+    "key_line_zh": "理由很简单：生命是神圣的",
+    "language": "English",
+    "listening_note_zh": "听他说话的节奏：先摆事实、再层层推进，最后落到一句朴素的话上。没有煽情，反而更有力量。",
+    "lyrics_link": {
+      "label": "查看完整英文口述文本（David Harris版）",
+      "language": "English",
+      "notes": "已核实该页为本段口述的完整转录文本；未检得Shazam/Apple Music/Genius/Musixmatch的对应页面，转录个别词句可能与原声略有出入。",
+      "provider": "SonicHits",
+      "url": "https://sonichits.com/video/David_Harris/Life_Is_Sacred",
+      "version": "David Harris口述版"
+    },
+    "songwriters": [
+      "David Harris"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Carry_It_On",
+      "https://sonichits.com/video/David_Harris/Life_Is_Sacred",
+      "https://www.deezer.com/en/artist/972",
+      "https://en.wikipedia.org/wiki/David_Harris_(protestor)"
+    ],
+    "theme_zh": "口述演讲：因为生命是神圣的",
+    "title": "Life Is Sacred",
+    "uncertainty_zh": "作者大卫·哈里斯2023年去世，作品在中国（作者终身加50年）与美国均仍在保护期内，列为C类。分段大意依据外链转录文本，转录准确性未经官方文本核对。",
+    "verse_sections": [
+      {
+        "label_zh": "开头：三年刑期",
+        "meaning_zh": "哈里斯说自己将坐三年牢，但这很小；因为他生活的社会所做的事情，远比把人送进监狱严重得多。"
+      },
+      {
+        "label_zh": "控诉：与死亡同义的社会",
+        "meaning_zh": "他列举这个社会的罪状：让世界各地的人挨饿、拥有最具毁灭性的武器、掠夺与摧残整片土地——它几乎成了死亡本身的同义词。"
+      },
+      {
+        "label_zh": "转折：不只是法律问题",
+        "meaning_zh": "他说，像他这样的人将付出远超三年的代价，不只是因为违反了法律；违法之事成千上万，真正被践踏的是一条更根本的原则。"
+      },
+      {
+        "label_zh": "核心：生命权",
+        "meaning_zh": "他指出，一个人的生命就是这个人本身；每个人生来就有权活着，并行使自己的生命，这是高于一切的权利。"
+      },
+      {
+        "label_zh": "结尾：只能向前建造",
+        "meaning_zh": "他说没有别的方向可走，无处可逃、无处可藏；想看见理想中的世界，只能亲手去建造，哪怕痛苦、哪怕要忍受许多不愉快——因为生命是神圣的。"
+      }
+    ]
+  },
+  "carry-it-on::Joe Hill": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "Joe Hill",
+    "category": "C",
+    "songwriters": [
+      "Alfred Hayes",
+      "Earl Robinson"
+    ],
+    "language": "en",
+    "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
+    "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。",
+    "key_line_original": "I never died, says he",
+    "key_line_zh": "他说：我从未死去。",
+    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
+      "https://www.songofamerica.net/song/joe-hill",
+      "http://www.historylink.org/File/2029"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者梦见乔·希尔活生生站在面前，惊讶地说你已死了十年；乔·希尔回答：我从未死去。梦境与现实的界线被一句话打破。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他提起盐湖城的审判：他们以谋杀罪陷害你。乔·希尔平静地否认死亡，仿佛判决从未真正生效。法庭的判决被梦境推翻。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "叙述者说铜矿老板们枪杀了你；他回答，杀死一个人需要的远不止枪炮。肉体可以被消灭，信念不能。这句话是全歌的信条。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他站在那里微笑着说，他们忘记杀死的东西，后来继续组织工人。他的死反而成了运动的种子。组织工作成为他的复活。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "从圣地亚哥到缅因，每座矿山与工厂里，只要工人在罢工与组织，就能找到乔·希尔；梦境首尾呼应，他仍活着。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/1425153663/joe-hill",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "carry-it-on::I Shall Be Released": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "I Shall Be Released",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "囚徒望见自西向东的光，相信“就在这一两天，我将被释放”——专辑标题即取自此歌副歌。",
+    "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。",
+    "key_line_original": "any day now, I shall be released",
+    "key_line_zh": "就在这一两天，我将被释放。",
+    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/i-shall-be-released/",
+      "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节与副歌",
+        "meaning_zh": "人们说一切都能被替代，却不是所有距离都近；叙述者记得每一个把他送到这里的人的脸。他看见自己的光自西向东照来，相信就在这一两天，他将被释放。"
+      },
+      {
+        "label_zh": "第二节与副歌",
+        "meaning_zh": "人们说人人需要保护、人人终将跌倒；他却发誓看见自己的倒影，在高墙之上的某处。副歌再起，释放的盼望越过墙头，照向墙外。"
+      },
+      {
+        "label_zh": "第三节与副歌",
+        "meaning_zh": "孤独人群中站在他身旁的人发誓自己无辜，整天高喊自己被陷害。叙述者不评判，只再次望见那道光，把个人的冤屈汇入共同的等待。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/i-shall-be-released/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    }
+  },
+  "carry-it-on::Do Right Woman, Do Right Man": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "Do Right Woman, Do Right Man",
+    "category": "C",
+    "songwriters": [
+      "Dan Penn",
+      "Chips Moman"
+    ],
+    "language": "en",
+    "theme_zh": "女人要求对等的尊重：想要一个全天做对事的女人，先做一个整夜做对事的男人。",
+    "interpretation_zh": "Dan Penn与Chips Moman在孟菲斯写成的灵魂乐经典，Aretha Franklin1967年在Muscle Shoals录制、作为单曲B面发行，后来也成乡村热门。歌词把两性关系写成对等契约：女人也是血肉之躯，不是玩物；被理所当然地对待会让意志变弱、诱惑成群。制作人回忆，贝兹是洗澡时哼唱被他听见，才临时决定录下并以清唱开场。她早在1971年就唱过这首歌，1987年重唱，嗓音更沉，理直气壮。",
+    "key_line_original": "A woman's only human",
+    "key_line_zh": "女人也只是凡人。",
+    "listening_note_zh": "听开头的清唱如何一句句立起规矩，再让乐队进来。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://nashvillesongwritersfoundation.com/Site/inductee?entry_id=7759",
+      "https://www.alanabrahams.com/joanbaez",
+      "https://www.shazam.com/song/712071075/do-right-woman-do-right-man"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·不要理所当然",
+        "meaning_zh": "她说：把我放在心上，我便全心爱你，没人能让我做错事；但若把我视为理所当然、让爱无从显现，意志就会变弱，诱惑成群而来。"
+      },
+      {
+        "label_zh": "副歌·对等的契约",
+        "meaning_zh": "女人也只是凡人，不是玩物，是和男人一样的血肉之躯；想要一个全天做对事的女人，你得先做一个整夜做对事的男人。"
+      },
+      {
+        "label_zh": "第二节·尊重",
+        "meaning_zh": "都说这是男人的世界，但她无法从自己身上得到证明；只要两人在一起，就请给她一点尊重。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，琼·贝兹版）",
+      "url": "https://www.shazam.com/song/712071075/do-right-woman-do-right-man",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（1971年 Carry It On 收录）",
+      "language": "en",
+      "notes": "已打开核实完整歌词与词曲作者；此为贝兹较早版本，歌词与1987年版基本一致，标注清楚以免混淆。"
+    }
+  },
+  "carry-it-on::Love Is Just a Four-Letter Word": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "Love Is Just a Four-Letter Word",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "叙述者辗转多年才明白：所谓“爱不过是个四字母词”，陷阱原来都是自己设下的。",
+    "interpretation_zh": "迪伦约在1965年写下此歌，自己从未正式发行、也未公开演唱；1965年纪录片《Dont Look Back》里，贝兹在酒店房间哼唱未完成的片段，说他写完她就录。三年后她真的录了，还发行单曲登上Hot 100第86位。这首歌几乎只靠贝兹活在世上，因此听来格外像两人的私语：她唱的既是迪伦的词，也是她守了多年的约定。",
+    "key_line_original": "traps are only set by me",
+    "key_line_zh": "陷阱原来都是我自己设下的。",
+    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+      "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
+      "https://en.wikipedia.org/wiki/Love_Is_Just_a_Four-Letter_Word"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "仿佛就在昨天，叙述者在吉普赛咖啡馆把心落在身后；朋友的朋友膝上抱着孩子，却谈着最自由的生活，眼里没有苦难。他第一次从她那里听见：爱不过是个四字母词。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "破晓时分，临街橱窗外猫叫不停，他闭口不言，因为经验浅薄、无话可说；她与孩子的父亲说话，以为他没听见，他却听见她说出那句话。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他悄然告别，投入自己的游戏，在一个个无名的生命之间漂流，寻找自己的分身与彻底的消融；找不到任何门时，他以为没有比那句话更荒谬的事了。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他从不懂她对自己的男人说话时的意思，只能从自己出发，如今才明白：本该永恒的圣吻会化作烟雾，命运落在陌生人身上自由远行；陷阱都是自己设的。"
+      },
+      {
+        "label_zh": "贝兹版末段（官方迪伦页未收）",
+        "meaning_zh": "多年后与你并肩、时局倒转，奇怪得令人难以置信；听见“永远”之类的词，船队般的思绪涌过脑海。她无话可说，只能重复听来的那句：爱不过是个四字母词。此段见于贝兹演唱版本，迪伦官方歌词页未收录。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "迪伦官方歌词页（作者版）",
+      "url": "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
+      "provider": "bobdylan.com",
+      "version": "Bob Dylan official song page",
+      "language": "en",
+      "notes": "迪伦官方站歌曲页（作者版歌词），已打开验证；官方文本只有四段，贝兹演唱版本另有末段（见逐段大意），上站时应注明此差异，勿标为贝兹版完整歌词。"
+    }
+  },
+  "carry-it-on::Suzanne": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是伦纳德·科恩最著名的歌之一，最初是1966年发表的诗，后来才谱成歌。原型是蒙特利尔的舞者苏珊·韦达尔，她住在圣劳伦斯河边，常请科恩喝茶、吃橙子，两人沿着港口散步；科恩说他们之间从未有过肉体关系，亲密只存在于想象。歌里因此有一种奇特的张力：苏珊既是真实的女人，又像引路的圣母；中间一段又转向耶稣，把他写成在水上行走的水手。三段最后都落到同一种领悟——你被对方以心灵触碰，于是愿意闭着眼睛跟她走。",
+    "key_line_original": "she's touched your perfect body with her mind",
+    "key_line_zh": "她已用她的心灵，触碰了你完美的身体",
+    "language": "en",
+    "listening_note_zh": "1975年现场版收在专辑上半部，贝兹一人一吉他演唱。科恩原唱的低沉呢喃到了她这里变成清亮而绵长的高音，诗的意象因此更像圣歌。留意她唱到耶稣一段时放慢的速度，以及每段结尾“与她同行、盲目地同行”时声音的收束。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "lyrics_link": {
+      "label": "Joan Baez 版完整英文歌词（外部链接）",
+      "notes": "Shazam 此页为贝兹较早的录音室版本（页面标注1971年），歌词与1975年现场版基本相同，个别措辞略有出入。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/id-id/song/712071079/suzanne",
+      "version": "Joan Baez 版（非本专辑现场版）"
+    },
+    "songwriters": [
+      "Leonard Cohen"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Every_Stage",
+      "https://en.wikipedia.org/wiki/Suzanne_(Leonard_Cohen_song)",
+      "https://americansongwriter.com/behind-the-song-suzanne/",
+      "https://www.shazam.com/id-id/song/712071079/suzanne"
+    ],
+    "theme_zh": "苏珊带你去河边：一段介于爱情、信仰与顿悟之间的相遇，圣与俗在同一首歌里交汇。",
+    "title": "Suzanne",
+    "verse_sections": [
+      {
+        "label_zh": "第一段：河边的苏珊",
+        "meaning_zh": "苏珊带你到她河边的住处，看船只经过，仿佛可以整夜待下去。她有点“疯”，却正因如此你想留在那里；她用来自中国的茶和橙子招待你。"
+      },
+      {
+        "label_zh": "第一段副歌：让河流来回答",
+        "meaning_zh": "当你正想告诉她自己无爱可给，她却让你与她同频，让河流替她回答：你一直是她的爱人。于是你愿意与她同行，哪怕闭着眼睛，也相信她。"
+      },
+      {
+        "label_zh": "第二段：作为水手的耶稣",
+        "meaning_zh": "画面转到耶稣：他是走在水面上的水手，在孤独的木塔上久久瞭望，直到确信只有溺水的人才能看见他。他说众人都要做水手，直到大海使人自由。"
+      },
+      {
+        "label_zh": "第二段副歌：破碎的救主",
+        "meaning_zh": "但耶稣自己早在天开之前就已破碎，被遗弃得近乎凡人，如石头般沉入人的智慧之下。即便如此，你仍愿意与他同行、信任他，因为他以心灵触碰过你。"
+      },
+      {
+        "label_zh": "第三段：牵手走向河流",
+        "meaning_zh": "苏珊再次出现，牵着你的手走向河边。她穿着救世军柜台买来的破衣与羽毛，阳光如蜜洒在港口的圣母像上；她教你在哪里寻找——在垃圾与花丛之间。"
+      },
+      {
+        "label_zh": "结尾：海藻中的英雄",
+        "meaning_zh": "在海藻里有英雄，清晨有孩子，他们为爱探出身子，并将永远如此探身，而苏珊举着镜子。歌在同样的副歌中结束：你知道你会信任她。"
+      }
+    ]
+  },
+  "carry-it-on::Idols and Heroes": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这一轨同样以大卫·哈里斯的口述为主，琼偶尔插话。哈里斯区分了两种公众人物：偶像高高在上，替人们活他们的人生，教人“你永远成不了这样”——比如人们崇拜玛丽莲·梦露，正因为知道自己永远成不了她；英雄则相反，是一个可以亲近的榜样，教人“你也能做到”，是每个人本可以成为的样子。他说，若自己要做英雄，就要让所有人都成为英雄；他已受够走到哪儿都被盯着看。后半段转到现实：上诉结束，他决定不主动投案——若有人要拿走他三年的生命，至少该亲自来接他，亲眼看看他离开的是怀孕的妻子和安稳的生活。理想与代价，在这一轨里紧紧挨在一起。",
+    "key_line_original": "a hero teaches people what they can be",
+    "key_line_zh": "英雄教人看见自己能成为什么",
+    "language": "English",
+    "listening_note_zh": "留意琼那句带笑的插话——沉重话题里的一点夫妻间的幽默，让整段话不至于变成演讲稿，也更像真实的生活。",
+    "lyrics_link": {
+      "label": "查看完整英文口述文本（Joan Baez名义页面）",
+      "language": "English",
+      "notes": "已打开核实：该Shazam页载有本段完整口述文本，页面语言为印地语界面，文本本身为英文。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/hi-in/song/712071085/idols-and-heroes",
+      "version": "Joan Baez《Carry It On》版（以大卫·哈里斯口述为主）"
+    },
+    "songwriters": [
+      "David Harris"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Carry_It_On",
+      "https://www.shazam.com/hi-in/song/712071085/idols-and-heroes",
+      "https://catalog.afi.com/Film/20694-CARRY-IT-ON"
+    ],
+    "theme_zh": "口述段落：偶像让人自卑，英雄让人相信自己也能做到",
+    "title": "Idols and Heroes",
+    "uncertainty_zh": "专辑署名仅作“David”，结合Shazam转录与纪录片背景，口述者为大卫·哈里斯、琼有插话；哈里斯2023年去世，作品仍在保护期内，列为C类。",
+    "verse_sections": [
+      {
+        "label_zh": "开头：两种公众人物",
+        "meaning_zh": "哈里斯说，公众人物大致分两种：偶像与英雄，两者在完全不同的社会里发挥完全不同的作用。"
+      },
+      {
+        "label_zh": "偶像：教人“你成不了”",
+        "meaning_zh": "偶像存在于人群之外，替人们过他们的人生，教人认清自己成不了什么；他以玛丽莲·梦露为例——人们崇拜她，正因为知道自己永远成不了她。"
+      },
+      {
+        "label_zh": "英雄：教人“你也能做到”",
+        "meaning_zh": "英雄则是一个可以亲近的榜样，不是遥不可及的存在，而是每个人本可以成为的样子；他说若自己要做英雄，就要坚持让所有人都成为英雄。"
+      },
+      {
+        "label_zh": "成名的代价",
+        "meaning_zh": "他坦言自己曾害怕出门吃饭，因为一进餐馆所有人都盯着他看；他不想让生活被这样推来搡去，那是一种毁灭性的过程。琼在旁打趣了一句。"
+      },
+      {
+        "label_zh": "结尾：不主动投案",
+        "meaning_zh": "话题转到现实：上诉已结束，他决定不自己走进监狱——若有人要拿走他三年的生命，至少该亲自来逮捕他，亲眼看看他离开的是怀孕的妻子和安稳的生活。"
+      }
+    ]
+  },
+  "carry-it-on::We Shall Overcome": {
+    "album": "Carry It On",
+    "album_year": 1971,
+    "title": "We Shall Overcome",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "Zilphia Horton",
+      "Guy Carawan",
+      "Frank Hamilton",
+      "Pete Seeger"
+    ],
+    "language": "en",
+    "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
+    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。",
+    "key_line_original": "We shall overcome some day",
+    "key_line_zh": "我们终有一天会克服一切。",
+    "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/copyright-struck-down-we-shall-overcome-180964865/",
+      "https://cspd.law.duke.edu/publicdomainday/shrinking/",
+      "https://www.african-american-civil-rights.org/we-shall-overcome/",
+      "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert,_Part_2"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我们终将克服，终有一天会克服；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "我们将手牵手同行，终有一天；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "我们将和平地生活，终有一天；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "我们都将获得自由，终有一天；内心深处我确信，我们终有一天会克服。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "我们不害怕——不是将来，就是今天；内心深处我确信，我们终有一天会克服。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
+      "provider": "Apple Music",
+      "version": "Joan Baez 1963 现场专辑版",
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+    }
+  },
+  "european-tour::The Boxer": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "The Boxer",
+    "category": "C",
+    "songwriters": [
+      "Paul Simon"
+    ],
+    "language": "en",
+    "theme_zh": "离乡青年在纽约的贫困、孤独与羞辱中挣扎，最后化作擂台上不肯倒下的拳手。",
+    "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。",
+    "key_line_original": "but the fighter still remains",
+    "key_line_zh": "但那个拳手依然站着。",
+    "listening_note_zh": "注意贝兹如何处理无词的哼唱段落：它不是装饰，而是叙述者说不下去时剩下的呼吸。",
+    "sources": [
+      "https://www.shazam.com/song/1440945462/the-boxer-live",
+      "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "贫穷的男孩说自己的故事很少有人讲述：他把抵抗的力气耗在空洞的承诺上，渐渐明白人只听自己想听的，其余一概不理。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他少年时离家，在陌生人中间、寂静的车站里战战兢兢，躲向只有穷人才知道的破败街区。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他只求一份工人的工钱，却得不到工作，只在第七大道得到廉价的招徕；他承认，孤独到极处时，自己也在那里寻求过慰藉。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "冬天里他收拾冬衣，渴望回家，逃离纽约寒冬对他的消耗。“回家”在这里既是地名，也是对安稳生活的想象。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "空地上站着一位以打拳为生的拳手，身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam）",
+      "url": "https://www.shazam.com/song/1440945462/the-boxer-live",
+      "provider": "Shazam",
+      "version": "Joan Baez 与 Paul Simon 现场合唱版（非1980年独唱版）",
+      "language": "en",
+      "notes": "歌词文本与本专辑版相同歌曲；演唱版本不同，已如实标注。"
+    }
+  },
+  "european-tour::Don't Cry For Me Argentina": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Don't Cry For Me Argentina",
+    "category": "C",
+    "songwriters": [
+      "Andrew Lloyd Webber",
+      "Tim Rice"
+    ],
+    "language": "en",
+    "theme_zh": "艾薇塔站在阳台上向阿根廷人民发表的宣言：不要为我哭泣，我从未离开你们。",
+    "interpretation_zh": "这是安德鲁·劳埃德·韦伯与蒂姆·赖斯为1976年概念专辑、后来的音乐剧《艾薇塔》写的名曲，借阿根廷第一夫人艾薇塔·庇隆之口说话。赖斯曾说歌词是一串空洞的套话，意在呈现一个权力欲极强的女人如何用情感强度赢得民众：她一边说自己从未离开，一边要求人们不要与她保持距离。贝兹唱它时少了音乐剧的华服，多了民谣歌手的审视——听者既被旋律打动，也能听出宣言背后的表演性。这正是这首歌的张力：真情与操纵难以分开。",
+    "key_line_original": "the truth is I never left you",
+    "key_line_zh": "事实是，我从未离开过你们。",
+    "listening_note_zh": "听贝兹在副歌的克制：她不模仿艾薇塔的煽情，反而让套话自己暴露出空洞与动人并存的一面。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don%27t_Cry_for_Me_Argentina",
+      "https://www.shazam.com/song/1426627664/dont-cry-for-me-argentina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她说这并不容易，你们会觉得奇怪：当她试图解释自己的感受时，仍会像从前那样需要你们的爱。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她回顾自己选择了名声与光芒、放弃了平凡生活，却声称这一切都是为了人民，自由与荣耀不过是装饰。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她请阿根廷不要为她哭泣，宣称自己从未离开；在狂野而疯狂的日子里她守住了承诺，也请人们不要与她保持距离。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她承认自己已不是从前那个女孩，不再指望轻易被理解，只希望人们仍能看见她、听见她，并相信她所说的一切。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam）",
+      "url": "https://www.shazam.com/song/1426627664/dont-cry-for-me-argentina",
+      "provider": "Shazam",
+      "version": "Collabro 演唱版（非贝兹版）",
+      "language": "en",
+      "notes": "未找到贝兹版可信歌词页；此为同一歌曲的其他演唱版，已如实标注。"
+    }
+  },
+  "european-tour::Gracias A La Vida (Here's To Life)": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Gracias A La Vida (Here's To Life)",
+    "category": "B",
+    "songwriters": [
+      "Violeta Parra"
+    ],
+    "language": "es",
+    "theme_zh": "逐一感谢生活赐予的眼睛、耳朵、语言、双脚、心与笑泪，最后把自己的歌汇入众人的歌。",
+    "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。",
+    "key_line_original": "Gracias a la vida que me ha dado tanto",
+    "key_line_zh": "感谢生活，它给了我这么多。",
+    "listening_note_zh": "听每节开头同一句感恩如何层层推进，到结尾由“我”扩大为“我们所有人”。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
+      "https://faroutmagazine.co.uk/joan-baez-theme-song/",
+      "https://www.letras.com/baez-joan/362016/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·眼睛",
+        "meaning_zh": "她感谢生活给了她一双眼睛：睁开时能分辨黑与白，望见高空的星辰，也能在人群中找到所爱之人。观看既是认识世界，也是认出爱人的能力。"
+      },
+      {
+        "label_zh": "第二节·耳朵",
+        "meaning_zh": "她感谢听觉能收纳广阔的声音，从夜里的虫鸣、鸟叫到锤子、涡轮、犬吠与暴雨，最后落到爱人温柔的嗓音。世界先以嘈杂进入，再被亲密的声音安放。"
+      },
+      {
+        "label_zh": "第三节·语言",
+        "meaning_zh": "声音与字母让她能思考、能宣告，能说出母亲、朋友、兄弟这些关系之名；语言像光，照亮她所爱之人灵魂要走的路。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+      },
+      {
+        "label_zh": "第四节·双脚",
+        "meaning_zh": "她感谢疲惫的双脚带她走过城市、水洼、海滩、荒漠、山岭与平原，也走进爱人的房子、街道和院子。人生阅历被写成脚步的累积。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+      },
+      {
+        "label_zh": "第五节·心",
+        "meaning_zh": "心脏在胸中震动，是因为她看见人类智慧的成果，看见善与恶相距多远，也看见爱人清澈眼睛的深处。感受与判断在这里合而为一。短短几句，把全歌的情绪又往深处推了一步。"
+      },
+      {
+        "label_zh": "第六节·笑与泪",
+        "meaning_zh": "生活给了她笑，也给了她哭，使她能分辨幸福与破碎；两者是构成她歌声的两种材料，而她的歌最终与听众、与所有人的歌成为同一首。这一段与前后段落呼应，合起来才是完整的画面。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+      "url": "https://www.letras.com/baez-joan/362016/",
+      "provider": "Letras.com",
+      "version": "Joan Baez 版",
+      "language": "es",
+      "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+    }
+  },
+  "european-tour::The Rose": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "The Rose",
+    "category": "C",
+    "songwriters": [
+      "Amanda McBroom"
+    ],
+    "language": "en",
+    "theme_zh": "爱不是河流、剃刀或饥渴，而是一朵花；你就是它唯一的种子。",
+    "interpretation_zh": "阿曼达·麦克布鲁姆写的歌，因贝特·米德勒主演的同名电影而广为人知。歌词用一连串比喻推进：有人说爱是淹没芦苇的河、让灵魂流血的剃刀、永无止境的饥渴，歌者却说爱是花，而所爱之人是唯一的种子。随后它转向恐惧——怕心碎的人学不会起舞，怕醒来的人不敢冒险，怕死去的灵魂学不会生活。结尾的冬天与种子把全歌收束成一句安慰：看似死寂的严寒之下，春天已经在孕育。贝兹的演唱让这首歌少了励志口号感，更像对脆弱者的低语。",
+    "key_line_original": "I say love, it is a flower",
+    "key_line_zh": "我说，爱是一朵花。",
+    "listening_note_zh": "注意她唱到“种子”时的轻：全歌的力量不在高音，而在把希望说得很小、很具体。",
+    "sources": [
+      "https://www.shazam.com/song/1830514603/the-rose"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "有人说爱是淹没柔弱芦苇的河流，有人说爱是让灵魂流血的剃刀，也有人说爱是永无止境的饥渴。歌者给出自己的答案：爱是一朵花，而你是它唯一的种子。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "怕心碎的心学不会跳舞，怕醒来的梦不敢冒险；不肯被爱的人无法给予，怕死去的灵魂学不会真正生活。恐惧使人错过爱本身。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "当夜晚太孤独、道路太漫长，你以为爱只属于幸运而强壮的人时，请记住：严冬的苦雪之下躺着一粒种子，在阳光的爱里，春天将开成玫瑰。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam）",
+      "url": "https://www.shazam.com/song/1830514603/the-rose",
+      "provider": "Shazam",
+      "version": "Bette Midler 演唱版（非贝兹版）",
+      "language": "en",
+      "notes": "未找到贝兹版可信歌词页；此为最著名的演唱版，已如实标注。"
+    }
+  },
+  "european-tour::Donna Donna": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Donna Donna",
+    "category": "C",
+    "songwriters": [
+      "Sholom Secunda",
+      "Aaron Zeitlin",
+      "Arthur Kevess",
+      "Teddi Schwartz"
+    ],
+    "language": "en",
+    "theme_zh": "被绑上车送往集市的小牛仰望自由飞翔的燕子，农夫却责备它为何没有翅膀。",
+    "interpretation_zh": "此歌源于1940至1941年纽约意第绪语音乐剧，原题与小牛有关，曲作者Sholom Secunda、原词Aaron Zeitlin，1950年代由Arthur Kevess与Teddi Schwartz译成英文，贝兹1960年的演唱使它广为人知。小牛与燕子的对照常被读作受迫害者与自由者的寓言，也有人联系到大屠杀背景，但这种解读的程度学界并无一致结论，宜作为听众的联想而非定论。农夫的责备最残酷：他把受害者的无力说成它自己的过错。副歌里风笑个不停，自然的漠然与人的残忍叠在一起。",
+    "key_line_original": "whoever treasures freedom",
+    "key_line_zh": "凡是珍视自由的人。",
+    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "sources": [
+      "https://music.apple.com/za/song/donna-donna/712143035",
+      "https://www.letras.com/baez-joan/357979/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "一辆开往集市的车上，绑着一头眼神哀伤的小牛；它头顶上方，一只燕子迅捷地划过天空。被束缚者与自由者同框出现，命运的对照在开场便已确立，听众立刻明白小牛将去向何处。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "风放声大笑，笑得竭尽全力，整日不停、半个夏夜不休，随后是反复的“Donna”吟唱。自然并不为小牛悲伤，这种漠然的笑声反衬出弱者的孤单，也让副歌像一句没有答案的叹息。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "农夫呵斥小牛不要抱怨，反问是谁让它生而为牛，又问它为何不像骄傲自由的燕子那样长出翅膀飞翔。这番话把责任推给受害者，暴露了强者对弱者处境的冷漠与傲慢。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "结尾点明寓意：牛犊很容易被绑缚、被宰杀，至死也不知缘由；而凡是珍视自由的人，便像燕子一样学会了飞翔。自由在这里不是天赋，而是一种需要学习与争取的能力。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，琼·贝兹版）",
+      "url": "https://music.apple.com/za/song/donna-donna/712143035",
+      "provider": "Apple Music",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开验证：页面标题为 Donna Donna by Joan Baez，标注 Song with Lyrics，1960年，时长3:12；歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/（已验证标题、演唱者与完整歌词）。"
+    }
+  },
+  "european-tour::Diamonds & Rust": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Diamonds & Rust",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
+    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这首歌本站已在《钻石与铁锈》专辑页完整解读，这里复用同一份中文内容，并补上1975年现场版的听法。",
+    "key_line_original": "we both know what memories can bring",
+    "key_line_zh": "我们都知道，回忆会带来什么",
+    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。 1975年夏巡演的现场版有电声乐队伴奏，离录音室版发行不过数月，唱给台下观众时，旧情故事多了一层当众坦白的意味。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
+      "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371",
+      "https://en.wikipedia.org/wiki/From_Every_Stage"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段",
+        "meaning_zh": "满月之夜，旧情人忽然打来电话。她半开玩笑地把他的声音比作又回来纠缠的幽灵；相隔仿佛光年，她握着听筒，明知回忆一打开，自己就会再次坠落。"
+      },
+      {
+        "label_zh": "第二段",
+        "meaning_zh": "她想起他蓝得像知更鸟蛋的眼睛，也想起他曾取笑她的诗写得差。十年前互赠的小礼物浮上心头，她由此点题：回忆带来的既有钻石般的珍贵，也有铁锈般的腐蚀。"
+      },
+      {
+        "label_zh": "第三段",
+        "meaning_zh": "回望他初登场时，她形容他一出现便像传奇：不修边幅的奇才、漂泊的流浪者。他曾在她怀里停留，她像圣母或贝壳中的少女一样护着他，可那停留终究只是暂时的迷失。"
+      },
+      {
+        "label_zh": "桥段",
+        "meaning_zh": "画面转到华盛顿广场旁简陋旅馆的窗前：落叶、发间的雪、两人呼出的白气交融。她说就自己而言，那一刻幸福得仿佛死在那里也无憾，这是全歌最柔软也最刺痛的定格。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "回到电话里，她反问：你说自己并不怀旧，那请换个词吧——你最擅长用词，也最擅长含糊。她承认自己深爱过，并说若这就是钻石与铁锈，她早已为此付过代价。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "查看完整英文歌词（Shazam）",
+      "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
+      "provider": "Shazam (Apple)",
+      "version": "Joan Baez",
+      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+    }
+  },
+  "european-tour::Jari Ya Hamouda": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Jari Ya Hamouda",
+    "category": "D",
+    "songwriters": [
+      "Ahmed Hamza"
+    ],
+    "language": "ar",
+    "theme_zh": "突尼斯阿拉伯语情歌：歌者呼唤邻居哈穆达，因思念而彻夜难眠。",
+    "interpretation_zh": "这是一首突尼斯歌曲，与突尼斯歌手兼作曲者艾哈迈德·哈姆扎的名字紧密相连，贝兹后来在现场也常唱它，并曾在阿拉伯之春期间把它献给突尼斯人。标题大意是“我的邻居啊，哈穆达”：歌者向母亲诉说，众人都已睡去，自己却因哈穆达点燃的心火而被剥夺睡眠；她第一次见到他，心便藏进了他的名字里。贝兹用阿拉伯语（突尼斯方言）演唱，咬字带着外来者的认真，旋律的回环与呼唤感比字面意思更先抵达听者。把它放在欧洲巡演的现场里，本身就是一种跨越地中海的致意。",
+    "key_line_original": "jari ya hamouda",
+    "key_line_zh": "我的邻居啊，哈穆达。",
+    "listening_note_zh": "不必先懂阿拉伯语：先听呼唤式的重复与尾音的拖长，那是整首歌的情感骨架。",
+    "sources": [
+      "https://www.thenationalnews.com/arts-culture/music/joan-baez-is-still-passionate-about-causes-close-to-her-heart-1.570881",
+      "https://www.livinginrome.net/2012/07/an-intimate-evening-with-joan-baez-at.html",
+      "https://www.setlist.fm/stats/covers/joan-baez-73d62621.html",
+      "https://songmeanings.com/songs/view/3530822107859578566/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "呼唤与失眠（大意）",
+        "meaning_zh": "歌者呼唤邻居哈穆达，向母亲诉说：人们都已安睡，自己却被剥夺了睡眠，因为哈穆达点燃了她心中的火。"
+      },
+      {
+        "label_zh": "思念（大意）",
+        "meaning_zh": "她盼望他来到自己家中，像蜡烛一样照亮她；思念被唱成身体的感受——睡不着、心发烫。"
+      },
+      {
+        "label_zh": "初见（大意）",
+        "meaning_zh": "她回忆第一次见到他时，心便被他占据、把他藏了起来；他的名字对她的心而言无比珍贵。副歌式的呼唤反复回到哈穆达身上。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "作者与年代未能确证：多处资料将此歌归于突尼斯歌手艾哈迈德·哈姆扎（其专辑亦以此歌为名），也有“突尼斯流行/民间歌曲”的说法；词曲的原始作者与创作年份缺乏可靠来源，故按不确定（D）保守处理，不提供全文翻译。未找到可信的阿拉伯语原文歌词页（Shazam 等页面无歌词文本，用户转写拼写不一），故歌词外链留空；上列分段为依据转写文本的大意概括，方言细节可能有出入。"
+  },
+  "european-tour::Cambodia": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Cambodia",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹自创的抗议歌：为柬埔寨（高棉）难民而问——那里难道只有悲伤、没有明天吗？",
+    "interpretation_zh": "这是贝兹自己写的歌，写于红色高棉暴行与柬埔寨难民危机震动世界的年代；她曾亲赴柬埔寨边境、参与人道救援。歌中先是逃亡的母亲与孩子、路边十岁的男孩、母亲怀里死去的婴儿，然后是被迫离开祖先坟墓的人们、边境营地里分娩的母亲与失去一切的老人。副歌反复发问：柬埔寨难道只有悲伤、没有明天？结尾她把矛头转向国际社会的会议、歌曲与大米援助——包括她自己正在唱的这首歌。自我质疑使它不止于同情，而成为对旁观者的追问。",
+    "key_line_original": "is there no tomorrow in Cambodia?",
+    "key_line_zh": "柬埔寨难道没有明天吗？",
+    "listening_note_zh": "听副歌问句的重复：每问一次，答案都更沉默；结尾“再写一首歌”的自嘲尤其值得留意。",
+    "sources": [
+      "http://andrewhidas.com/joan-baez-the-real-deal/",
+      "https://groups.google.com/g/rec.music.folk/c/BI4N4kmWiCg",
+      "https://songstube.net/139277-Joan-Baez-Cambodia-video.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "人们目睹难民衣衫褴褛地逃亡：丛林中的孩子、夜里的母亲、路边十岁的男孩在低语与哭声中听见自己的未来，母亲怀中紧握小佛像的婴儿死去。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "歌者发问：柬埔寨难道只有悲伤？难道没有明天？问句成为全歌的轴心。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "人们离开千年祖先的坟墓与仅有的家当。歌者问：经历过轰炸、饥荒与洪水都不曾离开的你们，为何如今必须走？河流是否已被血填满而失去用处？"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "听说一到五岁的孩子所剩无几，丛林的叶子救不了他们；一些大米送了进来，医生在门外等待。歌者说：我们会设法喂养你们、走向你们，高棉的人民。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "边境营地里，母亲分娩、孤儿起舞；一位老人掩面而泣——他本不该哭，却在人生秋天失去了儿女、家与妻子。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "再开一次会议、再写一首歌、再送一吨大米，祈祷它到达该去的地方； 彼此敌对的武装团伙似乎是仅有的选择，恋人与孩子困在交火与铁丝网中。歌者仍说：我们会设法喂养你们、向你们表明心意。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "未找到可信的完整歌词页（官方/Shazam/Apple/Genius/Musixmatch 均无此曲歌词页；仅有非官方转写站，且其自述转写不具权威性），故歌词外链留空，不以不可靠转写冒充原文。"
+  },
+  "european-tour::Soyuz Druzyei (Circle Of Friends)": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Soyuz Druzyei (Circle Of Friends)",
+    "category": "C",
+    "songwriters": [
+      "Bulat Okudzhava"
+    ],
+    "language": "ru",
+    "theme_zh": "俄语“朋友联盟”：让我们手拉手，朋友们，以免一个个孤独地消失。",
+    "interpretation_zh": "这是苏联诗人、吟游歌手布拉特·奥库贾瓦的俄语歌《Союз друзей》（朋友联盟），写于苏共二十大之后的年代，献给志同道合的一代人。1978年贝兹原计划赴列宁格勒演出时，有人替她找了这首歌让她用俄语唱；行程虽被取消，歌却留在了她的曲目里。歌词的副歌是全歌的心脏：让我们手拉手，朋友们，以免一个个消失。敌人、虚假的真理、疯狂的苏丹与流放的威胁都在歌中出现，但回应始终不是口号，而是握紧彼此的手。贝兹的俄语演唱让这首“厨房歌曲”走上了欧洲舞台。",
+    "key_line_original": "Возьмёмся за руки, друзья",
+    "key_line_zh": "让我们手拉手吧，朋友们。",
+    "listening_note_zh": "听副歌的重复如何像一圈人逐个加入：这首歌的形式本身就是它的主题。",
+    "sources": [
+      "http://www.columbia.edu/cu/creative/epub/harriman/2018/fall/New_Waters.pdf",
+      "https://lyricstranslate.com/ru/bulat-okudzhava-soyuz-druzey-lyrics",
+      "https://en.wikipedia.org/wiki/Bulat_Okudzhava"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "谁若向我们的联盟举剑，就该受最重的惩罚；歌者说，自己连一把破吉他都不愿为他的性命付出。这个时代渴望在我们的链条上找到裂口——所以让我们手拉手，以免一个个消失。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "在完全陌生的宴席与靠不住的真理中间，不等夸奖，我们先把自己洁白的羽毛梳理干净。当疯狂的苏丹许诺把我们送往流放地时，更要手拉手——真的，手拉手。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "等到分赃的时刻，黑面包不会诱惑我们，天堂也不会为我们降临；但奥菲莉娅会记起我们所有人。在离散的时刻敲响之前，让我们手拉手。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（LyricsTranslate）",
+      "url": "https://lyricstranslate.com/ru/bulat-okudzhava-soyuz-druzey-lyrics",
+      "provider": "LyricsTranslate",
+      "version": "布拉特·奥库贾瓦原唱俄语版（非贝兹版）",
+      "language": "ru",
+      "notes": "Shazam/Apple 等未找到此曲俄语歌词页；此页为原作者版本的俄语原文，已如实标注。"
+    }
+  },
+  "european-tour::Here's To You": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Here's To You",
+    "category": "C",
+    "songwriters": [
+      "Ennio Morricone",
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "献给萨科与万泽蒂的四行歌：愿你们永远安息在我们心中，那痛苦是你们的胜利。",
+    "interpretation_zh": "1971年意大利电影《萨科与万泽蒂》的主题歌，恩尼奥·莫里康内作曲、贝兹作词并演唱。尼古拉·萨科与巴托洛梅奥·万泽蒂是意大利移民、无政府主义者，1927年在美国被判死刑，普遍被认为死于偏见与不公。整首歌只有四行英文歌词，反复吟唱：向你们致敬，尼古拉与巴特；愿你们永远安息在我们心中；最后的时刻属于你们；那痛苦是你们的胜利。最后一句源自万泽蒂临刑前的话。注意：歌词是英文的，意大利的是电影与两位主人公的来历。它后来成为世界各地抗议现场的自由颂歌。",
+    "key_line_original": "that agony is your triumph",
+    "key_line_zh": "那痛苦，就是你们的胜利。",
+    "listening_note_zh": "听重复如何把四行字唱成仪式：每重复一遍，悼念就更像宣誓。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Here%27s_to_You_(song)",
+      "https://www.shazam.com/song/714387687/heres-to-you"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "全曲（四行反复）",
+        "meaning_zh": "歌者向尼古拉与巴特致敬，请他们永远安息在人们心中；说最后的时刻属于他们，而他们所受的痛苦正是他们的胜利。全曲即此四行不断重复，如悼词，也如口号。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam）",
+      "url": "https://www.shazam.com/song/714387687/heres-to-you",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（收录于 Rare, Live & Classic）",
+      "language": "en",
+      "notes": "与本专辑为同一歌曲的贝兹演唱版；歌词仅四行反复。"
+    }
+  },
+  "european-tour::Blowin' In The Wind": {
+    "album": "European Tour",
+    "album_year": 1980,
+    "title": "Blowin' In The Wind",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "一连串关于自由、战争与冷漠的提问，答案仿佛就在风中飘荡。",
+    "interpretation_zh": "迪伦1962年写下这首歌时年仅二十一岁。它不给结论，只把问题一个个抛向听众：一个人要走多少路才算成人，炮弹要飞多少次才会被永远禁止，人们要装作看不见多久。所谓答案在风中，既可以理解为答案无处不在、显而易见，也可以理解为它飘忽难握、至今未被抓住。正是这种开放性，让它成为1960年代民权与反战运动的共同语言，也让每一代听众都觉得这些问题是在问自己。",
+    "key_line_original": "The answer is blowin' in the wind",
+    "key_line_zh": "答案就在风中飘荡。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "sources": [
+      "https://www.bobdylan.com/songs/blowin-wind/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段：成人、和平与炮火",
+        "meaning_zh": "从一个人走过的路、白鸽飞越的海，问到炮弹何时被永远禁止，问题由成长扩展到战争；副歌说答案在风中。"
+      },
+      {
+        "label_zh": "第二段：自由与装作看不见",
+        "meaning_zh": "山能存在多少年才被冲入海，有些人要存在多少年才被允许自由，人又能多少次转过头假装没看见。"
+      },
+      {
+        "label_zh": "第三段：抬头、倾听与死亡",
+        "meaning_zh": "人要多少次抬头才能看见天空，要有几双耳朵才能听见哭声，又要死多少人，才明白死者已经太多。"
+      },
+      {
+        "label_zh": "副歌：答案在风中",
+        "meaning_zh": "每段之后重复的副歌不提供具体方案，而是把责任交还给听众：答案也许就在身边，只是没人愿意抓住。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（外部链接）",
+      "url": "https://www.bobdylan.com/songs/blowin-wind/",
+      "provider": "Bob Dylan 官方网站",
+      "version": "Bob Dylan 原作者版官方歌词页",
+      "notes": "迪伦官网刊载的权威文本，页脚标注1962年版权；贝兹现场演唱的段落顺序可能与官网文本略有出入。"
+    }
+  },
+  "live-europe-83::Farewell Angelina": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "title": "Farewell Angelina",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
+    "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。",
+    "key_line_original": "the sky is on fire and I must go",
+    "key_line_zh": "天空燃着火，我必须走了。",
+    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "sources": [
+      "https://www.bobdylan.com/songs/farewell-angelina/",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+      "https://www.shazam.com/song/1791831350/farewell-angelina"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "开场便是一幅失序的图景：象征秩序的钟声被夺走，乐声迟缓，天空仿佛燃烧。叙述者没有解释缘由，只说自己必须追随那声音、必须离去，告别从一开始就带着被迫感。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他劝对方不要愤怒或责怪，也无须证明什么；海边一张空桌已经说明关系与生活的空缺。天空在颤抖，他的离开不是惩罚谁，而是承认局面无法挽回。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "纸牌里的王后与侍从离场，大批流浪者穿过守卫，曾经热闹的位置换了主人。世界像一局被打乱的牌，他说不久后再见，却更像给告别留一句体面的空话。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "斜眼海盗在阳光下开枪取乐，邻居还为每一声枪响喝彩。暴力被当成娱乐，天空也随之变色；他意识到再停留只会更危险，必须尽快脱身。"
+      },
+      {
+        "label_zh": "第五节",
+        "meaning_zh": "怪兽与小精灵在屋顶跳着旧式探戈，化妆师替死者合上眼睛，以免场面难堪。荒诞与死亡被粉饰成表演，天空也像感到羞耻，他只能赶快离开这场闹剧。"
+      },
+      {
+        "label_zh": "第六节",
+        "meaning_zh": "最后枪声、投石与绑在时钟上的炸弹一起出现，时间本身也被武器化。他任人给他安任何名字，只求去一个安静的地方；天空已经爆发，告别至此再无回旋。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/farewell-angelina/",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+    }
+  },
+  "live-europe-83::Warriors of the Sun": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "title": "Warriors of the Sun",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "非暴力行动者以太阳战士自况，在核威胁与生态危机中仍选择照护世界。",
+    "interpretation_zh": "此歌早先出现在现场专辑《Live Europe '83》，到本碟歌词有所改写，日后与该现场版重复时可复用本条但须注意版本差异。Baez 受马丁·路德·金演讲启发，把抗争写成喂饱饥者、照料病人、扶持疲弱者的日常行动；雷鬼节奏让沉重主题带上行进的暖意。歌中孟菲斯的黑天使指金，鲸与绿色和平一段则把和平扩展到生态。它与开场曲构成一对：一个哀悼死者，一个召唤生者继续行动。",
+    "key_line_original": "We are the Warriors of the Sun",
+    "key_line_zh": "我们是太阳的战士",
+    "listening_note_zh": "雷鬼律动与和声把宣言唱成集体合唱；与《China》连听，是从哀悼转向行动。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/Live_Europe_'83",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "主题一：自报家门",
+        "meaning_zh": "歌者与同伴自称太阳的战士，承认这条路近乎疯狂、也许是最后一程，仍不退场。"
+      },
+      {
+        "label_zh": "主题二：核火警告",
+        "meaning_zh": "若世人忽视警告、任战火再临，八十年代的孩子可能化为灰烬而非长大成人。"
+      },
+      {
+        "label_zh": "主题三：照护即战斗",
+        "meaning_zh": "他们会在饥饿、疾病与黑夜最深时出现，搀扶无助、绝望与疲惫的人。"
+      },
+      {
+        "label_zh": "主题四：金的榜样",
+        "meaning_zh": "孟菲斯的黑天使曾以真理行走、登上山巅，教人问我能为你做什么。"
+      },
+      {
+        "label_zh": "主题五：海的战士",
+        "meaning_zh": "鲸比人更懂海洋，人却在陆地上杀戮一切；有些人因此成为守护海洋的绿色和平战士。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Warriors of the Sun》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "live-europe-83::A Hard Rain's A-Gonna Fall": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "title": "A Hard Rain's A-Gonna Fall",
+    "category": "C",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "language": "en",
+    "theme_zh": "蓝眼睛的儿子走遍雾山、死海与墓园，带回关于暴力、饥饿与谎言的见闻，并誓言在暴雨来临前把一切说出来。",
+    "interpretation_zh": "迪伦1962年写下这首歌，常被与古巴导弹危机及核战阴影联系起来，但歌词的野心远不止于时事：它借用传统民谣《Lord Randall》的问答形式，把整个时代的苦难装进五轮追问。贝兹1965年的版本长达七分半钟，是全碟的压轴与高峰；电吉他与低音提琴衬托下，她以近乎圣歌的平稳唱出末日图景，不煽情、不退缩。最后一节从见证转为行动——回去、讲述、歌唱——也正是贝兹本人一生的写照。",
+    "key_line_original": "it's a hard rain's a-gonna fall",
+    "key_line_zh": "一场暴雨即将落下。",
+    "listening_note_zh": "听五轮问答的累积感：每轮副歌回来时，分量都比上一轮更重。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "sources": [
+      "https://www.bobdylan.com/songs/hard-rains-gonna-fall",
+      "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+      "https://www.qobuz.com/us-en/album/farewell-angelina-joan-baez/0015707970150"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：去过哪里",
+        "meaning_zh": "母亲般的声音追问蓝眼睛的儿子去过哪里；他说自己跌跌撞撞走过雾气弥漫的群山、弯曲的公路、悲伤的森林与死寂的海洋，甚至深入墓园之口。旅程一开始就带着死亡气息。"
+      },
+      {
+        "label_zh": "第二节：看见什么",
+        "meaning_zh": "他看见被野狼围困的新生儿、无人行走的钻石公路、滴血的黑枝、锤子流血的人们、被水淹没的白梯、舌头断裂的言说者，以及孩童手中的枪与利剑。所见皆是暴力与失语。"
+      },
+      {
+        "label_zh": "第三节：听见什么",
+        "meaning_zh": "他听见雷声警告、能淹没世界的巨浪、鼓手燃烧的双手、无人倾听的低语、挨饿者与大笑者、死在沟渠里的诗人，以及小丑在巷中哭泣。世界在喧嚣中彼此隔绝。"
+      },
+      {
+        "label_zh": "第四节：遇见谁",
+        "meaning_zh": "他遇见死马旁的孩子、遛黑狗的白人、身体燃烧的女子、递给他彩虹的女孩、为爱受伤的人与满怀仇恨的人。苦难与微光并存，彩虹是全歌少有的希望象征。"
+      },
+      {
+        "label_zh": "第五节：将要做什么",
+        "meaning_zh": "他说要在暴雨落下前回去，走进最深的黑森林，那里人很多却双手空空，毒药污染水源，家园与监狱相连。他要把所见所闻讲述、思考、说出并歌唱，直到沉入海洋为止。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+      "url": "https://www.bobdylan.com/songs/hard-rains-gonna-fall",
+      "provider": "Bob Dylan official site",
+      "version": "Bob Dylan (songwriter)",
+      "language": "en",
+      "notes": "已打开验证：官方站页面标题为 A Hard Rain's A-Gonna Fall，载完整英文歌词及版权行。"
+    }
+  },
+  "live-europe-83::Lady Di and I": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是贝兹的自创曲。叙述者是个十九岁、无拘无束的姑娘，恋人蓬头垢面、抱着如流星雨般的花闯进她的生活；她却忽然想起阳台上戴着长头纱的戴安娜——那是“本世纪最后的幻想”。她猜想王妃也许宁愿要这样自由的爱人，也不要威尔士亲王、珠宝与王冠；戴安娜和她一样是八十年代的孩子，却永远不能看摇滚演出、纹心形纹身、穿T恤逛街或在日落时骑哈雷。歌里既有同情，也带锋芒：王妃眼里有泪，还要为北爱尔兰的冲突分担责备。结尾叙述者穿着牛仔裤宣称：无论这意味着什么，我才是女王。自由而非头衔，才是真正的尊贵。",
+    "key_line_original": "She's a child of the eighties just like you and I",
+    "key_line_zh": "她和你我一样，都是八十年代的孩子",
+    "language": "en",
+    "listening_note_zh": "注意叙述者口吻在调皮与怜悯之间转换；“阳台”意象前后呼应，第二次出现时幻想已被点破为谎言。",
+    "lyrics_link": {
+      "label": "英文原文（Grateful Dead 官网 Joan Baez 歌词页）",
+      "language": "en",
+      "notes": "未找到 Shazam/Genius 的本曲单页；此为乐队官网歌词页，需在页内查找 Lady Di and I，个别词与现场版或有出入。",
+      "provider": "dead.net",
+      "url": "https://www.dead.net/lyricsby/Joan%20Baez",
+      "version": "Joan Baez 原创歌词汇总页，含本曲"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783",
+      "https://www.dead.net/lyricsby/Joan%20Baez"
+    ],
+    "theme_zh": "自由恋爱的少女与被王室礼仪困住的戴安娜王妃对照",
+    "title": "Lady Di and I",
+    "verse_sections": [
+      {
+        "label_zh": "开头·恋人闯入",
+        "meaning_zh": "午后被吻醒，管家凭车声就知道恋人到了，在旋转楼梯旁等候；他不修边幅、疯狂又野性，抱来的花像流星雨，把她当女王般宠爱。"
+      },
+      {
+        "label_zh": "转折·想起戴安娜",
+        "meaning_zh": "这让她想起最近看到的戴安娜的眼神：站在阳台上，长头纱承载着本世纪最后的幻想；她也许宁愿选择自由的爱人，而非亲王与王冠。"
+      },
+      {
+        "label_zh": "对照·她永不能做的事",
+        "meaning_zh": "剪玫瑰时她问：戴安娜怎么办？她同是八十年代的孩子，却不能看摇滚演出、纹身、穿T恤逛街、在黄昏骑摩托。"
+      },
+      {
+        "label_zh": "回望·自己的爱情",
+        "meaning_zh": "她与恋人一起做音乐、走野路子，把名牌衣物和捧花丢在一边，趁父母不在北上、扬帆出海，享受王妃无缘的自由。"
+      },
+      {
+        "label_zh": "结尾·我才是女王",
+        "meaning_zh": "她追问亲王是否真爱王妃、公众之吻是否太仓促，并为冲突中的年轻人惋惜；最后向王妃致意，穿着牛仔裤的自己才是女王。"
+      }
+    ]
+  },
+  "live-europe-83::A Tous Les Enfants": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "D",
+    "full_translation": null,
+    "interpretation_zh": "歌词出自法国作家鲍里斯·维昂（1920—1959）的诗，音乐由 Claude Vence 在维昂身后谱写，贝兹以法语演唱。诗人要为那些背着背包、在雾蒙蒙的四月清晨出发、垂着眼睛哭泣的孩子立一座纪念碑——不用石头、混凝土或会变绿的青铜，而用他们的痛苦、恐惧与惊愕筑成。芳香的世界、笑声与蓝鸟，忽然被枪声划破，新世界在一具将倒下的身体上长出血迹。随后语气陡转：对那些躲在办公桌后计算战争收益、数着钱币的富人，诗人要立另一座“相称”的碑，用鞭子、拳脚和羞耻的印记。这是悼念，也是控诉。",
+    "key_line_original": "Je voudrais faire un monument",
+    "key_line_zh": "我想立一座纪念碑",
+    "language": "fr",
+    "listening_note_zh": "前半温柔悼念、后半怒斥，同一“纪念碑”意象的反转是全曲核心；法语版仅见于非德国版曲目表。",
+    "lyrics_link": {
+      "label": "法文原文（Shazam，Catherine Sauvage 版）",
+      "language": "fr",
+      "notes": "未找到贝兹版的可靠单页歌词，故链接同词曲的另一演唱版；个别段落取舍或与贝兹现场版不同。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/291857930/c3a0-tous-les-enfants",
+      "version": "Catherine Sauvage 演唱版，同为维昂词、Vence 曲"
+    },
+    "songwriters": [
+      "Boris Vian",
+      "Claude Vence"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783",
+      "https://www.shazam.com/song/291857930/c3a0-tous-les-enfants",
+      "https://fr.wikipedia.org/wiki/Liste_des_chansons_de_Boris_Vian_avec_interpr%C3%A8tes"
+    ],
+    "theme_zh": "为被战争夺走的孩子立一座非石头的纪念碑，并怒斥发动战争者",
+    "title": "A Tous Les Enfants",
+    "uncertainty_zh": "维昂1959年逝世，词在中国（作者终身加50年）可能已过期，但在法国（终身加70年）尚未；曲作者 Claude Vence 生卒与乐谱版权（有1981年版权标注）未核实，故保守列D类，不作全文翻译。",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·为出发的孩子",
+        "meaning_zh": "为所有背着背包、在雾气弥漫的四月清晨离去的孩子，为所有垂目哭泣、背负忧伤的孩子，诗人想立一座纪念碑。"
+      },
+      {
+        "label_zh": "第二节·不用石头",
+        "meaning_zh": "不用石头、混凝土，也不用会被时间啃蚀变绿的青铜；这座碑由孩子们的痛苦、恐惧和惊愕本身构成。"
+      },
+      {
+        "label_zh": "第三节·被枪声划破的世界",
+        "meaning_zh": "世界本芬芳，充满笑声与蓝鸟，却骤然被一枪划伤；所谓新世界，是在一具即将倒下的身体上扩大的血迹。"
+      },
+      {
+        "label_zh": "第四节·另一座碑",
+        "meaning_zh": "对躲在桌后、算计战争收益、数着钱币的富人，诗人要立相称的碑：以鞭打、拳脚和贴在他们脸上的羞耻与泥污为记。"
+      }
+    ]
+  },
+  "live-europe-83::Prendre Un Enfant": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是法国歌手 Yves Duteil 词曲的代表作，1977年收入专辑、1978年发行单曲，后被选为二十世纪最美法语歌之一；贝兹在非德国版中用法语演唱。全歌只有三段，意象极简：牵孩子的手带他走向明天，给他的脚步以信心，把他当国王般珍重，抱他在怀里第一次为他擦干眼泪；牵他的心，轻轻抚慰他的不幸，不言语、不羞怯，抱紧他时自己也喜极而泣；再牵他的手为他唱歌哄他入睡，以爱接纳他本来的样子，陪他走过许多年，忽然在路的尽头发现——他已成了自己的孩子。温柔里藏着收养与陪伴的深意。",
+    "key_line_original": "Prendre un enfant par la main",
+    "key_line_zh": "牵起一个孩子的手",
+    "language": "fr",
+    "listening_note_zh": "三段分别以“手—心—手”推进，结尾一句点题；贝兹的清唱式处理让法语的柔和元音格外突出。",
+    "lyrics_link": {
+      "label": "法文原文（Shazam，Yves Duteil 原唱版）",
+      "language": "fr",
+      "notes": "贝兹为翻唱同一法语文本；链接为词曲作者本人的版本。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/278379298/prendre-un-enfant",
+      "version": "Yves Duteil 原唱版"
+    },
+    "songwriters": [
+      "Yves Duteil"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prendre_un_enfant",
+      "https://www.shazam.com/song/278379298/prendre-un-enfant",
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783"
+    ],
+    "theme_zh": "牵着孩子的手，陪他走向明天",
+    "title": "Prendre Un Enfant",
+    "verse_sections": [
+      {
+        "label_zh": "第一段·牵手走向明天",
+        "meaning_zh": "牵孩子的手带他走向明天，让他的步伐有信心；把他当国王，抱他在怀中，第一次忍着喜悦为他擦干眼泪。"
+      },
+      {
+        "label_zh": "第二段·牵他的心",
+        "meaning_zh": "牵孩子的心来抚慰他的不幸，轻轻地、不说话、毫不羞怯；抱他在胸前，这一次轮到自己喜极而泣，把他紧拥入怀。"
+      },
+      {
+        "label_zh": "第三段·陪他长大",
+        "meaning_zh": "牵他的手为他唱歌，让他在黄昏安睡；以爱接纳他本来的模样、安慰他的忧伤，陪他生活许多年，忽然望向路的尽头，把他当作自己的孩子。"
+      }
+    ]
+  },
+  "live-europe-83::(For the) Children of the Eighties": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "贝兹的自创曲，也是专辑副题的来源，写给六十年代之后出生、正在长大的孩子。她借这一代人的口吻自述：我们像莲花一样柔嫩，又比石头还坚硬，天真的年代已留在花园里；我们喜欢六十年代的音乐——滚石、披头士、大门乐队，知道花童、伍德斯托克与战争，却越来越难被欺骗。迪伦、亨德里克斯、贾尼斯·乔普林是他们继承的神话与伤痕。皮夹克、单只金耳环、迪斯科、药物与紫色迷雾描绘了八十年代青年的日常，但歌的落点并不颓废：他们见多识广、聪慧清醒，是要为更美好的世界而来的“金童玉女”。",
+    "key_line_original": "We're tender as a lotus, tougher than a stone",
+    "key_line_zh": "我们柔嫩如莲花，又坚硬胜过石头",
+    "language": "en",
+    "listening_note_zh": "副歌每段后重复“我们是八十年代的孩子，瞧我们长大了”，现场版带乐队推进感，与贝兹六十年代的独唱形象形成对照。",
+    "lyrics_link": {
+      "label": "英文原文（Grateful Dead 官网 Joan Baez 歌词页）",
+      "language": "en",
+      "notes": "未找到 Shazam/Genius 的本曲单页；需在页内查找 Children of the Eighties，段落顺序或与现场版略有差异。",
+      "provider": "dead.net",
+      "url": "https://www.dead.net/lyricsby/Joan%20Baez",
+      "version": "Joan Baez 原创歌词汇总页，含本曲"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783",
+      "https://www.dead.net/lyricsby/Joan%20Baez",
+      "https://www.smithsonianmag.com/arts-culture/before-beyonce-taylor-swift-ran-world-joan-baez-180983893/"
+    ],
+    "theme_zh": "八十年代一代人在六十年代的影子下长大",
+    "title": "(For the) Children of the Eighties",
+    "verse_sections": [
+      {
+        "label_zh": "第一段·继承六十年代",
+        "meaning_zh": "自称八十年代的孩子已经长大，柔嫩而坚硬；他们爱六十年代的摇滚与花童、伍德斯托克和战争的记忆，却不再容易受骗，也清楚偶像们的信仰与自我毁灭。"
+      },
+      {
+        "label_zh": "第二段·八十年代的日常",
+        "meaning_zh": "皮夹克与单只金耳环、迪斯科与震耳的摇滚演出、各种药物让头脑发懵；他们向往沉浸在迷幻的紫雾中，把摇滚当作灵魂的救赎。"
+      },
+      {
+        "label_zh": "第三段·清醒的下一代",
+        "meaning_zh": "她反问长辈可曾真正看进他们的眼睛：他们消息灵通、聪慧明理，是为更美好的世界而来的金色男孩与女孩。"
+      }
+    ]
+  },
+  "live-europe-83::The Love Inside": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "此曲由 Bee Gees 的 Barry Gibb 创作，1978年前后写成，最为人知的是芭芭拉·史翠珊1980年专辑《Guilty》中的版本，贝兹在欧洲现场把它唱成一首克制的告别歌。叙述者承认“再见”已经说出口，眼泪怎么流也改变不了结束，心从此独居；她可以假装对方仍需要她，但那团曾经燃烧的火、一起远航的梦都已过去。全歌的枢纽是副歌的劝诫：要把内心的爱分出一点，而不是全部攫取、眼看对方坠落。年轻时相爱容易，难的是给予与索取的平衡；即便失去对方一生的陪伴，她仍选择不把破碎的心拆散。",
+    "key_line_original": "Gotta give a little of the love inside",
+    "key_line_zh": "要把内心的爱，分出一点来",
+    "language": "en",
+    "listening_note_zh": "与史翠珊华丽的录音室版相比，贝兹的现场版更朴素，副歌的重复像自我说服，越唱越轻。",
+    "lyrics_link": {
+      "label": "英文原文（Shazam，Barbra Streisand 版）",
+      "language": "en",
+      "notes": "未找到贝兹版单页；链接为最知名的史翠珊版，文本相同，贝兹现场或有段落取舍。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/zh-cn/song/185861330/the-love-inside",
+      "version": "Barbra Streisand《Guilty》版，Barry Gibb 词曲"
+    },
+    "songwriters": [
+      "Barry Gibb"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783",
+      "https://www.shazam.com/zh-cn/song/185861330/the-love-inside",
+      "https://www.barbra-archives.info/guilty-1980-barry-gibb-album"
+    ],
+    "theme_zh": "告别之际，仍要把内心的爱分给对方一点",
+    "title": "The Love Inside",
+    "uncertainty_zh": "专辑曲目表与《Guilty》均只署 Barry Gibb；个别 demo 资料把 Gibb 兄弟一并列名，本批从专辑署名。",
+    "verse_sections": [
+      {
+        "label_zh": "第一段·说出再见",
+        "meaning_zh": "话已说到告别，眼泪如何流都无济于事，一切结束，心将独居；她可以假装对方仍需要她，但已无法把这段关系带回家。"
+      },
+      {
+        "label_zh": "副歌·分出一点爱",
+        "meaning_zh": "曾经燃烧的火、一起乘风远航的梦都已远去；她提醒自己要把内心的爱分出一点，而不是全部拿走、眼看对方坠落。"
+      },
+      {
+        "label_zh": "第二段·年轻的爱",
+        "meaning_zh": "两人曾彼此相爱、一起演完这场戏，年轻时爱很容易；但世界在眼前消退成昨天，她将永远失去对方，只剩空壳面对明天与忧伤。"
+      },
+      {
+        "label_zh": "结尾·反复的劝诫",
+        "meaning_zh": "副歌反复出现“内心的爱”，像告别后仍不肯熄灭的余烬：不拆散破碎的心，是她最后的体面。"
+      }
+    ]
+  },
+  "live-europe-83::Me And Bobby McGee": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "Kris Kristofferson 与 Fred Foster 合写的经典，1969年 Roger Miller 首录，Janis Joplin 1971年版使它家喻户晓；贝兹沿用 Joplin 把 Bobby 写成男性恋人的唱法。叙述者在巴吞鲁日身无分文，Bobby 拦下卡车带两人去新奥尔良，吹口琴、唱蓝调、握手唱完司机懂的每首歌。从肯塔基煤矿到加州阳光，Bobby 分享她灵魂的秘密、为她挡寒；但在萨利纳斯附近，她放他去寻自己的家。副歌点题：自由不过是“一无所有可失去”的别名——她愿用所有明天换回昨天，只为再抱紧 Bobby。",
+    "key_line_original": "Freedom's just another word for nothing left to lose",
+    "key_line_zh": "自由，不过是一无所有可失去的另一种说法",
+    "language": "en",
+    "listening_note_zh": "两段主歌后转调、副歌含义翻转：第一次是洒脱，第二次是失去后的空无；结尾的哼唱是贝兹现场的即兴收束。",
+    "lyrics_link": {
+      "label": "英文原文（Shazam，Janis Joplin 版）",
+      "language": "en",
+      "notes": "贝兹沿用 Joplin 的性别改写唱法；链接页为备选 take，歌词主体与正式版一致。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/515271217/me-and-bobby-mcgee-take-5-alternate",
+      "version": "Janis Joplin 版（Take 5 备选录音页）"
+    },
+    "songwriters": [
+      "Kris Kristofferson",
+      "Fred Foster"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783",
+      "https://www.shazam.com/song/515271217/me-and-bobby-mcgee-take-5-alternate",
+      "https://bluescentric.com/trivia-article/the-story-behind-me-and-bobby-mcgee-with-kris-kristofferson-and-janis-joplin/"
+    ],
+    "theme_zh": "流浪路上的爱情，与“自由”的代价",
+    "title": "Me And Bobby McGee",
+    "verse_sections": [
+      {
+        "label_zh": "第一段·搭车去新奥尔良",
+        "meaning_zh": "在巴吞鲁日穷困潦倒、像褪色的牛仔裤一样疲惫，Bobby 拦下卡车带两人去新奥尔良；她吹口琴、Bobby 唱蓝调，雨刷打着拍子，两人握手唱完司机懂的歌。"
+      },
+      {
+        "label_zh": "副歌·自由的定义",
+        "meaning_zh": "自由只是一无所有可失去的别名，一无所有若不自由便毫无价值；Bobby 唱蓝调时快乐很容易，那对两人已经足够。"
+      },
+      {
+        "label_zh": "第二段·从煤矿到加州",
+        "meaning_zh": "从肯塔基煤矿到加州阳光，Bobby 分享她灵魂的秘密、陪她熬过一切、为她御寒；但在萨利纳斯附近她放他离开去寻家，愿以所有明天换一个昨天。"
+      },
+      {
+        "label_zh": "结尾·哼唱",
+        "meaning_zh": "副歌再现后转为哼唱与呼唤恋人的即兴段落，洒脱的歌词底下是挽留不住的怅惘。"
+      }
+    ]
+  },
+  "live-europe-83::No Woman, No Cry": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "Bob Marley 与 The Wailers 1974年《Natty Dread》中的名曲，署名 Vincent Ford——Marley 在 Trenchtown 贫民区的老友、经营施粥厨房者，版税惠及社区；普遍认为词曲主要出自 Marley。标题常被误解，牙买加土语里是“不，女人，别哭”。歌者回忆坐在政府大院看伪君子与好人来往，怀念得到又失去的朋友；Georgie 点柴火、煮玉米粥分食，穷得只剩双脚作马车。正因走过这样的日子，他才能说：光明未来里别忘了过去，擦干眼泪，一切都会好起来。",
+    "key_line_original": "Everything's gonna be alright",
+    "key_line_zh": "一切都会好起来的",
+    "language": "en",
+    "listening_note_zh": "注意标题的正确读法是“No, woman, nuh cry”（别哭）；桥段的反复保证是全曲情感的落点。",
+    "lyrics_link": {
+      "label": "英文原文（Shazam，Bob Marley & The Wailers 版）",
+      "language": "en",
+      "notes": "贝兹为翻唱；链接为原唱版歌词，含牙买加土语拼写。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/1469575886/no-woman-no-cry",
+      "version": "Bob Marley & The Wailers 原版"
+    },
+    "songwriters": [
+      "Bob Marley",
+      "Vincent Ford"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/No_Woman_No_Cry",
+      "https://www.shazam.com/song/1469575886/no-woman-no-cry",
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783"
+    ],
+    "theme_zh": "在贫民区的记忆里安慰哭泣的女人：一切都会好起来",
+    "title": "No Woman, No Cry",
+    "uncertainty_zh": "本专辑曲目表只署 Bob Marley；正式署名含 Vincent Ford，实际创作归属长期有争议，本批并列两人并注明。",
+    "verse_sections": [
+      {
+        "label_zh": "副歌·别哭",
+        "meaning_zh": "反复劝慰：不，女人，别哭；小亲爱的，别掉眼泪。"
+      },
+      {
+        "label_zh": "第一段·政府大院",
+        "meaning_zh": "回忆两人坐在 Trenchtown 的政府大院里，看伪君子混在好人中间；好朋友有过也失去过，光明未来中不能忘记过去，所以擦干眼泪。"
+      },
+      {
+        "label_zh": "第二段·柴火与玉米粥",
+        "meaning_zh": "Georgie 点起柴火彻夜燃烧，煮玉米粥与她分食；他的双脚是唯一的马车，必须继续前行，而在离开期间请她不要哭。"
+      },
+      {
+        "label_zh": "桥段·一切都会好",
+        "meaning_zh": "“一切都会好起来”反复吟唱，像对贫困与离别最朴素也最坚定的保证，随后回到副歌。"
+      }
+    ]
+  },
+  "live-europe-83::Imagine": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "title": "Imagine",
+    "category": "C",
+    "songwriters": [
+      "John Lennon",
+      "Yoko Ono"
+    ],
+    "language": "en",
+    "theme_zh": "想象没有天堂、没有国家、没有财产：列侬与小野洋子的和平宣言，成为专辑的收尾祈祷。",
+    "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，本站按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。",
+    "key_line_original": "you may say I'm a dreamer",
+    "key_line_zh": "你可以说我是个梦想家。",
+    "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Imagine_(song)",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "想象没有天堂，试一试并不难；脚下没有地狱，头顶只有天空；想象所有的人都为今天而活。信仰的框架先被轻轻移开。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "想象没有国家，这不难做到；没有什么值得杀戮或牺牲，也没有宗教；想象所有的人都生活在和平之中。边界随之消失。细节越日常，制度的残酷就越显得无可辩驳。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "你可以说我是梦想家，但我不是唯一的一个；希望有一天你会加入我们，世界将成为一体。梦想被说成邀请而非命令。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "想象没有财产，你能做到吗？没有贪婪与饥饿的需要，人类皆兄弟；想象所有的人共享整个世界，副歌再次响起作结。这一笔是全歌情感的转折，值得反复聆听体会。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，John Lennon 原唱版）",
+      "url": "https://www.shazam.com/song/1443221878/imagine",
+      "provider": "Shazam",
+      "version": "John Lennon 原唱版",
+      "language": "en",
+      "notes": "未找到贝兹版单曲歌词页；此为列侬原唱版，歌词与贝兹版相同。"
+    }
+  },
+  "live-europe-83::Jaria Hamuda": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "title": "Jaria Hamuda",
+    "category": "D",
+    "songwriters": [
+      "Ahmed Hamza"
+    ],
+    "language": "ar",
+    "theme_zh": "突尼斯阿拉伯语情歌：歌者呼唤邻居哈穆达，因思念而彻夜难眠。",
+    "interpretation_zh": "这是一首突尼斯歌曲，与突尼斯歌手兼作曲者艾哈迈德·哈姆扎的名字紧密相连，贝兹后来在现场也常唱它，并曾在阿拉伯之春期间把它献给突尼斯人。标题大意是“我的邻居啊，哈穆达”：歌者向母亲诉说，众人都已睡去，自己却因哈穆达点燃的心火而被剥夺睡眠；她第一次见到他，心便藏进了他的名字里。贝兹用阿拉伯语（突尼斯方言）演唱，咬字带着外来者的认真，旋律的回环与呼唤感比字面意思更先抵达听者。把它放在欧洲巡演的现场里，本身就是一种跨越地中海的致意。",
+    "key_line_original": "jari ya hamouda",
+    "key_line_zh": "我的邻居啊，哈穆达。",
+    "listening_note_zh": "不必先懂阿拉伯语：先听呼唤式的重复与尾音的拖长，那是整首歌的情感骨架。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。 本曲与上一张专辑中的同名歌曲为同一作品，拼写略有差异。",
+    "sources": [
+      "https://www.thenationalnews.com/arts-culture/music/joan-baez-is-still-passionate-about-causes-close-to-her-heart-1.570881",
+      "https://www.livinginrome.net/2012/07/an-intimate-evening-with-joan-baez-at.html",
+      "https://www.setlist.fm/stats/covers/joan-baez-73d62621.html",
+      "https://songmeanings.com/songs/view/3530822107859578566/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "呼唤与失眠（大意）",
+        "meaning_zh": "歌者呼唤邻居哈穆达，向母亲诉说：人们都已安睡，自己却被剥夺了睡眠，因为哈穆达点燃了她心中的火。"
+      },
+      {
+        "label_zh": "思念（大意）",
+        "meaning_zh": "她盼望他来到自己家中，像蜡烛一样照亮她；思念被唱成身体的感受——睡不着、心发烫。"
+      },
+      {
+        "label_zh": "初见（大意）",
+        "meaning_zh": "她回忆第一次见到他时，心便被他占据、把他藏了起来；他的名字对她的心而言无比珍贵。副歌式的呼唤反复回到哈穆达身上。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "作者与年代未能确证：多处资料将此歌归于突尼斯歌手艾哈迈德·哈姆扎（其专辑亦以此歌为名），也有“突尼斯流行/民间歌曲”的说法；词曲的原始作者与创作年份缺乏可靠来源，故按不确定（D）保守处理，不提供全文翻译。未找到可信的阿拉伯语原文歌词页（Shazam 等页面无歌词文本，用户转写拼写不一），故歌词外链留空；上列分段为依据转写文本的大意概括，方言细节可能有出入。"
+  },
+  "live-europe-83::Here's to You": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "title": "Here's to You",
+    "category": "C",
+    "songwriters": [
+      "Ennio Morricone",
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "献给萨科与万泽蒂的四行歌：愿你们永远安息在我们心中，那痛苦是你们的胜利。",
+    "interpretation_zh": "1971年意大利电影《萨科与万泽蒂》的主题歌，恩尼奥·莫里康内作曲、贝兹作词并演唱。尼古拉·萨科与巴托洛梅奥·万泽蒂是意大利移民、无政府主义者，1927年在美国被判死刑，普遍被认为死于偏见与不公。整首歌只有四行英文歌词，反复吟唱：向你们致敬，尼古拉与巴特；愿你们永远安息在我们心中；最后的时刻属于你们；那痛苦是你们的胜利。最后一句源自万泽蒂临刑前的话。注意：歌词是英文的，意大利的是电影与两位主人公的来历。它后来成为世界各地抗议现场的自由颂歌。",
+    "key_line_original": "that agony is your triumph",
+    "key_line_zh": "那痛苦，就是你们的胜利。",
+    "listening_note_zh": "听重复如何把四行字唱成仪式：每重复一遍，悼念就更像宣誓。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。 本曲与上一张专辑中的同名歌曲为同一作品，拼写略有差异。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Here%27s_to_You_(song)",
+      "https://www.shazam.com/song/714387687/heres-to-you"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "全曲（四行反复）",
+        "meaning_zh": "歌者向尼古拉与巴特致敬，请他们永远安息在人们心中；说最后的时刻属于他们，而他们所受的痛苦正是他们的胜利。全曲即此四行不断重复，如悼词，也如口号。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam）",
+      "url": "https://www.shazam.com/song/714387687/heres-to-you",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（收录于 Rare, Live & Classic）",
+      "language": "en",
+      "notes": "与本专辑为同一歌曲的贝兹演唱版；歌词仅四行反复。"
+    }
+  },
+  "live-europe-83::Land of a Thousand Dances": {
+    "album": "Live Europe '83",
+    "album_year": 1984,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "Chris Kenner 1962年写并首录，Antoine“Fats”Domino 因答应录制分享署名；Cannibal & the Headhunters 1965年版意外加入的“na na na”钩子成为标志，Wilson Pickett 1966年版最著名。歌词几乎没有叙事，就是一张舞步清单：Pony、Mashed Potato、Alligator、Watusi、Twist、Jerk……原版点名十六种舞，还带福音式引子，号召孩子们去往“千舞之地”。贝兹把它放作专辑结尾，以民谣嗓子唱灵魂乐狂欢，与观众喊拍合唱——抗议歌手也有纯粹跳舞的一面。",
+    "key_line_original": "I'm gonna send you to that land of a thousand dances",
+    "key_line_zh": "我要把你送去那千舞之地",
+    "language": "en",
+    "listening_note_zh": "听点名舞步的节奏感与“na na na”全场合唱；这首结尾曲是全专辑最热闹的时刻。",
+    "lyrics_link": {
+      "label": "英文原文（Shazam，The Commitments 版）",
+      "language": "en",
+      "notes": "未找到贝兹版单页；此版歌词为通行版本，舞步点名顺序与贝兹现场版或有出入。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/1452811362/land-of-a-thousand-dances",
+      "version": "The Commitments 电影原声版，署 Kenner 与 Domino"
+    },
+    "songwriters": [
+      "Chris Kenner",
+      "Antoine Domino"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Land_of_a_Thousand_Dances",
+      "https://www.shazam.com/song/1452811362/land-of-a-thousand-dances",
+      "https://en.wikipedia.org/wiki/Live_Europe_%2783"
+    ],
+    "theme_zh": "一首点名六十年代舞步的狂欢清单歌",
+    "title": "Land of a Thousand Dances",
+    "uncertainty_zh": "部分版本只署 Chris Kenner 一人；本专辑署 Kenner 与 Antoine Domino 两人，本批从专辑署名。",
+    "verse_sections": [
+      {
+        "label_zh": "引子·去往千舞之地",
+        "meaning_zh": "福音式一问一答：孩子们，去我派你们去的地方——那片有千种舞蹈的土地（原版有此引子，单曲版曾删去，各翻唱版取舍不一）。"
+      },
+      {
+        "label_zh": "主歌·舞步清单",
+        "meaning_zh": "逐一点名当时的流行舞步：学 Pony、Mashed Potato、Alligator，把手放臀上、让脊背扭动，跳 Watusi 等等，并邀全场一起哼唱。"
+      },
+      {
+        "label_zh": "后段·继续狂欢",
+        "meaning_zh": "在小巷里跳舞、扭腰、做 Jerk，歌者自夸感觉良好，号召大家再来一遍，以呼喊与哼唱推向高潮收尾。"
+      }
+    ]
   },
 };
