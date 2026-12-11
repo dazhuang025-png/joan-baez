@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1636,7 +1636,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
 ,
   "any-day-now": "《Any Day Now》是琼·贝兹1968年12月由Vanguard发行的双张LP，16首歌全部出自鲍勃·迪伦，1968年9月在纳什维尔Columbia录音室与当地一流乐手录制，次年获金唱片并登上《Billboard》流行专辑榜第30位。贝兹曾是迪伦的恋人与最早的引路人之一，此时两人已分开，她却以整张专辑向他致意。发行时有六首尚未出现在迪伦自己的正式唱片上，其中包括“地下室录音带”时期的作品；与Richard Manuel合写的《Tears of Rage》也在其中。《Love Is Just a Four-Letter Word》更是迪伦从未正式发行、也未公开演唱过，几乎只靠贝兹流传下来。",
   "david-s-album": "《David's Album》是琼·贝兹第十张录音室专辑，1968年9月在纳什维尔哥伦比亚录音室与迪伦歌曲集《Any Day Now》同批录制，1969年5月发行，美国公告牌专辑榜最高第36位、加拿大第33位。专辑是送给丈夫大卫·哈里斯的礼物：这位喜爱乡村音乐的反战活动者因拒绝入伍被判三年联邦监禁，1969年7月入狱，实际服刑约二十个月，封面素描正是贝兹亲手画的他。Pete Drake的踏板钢吉他、Johnny Gimble等纳什维尔乐手把圣歌、乡村经典与新作织在一起；表面是情歌与归乡歌，底下全是离别、囚禁与重聚的盼望。",
-  "one-day-at-a-time": "《One Day at a Time》（一次过一天）是琼·贝兹1970年1月由 Vanguard 发行的第十一张录音室专辑，1969年10月在田纳西州芒特朱丽叶的 Bradley's Barn 录制，延续前一年《David's Album》的纳什维尔乡村探索。此时丈夫大卫·哈里斯因拒绝征兵入狱，专辑的选曲与气氛都笼罩在等待与坚持之中；它也是贝兹首次在专辑中收录自己创作的歌——写给妹妹米米的《Sweet Sir Galahad》与写给哈里斯的《A Song for David》。滚石乐队、威利·纳尔逊、史蒂夫·扬与老左翼歌曲并置，杰弗里·舒特勒夫在三首歌中与她合唱。专辑在美国 Billboard 200 最高第80位、加拿大第35位。"
+  "one-day-at-a-time": "《One Day at a Time》（一次过一天）是琼·贝兹1970年1月由 Vanguard 发行的第十一张录音室专辑，1969年10月在田纳西州芒特朱丽叶的 Bradley's Barn 录制，延续前一年《David's Album》的纳什维尔乡村探索。此时丈夫大卫·哈里斯因拒绝征兵入狱，专辑的选曲与气氛都笼罩在等待与坚持之中；它也是贝兹首次在专辑中收录自己创作的歌——写给妹妹米米的《Sweet Sir Galahad》与写给哈里斯的《A Song for David》。滚石乐队、威利·纳尔逊、史蒂夫·扬与老左翼歌曲并置，杰弗里·舒特勒夫在三首歌中与她合唱。专辑在美国 Billboard 200 最高第80位、加拿大第35位。",
+  "blessed-are": "《Blessed Are...》是琼·贝兹1971年由Vanguard发行的双张专辑，也是她与这家合作了十一年的唱片公司的最后一张录音室专辑，次年她转投A&M。专辑在纳什维尔Quadrafonic录音室录制，制作人Norbert Putnam，乡村气息浓厚；原版另附一张7英寸赠片，收西语歌《Maria Dolores》与伍迪·格思里的《Plane Wreck at Los Gatos (Deportee)》。她自己的创作占了近半，其余是The Band、滚石、披头士、克里斯·克里斯托弗森与米基·纽伯里等人的歌。翻唱The Band的《The Night They Drove Old Dixie Down》打到美国流行榜第3位，是她最大的单曲成功；专辑登上Billboard 200第11位并获金唱片。本站对这22首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
+  "come-from-the-shadows": "《Come from the Shadows》（走出阴影）是琼·贝兹1972年在A&M发行的首张专辑，离开合作十余年的Vanguard后，她尝试稍偏商业的方向，政治色彩却依旧鲜明。专辑由贝兹本人制作、Norbert Putnam联合制作，在纳什维尔Quadrafonic录音室与当地一流乐手录制；封面是一对老年夫妇在反战抗议中被捕、手牵手比出和平手势。标题取自《The Partisan》英文版结尾“我们将走出阴影”。她自己的歌写囚徒、写陌生人、写给迪伦的《To Bobby》，也唱妹妹米米为贾尼斯·乔普林写的《In the Quiet Morning》、列侬的《Imagine》与孟加拉国的苦难。专辑在美国Billboard最高第48位、加拿大第41位。本站对这12首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -12240,6 +12242,1621 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
       "language": "en",
       "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Blessed Are...": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Blessed Are...",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "借《圣经》“有福了”的句式，为单程旅行者、夜行者、淋雨者与失去孩子的亲人祝福。",
+    "interpretation_zh": "这是贝兹为专辑写的标题曲，也是她作为词曲作者日渐成熟的标志。歌名呼应登山宝训的“有福了”，被祝福的却不是成功者，而是拿着单程票走在单行道上的人、在上帝影子下睡去的午夜骑手、望着雨水想起痛苦的徒步者，以及早逝年轻人的血亲。雨、风、雪山野鹿与撞向天堂之墙的鸟提醒听者：降临到一人身上的，终将降临到所有人。结尾她请人收留哭泣的父母，让眼泪得到安抚。祝福在这里不是奖赏，而是陪伴受苦者的姿态。",
+    "key_line_original": "what comes to one must come to us all",
+    "key_line_zh": "降临到一人身上的，终将降临到我们所有人身上。",
+    "listening_note_zh": "听她如何把一串“有福了”唱得平静而不布道，乡村乐队的托举让祝福像行进中的队伍。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.debaser.it/joan-baez/blessed-are/review",
+      "https://www.allmusic.com/album/blessed-are-mw0000119269"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她先祝福单程票的持有者与午夜骑手：前者在无法回头的路上前行，后者在上帝的影子下安睡。人生被写成一条只能向前走的路，信仰是夜里的遮蔽。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "祝福转向淋雨的徒步者与早逝者的亲人。前者亲身尝过痛苦、思索报应，后者来不及陪年轻人走完尘世。受苦本身被郑重看见，不被解释掉。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "雨会来、风会吹，野鹿倒在山雪里，鸟儿撞向天堂的墙。自然意象把个人命运放大：没有人能独善其身，苦难与死亡是共同的处境，祝福因此先落在最容易被忽略的人身上。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她说你我也在这条单行道上，路的另一边是喜乐与希望之水深流的金色山谷。若遇见为亡子哭泣的父母，请收留他们，因为他们的眼泪也是有福的。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::The Night They Drove Old Dixie Down": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "The Night They Drove Old Dixie Down",
+    "category": "C",
+    "songwriters": [
+      "Robbie Robertson"
+    ],
+    "language": "en",
+    "theme_zh": "内战末期一个南方穷白人铁路工人的自述：饥饿、弟弟战死与故土陷落，副歌却像节日合唱。",
+    "interpretation_zh": "罗比·罗伯逊为乐队The Band写的这首歌1969年发表，利文·赫尔姆主唱；贝兹1971年的翻唱成为她最大的单曲成功，美国流行榜第3位、英国第6位。她当年是听唱片学歌、没看过印刷歌词，唱错了几处：把斯通曼骑兵听成“许多骑兵”，把罗伯特·E·李唱得像一艘船，后来演出时改回原词。歌中主人公维吉尔·凯恩是虚构的丹维尔铁路工人，弟弟十八岁死于北方士兵之手。贝兹明亮的大合唱让挽歌带上庆典感，这正是它走红也惹争议的原因。",
+    "key_line_original": "the night they drove old Dixie down",
+    "key_line_zh": "他们攻陷旧南方迪克西的那一夜。",
+    "listening_note_zh": "听副歌里她从录音室里召集的大合唱如何涌起，与主歌的个人叙述形成人群与个体的对照。",
+    "sources": [
+      "https://americansongwriter.com/remembering-when-joan-baez-messed-up-the-lyrics-to-a-classic-by-the-band-and-walked-away-with-her-biggest-hit-in-1971/",
+      "https://theband.hiof.no/albums/blessed_are.html",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "维吉尔·凯恩在丹维尔铁路工作，直到北方骑兵来拆毁铁轨。1865年冬天他们饥饿濒死，里士满陷落的那一刻他记得清清楚楚。战争先以生计被毁的方式到来。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "“他们攻陷迪克西的那一夜”钟声响起、人群歌唱，只剩下无词的哼唱。败亡被唱成一场众人参与的仪式，欢腾与哀伤难以分辨，哼唱代替了说不出口的话。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "回到田纳西的妻子身边，她喊他来看罗伯特·E·李经过。他不介意劈柴、不在乎钱作废，只说人们可以拿走所需，却不该夺走最好的东西。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他像父亲一样靠劳动生活，弟弟却在十八岁时以叛军身份战死。他对着脚下的泥土发誓：一个凯恩倒下后，再也扶不起来。家族的伤口就此定型。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/the-night-they-drove-old-dixie-down/711619430?i=711619575&uo=4",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+    }
+  },
+  "blessed-are::Salt of the Earth": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Salt of the Earth",
+    "category": "C",
+    "songwriters": [
+      "Mick Jagger",
+      "Keith Richards"
+    ],
+    "language": "en",
+    "theme_zh": "为辛勤劳动者、出身低微者与普通士兵举杯，同时讽刺让他们失望的领袖与政客。",
+    "interpretation_zh": "这是滚石乐队1968年专辑《Beggars Banquet》的收尾曲，歌词主要出自米克·贾格尔，据说受约翰·列侬影响，想写一首工人阶级的颂歌；基思·理查兹罕见地唱了开头。标题“大地之盐”出自《马太福音》登山宝训。歌里既有真诚的敬意，也有明星的疏离：唱者承认人群在他眼中陌生如灰黑白的旋涡。贝兹在纳什维尔把它唱成乡村福音，少了摇滚的自嘲，多了民谣歌手的郑重——为普通人举杯，对她而言从来不是姿态。",
+    "key_line_original": "let's drink to the salt of the earth",
+    "key_line_zh": "让我们为大地之盐——普通劳动者——干杯。",
+    "listening_note_zh": "听贝兹如何把滚石的福音式结尾收进乡村编曲，和声一起涌起时像一场小型集会。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salt_of_the_Earth_(song)",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "歌者举杯敬辛勤工作的人与出身低微者，也敬善与恶，为“大地之盐”干杯。敬意的对象是支撑世界运转、却很少被歌颂的普通人，杯子举向的是无名的大多数。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他请人为普通士兵祈祷，想想他压弯脊背的劳作，以及守着炉火、耕种土地的妻儿。战争与农耕被放在同一幅劳动者的图景里，劳动者的家人同样被看见。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "他坦承在无面目的人群中寻找时，只看见灰、黑、白的旋涡，人们显得不真实、甚至奇怪。这份疏离让颂歌不至于变成廉价的口号，这份诚实使敬意更可信。"
+      },
+      {
+        "label_zh": "后段",
+        "meaning_zh": "他又敬数不清的人头与摇摆的千百万人：他们需要领袖，得到的却是赌徒；留在家中的选民只能在腐败政客之间做无望的选择，失望指向制度而非个人。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌反复举杯，敬勤劳者、低微者与衣衫褴褛的人，把人数放大到几十亿。祝福的范围越扩越大，问题却依然没有答案，敬意最终回到每一个人。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/the-salt-of-the-earth/712163211?i=712163271",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "blessed-are::Three Horses": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Three Horses",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "一首七分钟的寓言长歌：白马讲过去、红母马代表现在、无舌的黑马预示未来。",
+    "interpretation_zh": "这是贝兹自创曲中常被称道的一首，长达七分钟，结构如梦。孩子们给山丘上的白马送苹果与三叶草，白马是逝去岁月的马，向他们讲述往事；正午红母马到来，她映照当下，孩子们感到害怕；夜里黑公马出现，却没有舌头说话——未来无法被讲述，只能被等待。三段分别对应过去、现在与未来，意象层层叠加，解释并不唯一。网上一些“歌曲含义”网站给出的说法互相矛盾且年份有误，本站只按歌词本身的寓言结构介绍，不采信那些附会。",
+    "key_line_original": "the horse of ages past",
+    "key_line_zh": "那匹属于逝去岁月的马。",
+    "listening_note_zh": "听七分钟里编曲如何保持克制，让三匹马依次登场如三个梦境，贝兹的长音是唯一的线索。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.debaser.it/joan-baez/blessed-are/review"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·白马",
+        "meaning_zh": "孩子们带来苹果与三叶草，听白马讲述过去的故事。白马属于逝去的岁月，温顺可亲，过去因此显得可以被抚摸、被喂养，也容易被美化。"
+      },
+      {
+        "label_zh": "第二节·红母马",
+        "meaning_zh": "太阳高照时红母马到来，她映照当下这一刻，孩子们却感到害怕。现在不像回忆那样听话，它炽热、逼人，要求人立刻作出反应，当下总是比回忆更难面对。"
+      },
+      {
+        "label_zh": "第三节·黑马",
+        "meaning_zh": "夜里黑公马出现，幸好他没有舌头，无法开口说话。未来保持沉默，既是威胁也是仁慈：它不预告命运，人只能在黑暗中等待它走近，沉默里藏着未知的重量。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "三匹马构成一个循环：听故事的孩子终将长大，面对正午与黑夜。寓言不给答案，只把人的一生压缩成一天里三次相遇，寓言因此留给听者自己完成。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/three-horses/712163211?i=712163272",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "blessed-are::The Brand New Tennessee Waltz": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "The Brand New Tennessee Waltz",
+    "category": "C",
+    "songwriters": [
+      "Jesse Winchester"
+    ],
+    "language": "en",
+    "theme_zh": "一个离开田纳西的流浪者对新欢说：爱主要是回忆，我走后会乐于爱你。",
+    "interpretation_zh": "杰西·温彻斯特1967年为躲避越战征兵移居加拿大蒙特利尔，这首歌据他说是自己写的第一首歌，收录于1970年首张专辑，由罗比·罗伯逊参与制作。标题戏仿老歌《田纳西华尔兹》，写的却是流亡者的乡愁：眼前的姑娘让他想起田纳西的旧人，他匆匆离开故乡，如今也要匆匆离开她。贝兹与温彻斯特同为反战一代，她唱这首华尔兹时轻快里带着告别。温彻斯特直到1977年大赦后才能回美国演出。",
+    "key_line_original": "love is mainly just memories",
+    "key_line_zh": "爱主要只是回忆。",
+    "listening_note_zh": "听三拍子华尔兹如何转得轻盈，小提琴的加入让告别像舞会散场前最后一支舞。",
+    "sources": [
+      "https://www.allmusic.com/artist/mn0000339905",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他夸眼前的姑娘长得像他认识的一个人，那人想必还在田纳西，而他本也该在那里。他说自己有一种悲伤得不真实的悲伤，乡愁先于爱情开口。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他匆匆离开田纳西，正如现在要离开她；爱主要是回忆，人人都有几段，所以等他走了，反而会乐于爱她。距离成了他唯一能给的忠诚。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "在全新的田纳西华尔兹上，人仿佛在空中起舞，谁会出现无从预料。华尔兹既是舞会，也是流亡者临时拼凑的生活，华丽而不可靠，舞步越轻，告别越重。"
+      },
+      {
+        "label_zh": "后段",
+        "meaning_zh": "他说离开时就像当初遇见她：她走下维多利亚式楼梯，他觉得自己像她照片里被困住的人，只能装腔作势地说不在乎。自尊与狼狈并存。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他请热烈的小提琴为一个田纳西孩子演奏：他又想离开一座城镇，却无处可去，因为无论藏到哪里都会被找到。流浪的终点是无处藏身。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/track/10102932/the-brand-new-tennessee-waltz",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "blessed-are::Last, Lonely and Wretched": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Last, Lonely and Wretched",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹写给一个流浪者的歌：他曾是被喂饱、会笑的孩子，如今失去心智、身体与名字，她请求宽恕。",
+    "interpretation_zh": "这是贝兹自创曲中最沉痛的一首，几乎只有吉他与歌声。她对着一个疲惫贫穷、无家无亲、在路上走了近三十年的人说话：头发打结、脸手肮脏，深切的悲伤终于崩成疯狂。她追问上帝是死了、转过身去，还是只是休息了；又回想他曾是脸颊红润、吃饱穿暖、哭了就跑向母亲的孩子。结尾不是怜悯的高高在上，而是认罪：请宽恕我们的不仁、遗弃与盲目。这首歌与标题曲互为表里——有福的是这些人，而我们亏欠他们。",
+    "key_line_original": "forgive us our unkindness",
+    "key_line_zh": "请宽恕我们的不仁慈。",
+    "listening_note_zh": "听全碟最稀疏的编排如何让每一句都无处躲藏，副歌的重复像一次次低头。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.debaser.it/joan-baez/blessed-are/review"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "他疲惫贫穷、渴望自由，却在这片被上帝遗弃的土地上找不到家与亲人；自出生起在许多路上流浪，成了最后、孤独而悲惨的人之一，流浪成了他唯一的地址。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他头发打结、脸手肮脏，劳作的年头接近三十。日渐深重的悲伤终于崩裂成疯狂，歌者直说他确实是最后、孤独而悲惨的人，岁月在他身上留下了痕迹。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他的眼睛狂野而可怕，同时又像被祝福过。她不禁追问上帝是否已死、转身或只是休息，而他已在第七天走出大门，走向自己的命运，追问里带着愤怒。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他曾经是孩子：脸颊红润、吃得饱，笑到流泪，累了就跑向母亲。可在某个时刻他被遗弃，一切被夺走——心智、身体与名字，童年与现在形成刺痛的对照。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她请求宽恕：宽恕我们的不仁、遗弃与盲目，连同所有最后、孤独而悲惨的人。歌的落点不是同情，而是承认共同的责任，认罪比怜悯更接近真相。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/song/last-lonely-and-wretched/712163278",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "Apple 单曲页标题与演唱者已核对；页面未在抓取文本中显示歌词全文，请在 Apple Music 内查看。"
+    }
+  },
+  "blessed-are::Lincoln Freed Me Today (The Slave)": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Lincoln Freed Me Today (The Slave)",
+    "category": "D",
+    "songwriters": [
+      "David Patton"
+    ],
+    "language": "en",
+    "theme_zh": "以年老前奴隶的口吻唱解放的幻灭：林肯今天解放了我，可自由来得太晚、太薄。",
+    "interpretation_zh": "专辑曲目表将作者署为 David Patton，个别网站写作 David Paton；后者是苏格兰乐手、Pilot 乐队成员，1971年前后并无此歌的可靠记录，本站按专辑署名 Patton，并标注拼写出入、作者生平待核实，故列为 D 类。歌曲借一位老前奴隶之口，写解放宣言之后的失落：名义上的自由没有带来土地、尊严与安稳晚年，所谓解放更像一句迟到的通知。贝兹在纳什维尔录下这首歌，与《迪克西》一南一北对照——同是内战记忆，一个是南方白人的败亡，一个是被奴役者的幻灭。",
+    "key_line_original": "Lincoln freed me today",
+    "key_line_zh": "林肯今天解放了我。",
+    "listening_note_zh": "听贝兹如何压低叙事的火气，让讽刺藏在平静里，乡村伴奏越稳，话越冷。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.debaser.it/joan-baez/blessed-are/review",
+      "https://musicalphabet.com/tag/joan-baez/page/2/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者以被奴役者的身份开口，宣布林肯今天解放了他。喜讯说得平淡，反而显出怀疑：解放若是真的，为何生活没有随之改变，标题句的平淡正是讽刺所在。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "他回望被奴役的岁月与解放后的处境，自由停留在口头，贫困与轻视照旧。歌曲的苦味来自落差——法律改了，日子没改，自由的空洞由此显露出来。"
+      },
+      {
+        "label_zh": "后段",
+        "meaning_zh": "年老使幻灭更深：一生已被夺走，迟来的自由无法偿还青春与亲人。解放对他而言更像一份无人兑现的承诺，时间本身成了最重的锁链。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "标题句反复出现，像一句自我提醒，也像控诉。听者被迫追问：解放若不能带来尊严与生计，究竟解放了什么，问题留给整个国家回答。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Outside the Nashville City Limits": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Outside the Nashville City Limits",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹与朋友驱车去纳什维尔郊外农场，农夫带她看溪流与土地，她数次热泪盈眶。",
+    "interpretation_zh": "这是贝兹自创的纪实小品：据乐评转述，她与克里斯·克里斯托弗森去拜访农场朋友，农夫起初把她当作“共产党”，听了这首歌后被打动，还寄来溪流的录音致谢（此细节出自二手乐评，本站标注为转述）。歌里是初冬十二月的一天：六十英亩新割的土地、谷仓里八头牛，农夫用最慢的南方腔邀请她看田纳西最美的地方，倒酒、散步、坐在泉边石上，讲他与玛丽·约翰如何找到家。副歌反复说她的眼睛盈满泪水，最后连天空都像要溢出来。",
+    "key_line_original": "my eyes they did brim over",
+    "key_line_zh": "我的眼睛盈满了泪水。",
+    "listening_note_zh": "听马蹄般轻快的乡村节奏如何托起一次散步，副歌的泪意被唱得明亮而非伤感。",
+    "sources": [
+      "https://somethingelsereviews.com/2017/12/01/joan-baez-gimme-five/",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "初冬的一天，她与朋友驱车到纳什维尔市界之外，拜访住在农场的朋友——陌生而温和、不愿伤害任何人的乡下人。她说那天自己庆幸活着。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "农场有六十英亩新割的土地与八头牛，但她记住的是那个寒冷的十二月天里，交谈时自己的眼睛盈满泪水。感动来自人的善意而非风景。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "农夫用她听过最慢的腔调邀请她去看田纳西最美的地方，倒酒后沿着落叶与碎冰散步，小溪在旁流淌。他熟悉每一寸土地，并深爱它，散步成了最隆重的接待。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他让她坐在泉边石上，声音柔和清澈如水声，讲他与玛丽·约翰寻觅许久才找到这个家。她低头想，他们各自漂泊了多少年，安家二字因此格外动人。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他张开双臂说等大雪覆盖大地、阳光下山丘耀眼、冬末叶子柔嫩地长出。朋友点头附和，她觉得连天空都要溢出来了，自然与人心在此刻相通了。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::San Francisco Mabel Joy": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "San Francisco Mabel Joy",
+    "category": "C",
+    "songwriters": [
+      "Mickey Newbury"
+    ],
+    "language": "en",
+    "theme_zh": "十五岁的佐治亚农场少年跳上货运火车去洛杉矶，爱上街头的梅布尔·乔，入狱多年后回来，她已离开去找他。",
+    "interpretation_zh": "米奇·纽伯里写的这首叙事长歌，The Box Tops 1967年先录，纽伯里自己的版本收在1969年《Looks Like Rain》等专辑中，贝兹1971年翻唱。故事完整如小说：红土农夫之子十五岁离家，在洛杉矶街头遇见生于“羞耻街”的梅布尔·乔，在她怀里长大成人；告别之夜后他去敲门，却撞上一个愤怒的商船水手，被打倒、入联邦监狱，二十一岁在狱中度过。多年后他带伤回到红灯门前，得知她四年前已离开，据说去寻找一个佐治亚农场男孩。两个错过的人互为故乡。",
+    "key_line_original": "she's looking for some Georgia farm boy",
+    "key_line_zh": "她在寻找一个佐治亚农场男孩。",
+    "listening_note_zh": "听贝兹如何以民谣叙事的耐心推进长故事，每次“星期天早晨”的重复都把命运往下压一格。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frisco_Mabel_Joy",
+      "https://www.texasescapes.com/Music/Kris-Kristofferson-and-Mickey-Newbury-2.htm",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "父亲是诚实的红土佐治亚农夫，母亲短暂一生生孩子、捆干草。少年十五岁心里发痒想流浪，在韦克罗斯跳上货运火车，流落到洛杉矶。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "寒夜对农场少年毫无怜悯，他常常挨饿，直到夏天遇见街头被称为“旧金山的梅布尔·乔”的姑娘。她是贫困之子，生于洛杉矶一条叫羞耻的街。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他在梅布尔·乔怀里悄悄长大，清晨的笑声给了生活意义。分别前夜他睡不着，梦见佐治亚棉花与一个加利福尼亚妻子，爱情与成长在这一段重合。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "星期天早晨他站在她红灯门前，迎面一拳把他打倒在地——门里不是梅布尔，而是一个愤怒的商船水手，嘲笑他脖子红、还太嫩，命运的转折来得毫无预兆。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他在联邦监狱里满二十一岁，听午夜货运火车声。多年后带伤回到门前，人们说她四年前就走了，据说在寻找一个佐治亚农场男孩，错过成为故事最后的回声。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::When Time Is Stolen": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "When Time Is Stolen",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "一首关于时间被偷走的短歌：欢笑里含着泪，相聚的时刻未及珍惜便已溜走。",
+    "interpretation_zh": "这是贝兹的自创曲，也是《迪克西》单曲的B面，时长不足三分钟，吉他带着西班牙式的重复音型。有乐评形容它是一连串哀叹，写那些主要关乎爱情的时刻在被真正体会之前就已滑走，笑声里掺着泪水。关于这首歌的可靠二手资料很少，网上个别文章甚至写错专辑名，本站因此只按主题与听感介绍，逐段大意作概括性处理，不编造具体情节。放在专辑第二面末尾，它像一次短暂的屏息：前面是农场、梅布尔·乔的故事，后面将进入福音式的祈祷。",
+    "key_line_original": "when time is stolen",
+    "key_line_zh": "当时间被偷走的时候。",
+    "listening_note_zh": "听重复的吉他音型如何像时钟一样推进，短短三分钟里情绪却层层叠加。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://strategicmessaging.substack.com/p/the-big-stack-of-45s-the-night-they"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "歌从时间被偷走的感受写起：相聚的时刻还没来得及珍惜，就已经从指缝溜走。哀叹的不是某一次告别，而是所有来不及的瞬间，失去感从一开始就笼罩全歌。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "欢笑与眼泪交织，亲密里始终带着失去的预感。西班牙式的吉他重复音型像秒针，让听者感到时间正在一格一格被拿走，音乐本身也在催促着时间。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "歌曲短促收束，不给安慰。时间被偷走之后剩下的，只有对那些时刻的记忆——而记忆本身也正是被偷走之物的回声，短歌因此余味格外悠长。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Heaven Help Us All": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Heaven Help Us All",
+    "category": "C",
+    "songwriters": [
+      "Ronald Miller"
+    ],
+    "language": "en",
+    "theme_zh": "一首福音式祈祷：为无家的孩子、独行的女孩、挣扎的人与背靠墙的人求上天保佑我们所有人。",
+    "interpretation_zh": "作者罗纳德·米勒是摩城词曲作者，史蒂夫·旺德1970年首唱并打入流行榜前十，收录于《Signed, Sealed & Delivered》；贝兹次年翻唱，放在专辑第三面开场。歌词以排比祈祷推进：保佑无家的孩子、独行街头的女孩、炸弹落下时的玫瑰，保佑挣扎的黑人、转身回避的白人、踢打爬行者的人，保佑活不到二十一岁的少年与给他枪的人。结尾回到睡前祷告：让仇恨远离强者，也让强者远离弱者。贝兹的版本少了灵魂乐的爆发，多了民谣式的恳切。",
+    "key_line_original": "heaven help us all",
+    "key_line_zh": "上天保佑我们所有人。",
+    "listening_note_zh": "听副歌的合唱如何把个人祈祷推成集体呼喊，与旺德原版的福音爆发对照更显贝兹的克制。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hits:_Greatest_and_Others",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "祈祷先为最脆弱的人：从未有过家的孩子、独自走在街头的女孩，以及炸弹开始落下时的玫瑰。最后落到一句：上天保佑我们所有人，祈祷从最无助者开始。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "接着为挣扎的黑人、转身回避的白人，以及踢打那个只能爬行的人的人祈祷。受害者与加害者被放在同一句祈祷里，宽恕先于审判，祈祷不分阵营。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "“上天保佑我们所有人”反复呼喊，请主听见我们的呼求。排比的名单越长，副歌越像人群共同的呼吸，而非一人的独白，重复让呼求越来越迫切。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "为活不到二十一岁的少年、给那少年枪的人、背靠着墙无路可退的人祈祷。暴力被写成一条链，祈祷同时指向链的两端，名单里没有人被排除在外。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "睡前祷告收束全歌：在动荡的世界里，求主让仇恨远离强者，也让强者远离弱小者。保佑所有人，最终是为了彼此不再伤害，这也是全歌最后的愿望。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Angeline": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Angeline",
+    "category": "C",
+    "songwriters": [
+      "Mickey Newbury"
+    ],
+    "language": "en",
+    "theme_zh": "冬末清晨的离别：预报说无雨，天却灰着；叙述者对枕边人谎称春天来了，心里知道冬天还在寻找安杰琳。",
+    "interpretation_zh": "米奇·纽伯里1969年专辑《Looks Like Rain》以《Write a Song a Song / Angeline》开场，贝兹在本碟单独唱后半首。她唱的不是热恋，而是清晨醒来时的心碎：心痛与悲伤长出翅膀飞进脑海，她伸了伸手臂又睡去，叙述者却在晨光里无声落泪。最动人的是那个善意的谎言——明知窗外仍是冬天，却对她说“看，春天来了”。纽伯里把季节写成情绪的天气预报，贝兹清亮的嗓音让灰天与花朵同时存在，温柔里带着无力。",
+    "key_line_original": "winter looked for Angeline",
+    "key_line_zh": "冬天在寻找安杰琳。",
+    "listening_note_zh": "听贝兹如何把纽伯里的呢喃式旋律唱得开阔，尤其结尾重复预报一句时，情绪如何收住不放。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://pennyblackmusic.co.uk/Home/Details?id=24917",
+      "https://secondhandsongs.com/artist/4234/all"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "昨天的报纸预报今天无雨，但旧新闻已经过时，天空一片灰。冬天正在分娩，很快会生出春天，把花撒满草地，献给安杰琳。希望先以季节的比喻出现。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "心痛、忧伤与无尽的悲哀长出翅膀，乘着她的记忆飞进叙述者脑海。她伸了伸手臂便又睡去，清晨站在旁边，看着他无声哭泣。亲密与孤独在同一张床上并存。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他脚一落地她就睁开眼，冷硬的地板随脚步吱呀作响。走到门口，他回头温柔地说：亲爱的，看，春天来了——尽管他知道窗外冬天仍在寻找她。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "歌词回到开头的天气预报：昨天的报纸说今天无雨。循环的结构说明悲伤并未被春天治愈，谎言只是他能给她的、暂时的庇护。天气预报的意象首尾呼应，春天始终只是口头上的安慰。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Help Me Make It Through the Night": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Help Me Make It Through the Night",
+    "category": "C",
+    "songwriters": [
+      "Kris Kristofferson"
+    ],
+    "language": "en",
+    "theme_zh": "一个孤独的人不谈对错、不问明天，只求有人陪自己熬过今夜。",
+    "interpretation_zh": "克里斯·克里斯托弗森1970年发表此歌，灵感来自《时尚先生》对弗兰克·辛纳特拉的采访——什么能帮人熬过夜晚。萨米·史密斯同年的版本大红，把直白的欲望唱进乡村音乐主流；贝兹紧随其后翻唱。歌里没有承诺，只有诚实：昨天已死、明天看不见，今夜需要一个朋友。贝兹唱得克制而坦然，不把请求唱成哀求，反而像成年人在承认脆弱。放在丈夫入狱时期的专辑里，这份“只求今夜”更显真实。",
+    "key_line_original": "help me make it through the night",
+    "key_line_zh": "帮我熬过今夜。",
+    "listening_note_zh": "留意贝兹唱“今夜我需要一个朋友”时的平静——没有颤音的煽情，只有把脆弱说出口的勇气。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Help_Me_Make_It_Through_the_Night",
+      "https://americansongwriter.com/on-this-day-in-1971-a-kris-kristofferson-penned-hit-inspired-by-frank-sinatra-topped-the-country-charts-and-was-later-covered-by-tammy-wynette-and-loretta-lynn/",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者请对方取下发带、让长发松散落下，来到身边躺到天明；他索取的只是时间，请对方帮他熬过今夜。亲密被说得直接而卑微。请求里没有浪漫的修饰，只有最基本的陪伴。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他不在乎谁对谁错，也不试图理解一切，让魔鬼带走明天吧——今夜他需要一个朋友。道德判断被暂时搁置，陪伴成了唯一的请求。这正是歌名所指的、熬过夜晚的方式。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "昨天已经死去、明天看不见，独自一人太难过，于是请求再次响起：帮我熬过今夜。歌曲不许诺黎明之后，只守住这一夜。副歌的重复让请求显得愈发迫切而真诚。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/help-me-make-it-through-the-night/712163211?i=712163286",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "已打开验证，页面为本专辑单曲页。"
+    }
+  },
+  "blessed-are::Let It Be": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Let It Be",
+    "category": "C",
+    "songwriters": [
+      "John Lennon",
+      "Paul McCartney"
+    ],
+    "language": "en",
+    "theme_zh": "在困境与黑暗中，“玛丽妈妈”带来智慧的话：顺其自然，答案终会出现，悲伤终会消散。",
+    "interpretation_zh": "这是保罗·麦卡特尼写的歌，署名列侬—麦卡特尼，1970年3月作为披头士单曲发行。麦卡特尼说灵感来自梦见早逝的母亲玛丽，她在梦中安慰他一切都会好；“Mother Mary”也因此常被听成圣母，他本人则说听众可自行理解。贝兹在披头士解散次年翻唱，把钢琴圣歌带进纳什维尔编曲。她的版本少了摇滚乐队的告别感，更像一位民谣歌手对动荡年代的安慰：不是解决问题，而是先学会放手。",
+    "key_line_original": "there will be an answer, let it be",
+    "key_line_zh": "终会有答案，顺其自然吧。",
+    "listening_note_zh": "听贝兹在副歌重复中如何层层叠加和声，把一句安慰唱成近乎合唱的祈祷。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Let_It_Be_(song)",
+      "https://www.shazam.com/song/712163287/let-it-be",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "当叙述者身处困境，玛丽妈妈来到他面前，说出智慧的话：顺其自然。黑暗时刻她站在他面前，重复同样的安慰。安慰的来源既像母亲，也像信仰中的圣母。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "“顺其自然”被反复低语，像一句咒语也像一声叹息。重复本身就是疗愈：不解释、不争辩，只是放下。听众在重复中被带入冥想般的平静。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "世上所有心碎的人若能达成一致，终会有答案；即使彼此分离，仍有机会相见。安慰从个人扩展到所有人。希望因此不只是个人的，也是集体的。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "夜再阴云密布，仍有一道光照着他、照到明天；他被音乐声唤醒，玛丽妈妈为他歌唱，不再有悲伤。结尾的重复把希望唱成了确信。光与音乐成为走出黑暗的两个意象。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/712163287/let-it-be",
+      "provider": "Shazam",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "已打开验证，含完整歌词与作者署名。"
+    }
+  },
+  "blessed-are::Put Your Hand in the Hand": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Put Your Hand in the Hand",
+    "category": "C",
+    "songwriters": [
+      "Gene MacLellan"
+    ],
+    "language": "en",
+    "theme_zh": "一首福音流行歌：把手放进那位平息风浪的加利利人的手中，先看清自己，才能 以不同的眼光 看待他人。",
+    "interpretation_zh": "加拿大词曲作者吉恩·麦克莱伦写下这首歌，安妮·默里1970年首录，加拿大乐队 Ocean 1971年的版本打到美国榜第2位，是“耶稣摇滚”热潮的代表作。歌词把信仰写得很日常：读圣经时发抖、想起耶稣洁净圣殿、妈妈教祈祷、爸爸养家糊口。贝兹身为贵格会背景的和平主义者，唱它并不违和——她看重的或许正是副歌那句：先审视自己，才能换一种眼光看别人。这与她一贯的非暴力伦理相通。",
+    "key_line_original": "put your hand in the hand",
+    "key_line_zh": "把你的手放进他的手中。",
+    "listening_note_zh": "听合唱如何像教堂会众一样托起副歌，贝兹的领唱始终清亮、不抢戏。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Put_Your_Hand_in_the_Hand",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "把手放进那位平息水面、安抚海洋的人手中；先看清自己，才能以不同的眼光看待他人——把手放进加利利人的手中。信仰先从自我审视开始。"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "每次读圣书他都想发抖，尤其读到木匠洁净圣殿一段：买卖的人与自称的他并无不同，想到自己不是应成为的人，他感到羞愧。信仰在这里首先意味着自我反省，而非评判他人。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "妈妈在他七岁前就教他祈祷，跪下时离天堂最近；爸爸一生养着两个孩子和妻子，告诉他该做的事就得做，这番话足以支撑他走下去。父母的教诲成为他信仰的实际根基。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌再次响起并邀请所有人同行。个人的羞愧与家庭的教诲，最终汇成集体的邀请：一起把手放进那只手中。合唱的加入让邀请显得温暖而有力。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Anne Murray 现场版）",
+      "url": "https://music.apple.com/sg/song/put-your-hand-in-the-hand-live/1440879352",
+      "provider": "Apple Music",
+      "version": "Anne Murray 版（首录者，现场版）",
+      "language": "en",
+      "notes": "未找到贝兹版单曲歌词页；安妮·默里为首录者，此页歌词与贝兹版大体相同，段落顺序可能略有出入。"
+    }
+  },
+  "blessed-are::Gabriel and Me": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Gabriel and Me",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹与儿子加布里埃尔共享一个秘密：一匹只有母子俩看得见、听得见的灰色骏马，衔着金钥匙在黎明与海边出现。",
+    "interpretation_zh": "这是贝兹写给儿子加布里埃尔的歌，孩子1969年底出生，父亲大卫·哈里斯当时在狱中。歌里有一匹安静的灰马：银鼻子、白鬃毛、眼睛黑得像星夜，嘴里衔着金钥匙，只有加布里埃尔和她看得见。母子想骑上它飞走，马却不听——因为它知道，总有一天他们会“忘记醒来”，那时它会轻轻蹭他们，带他们骑向大海。儿歌般的意象里藏着对死亡的温柔想象：陪伴孩子的，是一个只属于母子的神话。母爱与生死在此交汇。",
+    "key_line_original": "nobody sees him but Gabriel and me",
+    "key_line_zh": "除了加布里埃尔和我，没人看得见他。",
+    "listening_note_zh": "听旋律如何像摇篮曲一样起伏，贝兹唱“加布里埃尔和我”时语气像在对孩子耳语。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://www.romper.com/pregnancy/baby-names-inspired-by-songs"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "安静的灰马戴着黎明的缰绳，没人知道它来自哪座山；它嘴里衔着金钥匙，除了加布里埃尔和叙述者，没人看得见它。秘密世界就此建立。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "它的鼻子是银的、鬃毛是白的，眼睛黑得像星夜；它轻轻把蹄子溅进海里，声音轻得只有母子俩听得见。马的形象既真实又梦幻。孩子眼中的世界因此被认真对待。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "它在清晨空气静止时来，与太阳赛跑；母子推开窗、隔着树呼唤它，说多想和它一起飞。孩子的愿望被母亲认真地唱了出来。清晨的呼唤充满童真与期待。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "它的背没有翅膀，却容得下两个人，他们想从树上跃上马背穿行而去；但它比他们想的更明智，始终不听他们的请求。马的拒绝暗示有些旅程还不到时候。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "它知道总有一天他们会忘记醒来，叫它命运也好、宿命也好；那时它会轻轻蹭他们，带他们在清晨骑马，衔着金钥匙，永远向海而去。死亡被写成一次温柔的骑行，而非恐惧。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music，Joan Baez 单曲页）",
+      "url": "https://music.apple.com/us/song/gabriel-and-me/712163290",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "已打开验证为本曲单曲页；歌词请在页面/App 内查看。"
+    }
+  },
+  "blessed-are::Milanese Waltz / Marie Flore": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Milanese Waltz / Marie Flore",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹用英文唱她在法国南方阿尔勒遇到的一位十岁女孩玛丽·弗洛尔：短暂相遇、一见如故，成了她梦里巴黎的雨与南法的阳光。",
+    "interpretation_zh": "重要更正：这不是一首法语歌。专辑署名即贝兹一人，歌词用英文写成——玛丽·弗洛尔是她在法国南方遇到的十岁女孩，不会说英语，却坐在车里为她指路去阿尔勒；晚餐时她像女王一样坐在十七世纪风格的房间里，笑贝兹的法语，却总懂她的意思；演出那晚她站在古竞技场废墟的阴影里，散场时牵着贝兹的手带她穿过人群。标题前半“米兰华尔兹”应为器乐引子部分，演唱部分即《Marie Flore》。贝兹把巡演中一次萍水相逢写成对童年智慧的礼赞。",
+    "key_line_original": "I will always remember your eyes",
+    "key_line_zh": "我将永远记得你的眼睛。",
+    "listening_note_zh": "留意华尔兹的器乐段落如何缓缓转入歌唱，三拍子的摇曳像记忆本身的律动。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.debaser.it/joan-baez/blessed-are/review"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "玛丽·弗洛尔是贝兹在法国南方遇到的十岁小女孩，她从人群中走出、捧着花，一见面便成了朋友。她不会说英语，却坐在车里为贝兹指点去阿尔勒的路。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "那晚在古老旅馆用餐，她来到桌边，房间里十七世纪的陈设与她相得益彰；她什么都不吃，像女王一样坐着，笑贝兹的法语，却似乎总懂她的意思。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她来听贝兹为阿尔勒人歌唱，站在残破竞技场的阴影里，身影始终不远；散场拥挤时，贝兹发现她正牵着自己的手，领她穿过长辈安排的夜晚。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "贝兹说会永远记得她的眼睛、微笑与优雅，她笑声里的金色照亮了她的面容；有些孩子的脸比时间更明智，玛丽正是其中之一。赞美里没有居高临下，只有平等的敬意。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "种种迹象说她们还会再见，或许计划、或许偶然；若不能，当贝兹梦见巴黎的雨或法国南方的阳光时，玛丽仍会在那里。萍水相逢因此成为长久的记忆。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::The Hitchhikers' Song": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "The Hitchhikers' Song",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "雾漫一号公路，千百个搭便车的年轻人伸出拇指；贝兹称他们为自己的孩子、姐妹与亲人，为“没有明天的时代”写一首歌。",
+    "interpretation_zh": "这是贝兹写给六十年代末搭便车青年的歌。她把自己放在诗人与姐姐的位置：雾像幕布落下，千百个身影伸出拇指，她说你们是我的孩子、我是你们的诗人；头发像摩西的燃烧荆棘的女孩是她的孪生姐妹。她自知给不出“简单的方向”——写成清单他们也看不见，而且她的笔太“正义”了。最后她只能祝福：走向垂死王国的边缘吧，公路没有尽头，天空、悬崖与大海还在，她愿吹响天使的号角。这是对反文化一代既亲近又自省的告白。",
+    "key_line_original": "you are my children, my sweet children",
+    "key_line_zh": "你们是我的孩子，我亲爱的孩子们。",
+    "listening_note_zh": "听贝兹唱到“我的笔太正义了”时的自嘲语气，那是全歌最诚实的一刻。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "雾涌上一号公路，像给白天拉上幕布，千百个身影伸出拇指。贝兹看见他们说：你们是我的孩子、我亲爱的孩子，我是你们的诗人。公路雾景是六十年代青年文化的真实写照。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她对身边的女孩说：你的头发像摩西的燃烧荆棘，你是我的孪生姐妹；在你火焰般的妆容背后要知道，我是你的姐姐、你的血亲。血亲的说法拉近了歌手与青年的距离。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "她要用相配的乐句写这支曲子来证明：你们是没有明天的时代里的孤儿，用行走向悲伤宣战；父辈留给你们一垄地，你们会把它锄完。行走本身成了他们反抗悲伤的方式。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "若她能写出简单的方向清单，你们也读不了、看不见，因为雾太浓；况且她的笔太过正义，她自己知道。说教被自觉地收回。这种自省使歌曲免于说教。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她祝福他们走向垂死王国的边缘，转弯处还有一个夏天；公路没有尽头，天空、风中的悬崖与大海还在，她愿拿起天使的羊角号吹响。祝福取代了指引，成为她能给的全部。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::The 33rd of August": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "The 33rd of August",
+    "category": "C",
+    "songwriters": [
+      "Mickey Newbury"
+    ],
+    "language": "en",
+    "theme_zh": "一个不存在的日期“八月三十三日”：叙述者在车站求救赎而不得，盲歌手却看得见他不懂的东西；他终于“着陆”，向星期六而去。",
+    "interpretation_zh": "米奇·纽伯里1969年专辑《Looks Like Rain》中的名曲，原与下一首连唱，贝兹单独取了这一首。“八月三十三日”是不存在的日期，正如“离星期天八天”——时间本身错了位。叙述者手攥一枚硬币站在车站，乐队已散，盲歌手却能看见他看不懂的；他曾在黑暗中跌倒、脑中千声尖叫、因流浪被捕、牢房外像要下雨；如今他把危险的感情锁起来，用微笑藏起暴戾。贝兹唱它，像在唱所有被时代弄得神志恍惚的人如何勉强落地。",
+    "key_line_original": "it's the thirty-third of August",
+    "key_line_zh": "这是八月三十三日。",
+    "listening_note_zh": "听副歌里日期的重复如何制造眩晕感，与主歌叙事的清醒形成对照。",
+    "sources": [
+      "https://www.chimesfreedom.com/tag/mickey-newbury/",
+      "https://www.uncut.co.uk/reviews/mickey-newbury-looks-like-rain-150400/",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "今天没有救赎，乐队收拾东西走了，叙述者手攥一枚硬币站在车站的人群里；盲歌手在那里唱歌，他看得见叙述者不懂的东西。盲歌手与明眼人的对照是全歌的诗眼。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "这是八月三十三日，他终于着陆了；离星期天还有八天，他向着星期六而去。不存在的日期与错位的星期，写尽了神志的漂移。“着陆”一词暗示他此前一直漂浮在半空。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他曾在黑暗中踉跄、跌倒在地，脑中有千个声音尖叫；醒来时在警车里，因流浪被捕，牢房外分明像要下雨。牢房意象与专辑的时代背景彼此呼应。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "如今他把危险的感情锁上链条，用微笑藏起暴戾的本性；尽管恶魔曾在发热的脑中舞蹈歌唱，他说：我神圣的念头并非全被玷污。最后一句为全歌留下一线希望。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Fifteen Months": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Fifteen Months",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "丈夫入狱十五个月、第二个冬天将至：猫在秋阳里睡，咖啡凉了，贝兹向牢房里的他问好，也承认自己快撑不住了。",
+    "interpretation_zh": "大卫·哈里斯因拒绝征兵1969年7月入狱，实际服刑二十个月，1971年3月获释。这首歌写于他入狱约十五个月时，是贝兹等待岁月的实录：猫在秋日阳光里睡、他的狗追着鹿跑、咖啡杯凉了、清晨显得格外苍老。朋友们很好，送木柴、修屋顶，她无可抱怨，却仍忍不住诅咒自己的命运。副歌只是反复向牢房里的他问好、祝他安好。结尾她向时间讨一周假期：头晕、背痛、孩子哭着找她，她想独自去海边走走。没有口号，只有疲惫的真实。",
+    "key_line_original": "fifteen months of time my man's been gone",
+    "key_line_zh": "我的男人已经离开十五个月了。",
+    "listening_note_zh": "听副歌问候的重复如何像探监时隔着玻璃的对话，简单得令人心酸。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blessed_Are...",
+      "https://en.wikipedia.org/wiki/David_Harris_(protestor)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "猫在秋日的阳光里睡，他的狗惊起一头鹿追了出去；咖啡杯凉了，清晨显得格外苍老。她的男人已离开十五个月，第二个冬天就要来了。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她向他问好：你好吗，愿你安好，在你睡的牢房里。问候跨不过墙壁，却是她能送到的全部。副歌的简短与等待的漫长形成对照，问候越简单，越显得无力又珍贵。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "朋友们对她很好，她无可抱怨，他们送来木柴、修好屋顶；命运本可以更糟，但有时她仍忍不住诅咒自己的命运。感恩与怨气并存。她的不抱怨反而更显疲惫。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她向时间讨一周以上的假期：头晕目眩、背脊酸痛，孩子哭着找她，她想独自去海边走走。等待的代价在此说尽。独自看海是她仅有的喘息愿望。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    }
+  },
+  "blessed-are::Maria Dolores": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Maria Dolores",
+    "category": "C",
+    "songwriters": [
+      "Fernando García Morcillo",
+      "Jacobo Morcillo"
+    ],
+    "language": "es",
+    "theme_zh": "一首西班牙波莱罗情歌：上帝把天堂的优雅给了玛丽亚·多洛雷斯，她眼中有阳光、发中有夜色，歌者愿为她唱一支波莱罗而非一句恭维。",
+    "interpretation_zh": "《María Dolores》是1946年的西班牙波莱罗，由作曲家费尔南多·加西亚·莫尔西略与词作者哈科沃·莫尔西略（两人同姓却无亲属关系）创作，豪尔赫·塞普尔韦达唱红，后被格洛丽亚·拉索、玛丽亚·多洛雷斯·普拉德拉等许多人翻唱。贝兹早在1963年现场专辑就唱过它，本碟作为附赠小唱片收录，用西班牙语演唱。歌词是典型的西班牙式赞美：她走动比海浪更美、花儿嫉妒她、她身上带着西班牙空气的精髓。贝兹的墨西哥血统与西班牙语功底，让这首歌在她口中毫不违和。",
+    "key_line_original": "te canto un bolero",
+    "key_line_zh": "我为你唱一支波莱罗。",
+    "listening_note_zh": "听贝兹西班牙语的咬字与颤音，以及“olé”段落里纳什维尔乐队如何托起波莱罗节奏。",
+    "sources": [
+      "https://desdemitorrecobalto.blogspot.com/2011/02/canciones-por-nuestras-vidas-al-compas.html",
+      "https://es.wikipedia.org/wiki/Fernando_García_Morcillo",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "上帝把天堂的优雅给了玛丽亚·多洛雷斯，她眼中没有目光、只有阳光；歌者请她让自己歌唱，为心爱的黑发姑娘唱一支颂扬她西班牙风姿的波莱罗。"
+      },
+      {
+        "label_zh": "副歌一",
+        "meaning_zh": "哦嘞，她走动得比海浪更美，带着天堂的优雅、发中有夜色，是西班牙女子。赞美从容貌扩展到整个民族气质。“olé”的呼喊把赞美推向高潮。"
+      },
+      {
+        "label_zh": "副歌二",
+        "meaning_zh": "她的眼睛如此迷人，近看时歌者被她的魔力俘获，成了她的囚徒。情歌的套路在此坦然呈现：爱即自愿被俘。囚徒的比喻与专辑中真实的牢狱形成有趣对照。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "花儿嫉妒她，因为她骨子里带着西班牙空气的精髓；歌者因她美丽可爱而爱她，与其说一句恭维，不如为她唱一支波莱罗。以歌代恭维，正是波莱罗的浪漫逻辑。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整西班牙语歌词（Shazam，Edmundo Ros 版）",
+      "url": "https://www.shazam.com/es-es/song/338527799/marc3ada-dolores-bolero-vocal-edmundo-ros",
+      "provider": "Shazam",
+      "version": "Edmundo Ros 西班牙语版",
+      "language": "es",
+      "notes": "未找到贝兹版单曲歌词页；此为西班牙语原文版，页面含 LETRAS（歌词）页签，歌词与贝兹版大体相同。"
+    }
+  },
+  "blessed-are::Plane Wreck at Los Gatos (Deportee)": {
+    "album": "Blessed Are...",
+    "album_year": 1971,
+    "title": "Plane Wreck at Los Gatos (Deportee)",
+    "category": "B",
+    "songwriters": [
+      "Woody Guthrie",
+      "Martin Hoffman"
+    ],
+    "language": "en",
+    "theme_zh": "1948年一架载着28名墨西哥农场工人的飞机坠毁，报道只称他们为“被遣返者”；伍迪·格思里写诗为他们找回名字。",
+    "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。",
+    "key_line_original": "all they will call you will be deportees",
+    "key_line_zh": "他们只会叫你们“被遣返者”。",
+    "listening_note_zh": "听贝兹唱副歌告别名单时的克制——名字一个个念出，正是对无名者的回应。",
+    "sources": [
+      "https://www.patheos.com/blogs/anxiousbench/2025/04/joan-baezs-deportee-a-history-of-the-song/",
+      "https://en.wikipedia.org/wiki/Blessed_Are..."
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "庄稼收完了，桃子在腐烂，橙子堆在杂酚油坑里；他们被飞机送回墨西哥边境，付光所有钱再涉水回来。丰收与驱逐在同一幅画面里。驱逐的循环让工人永远无法安顿。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "再见，我的胡安，再见，罗萨莉塔，再见，我的朋友们；坐上大飞机时你们将没有名字，他们只会叫你们“被遣返者”。念出名字，是对无名报道的直接反驳。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "祖父曾涉过那条河，一生挣的钱都被夺走；兄弟姐妹在果树间劳作，乘着卡车直到倒下死去。移民的苦难是几代人的。家族史说明移民不是一时的选择。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "有些人是非法入境，有些人不受欢迎，合同到期就得走；离边境六百英里，他们像追捕逃犯、小偷一样追赶我们。追捕的描写揭示了制度的残酷。"
+      },
+      {
+        "label_zh": "第四节与结尾",
+        "meaning_zh": "他们在山丘、沙漠、山谷与平原中死去，河两岸一模一样；飞机在洛斯加托斯峡谷起火，广播却只说散落如枯叶的朋友们是“被遣返者”，歌者质问这难道是种出好果园的方式。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 现场三重唱版）",
+      "url": "https://www.shazam.com/song/1440945321/deportee-plane-wreck-at-los-gatos-live",
+      "provider": "Shazam",
+      "version": "Joan Baez 与 Emmylou Harris、Jackson Browne 现场版",
+      "language": "en",
+      "notes": "未找到1971年录音室版单曲歌词页；此现场版歌词与录音室版大体相同，含少量口头介绍。"
+    }
+  },
+  "come-from-the-shadows::Prison Trilogy (Billy Rose)": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Prison Trilogy (Billy Rose)",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "三名囚犯的故事：比利·罗斯、卢纳与老“千瓦”，共同指向一句号召——把监狱夷为平地。",
+    "interpretation_zh": "这是贝兹自创曲中最有力的一首，素材来自丈夫大卫·哈里斯因拒服兵役入狱期间听到的囚犯故事。她不用控诉的口号开场，而是像乡村叙事歌那样一个个讲人：为一杯牛奶与狱警冲突的年轻人、带着妻儿越境的墨西哥移民、坐了三十五年牢的老囚。每段结尾的“安葬他吧”像葬礼的唱和，最后才汇成“把监狱夷为平地”。个人的死因此不再是新闻数字，而是制度的罪证；放在专辑开篇，它定下了全碟的基调。这也是它历久弥新的原因：旋律温柔，态度却毫不含糊，私人经验与公共关怀在此合而为一。",
+    "key_line_original": "we're gonna raze the prisons to the ground",
+    "key_line_zh": "我们要把监狱夷为平地。",
+    "listening_note_zh": "听每段故事如何以近乎平静的叙述推进，直到副歌的人声与乐队一起抬高，像葬礼队伍转成游行队伍。",
+    "sources": [
+      "https://thebottomline.as.ucsb.edu/2016/11/serving-up-social-awareness-and-songs-with-joan-baez/",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·比利·罗斯",
+        "meaning_zh": "比利因醉酒开别人的车被捕，在亚利桑那州监狱为讨一杯牛奶与警官冲突，遭到严厉惩罚；黎明时他自缢身亡，只留下不要再惹我、带我回家的遗言。"
+      },
+      {
+        "label_zh": "第二段·卢纳",
+        "meaning_zh": "卢纳带着妻子和婴儿越过边境想谋生，却被法律称作外国人，关进得克萨斯州监狱，妻儿无人照料；他靠针管缓解痛苦，最终死在狱中，无人惊动。"
+      },
+      {
+        "label_zh": "第三段·“千瓦”",
+        "meaning_zh": "六十五岁的老囚“千瓦”坐了三十五年牢，眼看就要获释，却被告知还要再服十年；他在烈日下跑出几十步便倒地，自由的希望当场熄灭。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "副歌与结尾",
+        "meaning_zh": "每段之后都唱着“帮我们安葬他吧”，最后汇成号召：把监狱夷为平地。哀悼由此变成行动，三个人的死被归因于同一套制度。细节越日常，制度的残酷就越显得无可辩驳。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/track/5443242/prison-trilogy-billy-rose?referrer=share",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "come-from-the-shadows::Rainbow Road": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Rainbow Road",
+    "category": "C",
+    "songwriters": [
+      "Donnie Fritts",
+      "Dan Penn"
+    ],
+    "language": "en",
+    "theme_zh": "一个穷歌手梦见彩虹之路，刚被命运扶起，又因一夜冲突入狱，梦在铁链中老去却未熄灭。",
+    "interpretation_zh": "这首歌由唐尼·弗里茨与丹·彭在阿拉巴马州马斯尔肖尔斯的 FAME 录音室时期写成，原是为亚瑟·亚历山大而作，珀西·斯莱奇等人都唱过。阿拉巴马百科全书指出，它写的是摆脱贫困、向上流动的许诺与南方种族偏见和暴力现实之间的残酷碰撞；故事虽是虚构，亚历山大的演唱却让许多听众以为是他本人的人生。贝兹以女声唱这个男人的自述，不模仿灵魂乐唱腔，反而让“彩虹之路”更像人人共享的梦，也与开篇的监狱主题暗暗相连。",
+    "key_line_original": "I had a dream about rainbow road",
+    "key_line_zh": "我曾梦见一条彩虹之路。",
+    "listening_note_zh": "听纳什维尔乐队的钢吉他如何把灵魂乐歌曲带进乡村编曲，贝兹的克制与原版的爆发形成对照。",
+    "sources": [
+      "https://encyclopediaofalabama.org/article/donnie-fritts/",
+      "https://musictrail.una.edu/?page_id=2552",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者生来贫穷，双手一生劳作，但他扛着重担唱歌，因为心里有一个关于彩虹之路的梦。贫穷没有夺走他对更好生活的想象。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "机会终于来临：有人听见他唱老歌，给他体面的衣服、替他还债，送他走上彩虹之路。成功来得突然，像梦开始兑现。这一笔是全歌情感的转折，值得反复聆听体会。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "一夜有人持刀相逼，他被迫杀人；朋友瞬间散尽，法官用一纸判决换走了他的歌声。命运的转折快得像坠落。贝兹的叙述不煽情，却让听者自己得出结论。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他戴着铁链度日，要先报号码才有人叫他的名字；梦和人一起老去，但他们仍唱着彩虹之路，希望没有被监狱磨灭。意象简单而准确，是民谣写作最见功力之处。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Donnie Fritts 作者版）",
+      "url": "https://www.shazam.com/song/608754026/rainbow-road",
+      "provider": "Shazam",
+      "version": "Donnie Fritts 版（作者版）",
+      "language": "en",
+      "notes": "未找到贝兹版单曲歌词页；此为作者本人版本，歌词与贝兹版大体相同。"
+    }
+  },
+  "come-from-the-shadows::Love Song to a Stranger": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Love Song to a Stranger",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "与陌生人共度一夜之后：不要永恒的誓言，只要两个陌生人彼此拯救的片刻真实。",
+    "interpretation_zh": "这是贝兹最动人的自创情歌之一，也是本专辑的单曲。歌里没有名字、没有来历：双人床、镜前的玫瑰、酒店的清晨。她坦承对方的历史与面孔无关，他主要是一个谜；而她能给的只有自己的眼睛。最动人的是她的拒绝——不要听永恒之爱与悲伤的梦，只讲热情的陌生人如何彼此拯救。在婚姻走向破裂的年代，这首歌把亲密从占有中解放出来：短暂不等于虚假，一夜也可以是完整的相遇。这也是它历久弥新的原因：旋律温柔，态度却毫不含糊，私人经验与公共关怀在此合而为一。",
+    "key_line_original": "passionate strangers who rescue each other",
+    "key_line_zh": "热情的陌生人彼此拯救。",
+    "listening_note_zh": "听弦乐如何像小提琴填满房间一样铺在歌声后面，贝兹在“永恒”一段的语气由柔转决绝。",
+    "sources": [
+      "https://www.onamrecords.com/artists/joan-baez",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她问：多久没有与陌生人共度整夜、被温暖的手臂环抱？多久没有凝视一双深色的眼睛，让灵魂沉到它渴望去的地方？久违的亲密被写成疑问。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她说对方的历史与面孔无关，他主要是一个谜，房间里仿佛有小提琴填满空白；他站在镜前挑一朵玫瑰，又回到她身边，玫瑰落在枕上。这一段与前后呼应，构成完整的叙事弧线。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "时光难得地缓慢流逝，像田野上的微风；他的温柔降临，她心怀感激地顺从。清晨醒来时，她只希望他还在身边。听者在此被要求停下来，想一想这句话的分量。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "她拒绝永恒之爱的誓言，只想听陌生人彼此拯救的故事；若爱意味着不求回报的永远，她愿再用一生来学习。他给了她许多，她只给了眼睛。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/1444154317/love-song-to-a-stranger",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "come-from-the-shadows::Myths": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Myths",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "一个神话刚刚破碎、散落四方：婚姻的理想退场之后，剩下孩子、谈话与重新认识彼此的可能。",
+    "interpretation_zh": "《Myths》（神话）是贝兹写婚姻破裂的歌，对象是丈夫大卫·哈里斯——他因拒服兵役入狱，两人在分离中渐行渐远，1973年离婚。她没有控诉，只说一个神话破碎了，回到它来的故事书里；旁观者的心也许会疼，会想找个正当的地方安放责备。她把最重要的事留给孩子：宝宝笑得很多。乐评人克里斯高曾嘲笑她“散落四方”的书面语，但正是这种克制让歌显得诚实：理想碎了，人还要继续生长。这也是它历久弥新的原因：旋律温柔，态度却毫不含糊，私人经验与公共关怀在此合而为一。",
+    "key_line_original": "a myth has just been shattered",
+    "key_line_zh": "一个神话刚刚破碎。",
+    "listening_note_zh": "听全碟最安静的编曲之一，贝兹几乎像在说话；“宝宝笑得很多”一句是整首歌的暖意所在。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows",
+      "https://www.onamrecords.com/artists/joan-baez"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "一个神话刚刚破碎，散落到四方，回到它来的故事书里；旁观者的心也许会疼，想修补裂痕，想找个正当的地方安放责备。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "两人谁也不知道未来会带来什么，只知道现在有了谈话和歌唱的空间；宝宝笑得很多，那是最重要的事。生活在废墟上继续。细节越日常，制度的残酷就越显得无可辩驳。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "等到能承受伤害与痛苦时，也许能得到的就不只是快乐的回忆。她拒绝数算走过同一条下坡路的夫妻，不愿把自己写成统计数字。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "只要继续生长，就无法预知何时重逢——也许会以两个刚刚被发现的新人的身份相遇。告别因此留了一扇门。这一笔是全歌情感的转折，值得反复聆听体会。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "provider": "Apple Music",
+      "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+    }
+  },
+  "come-from-the-shadows::In the Quiet Morning": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "In the Quiet Morning",
+    "category": "C",
+    "songwriters": [
+      "Mimi Fariña"
+    ],
+    "language": "en",
+    "theme_zh": "妹妹米米为珍妮丝·乔普林写的挽歌：安静的清晨里满是绝望，她的歌声曾响彻世界。",
+    "interpretation_zh": "这首歌由贝兹的妹妹米米·法里尼亚创作，纪念1970年因过量用药去世的珍妮丝·乔普林，米米与汤姆·詹斯1971年的专辑中已收录，贝兹版则作为单曲打入 Billboard Hot 100 第69位。歌词不写乔普林的舞台辉煌，而写“那个可怜的女孩”：被不幸的潮汐抛掷、乘着灾难之海而来、沿着干线铁路而去。副歌的哼唱像无词的哀悼。姐妹二人的声音本就相似，贝兹唱米米的歌，更像一家人在为一代人的早逝守灵。",
+    "key_line_original": "she cried out her song so loud",
+    "key_line_zh": "她把歌唱得那样响亮。",
+    "listening_note_zh": "听副歌无词的哼唱如何替代哭泣，以及贝兹清亮的嗓音与乔普林沙哑唱腔之间刻意的距离。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mimi_Farina",
+      "https://theseconddisc.com/2013/05/07/real-gones-duos-reviewed-tom-jans-and-mimi-farina-chet-atkins-and-les-paul-barbara-and-ernie/",
+      "https://www.onamrecords.com/artists/joan-baez"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "安静的清晨里满是绝望，随后的几个小时里无人能弥补；那个可怜的女孩被不幸的潮汐抛掷，几乎来不及讲述自己的故事。贝兹的叙述不煽情，却让听者自己得出结论。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她乘着灾难之海而来，沿着干线铁路而去；她曾走在歌手身边，也走在你身边，步伐掩不住一个孩子早已知道的折磨。意象简单而准确，是民谣写作最见功力之处。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她把歌唱得那样响亮，整个世界都听见了——那是一首暴力的交响曲，是挣脱束缚的大西南。哼唱随之响起，像无词的哀悼。这一段与前后呼应，构成完整的叙事弧线。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "安静的清晨与绝望再次重现，歌在重复中淡出。挽歌没有给出安慰，只确认损失无法弥补，这正是它的诚实。听者在此被要求停下来，想一想这句话的分量。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/track/5443237/in-the-quiet-morning-for-janis-joplin",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "come-from-the-shadows::All the Weary Mothers of the Earth (People's Union #1)": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "All the Weary Mothers of the Earth (People's Union #1)",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "疲惫的母亲、农民、工人与士兵终将休息：人民联合起来的那一天，将军会被自己的军队遗忘。",
+    "interpretation_zh": "这是贝兹自创的“人民联盟第一号”，后来她又以西班牙语《Las Madres Cansadas》在1974年专辑中重唱。它像一首世俗的安息日圣歌：母亲们把婴儿交给众人怀抱，农民的额头被商人的眼泪打湿，工人们高唱“我们不再贫穷、没人再拥有我们”，士兵烧掉军装、边境的散兵坑无人把守。每一节都以“终将休息”收束，把革命写成休息的权利——不是夺取什么，而是终于可以停下来。这也是它历久弥新的原因：旋律温柔，态度却毫不含糊，私人经验与公共关怀在此合而为一。",
+    "key_line_original": "all the weary mothers of the earth will finally rest",
+    "key_line_zh": "世上所有疲惫的母亲终将休息。",
+    "listening_note_zh": "听每节末尾“终将休息”的重复如何像摇篮曲一样安抚，又像口号一样坚定。",
+    "sources": [
+      "https://agreenmanreview.com/music-2/joan-baez-gracias-a-la-vida/",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·母亲",
+        "meaning_zh": "世上所有疲惫的母亲终将休息，人们会把她们的婴儿抱在怀里尽力照料；夕阳低垂在田野上，爱与音乐将抚慰她们。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "第二节·农民",
+        "meaning_zh": "农民站在拖拉机与犁旁困惑不已，人们用商人的眼泪打湿他的额头——那些人终于看见自己对他做了什么，农民也将休息。细节越日常，制度的残酷就越显得无可辩驳。"
+      },
+      {
+        "label_zh": "第三节·工人",
+        "meaning_zh": "世界各地受苦的工人将再次歌唱，以雄壮的合唱告诉所有人：我们不再贫穷，因为再也没有人拥有我们。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "第四节·士兵",
+        "meaning_zh": "当各国士兵烧掉军装、边境散兵坑无人把守，将军来检阅时，军队早已把他遗忘；世上的男人和女人终将休息。这一笔是全歌情感的转折，值得反复聆听体会。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "provider": "Apple Music",
+      "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+    }
+  },
+  "come-from-the-shadows::To Bobby": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "To Bobby",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "贝兹写给鲍勃·迪伦的公开信：你把我们留在游行的路上，如今夜里哭泣的声音还在等你。",
+    "interpretation_zh": "歌名直接回应迪伦1964年的《To Ramona》——“拉蒙娜”是迪伦给贝兹的昵称，那首歌劝她离开政治；八年后贝兹反过来劝迪伦回来。她先以花与歌相迎，随即质问：斗争才刚开始，你就说担子太重、转身离开。她承认“没人能像你那样说”，也告诉他街上仍在游行，有小胜利也有大失败，但有喜悦、有希望、也有你的位置。迪伦后来在自传中承认，这首歌像公益广告一样从收音机里向他喊话。这也是它历久弥新的原因：旋律温柔，态度却毫不含糊，私人经验与公共关怀在此合而为一。",
+    "key_line_original": "no one could say it like you said it",
+    "key_line_zh": "没有人能像你那样说。",
+    "listening_note_zh": "听她如何用最温柔的旋律说最严厉的话，副歌呼唤“Bobby”时既像旧情人也像同志。",
+    "sources": [
+      "https://americansongwriter.com/remember-when-joan-baez-wrote-a-song-that-called-out-bob-dylan-for-giving-up-on-protest-music-in-1972/",
+      "https://faroutmagazine.co.uk/to-bobby-joan-baez-political-plea-to-bob-dylan/",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她说愿把花放在他脚边、为他轻声歌唱，希望话语能回到他心里；但他把众人留在游行的路上，说担子太重，而那时斗争才刚开始。贝兹的叙述不煽情，却让听者自己得出结论。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她问：你听见夜里的声音吗，鲍勃？他们在为你哭泣；你看见晨光中的孩子吗？他们正在死去。呼唤既是质问也是求救。意象简单而准确，是民谣写作最见功力之处。"
+      },
+      {
+        "label_zh": "中间段落",
+        "meaning_zh": "她承认没有人能像他那样把话说出口，他的歌曾是运动的声音；如今时间短暂，还有许多工作要做，她只是在陈述事实。这一段与前后呼应，构成完整的叙事弧线。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "街上仍在游行，有小小的胜利也有大大的失败，但有喜悦、有希望，也有一个为他留着的位置。邀请始终敞开。听者在此被要求停下来，想一想这句话的分量。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/album/to-bobby/1444153966?i=1444154746&uo=4",
+      "provider": "Apple Music",
+      "version": "Joan Baez 专辑版",
+      "language": "en",
+      "notes": ""
+    }
+  },
+  "come-from-the-shadows::Song of Bangladesh": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Song of Bangladesh",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "为1971年孟加拉国解放战争而写的挽歌：太阳西沉时，一百万人死去，而世界站在一旁观看。",
+    "interpretation_zh": "1971年3月25日巴基斯坦军方镇压东巴基斯坦、达卡大学学生宿舍遭屠杀的消息传到美国，贝兹写下这首歌，在集会与校园演唱，并作为 A&M 的首支慈善单曲发行，收益经联合国儿童基金会用于孟加拉国教育项目。她没有参加乔治·哈里森的孟加拉国慈善演唱会，却以自己的方式持续发声。歌词把具体惨案与普遍规律并置：盲目执行命令的人、以土地为名牺牲人民的法律——这是一个古老故事的新版本。",
+    "key_line_original": "when the sun sinks in the west",
+    "key_line_zh": "当太阳在西方沉下。",
+    "listening_note_zh": "听副歌中地名的反复呼唤如何像丧钟，贝兹的嗓音在学生宿舍一段压得极低。",
+    "sources": [
+      "https://www.onamrecords.com/artists/joan-baez",
+      "https://www.tbsnews.net/splash/after-55-years-joan-baezs-requiem-bangladesh-gets-reimagined-bangla-1629311"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她反复呼唤孟加拉国的名字：当太阳在西方沉下，一百万孟加拉人死去。地名本身成了丧钟，每次重复都是一次哀悼。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "孟加拉国的故事是古老故事的新版本：盲目执行命令的人，遵循国家赖以立足的法律，而那法律说，要为土地牺牲人民。细节越日常，制度的残酷就越显得无可辩驳。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "世界再次站在一旁，看着家庭被钉上十字架，看着年轻母亲空洞的眼睛，看着婴儿与季风雨和霍乱的苍蝇搏斗。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "大学的学生在夜里安睡，士兵闯入将他们射杀在床上，宿舍里尖叫四起，枕头被血浸透；随后还有少年被抽干鲜血的传闻，故事再次重演。这一笔是全歌情感的转折，值得反复聆听体会。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "provider": "Apple Music",
+      "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+    }
+  },
+  "come-from-the-shadows::A Stranger in My Place": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "A Stranger in My Place",
+    "category": "C",
+    "songwriters": [
+      "Kenny Rogers",
+      "Kin Vassy"
+    ],
+    "language": "en",
+    "theme_zh": "我能看见一切——故乡、悲伤、自己的过错——唯独无法想象一个陌生人站在我的位置。",
+    "interpretation_zh": "这首歌由肯尼·罗杰斯与金·瓦西创作，首录于罗杰斯与第一版乐队1970年的专辑，安妮·默里1971年的版本在加拿大乡村榜夺冠、美国乡村榜第27位。歌词以“我看见”层层推进：出生地、对方想要而自己没给的东西、争吵与过错、变坏的爱情的记忆，最后落到最痛的一句——必须习惯看见陌生人站在我的位置。贝兹把它放在政治歌曲之间，像提醒听者：公共生活之外，私人生活的失去同样真实。这也是它历久弥新的原因：旋律温柔，态度却毫不含糊，私人经验与公共关怀在此合而为一。",
+    "key_line_original": "a stranger in my place",
+    "key_line_zh": "一个陌生人站在我的位置。",
+    "listening_note_zh": "听贝兹如何把乡村情歌唱得像民谣叙事，钢吉他的滑音像叹息一样托着每句“我看见”。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Stranger_in_My_Place",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者看见出生的城镇、长大的地方、对方想要而自己从未给予的一切，也看见她脸上的悲伤与痛苦，却无法想象陌生人站在自己的位置。贝兹的叙述不煽情，却让听者自己得出结论。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他看见两人争吵的地方，承认自己错了，也看见自己不够坚强时对方的动摇；变坏的爱情的记忆，时间无法抹去。意象简单而准确，是民谣写作最见功力之处。"
+      },
+      {
+        "label_zh": "桥段",
+        "meaning_zh": "没有人像他那样了解她、知道什么会让她哭；回头看，他从未向她表明，如今独自躺着 想不通为什么。这一段与前后呼应，构成完整的叙事弧线。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他看见她厌倦了不实现的梦，看见自己辜负的承诺；透过泪眼，他看见她脸上已无爱意，必须习惯陌生人站在自己的位置。听者在此被要求停下来，想一想这句话的分量。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Anne Murray 版）",
+      "url": "https://music.apple.com/cv/song/a-stranger-in-my-place/1440879592",
+      "provider": "Apple Music",
+      "version": "Anne Murray 版（热门单曲版）",
+      "language": "en",
+      "notes": "未找到贝兹版单曲歌词页；此为安妮·默里版，歌词与贝兹版大体相同。"
+    }
+  },
+  "come-from-the-shadows::Tumbleweed": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Tumbleweed",
+    "category": "D",
+    "songwriters": [
+      "Douglas Van Arsdale"
+    ],
+    "language": "en",
+    "theme_zh": "像一株孤独的风滚草滚过空旷的平原：拔掉根之后，自由变成了风的奴隶。",
+    "interpretation_zh": "这首歌的作者经专辑曲目表与 Qobuz 版权信息核实为道格拉斯·范·阿斯代尔（Douglas Van Arsdale），个别合辑误拼为 Van Arnsdale。歌词只有短短几节，却把流浪写到极致：风滚草、破车轮、嚎叫的郊狼，三个意象层层加重孤独。最锋利的是结尾的悖论——一旦拔掉所有根，人就成了风的奴隶；自由与无依原来是同一件事。贝兹在政治歌曲的间隙唱它，像给所有漂泊者留的一首小歌。",
+    "key_line_original": "once I pulled all my roots free",
+    "key_line_zh": "一旦我拔掉了所有的根。",
+    "listening_note_zh": "听编曲如何留出大片空白模拟平原，贝兹的长音像风滚草一样滚动、停顿、再滚动。",
+    "sources": [
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows",
+      "https://www.qobuz.com/dk-en/album/come-from-the-shadows-joan-baez/0060255758472"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "叙述者觉得自己像一株孤独的风滚草，滚过空旷的平原，像没人需要的东西，生命正在漂走。孤独先被写成无用感。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他又像一只破车轮，赶不上缓缓驶过的火车；他懂得郊狼的感受——在爱人离去后，嚎叫只是为了缓解痛苦。细节越日常，制度的残酷就越显得无可辩驳。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "他祈求大风继续吹，让他一直滚动下去，直到自然的寿命耗尽。漂泊从被动变成了主动的请求，像认命也像解脱。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "他只是风滚草，翻滚着前进；一旦拔掉所有根，他就成了风的奴隶。自由的代价在此被一句话说尽。这一笔是全歌情感的转折，值得反复聆听体会。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "provider": "Apple Music",
+      "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+    }
+  },
+  "come-from-the-shadows::The Partisan": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "The Partisan",
+    "category": "C",
+    "songwriters": [
+      "Anna Marly",
+      "Hy Zaret"
+    ],
+    "language": "en",
+    "theme_zh": "法国抵抗运动的游击队员之歌：风穿过坟墓吹着，自由很快会来，我们将走出阴影——专辑标题即出于此。",
+    "interpretation_zh": "原歌《La Complainte du partisan》1943年由俄裔作曲家安娜·马利作曲、法国抵抗运动领袖埃马纽埃尔·达斯捷作词，经 BBC 法语广播激励抵抗者；海·扎雷特的英文改编改变了结尾的意味——法语原版说“我们将被遗忘、回到阴影”，英文版却说“自由很快会来，我们将走出阴影”，专辑标题正取自此句。贝兹在本专辑中只唱英文版（不同于伦纳德·科恩英法交替的版本），署名列马利与扎雷特，未列达斯捷，本站据此说明。",
+    "key_line_original": "then we'll come from the shadows",
+    "key_line_zh": "那时我们将走出阴影。",
+    "listening_note_zh": "听贝兹如何以行军般的稳定节奏唱逃亡，最后一节风穿过坟墓时，声音反而最明亮。",
+    "sources": [
+      "https://www.leonardcohenforum.com/viewtopic.php?t=15543&start=60&hilit=partisan&sid=0c351c9fdcde26f864c14837272f7e41&view=print",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "敌人涌过边境，人们劝他投降，他做不到，于是拿起枪消失在山里。抵抗从拒绝投降开始，逃亡成为他的生活方式。贝兹的叙述不煽情，却让听者自己得出结论。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "没人问他是谁、要去哪里，知情者替他掩盖脚印；他改过太多次名字，失去了妻子和孩子，但他有许多朋友，有些就在身边。意象简单而准确，是民谣写作最见功力之处。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "一位老妇人把他们藏在阁楼里，士兵来了，她一声不吭地死去。庇护者的沉默与游击队员的坚持同样是抵抗。这一段与前后呼应，构成完整的叙事弧线。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "清晨他们还有三个人，傍晚只剩他一个，但他必须继续，边境是他的监狱；风穿过坟墓吹着，自由很快会来，他们将走出阴影。听者在此被要求停下来，想一想这句话的分量。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "provider": "Apple Music",
+      "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+    }
+  },
+  "come-from-the-shadows::Imagine": {
+    "album": "Come from the Shadows",
+    "album_year": 1972,
+    "title": "Imagine",
+    "category": "C",
+    "songwriters": [
+      "John Lennon",
+      "Yoko Ono"
+    ],
+    "language": "en",
+    "theme_zh": "想象没有天堂、没有国家、没有财产：列侬与小野洋子的和平宣言，成为专辑的收尾祈祷。",
+    "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，本站按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。",
+    "key_line_original": "you may say I'm a dreamer",
+    "key_line_zh": "你可以说我是个梦想家。",
+    "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Imagine_(song)",
+      "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "想象没有天堂，试一试并不难；脚下没有地狱，头顶只有天空；想象所有的人都为今天而活。信仰的框架先被轻轻移开。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "想象没有国家，这不难做到；没有什么值得杀戮或牺牲，也没有宗教；想象所有的人都生活在和平之中。边界随之消失。细节越日常，制度的残酷就越显得无可辩驳。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "你可以说我是梦想家，但我不是唯一的一个；希望有一天你会加入我们，世界将成为一体。梦想被说成邀请而非命令。歌声在此保持克制，反而让事实本身更有重量。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "想象没有财产，你能做到吗？没有贪婪与饥饿的需要，人类皆兄弟；想象所有的人共享整个世界，副歌再次响起作结。这一笔是全歌情感的转折，值得反复聆听体会。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，John Lennon 原唱版）",
+      "url": "https://www.shazam.com/song/1443221878/imagine",
+      "provider": "Shazam",
+      "version": "John Lennon 原唱版",
+      "language": "en",
+      "notes": "未找到贝兹版单曲歌词页；此为列侬原唱版，歌词与贝兹版相同。"
     }
   }
 };
