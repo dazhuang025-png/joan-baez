@@ -263,6 +263,7 @@ export default function App() {
               }
             : null,
         category: '',
+        performer_zh: '',
       }
     : earlyContent
       ? { ...earlyContent, structure_note_zh: '' }
@@ -379,6 +380,7 @@ export default function App() {
                     </h3>
                     <p className="text-lg leading-relaxed text-stone-800">{detail.theme_zh}</p>
                     <p className="mt-3 text-sm text-stone-500">词曲：{detail.songwriters.join('、')}</p>
+                    {detail.performer_zh && <p className="mt-1 text-sm font-semibold text-amber-900">演唱：{detail.performer_zh}</p>}
                   </div>
 
                   <blockquote className="rounded-2xl bg-amber-50 p-6 text-center">

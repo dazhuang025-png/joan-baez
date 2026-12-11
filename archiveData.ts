@@ -1622,6 +1622,7 @@ export interface EarlyTrackContent {
   theme_zh: string; interpretation_zh: string;
   key_line_original: string; key_line_zh: string;
   listening_note_zh: string; sources: string[];
+  performer_zh?: string; uncertainty_zh?: string;
   verse_sections: VerseSection[] | null;
   full_translation: { background_zh: string; verse_selection_note_zh: string; source_url: string; sections: FullTranslationSection[] } | null;
   lyrics_link: LyricsLink | null;
@@ -1657,6 +1658,8 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "joan-baez-in-san-francisco": "先说清楚：这不是现场专辑，也不是琼·贝兹正式发行的作品。1958年6月，十七岁、刚高中毕业的贝兹在旧金山的Coast Recorders录音室录了一盘小样（demo），只有她一人弹唱，目的是争取唱片合约，但当时无人问津。几年后她已成名，Fantasy唱片公司未经许可把这盘小样发行成《Joan Baez in San Francisco》；贝兹起诉要求禁制发行，唱片随后被撤回。发行年份各来源不一：维基百科条目正文称1963年发行、曾登上Billboard专辑榜第45位，其信息框却写1964年5月，本站按1964年归档；加州上诉法院1972年的判决书则记载，相关方在1964年4至5月间租下这盘1958年的录音带并生产销售了四万多张，明知无权如此。AllMusic的传记又把未经授权的发行放在1963年之内，年份之争至今未有定论。后来这些录音以“最早录音”的面貌重见天日：Apple Music上有《Joan Baez in San Francisco, 1958 (Her Earliest Recordings)》，Bear Family的商店也售卖收录这十二首歌的《The First Lady of Folk 1958-61》套装。听这张专辑，听的不是舞台上的贝兹，而是成名前的少女在录音室里把自己会唱的歌一首首唱给不存在的听众：贝拉方特的卡利普索、黑人灵歌与劳工歌、节奏布鲁斯、矿工歌、墨西哥民歌与古老的谜语歌——她日后六十年的曲目版图，雏形已在这里。",
   "joan-baez-in-italy": "《Joan Baez in Italy》录于1967年5月29日米兰利里科剧院，收尾的意大利语歌则录于同年6月2日的维也纳；唱片先于1967年在意大利发行，后来又有1969、1972年的版本，本站按1969年归档。一人一琴的舞台上，她唱迪伦、唱披头士的《Yesterday》、唱民权颂歌与灵歌，最后用意大利语唱一个爱披头士与滚石、却被征召去越南的男孩——1967年的欧洲听众，听到的正是民谣与反战浪潮相遇的声音。封面有几处误印：《Farewel Angelina》《Saigon Bridge》《God's On Our Side》《Dona Dona》，本站保留原题并在各曲注明正名。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链，意大利语歌链接意大利语原文。",
   "from-every-stage": "《From Every Stage》是琼·贝兹1976年1月由A&M发行的双张现场专辑，录于1975年7月25日至8月10日的美国巡演，登上Billboard 200第34位。上半部是她一人一琴的独唱，下半部加入电声乐队，Larry Carlton、James Jamerson、Jim Gordon等乐手在列。曲目像一次生涯回顾：民权自由歌开场，科恩、迪伦五首、她自己的《Blessed Are...》与刚发行的《Diamonds & Rust》并置，收尾是灵歌与《Amazing Grace》；其中《Blowin' in the Wind》现场版后来被收入电影《阿甘正传》原声，《Natalya》献给俄国诗人、异见者纳塔利娅·戈尔巴涅夫斯卡娅。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链。",
+  "folksingers-round-harvard-square": "《Folksingers 'Round Harvard Square》是琼·贝兹的唱片首秀，却不是她的个人专辑：1959年5月，十八岁的贝兹与哈佛广场的两位民谣朋友——比尔·伍德与泰德·阿列维佐斯——在波士顿一间朋友的地下室录音室里录下这十八首歌，由小厂牌Veritas发行。发行年份各来源不一，有作1959年，也有作1960年初（本站按1959年归档）。全碟分工清楚：贝兹独唱六首，与伍德二重唱三首，伍德与阿列维佐斯各独唱四首，最后三人合唱一首。曲目从谋杀叙事歌、灵歌、船歌唱到法语幽默歌与希腊摇篮曲，正是1950年代末剑桥民谣圈的日常。1963年它曾被未经授权以《The Best of Joan Baez》之名再版，贝兹诉诸法律后撤回。本站处理方式：A类公有领域歌曲给完整中文翻译并注明版本差异；D类待核实歌曲只给中文大意、关键句与经验证的外链，不刊完整原文。",
+  "baptism-a-journey-through-our-time": "《Baptism: A Journey Through Our Time》（洗礼：穿越我们时代的旅程）是琼·贝兹1968年6月由 Vanguard 发行的第八张录音室专辑，也是她最特别的一张：没有一首常规的民谣，而是把诗唱出来、念出来。构想来自 Vanguard 创始人之一梅纳德·所罗门，贝兹亲自选诗、编辑，彼得·希克勒（Peter Schickele）作曲并指挥——这是他继《Noël》（1966）、《Joan》（1967）之后第三次与贝兹合作。内页说，这张专辑筹备了近两年，想用诗歌与音乐的结合说出“单靠歌曲已不容易说出的话”：战争的恐怖、痛苦与悲伤，以及回到童年或展望未来以超越当下的梦想。第一面几乎全是战争：惠特曼的战场、《诗经·祈父》士兵的控诉、普列维尔的血、格尔尼卡的孩子、布莱克的伦敦，最后以邓恩“没有人是一座孤岛”收束；第二面从乔伊斯的童年、摇篮曲、日本短歌、叶夫图申科的情诗，走到欧文的祭坛与卡伦的墓志铭，开场特里斯的《威尔士古歌》在结尾重现。诗人横跨两千多年与多个大陆：布莱克、邓恩、惠特曼、乔伊斯、洛尔迦、兰波、卡明斯、欧文、卡伦，还有《诗经》与日本古典短歌。专辑在 Billboard 榜最高第84位。处理方式：公有领域诗作（布莱克、邓恩、惠特曼、欧文、卡明斯、卡伦、乔伊斯小说选段与传统摇篮曲）给完整中文翻译；其余因原诗或英译仍受保护，只给中文大意、关键句与外链。希克勒的配乐另有权利，本站译文只针对诗文本。",
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -25957,5 +25960,3404 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "theme_zh": "圣诗：奇异恩典，失而复得、盲而复明",
     "title": "Amazing Grace",
     "verse_sections": null
-  }
+  },
+  "folksingers-round-harvard-square::On the Banks of the Ohio": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "On the Banks of the Ohio",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹独唱",
+    "theme_zh": "俄亥俄河畔谋杀叙事歌：求婚被拒后的占有欲杀人。",
+    "interpretation_zh": "这是十八岁的贝兹在这张合作专辑里的开场独唱，比1961年《Joan Baez, Vol. 2》里与蓝草乐队合唱的版本更早、更素净。故事仍是那首十九世纪谋杀叙事歌：邀爱人到河边谈婚事，被拒后拔刀相逼、把她溺死，回家路上才惊问自己做了什么。副歌反复恳求“只要说你属于我”，与暴行形成令人不安的对照——所谓爱不过是占有。年轻清亮的嗓音唱出阴冷内容，反差正是传统谋杀歌的典型魅力，也提醒听众不要浪漫化它。",
+    "key_line_original": "Only say that you'll be mine",
+    "key_line_zh": "只要说你会属于我。",
+    "listening_note_zh": "留意这版没有蓝草伴奏的热闹，吉他与人声更贴近，副歌的甜美与主歌暴行对照更刺耳。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "http://bluegrassmessengers.com/66-on-the-banks-of-the-ohio-.aspx"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "19世纪谋杀叙事歌，作者不详，1927年已有录音；与1961年专辑的《Banks of the Ohio》为同一首歌，本站复用该曲已备的传统文本译文，并按本专辑的独唱版改写说明。",
+      "verse_selection_note_zh": "译文依据北卡罗来纳民谣集所收传统文本A（男性叙述者）；贝兹演唱时性别多有对调、节次或有删减，不声称与1959年录音逐节相同。",
+      "source_url": "http://bluegrassmessengers.com/66-on-the-banks-of-the-ohio-.aspx",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I asked my love to take a walk",
+              "zh": "我邀我的爱人去散步"
+            },
+            {
+              "original": "Just to be alone with me",
+              "zh": "只为与我独处"
+            },
+            {
+              "original": "And as we walked we'd have a talk",
+              "zh": "我们边走边谈"
+            },
+            {
+              "original": "About our wedding day to be",
+              "zh": "谈我们将来的婚礼之日"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Only say that you'll be mine",
+              "zh": "只要说你会属于我"
+            },
+            {
+              "original": "Happy in my home you'll find",
+              "zh": "你会在我家里得到幸福"
+            },
+            {
+              "original": "Down beside where the waters flow",
+              "zh": "就在流水之畔"
+            },
+            {
+              "original": "On the banks of the Ohio",
+              "zh": "在俄亥俄河的岸边"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I asked your mother for you, dear",
+              "zh": "亲爱的，我向你母亲求娶你"
+            },
+            {
+              "original": "And she said you were too young",
+              "zh": "她说你还太年轻"
+            },
+            {
+              "original": "Only say that you'll be mine",
+              "zh": "只要说你会属于我"
+            },
+            {
+              "original": "Happy in my home you'll find",
+              "zh": "你会在我家里得到幸福"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I drew a knife across her breast",
+              "zh": "我把刀横在她胸前"
+            },
+            {
+              "original": "In my arms she dearly pressed",
+              "zh": "她紧紧靠在我怀里"
+            },
+            {
+              "original": "Crying, O please, don't murder me",
+              "zh": "哭喊道：啊，求你别杀我"
+            },
+            {
+              "original": "For I'm unprepared to die",
+              "zh": "因为我还没有准备好面对死亡"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I took her by her pale white hand",
+              "zh": "我握住她苍白的手"
+            },
+            {
+              "original": "Led her to the river bank",
+              "zh": "把她带到河岸边"
+            },
+            {
+              "original": "There threw her in to drown",
+              "zh": "在那里把她扔进水里溺死"
+            },
+            {
+              "original": "Stood and watched her float on down",
+              "zh": "站着看她顺流漂去"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Goin' home between twelve and one",
+              "zh": "午夜十二点到一点之间我往家走"
+            },
+            {
+              "original": "Thinking of the deed I'd done",
+              "zh": "想着我所做下的事"
+            },
+            {
+              "original": "I murdered the only girl I love",
+              "zh": "我谋杀了唯一爱着的姑娘"
+            },
+            {
+              "original": "Because she would not marry me",
+              "zh": "因为她不肯嫁给我"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "本曲与1961年版同源，译文复用站内已有传统文本；1959年独唱版的逐节取舍未逐字核对录音。"
+  },
+  "folksingers-round-harvard-square::O What a Beautiful City": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "O What a Beautiful City",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹独唱",
+    "theme_zh": "非裔灵歌里的天城：十二道城门向四方敞开。",
+    "interpretation_zh": "这首传统灵歌又叫《Twelve Gates to the City》，源自《启示录》对新耶路撒冷的描绘：金街、珍珠门，东西南北各三道门。奴隶制下诞生的灵歌把天堂唱成一座人人可进的城，门越多，盼望越具体——无论你从哪个方向来，都有入口。贝兹独唱时不煽情，哈利路亚的重复像一步步走近城门。听这首歌，不妨想想它后来在民权运动中被唱起的理由：美丽之城既是信仰的彼岸，也是对人间公义的想象。",
+    "key_line_original": "Twelve gates to the city, hallelujah",
+    "key_line_zh": "通向那城有十二道门，哈利路亚。",
+    "listening_note_zh": "听副歌每一次回来都更明亮；数一数东西南北的门，是这首歌最朴素的建筑感。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://www.hymnlyrics.org/hymns_spirituals/oh_what_a_beautiful_city.php",
+      "https://www.ibiblio.org/jimmy/folkden-wp/?p=6987"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统非裔灵歌，意象出自《启示录》21章的新耶路撒冷；又以《Twelve Gates to the City》之名流传，节次因演唱者而异。",
+      "verse_selection_note_zh": "以下按流传的传统文本翻译副歌与主要三节，方言拼写已规范化；贝兹版的重复次数与节次可能略有不同。",
+      "source_url": "https://www.hymnlyrics.org/hymns_spirituals/oh_what_a_beautiful_city.php",
+      "sections": [
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Oh! What a beautiful city!",
+              "zh": "啊，多么美丽的一座城！"
+            },
+            {
+              "original": "Oh! What a beautiful city!",
+              "zh": "啊，多么美丽的一座城！"
+            },
+            {
+              "original": "Oh! What a beautiful city!",
+              "zh": "啊，多么美丽的一座城！"
+            },
+            {
+              "original": "Twelve gates to the city, hallelujah!",
+              "zh": "通向那城有十二道门，哈利路亚！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Three gates in the east",
+              "zh": "东边有三道门，"
+            },
+            {
+              "original": "Three gates in the west",
+              "zh": "西边有三道门，"
+            },
+            {
+              "original": "Three gates in the north",
+              "zh": "北边有三道门，"
+            },
+            {
+              "original": "Three gates in the south",
+              "zh": "南边有三道门，"
+            },
+            {
+              "original": "Making it twelve gates to the city, hallelujah!",
+              "zh": "合起来，通向那城有十二道门，哈利路亚！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "My Lord built that city",
+              "zh": "我的主建造了那座城，"
+            },
+            {
+              "original": "Said it was just four-square",
+              "zh": "他说它方方正正；"
+            },
+            {
+              "original": "Wanted all you sinners",
+              "zh": "他愿你们所有罪人"
+            },
+            {
+              "original": "To meet Him in the air",
+              "zh": "在空中与他相会，"
+            },
+            {
+              "original": "'Cause He built twelve gates to the city, hallelujah!",
+              "zh": "因为他为那城造了十二道门，哈利路亚！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Who are all those children",
+              "zh": "那些孩子都是谁，"
+            },
+            {
+              "original": "All dressed up in white?",
+              "zh": "全都穿着白衣？"
+            },
+            {
+              "original": "They must be the children",
+              "zh": "他们必是那些儿女，"
+            },
+            {
+              "original": "Of the Israelites",
+              "zh": "以色列人的儿女；"
+            },
+            {
+              "original": "'Cause He built twelve gates to the city, hallelujah!",
+              "zh": "因为他为那城造了十二道门，哈利路亚！"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "When I get to Heaven",
+              "zh": "等我到了天堂，"
+            },
+            {
+              "original": "I'm gonna sing and shout",
+              "zh": "我要歌唱、要欢呼；"
+            },
+            {
+              "original": "Ain't nobody up there",
+              "zh": "那里没有人"
+            },
+            {
+              "original": "Gonna take me out",
+              "zh": "能把我赶出去，"
+            },
+            {
+              "original": "'Cause He built twelve gates to the city, hallelujah!",
+              "zh": "因为他为那城造了十二道门，哈利路亚！"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": ""
+  },
+  "folksingers-round-harvard-square::Sail Away Ladies": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Sail Away Ladies",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹独唱",
+    "theme_zh": "老式提琴舞曲配流动歌词：别哭，姑娘们，扬帆去吧。",
+    "interpretation_zh": "这首歌源于美国南部的老式舞曲，1926年已有提琴录音，歌词是民间歌里常见的“流动歌节”——新房子、田纳西的家、夏洛特镇的消息，一节一景，不必连成故事。副歌“扬帆去吧，姑娘们”与“别摇他，daddy-o”的喊唱带着舞池的热气。贝兹一人一吉他把它唱得轻快，像把乡村舞会搬进了哈佛广场的地下室。它的快乐不讲道理，正是民间舞曲的本色：先动起来，忧愁以后再说。",
+    "key_line_original": "Sail away, ladies, sail away",
+    "key_line_zh": "扬帆去吧，姑娘们，扬帆去吧。",
+    "listening_note_zh": "留意每节歌词后副歌如何像舞步一样准时回来；歌词跳跃正是流动歌节的特点。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://tunearch.org/wiki/Annotation:Sail_away_Ladies_(1)",
+      "http://www.bluegrassmessengers.com/sail-away-ladies--version-2-parker-and-dodd.aspx"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "肯塔基、田纳西一带的老式提琴舞曲，与《Sally Ann》同源；1922年Thomas Talley的《Negro Folk Rhymes》已收歌词，1927年Uncle Dave Macon录下带词版本。",
+      "verse_selection_note_zh": "以下选取流传最广的流动歌节翻译；各版本歌节增删不一，贝兹版取舍可能不同，不声称逐节与录音一致。",
+      "source_url": "https://tunearch.org/wiki/Annotation:Sail_away_Ladies_(1)",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "If ever I get my new house done",
+              "zh": "等我把新房子盖好，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧；"
+            },
+            {
+              "original": "I'll give my old one to my son",
+              "zh": "我就把旧房子给我的儿子，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "副歌",
+          "lines": [
+            {
+              "original": "Don't you rock 'em, daddy-o",
+              "zh": "别摇他，别摇他，daddy-o，"
+            },
+            {
+              "original": "Don't you rock 'em, daddy-o",
+              "zh": "别摇他，别摇他，daddy-o，"
+            },
+            {
+              "original": "Don't you rock 'em, daddy-o",
+              "zh": "别摇他，别摇他，daddy-o，"
+            },
+            {
+              "original": "Don't you rock 'em, daddy-o",
+              "zh": "别摇他，别摇他，daddy-o。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Children, don't you grieve and cry",
+              "zh": "孩子们，别悲伤哭泣，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧；"
+            },
+            {
+              "original": "You'll be angels bye and bye",
+              "zh": "不久你们都会成为天使，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Come along, girls, and go with me",
+              "zh": "来吧，姑娘们，跟我走，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧；"
+            },
+            {
+              "original": "We'll go back to Tennessee",
+              "zh": "我们回田纳西去，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I got the news from Charlotte Town",
+              "zh": "我从夏洛特镇得到消息，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧；"
+            },
+            {
+              "original": "Big St. Louis is a-burning down",
+              "zh": "大圣路易斯正烧成一片，"
+            },
+            {
+              "original": "Sail away, ladies, sail away",
+              "zh": "扬帆去吧，姑娘们，扬帆去吧。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "“Don't you rock 'em, daddy-o”一句的原意与拼写各版本不一（daddy-o/die-de-o），译文保留英文呼喊。"
+  },
+  "folksingers-round-harvard-square::Black Is the Color": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Black Is the Color",
+    "category": "D",
+    "songwriters": [
+      "Traditional (words)",
+      "John Jacob Niles (melody/arrangement)"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹独唱",
+    "theme_zh": "痴情的肖像：黑发、玫瑰般的唇，以及爱人站过的土地。",
+    "interpretation_zh": "这是贝兹最早录下的歌之一，1962年现场专辑里她又唱了一遍，本站那一版已有解读，这里只补这张合作专辑的语境：十八岁的她独唱，声音比后来更柔。歌词出自阿巴拉契亚传统，流行的旋律与约翰·雅各布·奈尔斯的改编有关，因此本站按待核实类处理，只给大意与外链。歌中人不讲故事，只一遍遍描摹爱人：黑发、玫瑰般的唇、最美的脸，连她站过的草地都值得爱。没有她，夜里叹息难眠。",
+    "key_line_original": "I love the ground whereon she stands",
+    "key_line_zh": "我爱她站立的那片土地。",
+    "listening_note_zh": "听“三遍 black”的起句；与1962年现场版对照，这版更像少女的私语而非舞台独白。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://sonichits.com/video/Joan_Baez/Black_Is_the_Color"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一段·黑发与玫瑰唇",
+        "meaning_zh": "叙述者描摹爱人的黑发、玫瑰般的唇、最美的脸与最灵巧的手，连她站过的草地都爱。"
+      },
+      {
+        "label_zh": "第二段·她心知肚明",
+        "meaning_zh": "他说自己深爱着她，她也完全知晓；他爱她走过的每一寸土地。"
+      },
+      {
+        "label_zh": "第三段·没有她的夜",
+        "meaning_zh": "若独自一人，生命将空空荡荡；他会叹息、哭泣，整夜无法入睡，爱人无可比拟。"
+      },
+      {
+        "label_zh": "结尾·回到黑发",
+        "meaning_zh": "歌曲回到黑发的意象，像一句不肯结束的告白。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Joan Baez 版完整歌词（外部链接）",
+      "url": "https://sonichits.com/video/Joan_Baez/Black_Is_the_Color",
+      "provider": "SonicHits",
+      "version": "Joan Baez",
+      "language": "en",
+      "notes": "已打开核实为琼·贝兹版本完整歌词；词为传统文本，旋律与 John Jacob Niles 的改编有关。"
+    },
+    "uncertainty_zh": "传统歌词与Niles旋律/改编的权利分离，本站沿用版权普查的D类（待核实），不刊载完整原文；大意复用1962年现场版条目并按本专辑改写。"
+  },
+  "folksingers-round-harvard-square::Lowlands": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Lowlands",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹独唱",
+    "theme_zh": "船歌里的亡魂之梦：爱人穿白衣来到床边。",
+    "interpretation_zh": "《Lowlands》是古老的泵水船歌，1860年代已有记载。歌词有两支：一支唱码头工人的工钱，一支唱亡故爱人入梦——贝兹唱的应是后一支的传统。梦里爱人穿白衣站在床边，胸前一朵红玫瑰，一言不发，醒来才知道她已死去，只听见甲板上值更的呼喊。低地（Lowlands）的叠句每节回来，像潮水也像叹息。十八岁的贝兹唱鬼故事不靠吓人，靠的是平静：越平静，梦越真。",
+    "key_line_original": "And then I knew my love was dead",
+    "key_line_zh": "于是我知道，我的爱人已经死了。",
+    "listening_note_zh": "听每节后“Lowlands away”的叠句如何像船员拉绳的节奏；结尾醒来的呼喊把梦一下子打破。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://mmbc.bc.ca/lowlands-away/",
+      "https://mudcat.org/thread.cfm?threadid=134132&messages=142&page=2"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统船歌/叙事歌，Whall《Ships, Sea Songs & Shanties》所收版本可溯至1860年代；另有唱码头工钱的版本，本译文取亡魂入梦的一支。",
+      "verse_selection_note_zh": "以下按流传的入梦版传统文本翻译，叠句每节重复；贝兹版的节次与人称（她/他）可能不同，不声称与录音逐字一致。",
+      "source_url": "https://mmbc.bc.ca/lowlands-away/",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I dreamed a dream the other night",
+              "zh": "前些夜里我做了一个梦，"
+            },
+            {
+              "original": "Lowlands, lowlands away, my John",
+              "zh": "低地啊，低地，远去吧，我的约翰；"
+            },
+            {
+              "original": "My love she came, dressed all in white",
+              "zh": "我的爱人来了，穿一身白衣，"
+            },
+            {
+              "original": "Lowlands away",
+              "zh": "低地，远去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "I dreamed my love came in my sleep",
+              "zh": "我梦见爱人走进我的睡梦，"
+            },
+            {
+              "original": "Lowlands, lowlands away, my John",
+              "zh": "低地啊，低地，远去吧，我的约翰；"
+            },
+            {
+              "original": "Her cheeks were wet, her eyes did weep",
+              "zh": "她的脸颊潮湿，眼睛在哭泣，"
+            },
+            {
+              "original": "Lowlands away",
+              "zh": "低地，远去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "She came to me at my bedside",
+              "zh": "她来到我的床边，"
+            },
+            {
+              "original": "Lowlands, lowlands away, my John",
+              "zh": "低地啊，低地，远去吧，我的约翰；"
+            },
+            {
+              "original": "All dressed in white, like some fair bride",
+              "zh": "一身白衣，像美丽的新娘，"
+            },
+            {
+              "original": "Lowlands away",
+              "zh": "低地，远去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "And bravely in her bosom fair",
+              "zh": "她美丽的胸前，堂堂地别着"
+            },
+            {
+              "original": "Lowlands, lowlands away, my John",
+              "zh": "低地啊，低地，远去吧，我的约翰；"
+            },
+            {
+              "original": "A red, red rose, my love did wear",
+              "zh": "一朵红红的玫瑰，我的爱人戴着它，"
+            },
+            {
+              "original": "Lowlands away",
+              "zh": "低地，远去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "She made no sound, no word she said",
+              "zh": "她没有出声，一句话也没说，"
+            },
+            {
+              "original": "Lowlands, lowlands away, my John",
+              "zh": "低地啊，低地，远去吧，我的约翰；"
+            },
+            {
+              "original": "And then I knew my love was dead",
+              "zh": "于是我知道，我的爱人已经死了，"
+            },
+            {
+              "original": "Lowlands away",
+              "zh": "低地，远去吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Then I awoke to hear the cry",
+              "zh": "然后我醒来，听见呼喊："
+            },
+            {
+              "original": "Lowlands, lowlands away, my John",
+              "zh": "低地啊，低地，远去吧，我的约翰；"
+            },
+            {
+              "original": "Oh watch on deck, oh watch, ahoy",
+              "zh": "甲板上值更的人啊，喂，值更了！"
+            },
+            {
+              "original": "Lowlands away",
+              "zh": "低地，远去吧。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "本曲有入梦版与工钱版两支传统，贝兹版具体节次未逐字核对录音；译文据入梦版并已注明。"
+  },
+  "folksingers-round-harvard-square::What You Gonna Call Your Pretty Little Baby": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "What You Gonna Call Your Pretty Little Baby",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹独唱",
+    "theme_zh": "圣诞灵歌：玛利亚，你要给漂亮的小宝宝取什么名字？",
+    "interpretation_zh": "这首传统灵歌把圣诞故事唱成一句温柔的追问：玛利亚，你要给这漂亮的小宝宝取什么名字？答案一节一个——以马内利、耶稣、马槽里的婴孩。没有宏大叙事，只有母亲与孩子，和“生在伯利恒”的叠句。贝兹后来也唱过同源的《Virgin Mary》一类歌，这首1959年的独唱是她灵歌曲目的早期样本。听的时候不妨想想：在哈佛广场唱灵歌的十八岁姑娘，日后会把这种温柔带到民权集会上。",
+    "key_line_original": "Born, born in Bethlehem",
+    "key_line_zh": "他生在伯利恒，生在伯利恒。",
+    "listening_note_zh": "听每节答案的变化——名字越叫越亲，叠句却始终落在伯利恒。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://folkinfo.mainlynorfolk.info/songs/pdf/295.pdf",
+      "https://www.ibiblio.org/jimmy/folkden-wp/?p=6979"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统非裔灵歌，与《Virgin Mary Had a Little Baby》同源；问答式结构，名字在各版本中增删。",
+      "verse_selection_note_zh": "以下按Mainly Norfolk所收传统文本翻译三节；贝兹版可能有“荣归新生王”等不同叠句，不声称与录音逐字一致。",
+      "source_url": "https://folkinfo.mainlynorfolk.info/songs/pdf/295.pdf",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "Born, born in Bethlehem",
+              "zh": "他生在伯利恒，生在伯利恒。"
+            },
+            {
+              "original": "Some say one thing, I'll say Immanuel",
+              "zh": "有人这样叫他，我要叫他以马内利，"
+            },
+            {
+              "original": "Born, born in Bethlehem",
+              "zh": "他生在伯利恒，生在伯利恒。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "Born, born in Bethlehem",
+              "zh": "他生在伯利恒，生在伯利恒。"
+            },
+            {
+              "original": "Some call him one thing, I'll call him Jesus",
+              "zh": "有人这样叫他，我要叫他耶稣，"
+            },
+            {
+              "original": "Born, born in Bethlehem",
+              "zh": "他生在伯利恒，生在伯利恒。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "What you gonna call your pretty little baby?",
+              "zh": "你要给你的漂亮小宝宝取什么名字？"
+            },
+            {
+              "original": "Born, born in Bethlehem",
+              "zh": "他生在伯利恒，生在伯利恒。"
+            },
+            {
+              "original": "Sweet little baby, born in a manger",
+              "zh": "可爱的小宝宝，生在马槽里，"
+            },
+            {
+              "original": "Born, born in Bethlehem",
+              "zh": "他生在伯利恒，生在伯利恒。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": ""
+  },
+  "folksingers-round-harvard-square::Kitty": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Kitty",
+    "category": "D",
+    "songwriters": [
+      "Traditional (South African folksong)"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹与比尔·伍德二重唱",
+    "theme_zh": "标注为南非民歌的二重唱，出处至今不明。",
+    "interpretation_zh": "这首歌是全碟最神秘的一首：专辑只标注“南非民歌”，后来的乐评也坦言不知道他们从哪里找来它，网上找不到可靠的歌词转写，本站因此不编造逐节大意，只诚实说明。它是贝兹与伍德三首二重唱的第一首，两把声音的交织本身就是听点。1950年代美国民谣圈流行从各国民歌里选曲，南非歌曲经Marais & Miranda等人的唱片广为流传；这首《Kitty》是否出自那条脉络，尚无证据，只能存疑。听它时，把未知也当作历史的一部分。",
+    "key_line_original": "Kitty",
+    "key_line_zh": "凯蒂（歌名即人名，未找到可靠歌词文本）。",
+    "listening_note_zh": "听两把声音如何分工：贝兹的高音在上，伍德的男高音在下托住。暂未找到可信的单首原文页，故本站不设外链。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://onlysolitaire.substack.com/p/review-joan-baez-bill-wood-ted-alevizos"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "已知信息",
+        "meaning_zh": "专辑标注为南非民歌，由贝兹与伍德二重唱；除此之外，作者、年代与原始出处均未核实。"
+      },
+      {
+        "label_zh": "歌词大意",
+        "meaning_zh": "未找到可信的歌词转写或原文链接，本站不凭歌名猜测内容；待有可靠文本后再补逐节大意。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "未找到可信歌词文本与外链（已查Shazam/Musixmatch/Genius方向与民谣资料，均无此版），故lyrics_link为null；主题与逐节大意待核实，不作猜测。"
+  },
+  "folksingers-round-harvard-square::So Soon in the Morning": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "So Soon in the Morning",
+    "category": "A",
+    "songwriters": [
+      "Traditional",
+      "Horatius Bonar (hymn lines, 1846)",
+      "Charles Wesley (hymn lines)"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹与比尔·伍德二重唱",
+    "theme_zh": "清晨的疲惫与祈祷：十九世纪圣诗拼成的快节奏福音歌。",
+    "interpretation_zh": "这首歌像是贝兹与伍德把几首十九世纪圣诗缝在一起的作品：有Horatius Bonar 1846年“我听见耶稣的声音说，来我这里得安息”，也有改自Charles Wesley的“主啊，我向你伸出手”。标题“这么早的清晨”唱的是天刚亮就已疲惫的人，向信仰求一处歇息。两人以快节奏福音的速度二重唱，疲惫与欢快并存——这正是福音歌的逻辑：越累，越要唱出声来。译文只译可核实的圣诗句段与标题叠句，并注明拼贴性质。",
+    "key_line_original": "I heard the voice of Jesus say",
+    "key_line_zh": "我听见耶稣的声音说。",
+    "listening_note_zh": "听快节奏里两把声音的咬合；圣诗的庄重被唱出了清晨赶路的劲头。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://en.wikipedia.org/wiki/So_Soon_in_the_Morning"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统宗教歌，由十九世纪圣诗句段拼贴而成：Bonar《I Heard the Voice of Jesus Say》（1846）与Wesley《Father, I Stretch My Hands to Thee》的改写句，均为公有领域文本。",
+      "verse_selection_note_zh": "录音的完整逐字文本未找到可靠转写；以下只翻译可核实的圣诗句段与标题叠句，不声称是录音的全部歌词，节次顺序可能不同。",
+      "source_url": "https://en.wikipedia.org/wiki/So_Soon_in_the_Morning",
+      "sections": [
+        {
+          "heading_zh": "叠句",
+          "lines": [
+            {
+              "original": "So soon in the morning",
+              "zh": "这么早的清晨，"
+            },
+            {
+              "original": "So soon in the morning",
+              "zh": "这么早的清晨。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "圣诗句段一（Bonar）",
+          "lines": [
+            {
+              "original": "I heard the voice of Jesus say",
+              "zh": "我听见耶稣的声音说："
+            },
+            {
+              "original": "Come unto me and rest",
+              "zh": "到我这里来，得享安息；"
+            },
+            {
+              "original": "Lay down, thou weary one, lay down",
+              "zh": "躺下吧，你这疲惫的人，躺下，"
+            },
+            {
+              "original": "Thy head upon my breast",
+              "zh": "把头靠在我的胸前。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "圣诗句段二（改自Wesley）",
+          "lines": [
+            {
+              "original": "O Lord, I stretch my hand to thee",
+              "zh": "主啊，我向你伸出手，"
+            },
+            {
+              "original": "No other help I know",
+              "zh": "我不知道还有别的帮助；"
+            },
+            {
+              "original": "If thou withdraw thy hand from me",
+              "zh": "若你把手从我这里收回，"
+            },
+            {
+              "original": "Wherever shall I go?",
+              "zh": "我还能往哪里去呢？"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "完整录音文本未核实，译文仅含可核实的公有领域圣诗句段；拼贴来源据英文维基百科该曲条目。"
+  },
+  "folksingers-round-harvard-square::Careless Love": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Careless Love",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹与比尔·伍德二重唱",
+    "theme_zh": "粗心的爱：蓝调与民歌共同的祖先，唱被辜负的心。",
+    "interpretation_zh": "《Careless Love》是美国最古老的蓝调民歌之一，1880年代已在南方流传，W.C. Handy 1892年就演奏过它的旋律。它没有固定歌词，只有“粗心的爱”这个母题和一串流动歌节：爱毁了多少人、围裙越系越宽、昨夜哭今夜还哭。专辑把它标作灵歌其实不准确，它是世俗的伤心歌。贝兹与伍德二重唱，男女声交替，像两个人互相诉说同一场辜负。译文避开1920年代有署名的改写版，只取传统流动歌节。",
+    "key_line_original": "You see what careless love has done",
+    "key_line_zh": "你看，粗心的爱都做了什么。",
+    "listening_note_zh": "听男女声如何接力；每节三遍重复同一句，是蓝调最古老的句式。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "http://bluegrassmessengers.com/careless-love--version-6-handy-1925-folk.aspx"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统蓝调/民歌，美国南方1880年代已流传，旋律与英国民歌《The Sprig of Thyme》有关；1920年代Handy等人的署名改写版不在本译文之列。",
+      "verse_selection_note_zh": "以下取传统流动歌节翻译；各版本歌节增删极多，贝兹与伍德版的取舍可能不同。",
+      "source_url": "http://bluegrassmessengers.com/careless-love--version-6-handy-1925-folk.aspx",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "You see what careless love has done",
+              "zh": "你看，粗心的爱都做了什么，"
+            },
+            {
+              "original": "You see what careless love has done",
+              "zh": "你看，粗心的爱都做了什么，"
+            },
+            {
+              "original": "You see what careless love has done",
+              "zh": "你看，粗心的爱都做了什么——"
+            },
+            {
+              "original": "It killed the governor's only son",
+              "zh": "它害死了州长唯一的儿子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Sorrow, sorrow to my heart",
+              "zh": "悲伤，悲伤涌上我心头，"
+            },
+            {
+              "original": "Sorrow, sorrow to my heart",
+              "zh": "悲伤，悲伤涌上我心头，"
+            },
+            {
+              "original": "Sorrow, sorrow to my heart",
+              "zh": "悲伤，悲伤涌上我心头，"
+            },
+            {
+              "original": "Since me and my true love did part",
+              "zh": "自从我与真爱分离。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Once I wore my apron low",
+              "zh": "从前我把围裙系得低低的，"
+            },
+            {
+              "original": "Once I wore my apron low",
+              "zh": "从前我把围裙系得低低的，"
+            },
+            {
+              "original": "Once I wore my apron low",
+              "zh": "从前我把围裙系得低低的，"
+            },
+            {
+              "original": "Now I wear it to my chin",
+              "zh": "如今我把它系到了下巴。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I cried last night and the night before",
+              "zh": "昨夜我哭了，前夜我也哭了，"
+            },
+            {
+              "original": "I cried last night and the night before",
+              "zh": "昨夜我哭了，前夜我也哭了，"
+            },
+            {
+              "original": "I cried last night and the night before",
+              "zh": "昨夜我哭了，前夜我也哭了，"
+            },
+            {
+              "original": "I'll cry tonight and cry no more",
+              "zh": "今夜再哭一场，此后不再哭了。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "专辑标注为灵歌（Spiritual）应为误标；本曲为世俗蓝调民歌。译文歌节为传统流动节，未逐字核对录音。"
+  },
+  "folksingers-round-harvard-square::Le Cheval dans la baignoire (The Horse in the Bathtub)": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Le Cheval dans la baignoire (The Horse in the Bathtub)",
+    "category": "D",
+    "songwriters": [
+      "Stephen Coleman (album credit; probably Stéphane Golmann)"
+    ],
+    "language": "fr",
+    "performer_zh": "比尔·伍德独唱（贝兹未演唱）",
+    "theme_zh": "浴缸里的马：法语幽默香颂，伍德的独唱秀。",
+    "interpretation_zh": "第二面由伍德开场，唱一首法语歌，标题就是笑点：一匹马在浴缸里。英文资料把作者写成Stephen Coleman，但法语歌坛有一位Stéphane Golmann（1921–1987），1952年就录过同名的《Le cheval dans la baignoire》，意大利语维基也写作Stephan Goldman——三者很可能是同一人名的转写讹变。若果真如此，这是一首1950年代左岸香颂式的幽默歌，仍受版权保护，本站只给大意说明、不刊原文。贝兹在这首歌里没有开口，听的是伍德的法语与幽默感。",
+    "key_line_original": "Le cheval dans la baignoire",
+    "key_line_zh": "浴缸里的马。",
+    "listening_note_zh": "听伍德如何用一本正经的民谣腔调唱荒诞标题；这是全碟最轻松的一刻。暂未找到可信的单首原文页，故本站不设外链。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://fr.wikipedia.org/wiki/St%C3%A9phane_Golmann",
+      "http://it.wikipedia.org/wiki/Folksingers_%27Round_Harvard_Square"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "标题与前提",
+        "meaning_zh": "歌名直译“浴缸里的马”，是法语幽默香颂式的荒诞前提；未找到可靠法语歌词文本，不编造逐节内容。"
+      },
+      {
+        "label_zh": "作者问题",
+        "meaning_zh": "专辑署名Stephen Coleman；法语歌手Stéphane Golmann 1952年录过同名歌曲，疑为同一作者的人名讹传，尚待确证。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "未找到可信法语歌词外链，故lyrics_link为null；作者身份（Coleman/Golmann/Goldman）未确证，若为Golmann（卒于1987年）则仍受保护。"
+  },
+  "folksingers-round-harvard-square::John Henry": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "John Henry",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "比尔·伍德独唱（贝兹未演唱）",
+    "theme_zh": "钢铁汉约翰·亨利：以命胜过蒸汽钻的工人英雄。",
+    "interpretation_zh": "这是美国最著名的民歌之一，由伍德独唱。传说中，非裔钢铁工人约翰·亨利在西弗吉尼亚大弯隧道与蒸汽钻比赛，十四英尺对九英尺，他赢了，却累死在锤子旁。史实细节学界争论了一个世纪，但歌的意义早已超出考证：它是工人对机器、对雇主、对命运的回答——人不是机器，可人偏要以血肉之躯证明尊严。伍德唱得朴素，没有英雄腔，反而更像工棚里口口相传的样子。",
+    "key_line_original": "Before I let that steam drill beat me down",
+    "key_line_zh": "在我让那蒸汽钻把我打败之前。",
+    "listening_note_zh": "听“Lord, Lord”的叠句如何像锤击的节奏；这首歌本就是劳动号子的后代。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://www.hmdb.org/m.asp?m=165173",
+      "https://mainlynorfolk.info/folk/songs/johnhenry.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统叙事歌，源于1870年代西弗吉尼亚大弯隧道（Big Bend Tunnel）钢铁工人的传说，版本众多，历史原型仍有争议。",
+      "verse_selection_note_zh": "以下按西弗吉尼亚历史标记所载汇编版选取主要六节翻译；伍德版节次可能不同。",
+      "source_url": "https://www.hmdb.org/m.asp?m=165173",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "When John Henry was a little baby",
+              "zh": "约翰·亨利还是个小娃娃时，"
+            },
+            {
+              "original": "No higher than his daddy's knee",
+              "zh": "还没他父亲的膝盖高，"
+            },
+            {
+              "original": "He picked up a hammer and a little piece of steel",
+              "zh": "他拿起锤子和一小块钢，"
+            },
+            {
+              "original": "Saying, hammer's gonna be the death of me",
+              "zh": "说：这锤子将来要了我的命。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "John Henry said to the captain",
+              "zh": "约翰·亨利对工头说："
+            },
+            {
+              "original": "I'm a steel-drivin' man",
+              "zh": "我是个打钢钎的汉子，"
+            },
+            {
+              "original": "I want double pay 'cause I work a double day",
+              "zh": "我干双倍的活，要双倍的工钱，"
+            },
+            {
+              "original": "With a four-foot hammer in each hand",
+              "zh": "两只手各握一把四英尺的锤子。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "The captain said to John Henry",
+              "zh": "工头对约翰·亨利说："
+            },
+            {
+              "original": "You may be a steel-drivin' man",
+              "zh": "你也许是个打钢钎的汉子，"
+            },
+            {
+              "original": "But if you can beat this ol' steam drill down",
+              "zh": "可你若能胜过这台老蒸汽钻，"
+            },
+            {
+              "original": "I'll lay a hundred dollars in your hand",
+              "zh": "我就把一百美元放到你手里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "And John Henry said to the captain",
+              "zh": "约翰·亨利对工头说："
+            },
+            {
+              "original": "A man ain't nothin' but a man",
+              "zh": "人不过是人罢了，"
+            },
+            {
+              "original": "But before I let that steam drill beat me down",
+              "zh": "但在我让那蒸汽钻把我打败之前，"
+            },
+            {
+              "original": "I'll die with my hammers in my hand",
+              "zh": "我宁愿握着锤子死去。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Well, the man who invented that ol' steam drill",
+              "zh": "发明那台老蒸汽钻的人，"
+            },
+            {
+              "original": "Thought it was mighty fine",
+              "zh": "自以为它了不起；"
+            },
+            {
+              "original": "But John Henry drove his steel down fourteen feet",
+              "zh": "可约翰·亨利把钢打下十四英尺，"
+            },
+            {
+              "original": "And the steam drill only made nine",
+              "zh": "蒸汽钻只打了九英尺。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Well, they buried John Henry at the portal",
+              "zh": "人们把约翰·亨利葬在隧道口，"
+            },
+            {
+              "original": "His hammers in his hands",
+              "zh": "锤子还握在他手里；"
+            },
+            {
+              "original": "And every locomotive that comes rollin' through",
+              "zh": "每当火车轰隆隆驶过，"
+            },
+            {
+              "original": "Shakes the bones of a steel-drivin' man",
+              "zh": "都震动着那打钢钎汉子的骨头。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": ""
+  },
+  "folksingers-round-harvard-square::Travellin' Shoes": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Travellin' Shoes",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "比尔·伍德独唱（贝兹未演唱）",
+    "theme_zh": "死亡来敲门：系好远行鞋，准备上路。",
+    "interpretation_zh": "这首传统灵歌又叫《Death Came A-Knockin'》：死亡挨个敲母亲、姐姐、兄弟的门，每个人都弯腰系好“远行鞋”，沿约旦河走去，高喊哈利路亚——我已尽了本分。轮到“我”时，答案相同。灵歌把死亡唱得不恐怖，反而像一场早有准备的远行：鞋系好了，就不怕敲门声。伍德独唱，节奏沉稳。听这首歌，想想它在奴隶制与苦难中给人的安慰：最后的旅程，人人平等。",
+    "key_line_original": "Got on my travelin' shoes",
+    "key_line_zh": "我穿上了远行的鞋。",
+    "listening_note_zh": "听敲门的对象一节节换人，最后落到“我”；叠句的哈利路亚是全歌的答案。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://www.stantons.com/scores/7/-/0/7/7/3/mornin-7-0773.pdf"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统非裔灵歌，又名《Death Came A-Knockin'》；“远行鞋”与约旦河是灵歌中死亡与得救的经典意象，现代改编版（如Ruthie Foster）不在本译文之列。",
+      "verse_selection_note_zh": "以下按传统文本的母亲、姐姐、兄弟、我四节翻译；伍德版的敲门对象与节数可能不同。",
+      "source_url": "https://www.stantons.com/scores/7/-/0/7/7/3/mornin-7-0773.pdf",
+      "sections": [
+        {
+          "heading_zh": "第一节·母亲",
+          "lines": [
+            {
+              "original": "Death came a-knockin' on my mother's door",
+              "zh": "死亡来敲我母亲的门，"
+            },
+            {
+              "original": "Singin', come on, mother, ain't you ready to go?",
+              "zh": "唱道：来吧，母亲，你准备好上路了吗？"
+            },
+            {
+              "original": "And my mother stooped down, buckled up her shoes",
+              "zh": "我母亲弯下腰，系好她的鞋，"
+            },
+            {
+              "original": "And she moved on down by the Jordan stream",
+              "zh": "沿着约旦河走去；"
+            },
+            {
+              "original": "And then she shout, hallelujah, done my duty",
+              "zh": "然后她高喊：哈利路亚，我已尽了本分，"
+            },
+            {
+              "original": "Got on my travelin' shoes",
+              "zh": "我穿上了远行的鞋。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节·姐姐",
+          "lines": [
+            {
+              "original": "Death came a-knockin' on my sister's door",
+              "zh": "死亡来敲我姐姐的门，"
+            },
+            {
+              "original": "Singin', come on, sister, ain't you ready to go?",
+              "zh": "唱道：来吧，姐姐，你准备好上路了吗？"
+            },
+            {
+              "original": "And my sister stooped down, buckled up her shoes",
+              "zh": "我姐姐弯下腰，系好她的鞋，"
+            },
+            {
+              "original": "And she moved on down by the Jordan stream",
+              "zh": "沿着约旦河走去；"
+            },
+            {
+              "original": "And then she shout, hallelujah, done my duty",
+              "zh": "然后她高喊：哈利路亚，我已尽了本分，"
+            },
+            {
+              "original": "Got on my travelin' shoes",
+              "zh": "我穿上了远行的鞋。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节·兄弟",
+          "lines": [
+            {
+              "original": "Death came a-knockin' on my brother's door",
+              "zh": "死亡来敲我兄弟的门，"
+            },
+            {
+              "original": "Singin', come on, brother, ain't you ready to go?",
+              "zh": "唱道：来吧，兄弟，你准备好上路了吗？"
+            },
+            {
+              "original": "And my brother stooped down, buckled up his shoes",
+              "zh": "我兄弟弯下腰，系好他的鞋，"
+            },
+            {
+              "original": "And he moved on down by the Jordan stream",
+              "zh": "沿着约旦河走去；"
+            },
+            {
+              "original": "And then he shout, hallelujah, done my duty",
+              "zh": "然后他高喊：哈利路亚，我已尽了本分，"
+            },
+            {
+              "original": "Got on my travelin' shoes",
+              "zh": "我穿上了远行的鞋。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节·我",
+          "lines": [
+            {
+              "original": "Death came a-knockin' on my front door",
+              "zh": "死亡来敲我的正门，"
+            },
+            {
+              "original": "Singin', come on, ain't you ready to go?",
+              "zh": "唱道：来吧，你准备好上路了吗？"
+            },
+            {
+              "original": "I'm gonna stoop right down, buckle up my shoes",
+              "zh": "我要弯下腰，系好我的鞋，"
+            },
+            {
+              "original": "And I'll move on down by the Jordan stream",
+              "zh": "沿着约旦河走去；"
+            },
+            {
+              "original": "And then I'll shout, hallelujah, done my duty",
+              "zh": "然后我高喊：哈利路亚，我已尽了本分，"
+            },
+            {
+              "original": "Got on my travelin' shoes",
+              "zh": "我穿上了远行的鞋。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "伍德版具体节次未逐字核对录音；译文据传统灵歌文本。"
+  },
+  "folksingers-round-harvard-square::The Bold Soldier": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "The Bold Soldier",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "比尔·伍德独唱（贝兹未演唱）",
+    "theme_zh": "大胆的士兵：拔剑迎战七名武装者，赢得新娘与全部嫁妆。",
+    "interpretation_zh": "这首叙事歌又叫《The Valiant Soldier》，源头可溯至十七世纪的英国歌谣小册，1800年已在美国歌集里出现。故事干脆利落：士兵爱上小姐，父亲带七名武装者来阻婚，士兵拔剑迎战，小姐在一旁喊“继续打，嫁妆太少了”，老丈人只好把女儿和全部财产都给了他——不是因为爱，而是因为怕。伍德唱得轻快，“fa la la”的叠句让刀光剑影像一场喜剧。民间叙事歌的智慧就在这里：阶级壁垒，有时靠胆量就能撞开。",
+    "key_line_original": "She always loved the soldier because he was so bold",
+    "key_line_zh": "她一直爱着那士兵，因为他如此大胆。",
+    "listening_note_zh": "听小姐喊“Fight on!”那一节——她不是被动的新娘，而是全歌最机灵的人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://www.contemplator.com/america/boldsold.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统叙事歌，又名《The Valiant Soldier》；十九世纪英国歌谣小册广泛印行，美国1800年歌集已收，源头与十七世纪小册有关。",
+      "verse_selection_note_zh": "以下按Contemplator所收传统文本翻译五节；伍德版节次可能有删减。",
+      "source_url": "https://www.contemplator.com/america/boldsold.html",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Soldier, oh soldier, a-coming from the plain",
+              "zh": "士兵啊士兵，从平原上走来，"
+            },
+            {
+              "original": "He courted a lady for honor and for fame",
+              "zh": "他追求一位小姐，为荣誉也为名声；"
+            },
+            {
+              "original": "Her beauty shone so bright that it never could be told",
+              "zh": "她的美貌光彩照人，言语难以形容，"
+            },
+            {
+              "original": "She always loved the soldier because he was so bold",
+              "zh": "她一直爱着那士兵，因为他如此大胆。"
+            },
+            {
+              "original": "Fa la la la, fa la la la",
+              "zh": "法啦啦啦，法啦啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Soldier, oh soldier, it's I would be your bride",
+              "zh": "士兵啊士兵，我愿意做你的新娘，"
+            },
+            {
+              "original": "But I fear of my father some danger might betide",
+              "zh": "可我怕父亲会带来危险。"
+            },
+            {
+              "original": "Then he pulled out sword and pistol and hung them by his side",
+              "zh": "他拔出剑和手枪，挂在身侧，"
+            },
+            {
+              "original": "Swore he would be married, no matter what betide",
+              "zh": "发誓无论发生什么，都要娶她。"
+            },
+            {
+              "original": "Fa la la la, fa la la la",
+              "zh": "法啦啦啦，法啦啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Then he took her to the parson, and of course home again",
+              "zh": "他带她去见牧师成了婚，又往家走，"
+            },
+            {
+              "original": "There they met her father and seven armed men",
+              "zh": "迎面遇上她父亲和七名武装者。"
+            },
+            {
+              "original": "Let us fly, said the lady, I fear we shall be slain",
+              "zh": "快逃吧，小姐说，我怕我们会被杀；"
+            },
+            {
+              "original": "Take my hand, said the soldier, and never fear again",
+              "zh": "握住我的手，士兵说，再也不要害怕。"
+            },
+            {
+              "original": "Fa la la la, fa la la la",
+              "zh": "法啦啦啦，法啦啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Then he pulled out sword and pistol and caused them to rattle",
+              "zh": "他拔出剑和手枪，弄得叮当作响，"
+            },
+            {
+              "original": "The lady held the horse while the soldier fought in battle",
+              "zh": "小姐牵着马，士兵投入战斗。"
+            },
+            {
+              "original": "Hold your hand, said the old man, do not be so bold",
+              "zh": "住手，老头子说，别这么大胆，"
+            },
+            {
+              "original": "You shall have my daughter and a thousand pounds of gold",
+              "zh": "我把女儿和一千英镑金子都给你。"
+            },
+            {
+              "original": "Fa la la la, fa la la la",
+              "zh": "法啦啦啦，法啦啦啦。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Fight on! said the lady, the portion is too small!",
+              "zh": "继续打！小姐说，这份嫁妆太少了！"
+            },
+            {
+              "original": "Hold your hand, said the old man, and you shall have it all",
+              "zh": "住手，老头子说，全部都归你。"
+            },
+            {
+              "original": "Then he took them right straight home and he called them son and dear",
+              "zh": "他把他们径直带回家，叫他们儿子和宝贝——"
+            },
+            {
+              "original": "Not because he loved them, but only through fear",
+              "zh": "不是因为爱他们，只是因为害怕。"
+            },
+            {
+              "original": "Fa la la la, fa la la la",
+              "zh": "法啦啦啦，法啦啦啦。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": ""
+  },
+  "folksingers-round-harvard-square::Walie Walie": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Walie Walie",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "泰德·阿列维佐斯独唱（贝兹未演唱）",
+    "theme_zh": "水宽难渡：《The Water Is Wide》的阿巴拉契亚亲戚。",
+    "interpretation_zh": "阿列维佐斯的独唱从这首开始。专辑标注为阿巴拉契亚民歌，它与苏格兰古歌《O Waly, Waly》、也就是后来广为人知的《The Water Is Wide》同源：水太宽，渡不过去，又没有翅膀，只能求一条小船载着爱人同渡。歌里还有靠错橡树、摘花刺手的意象，讲的都是同一件事——爱初时如宝石，年久便冷如晨露。阿列维佐斯的男高音唱这首歌，别有一种认命的温柔，与贝兹的清亮形成对照。",
+    "key_line_original": "The water is wide, I cannot get o'er",
+    "key_line_zh": "水面宽阔，我渡不过去。",
+    "listening_note_zh": "听叠句式的意象一节节累积；这首歌的旋律后来被无数人唱过，可以对照你熟悉的版本。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://secondhandsongs.com/work/122800/highlights"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "苏格兰/阿巴拉契亚传统民歌，与《O Waly, Waly》《The Water Is Wide》同源；Cecil Sharp 1904–1906年在萨默塞特采集拼合的版本1906年出版，广为流传。",
+      "verse_selection_note_zh": "以下按流传的传统文本翻译六节；阿列维佐斯版节次可能不同。",
+      "source_url": "https://secondhandsongs.com/work/122800/highlights",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "The water is wide, I cannot get over",
+              "zh": "水面宽阔，我渡不过去，"
+            },
+            {
+              "original": "And neither have I wings to fly",
+              "zh": "我也没有翅膀可以飞；"
+            },
+            {
+              "original": "Give me a boat that will carry two",
+              "zh": "给我一条能载两人的船，"
+            },
+            {
+              "original": "And both shall row, my love and I",
+              "zh": "我和爱人一起划桨。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Down in the meadows I'm gathering flowers",
+              "zh": "我在草地上采花，"
+            },
+            {
+              "original": "Gathering flowers of red and blue",
+              "zh": "采红的与蓝的花；"
+            },
+            {
+              "original": "Down in the meadow I'm gathering flowers",
+              "zh": "我在草地上采花，"
+            },
+            {
+              "original": "I never thought what love can do",
+              "zh": "从没想过爱会把人怎样。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "I put my hand into one soft bush",
+              "zh": "我把手伸进柔软的灌木，"
+            },
+            {
+              "original": "Thinking the sweetest flower to find",
+              "zh": "以为能找到最甜的花；"
+            },
+            {
+              "original": "I pricked my finger right to the bone",
+              "zh": "手指被刺得深可见骨，"
+            },
+            {
+              "original": "And left the sweetest flower alone",
+              "zh": "只好把最甜的花留在那里。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "I leaned my back up against some oak",
+              "zh": "我把背靠在一棵橡树上，"
+            },
+            {
+              "original": "Thinking that he was a trusty tree",
+              "zh": "以为它是一棵可靠的树；"
+            },
+            {
+              "original": "But first he bended and then he broke",
+              "zh": "可它先弯曲，然后折断，"
+            },
+            {
+              "original": "Just like my false love to me",
+              "zh": "正如我那负心的爱人待我。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "A ship there is and she sails the sea",
+              "zh": "有一条船在海上航行，"
+            },
+            {
+              "original": "She's loaded deep as deep can be",
+              "zh": "装载得深之又深；"
+            },
+            {
+              "original": "But not so deep as the love I'm in",
+              "zh": "却不及我陷进去的爱那么深，"
+            },
+            {
+              "original": "I know not if I sink or swim",
+              "zh": "我不知道自己会沉还是会浮。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "O love is handsome and love is fine",
+              "zh": "啊，爱是俊美的，爱是美好的，"
+            },
+            {
+              "original": "And love's a joy when it is new",
+              "zh": "爱在初起时是喜悦；"
+            },
+            {
+              "original": "But when it is old it groweth cold",
+              "zh": "可当它老去，便渐渐变冷，"
+            },
+            {
+              "original": "And fades away like the morning dew",
+              "zh": "像晨露一样消散。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": ""
+  },
+  "folksingers-round-harvard-square::Rejected Lover": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Rejected Lover",
+    "category": "A",
+    "songwriters": [
+      "Traditional"
+    ],
+    "language": "en",
+    "performer_zh": "泰德·阿列维佐斯独唱（贝兹未演唱）",
+    "theme_zh": "被拒绝的情人：她赶他走，半年后又写信求他回来。",
+    "interpretation_zh": "专辑把这首标作灵歌，其实它是阿巴拉契亚情歌，Laws P10，1915年已有采集记录。故事是民间歌里经典的反转：姑娘把情人领到门口说别再来，半年后写信求他回来，他却回信说——没人会去闯一扇曾经关上的门。结尾劝年轻人不要把感情系在青青的树上，叶子会枯、根会烂。贝兹1961年在《Vol. 2》里以《Once I Knew a Pretty Girl》唱过同一首；这里先由阿列维佐斯唱，男声视角正合歌词。",
+    "key_line_original": "Never hang your affections on a green, growing tree",
+    "key_line_zh": "永远别把感情系在一棵青青生长的树上。",
+    "listening_note_zh": "听最后一节的劝诫如何从个人故事变成对所有年轻人的忠告。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://balladindex.org/Ballads/LP10.html",
+      "https://archive.org/stream/AmericanEnglishFolkSongs/AmericanEnglishFolkSongs_djvu.txt"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "传统情歌（Laws P10，Roud 412），Sharp在阿巴拉契亚采集，1915年已有文本；与贝兹1961年《Once I Knew a Pretty Girl》为同一首。",
+      "verse_selection_note_zh": "以下按流传文本翻译五节；阿列维佐斯版节次可能不同，专辑“灵歌”标注应为误标。",
+      "source_url": "http://v.traditionalmusic.co.uk/baez/pdf/once_i_knew_a_pretty_girl-joan-baez.pdf",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Once I knew a pretty girl",
+              "zh": "我曾认识一个漂亮姑娘，"
+            },
+            {
+              "original": "I loved her as my life",
+              "zh": "我爱她如爱自己的生命；"
+            },
+            {
+              "original": "I'd gladly give my heart and hand",
+              "zh": "我甘愿献出心与手，"
+            },
+            {
+              "original": "To make her my wife",
+              "zh": "娶她为妻，"
+            },
+            {
+              "original": "Ooh, to make her my wife",
+              "zh": "哦，娶她为妻。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "She took me by the hand",
+              "zh": "她拉起我的手，"
+            },
+            {
+              "original": "She led me to the door",
+              "zh": "把我领到门口，"
+            },
+            {
+              "original": "She put her arms around me",
+              "zh": "她抱住我，说道："
+            },
+            {
+              "original": "Saying, please don't come no more",
+              "zh": "求你别再来了，"
+            },
+            {
+              "original": "Ooh, please come no more",
+              "zh": "哦，别再来了。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Well, I'd not been gone",
+              "zh": "我离开还不到"
+            },
+            {
+              "original": "But about six months",
+              "zh": "大约六个月，"
+            },
+            {
+              "original": "When she did complain",
+              "zh": "她便抱怨起来，"
+            },
+            {
+              "original": "And she wrote me a letter",
+              "zh": "写信给我说："
+            },
+            {
+              "original": "Saying, please come back again",
+              "zh": "求你再回来吧，"
+            },
+            {
+              "original": "Ooh, please come again",
+              "zh": "哦，再回来吧。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "So I sent her an answer",
+              "zh": "于是我回信给她，"
+            },
+            {
+              "original": "Just for to let her know",
+              "zh": "只为让她明白："
+            },
+            {
+              "original": "That no young man should venture",
+              "zh": "没有哪个年轻人该去闯"
+            },
+            {
+              "original": "Where once he could not go",
+              "zh": "一扇曾经不许他进的门，"
+            },
+            {
+              "original": "Ooh, where once he could not go",
+              "zh": "哦，曾经不许他进的门。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "So come all you young lovers",
+              "zh": "来吧，所有年轻的恋人，"
+            },
+            {
+              "original": "Take a warning from me",
+              "zh": "听我一句警告："
+            },
+            {
+              "original": "And never hang your affections",
+              "zh": "永远别把感情系在"
+            },
+            {
+              "original": "On a green, growing tree",
+              "zh": "一棵青青生长的树上，"
+            },
+            {
+              "original": "Ooh, on a green, growing tree",
+              "zh": "哦，青青生长的树上。"
+            },
+            {
+              "original": "For the leaves they will wither",
+              "zh": "因为叶子会枯萎，"
+            },
+            {
+              "original": "Roots will decay",
+              "zh": "根会腐烂，"
+            },
+            {
+              "original": "And the beauty of a young girl",
+              "zh": "年轻姑娘的美貌"
+            },
+            {
+              "original": "Will soon fade away",
+              "zh": "很快就会消退，"
+            },
+            {
+              "original": "Ooh, will soon fade away",
+              "zh": "哦，很快就会消退。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "专辑标注为灵歌（Spiritual）应为误标；本曲为世俗情歌。"
+  },
+  "folksingers-round-harvard-square::Astrapsen (The Sun Is Risen)": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Astrapsen (The Sun Is Risen)",
+    "category": "D",
+    "songwriters": [
+      "Traditional (Greek)"
+    ],
+    "language": "el",
+    "performer_zh": "泰德·阿列维佐斯独唱（贝兹未演唱）",
+    "theme_zh": "希腊摇篮曲：东方闪光，西边打雷，别吵醒孩子。",
+    "interpretation_zh": "阿列维佐斯是希腊裔，这首希腊语歌是他的主场。歌词大意是：东方闪了光（天亮了），奶妈摇着孩子；西边响了雷，摇着孩子，别让孩子醒来。反复的摇晃句式正是摇篮曲的节奏——天亮了、打雷了，大人忙着哄睡。专辑英文副题“The Sun Is Risen”（太阳升起了）只译出了第一句的意思。因传统标注无年代佐证，本站按待核实类处理，只给大意与转写外链，不刊完整原文。",
+    "key_line_original": "Astrapsen i anatoli",
+    "key_line_zh": "东方闪了光（天亮了）。",
+    "listening_note_zh": "听重复句式如何像摇篮一样摆动；这是全碟唯一希腊语曲目。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://pisnicky-akordy.cz/joan-baez/astrapsen-the-sun-is-risen?format=pdf"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一句·天亮",
+        "meaning_zh": "东方闪光、天色破晓，奶妈（paramana）摇着孩子（paidi）。"
+      },
+      {
+        "label_zh": "第二句·雷声",
+        "meaning_zh": "西边响起雷声，仍要摇着孩子，不要让孩子醒来。"
+      },
+      {
+        "label_zh": "重复",
+        "meaning_zh": "全曲以这两句反复摇晃，如摇篮曲的摆动；转写拼写各版本不一（Astrapsen/Astrapseni）。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "希腊语转写歌词（外部链接）",
+      "url": "https://pisnicky-akordy.cz/joan-baez/astrapsen-the-sun-is-risen?format=pdf",
+      "provider": "Pisnicky-akordy",
+      "version": "Ted Alevizos（页面误署Joan Baez）",
+      "language": "el",
+      "notes": "已打开核实为希腊语拉丁转写文本；实际演唱者为Ted Alevizos，页面署名有误。"
+    },
+    "uncertainty_zh": "希腊传统标注无年代佐证，沿用D类；希腊语大意据转写文本逐词理解，paramana为奶妈/保姆之意。"
+  },
+  "folksingers-round-harvard-square::Lass from the Low Country": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Lass from the Low Country",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "John Jacob Niles (adaptation)"
+    ],
+    "language": "en",
+    "performer_zh": "泰德·阿列维佐斯独唱（贝兹未演唱）",
+    "theme_zh": "低地姑娘与高位老爷：阶级之隔的暗恋悲歌。",
+    "interpretation_zh": "专辑标注为北卡罗来纳民歌，但流传的版本与约翰·雅各布·奈尔斯的改编密不可分：他说歌来自北卡罗来纳一位老人，学界却多认为其中有他的创作，因此本站按待核实类处理。故事极简而残忍：低地姑娘爱上高位的老爷，清晨他骑白马经过她门前，她微笑开口，他却不屑一顾；如今她睡在野花点头的山谷里，除了自己和上帝，没人知道她爱过他。阿列维佐斯唱得克制，悲伤全在“她微笑，他走过”那一瞬。",
+    "key_line_original": "No one knows she loved him but herself and God",
+    "key_line_zh": "没人知道她爱他，除了她自己和上帝。",
+    "listening_note_zh": "听每节末尾“sorrow, sing sorrow”的叠句；警告的最后一节是唱给所有低地姑娘的。暂未找到可信的单首原文页，故本站不设外链。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "https://www.theballadeers.com/cbtm/trad_1023_jjn_01.htm"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·身份之隔",
+        "meaning_zh": "她是低地来的姑娘，他是高位的老爷，她却深深爱着他；如今她睡在野花点头的山谷里，无人知她爱过他。"
+      },
+      {
+        "label_zh": "第二节·白马经过",
+        "meaning_zh": "清晨太阳照在草地上，他骑白马经过她门前；她微笑开口，他却毫不在意地走过。"
+      },
+      {
+        "label_zh": "第三节·警告",
+        "meaning_zh": "若你是低地姑娘，不要爱高位的老爷，因为他没有同情的心；悲伤啊，唱悲伤。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "未找到可信完整歌词外链（DamnLyrics相关页打开后无歌词正文），故lyrics_link为null；Niles改编与传统来源的权利待核实。"
+  },
+  "folksingers-round-harvard-square::Don't Weep After Me": {
+    "album": "Folksingers 'Round Harvard Square",
+    "album_year": 1959,
+    "title": "Don't Weep After Me",
+    "category": "D",
+    "songwriters": [
+      "Traditional (West Indian folksong)"
+    ],
+    "language": "en",
+    "performer_zh": "琼·贝兹、比尔·伍德与泰德·阿列维佐斯三重唱",
+    "theme_zh": "别为我哭泣：三人合唱的告别灵歌，全碟收尾。",
+    "interpretation_zh": "全碟最后一首，三个人终于一起唱。专辑标注为西印度群岛民歌，它与《Don't You Weep After Me》《On My Journey》一族灵歌同源：当我死去埋葬，别为我哭泣；我在锡安的好船上，彼得是船长，天使是水手。1895年巴哈马民歌集已收录近似文本，说明它在加勒比与美国南方之间流传已久。贝兹的高音浮在两个男声之上，像告别时最亮的那一句。把这首歌放在最后，整张地下室录音便有了一个温暖的句号。",
+    "key_line_original": "When I'm dead and buried, don't you weep after me",
+    "key_line_zh": "当我死去埋葬，别为我哭泣。",
+    "listening_note_zh": "听三把声音如何合到一起；贝兹的高音始终在上方，是全碟的收束。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
+      "http://bluegrassmessengers.com/dont-you-weep-over-me--pete-seeger.aspx"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·别为我哭泣",
+        "meaning_zh": "当我死去埋葬，别为我哭泣——我不愿你们为我哭泣。"
+      },
+      {
+        "label_zh": "第二节·锡安之船",
+        "meaning_zh": "我在锡安的好船上航行，彼得是船长，明亮的天使是水手。"
+      },
+      {
+        "label_zh": "第三节·渡河",
+        "meaning_zh": "当我渡过约旦河、踏上旅程，请告诉主我正在来；别为我哭泣。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "传统文本与版本考（外部链接）",
+      "url": "http://bluegrassmessengers.com/dont-you-weep-over-me--pete-seeger.aspx",
+      "provider": "Bluegrass Messengers",
+      "version": "Traditional / Pete Seeger版",
+      "language": "en",
+      "notes": "已打开核实：页面收录1895年巴哈马文本节选与Pete Seeger版歌词，并注明本专辑三重唱版本出处；非本版逐字文本。"
+    },
+    "uncertainty_zh": "沿用版权普查D类（西印度标注无年代佐证）；但1895年巴哈马民歌集已有近似文本，底层或可重新评估为公有领域，建议上站前复核分类。"
+  },
+  "baptism-a-journey-through-our-time::Old Welsh Song": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Old Welsh Song",
+    "category": "B",
+    "songwriters": [
+      "Henry Treece",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱（有旋律的短歌）",
+    "theme_zh": "诗人带着笔与金碗远行，归来时带回鸟鸣与一句悲伤的话，像全碟的题词。",
+    "interpretation_zh": "亨利·特里斯是英国战争一代诗人，这首小诗出自他1942年的诗集《邀请与警告》。它借威尔士歌谣的口吻写诗人的行囊：一支笔、一只金碗，诗人、乞丐或王子都可以穿他的鞋；回到父亲双手建起的房子时，带回的却是水晶枝上的鸟和一句悲伤的话。贝兹把它放在专辑最前面，又在结尾重现，像一扇门：我们带着诗出发，穿过战争与童年，最后仍回到这句悲伤的话。特里斯1966年去世，中国的保护期已过，但美国仍在保护期内，本站只给大意。",
+    "key_line_original": "the house that my father's hands made",
+    "key_line_zh": "父亲双手建起的房子",
+    "listening_note_zh": "只有八行、不到两分钟，留意她清亮的颤音如何把短歌唱成题词。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。此曲在专辑结尾以重现（Reprise）形式再次出现，首尾呼应。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://www.beautifulsongoftheweek.com/old-welsh-song-by-joan-baez/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "说话人无论走到哪里，都带着一支笔和一只金碗；穿他鞋子的人可以是诗人、乞丐，也可以是披紫披肩的王子——身份在路上彼此交换。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "当他回到父亲双手建起的房子，带回的是水晶枝上一只低鸣的鸟，还有一句悲伤、悲伤的话。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "B类：中国 life+50 已过（特里斯卒于1966年），美国95年期限未满，按受保护处理，只给大意与外链。"
+  },
+  "baptism-a-journey-through-our-time::I Saw the Vision of Armies": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "I Saw the Vision of Armies",
+    "category": "A",
+    "songwriters": [
+      "Walt Whitman",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "内战战场上旗帜破碎、尸骨遍地，死者安息，真正受苦的是活着的人。",
+    "interpretation_zh": "这是惠特曼悼念林肯的长诗《当紫丁香最近在庭院中开放时》里的一节，专辑内页注明用的是《草叶集》中的异文，开头即“我看见了军队的幻象”。他先看见成百上千面战旗在硝烟中被打穿、撕碎，只剩旗杆上的布条；再看见成千上万的尸体和年轻人的白骨。然后诗意陡然翻转：死者并不像我们想的那样受苦，他们已经完全安息；受苦的是母亲、妻子、孩子和活下来的军队。放在1968年越战的背景里，这段19世纪的文字像直接说给当下听。",
+    "key_line_original": "The living remain'd and suffer'd",
+    "key_line_zh": "活着的人留下来，继续受苦",
+    "listening_note_zh": "听她朗诵时近乎无声的停顿，旗帜与尸骨的画面是一层层叠上来的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://whitmanarchive.org/about/archive/wwa-2000-to-2007/published/LG/1891/poems/193.html"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "惠特曼（1819–1892）悼念林肯遇刺的长诗《当紫丁香最近在庭院中开放时》（1865）中的一节；专辑内页注明所用为《草叶集》异文。诗文本为公有领域；Peter Schickele 的配乐另有权利，本站译文只译诗文本。",
+      "verse_selection_note_zh": "按专辑内页所印异文全译；1891–92年《草叶集》定本此节开头作“And I saw askant the armies”，措辞略有不同。",
+      "source_url": "https://whitmanarchive.org/about/archive/wwa-2000-to-2007/published/LG/1891/poems/193.html",
+      "sections": [
+        {
+          "heading_zh": "全诗",
+          "lines": [
+            {
+              "original": "I saw the vision of armies;",
+              "zh": "我看见了军队的幻象；"
+            },
+            {
+              "original": "And I saw, as in noiseless dreams, hundreds of battle-flags;",
+              "zh": "我看见，如在无声的梦里，成百上千面战旗；"
+            },
+            {
+              "original": "Borne through the smoke of the battles, and pierc'd with missiles, I saw them,",
+              "zh": "它们被举着穿过战斗的硝烟，被炮火打穿，我看见了它们，"
+            },
+            {
+              "original": "And carried hither and yon through the smoke, and torn and bloody;",
+              "zh": "在硝烟中被举来举去，撕裂而沾血；"
+            },
+            {
+              "original": "And at last but a few shreds of the flags left on the staffs, (and all in silence,)",
+              "zh": "最后旗杆上只剩下几片布条，（而一切寂静无声，）"
+            },
+            {
+              "original": "And the staffs all splinter'd and broken.",
+              "zh": "旗杆全都碎裂折断。"
+            },
+            {
+              "original": "I saw battle-corpses, myriads of them,",
+              "zh": "我看见战死的尸体，成千上万，"
+            },
+            {
+              "original": "And the white skeletons of young men—I saw them;",
+              "zh": "还有年轻人的白色骸骨——我看见了他们；"
+            },
+            {
+              "original": "I saw the debris and debris of all dead soldiers;",
+              "zh": "我看见所有阵亡士兵的残骸，一片又一片；"
+            },
+            {
+              "original": "But I saw they were not as was thought;",
+              "zh": "但我看见，他们并不像人们所想的那样；"
+            },
+            {
+              "original": "They themselves were fully at rest—they suffer'd not;",
+              "zh": "他们自己已完全安息——他们不再受苦；"
+            },
+            {
+              "original": "The living remain'd and suffer'd—the mother suffer'd,",
+              "zh": "活着的人留下来受苦——母亲在受苦，"
+            },
+            {
+              "original": "And the wife and the child, and the musing comrade suffer'd,",
+              "zh": "妻子和孩子在受苦，沉思的战友在受苦，"
+            },
+            {
+              "original": "And the armies that remained suffer'd.",
+              "zh": "留存下来的军队也在受苦。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
+  "baptism-a-journey-through-our-time::Minister of War": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Minister of War",
+    "category": "B",
+    "songwriters": [
+      "《诗经·小雅·祈父》（佚名）",
+      "Arthur Waley (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "两千多年前的士兵向“司马”控诉：我们是王的爪牙，为何被驱赶得无处安息、母亲无粮。",
+    "interpretation_zh": "这首诗中国听众最亲切：它就是《诗经·小雅·祈父》——“祈父，予王之爪牙。胡转予于恤，靡所止居？”英国汉学家亚瑟·韦利在1937年的《诗经》英译本里把“祈父”（掌管军政的司马）译作“Minister of War”（战争部长），贝兹唱的正是韦利的译文。三章重章叠唱，士兵一遍遍质问：我们是王的爪牙，为什么把我们从苦难驱赶到苦难，不给一处停留？最后一句落到家里：我们的母亲没有吃的。韦利1966年去世，中国保护期已过，美国译文期限未满，本站只给大意；想看原文，翻开《诗经》即可。",
+    "key_line_original": "We are the king's claws and fangs",
+    "key_line_zh": "我们是王的爪牙",
+    "listening_note_zh": "留意三章几乎相同的句式层层加压，像士兵列队质问。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://books.google.com/books/about/The_Book_of_Songs.html?id=7l8HyaybFWYC"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一章",
+        "meaning_zh": "士兵称呼司马：我们是王的爪牙，你为什么把我们从苦难驱赶到苦难，不给我们一处停留安息的地方？"
+      },
+      {
+        "label_zh": "第二章",
+        "meaning_zh": "换一种说法再问一遍：我们是王的爪牙，你为什么让我们无处归来、无处安顿？"
+      },
+      {
+        "label_zh": "第三章",
+        "meaning_zh": "质问变得直接：你真是不明智，为什么这样驱赶我们？我们的母亲正缺衣少食。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "B类：原诗《诗经》为公有领域，韦利英译（1937年首刊，译者卒于1966年）中国 life+50 已过、美国期限未满，按受保护处理。"
+  },
+  "baptism-a-journey-through-our-time::Song in the Blood": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Song in the Blood",
+    "category": "C",
+    "songwriters": [
+      "Jacques Prévert",
+      "Lawrence Ferlinghetti (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "大地上到处是血泊，地球照常转动，血也照常流——普列维尔的控诉清单。",
+    "interpretation_zh": "法国诗人雅克·普列维尔的《血中之歌》出自诗集《话语》（1946），贝兹用的是美国诗人、城市之光书店创办人劳伦斯·费林盖蒂的英译。诗一开场就问：世界上这么多血泊，流掉的血都到哪里去了？是大地喝醉了吗？不，大地不醉，它照常推着四季的小车转动，带着树木、房屋和大片血泊一起转。接着是一长串血的清单：谋杀的血、战争的血、监狱里受刑者的血、新生儿的血……最后血凝固成锈、成凝乳，大地仍带着生者与死者转动。这是全碟最长、最激烈的一首朗诵。",
+    "key_line_original": "the earth turns and the blood doesn't stop running",
+    "key_line_zh": "大地转动，血不停地流",
+    "listening_note_zh": "全碟最长的一轨，听她如何用近乎平静的语调念完那串血的清单。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://piermarton.info/two-key-poems-by-prevert/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "世界上到处是大片血泊。流掉的血都去哪儿了？难道大地把血喝了、喝醉了？不，大地不会醉，也不会转歪，它照常推着四季的小车：雨、雪、冰雹、晴天，偶尔才容许一座不幸的小火山。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "大地转动，带着树木、花园、房屋和大片血泊一起转，活物也跟着转、跟着流血；大地毫不在乎，血也不停地流。"
+      },
+      {
+        "label_zh": "清单",
+        "meaning_zh": "这血从哪儿来？谋杀的血、战争的血、苦难的血、监狱里受刑者的血、被父母冷静折磨的孩子的血、疯人院里头破血流者的血、滑下屋顶的修屋顶人的血，还有新生儿降生时的血——母亲哭，婴儿哭，血在流，大地在转。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "还有被棍棒打倒的人、受辱的人、自杀者、行刑队下的死者、无辜受难者，以及街上突然倒下的人的血；人们把尸体抬走，血却顽固地留在原地，久久发黑。最后血凝固如锈、如凝乳，大地带着生者、死者、婚礼与葬礼、贝壳与军团，一圈圈转着它的大片血流。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：普列维尔（卒于1977年）与译者费林盖蒂（卒于2021年）作品仍受保护，只给大意与外链。"
+  },
+  "baptism-a-journey-through-our-time::Casida of the Lament": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Casida of the Lament",
+    "category": "C",
+    "songwriters": [
+      "Federico García Lorca",
+      "Stephen Spender (translator)",
+      "J. L. Gili (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "关上阳台不想听见哭泣，灰墙之后却只有哭泣——洛尔迦的哀歌。",
+    "interpretation_zh": "西班牙诗人费德里科·加西亚·洛尔迦晚年写下《塔马里特诗集》，借用阿拉伯诗歌的两种形式：加泽拉（gacela）与卡西达（casida）。这首《哀泣的卡西达》1936年他遇害后才出版，贝兹用的是斯蒂芬·斯彭德与 J. L. Gili 的英译（1955年新方向出版社《洛尔迦诗选》）。诗很短：我关上阳台，因为不想听见哭泣；可灰墙之后，听见的只有哭泣。唱歌的天使很少，吠叫的狗很少，一千把小提琴装得进我的掌心——而哭泣是一只巨大的狗、一个巨大的天使、一把巨大的小提琴。短短十几行，哀伤无处可躲。",
+    "key_line_original": "nothing else is heard but the weeping",
+    "key_line_zh": "听见的只有哭泣",
+    "listening_note_zh": "不到一分半钟，听她把“哭泣”一词念得越来越重。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://search.library.wisc.edu/catalog/9910084819702121"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我关上了阳台，因为不想听见哭泣；但灰墙之后，听见的只有哭泣。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "唱歌的天使很少，吠叫的狗很少，一千把小提琴装得进我的掌心。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "但哭泣是一只巨大的狗、一个巨大的天使、一把巨大的小提琴；眼泪让风窒息，听见的只有哭泣。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：洛尔迦卒于1936年，但斯彭德（卒于1995年）等人的英译仍受保护，只给大意与外链。"
+  },
+  "baptism-a-journey-through-our-time::Of the Dark Past (Ecce Puer)": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Of the Dark Past (Ecce Puer)",
+    "category": "B",
+    "songwriters": [
+      "James Joyce",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱（摇篮曲式短歌）",
+    "theme_zh": "孙子出生、父亲去世同在1932年前后，乔伊斯写下这首喜乐与悲伤交织的摇篮歌。",
+    "interpretation_zh": "《Ecce Puer》是拉丁文“看哪，这个孩子”。1932年2月，乔伊斯的孙子斯蒂芬出生；两个月前，他的父亲约翰·斯坦尼斯劳斯·乔伊斯在都柏林去世，他没有回去奔丧。喜乐与愧疚撞在一起，写成了这首十六行的小诗：从黑暗的过去，一个孩子降生；摇篮里安睡的是活人，愿爱与怜悯睁开他的眼睛；最后孩子睡着、老人离去，他向被自己辜负的父亲求宽恕。贝兹把它唱成摇篮曲，正合诗的呼吸。乔伊斯1941年去世，中国保护期已过，但这首诗1932年发表，美国期限要到2027年底才满，本站先给大意。",
+    "key_line_original": "May love and mercy unclose his eyes",
+    "key_line_zh": "愿爱与怜悯睁开他的眼睛",
+    "listening_note_zh": "听她唱得像摇篮曲一样轻，最后一节的求宽恕尤其动人。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://irishtimes-irishtimes.cdn.zephr.com/culture/books/stephen-joyce-the-boy-who-became-guardian-of-his-grandfather-s-legacy-1.4162806"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "从黑暗的过去，一个孩子降生；喜乐与悲伤把我的心撕裂。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "活生生的孩子安静躺在摇篮里，愿爱与怜悯睁开他的眼睛。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "年轻的生命呵在玻璃上，不曾有过的世界正在成为现实。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "孩子睡着了，老人已经离去；哦，被辜负的父亲，请宽恕你的儿子。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "B类：乔伊斯卒于1941年，中国 life+50 已过；诗1932年发表，美国95年期限至2027年底未满，按受保护处理。"
+  },
+  "baptism-a-journey-through-our-time::London": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "London",
+    "category": "A",
+    "songwriters": [
+      "William Blake",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "布莱克走过伦敦的街道，每张脸上都是软弱与悲伤的印记。",
+    "interpretation_zh": "威廉·布莱克1794年的《伦敦》出自《经验之歌》，是英语诗里最著名的城市控诉之一。他走过每条“特许的”街道——连泰晤士河都被特许、被占有——在每张脸上看见软弱与悲伤的印记，在每个人的哭喊里听见“心灵锻造的镣铐”。扫烟囱孩子的哭声让教堂蒙羞，士兵的叹息化作血流下宫墙；午夜街头，年轻妓女的咒骂玷污了新生儿的眼泪，也玷污了婚姻的灵车。十六行，四节，句句是锤子。贝兹的朗诵克制而沉重，让布莱克的愤怒自己说话。诗文本为公有领域，本站全译。",
+    "key_line_original": "The mind-forg'd manacles I hear",
+    "key_line_zh": "我听见心灵锻造的镣铐",
+    "listening_note_zh": "留意每节最后一行的落点，第四节尤其冰冷。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://rpo.library.utoronto.ca/content/london-79"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "威廉·布莱克（1757–1827）《经验之歌》（1794）中的诗，公有领域；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "verse_selection_note_zh": "按多伦多大学 Representative Poetry Online 所据1794年文本全译，保留 charter'd、thro' 等原拼写。",
+      "source_url": "https://rpo.library.utoronto.ca/content/london-79",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "I wander thro' each charter'd street,",
+              "zh": "我漫步在每条被特许的街道上，"
+            },
+            {
+              "original": "Near where the charter'd Thames does flow.",
+              "zh": "在被特许的泰晤士河流淌之处附近。"
+            },
+            {
+              "original": "And mark in every face I meet",
+              "zh": "我留意我遇见的每一张脸，"
+            },
+            {
+              "original": "Marks of weakness, marks of woe.",
+              "zh": "上面是软弱的印记、悲伤的印记。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "In every cry of every Man,",
+              "zh": "在每个人的每声哭喊里，"
+            },
+            {
+              "original": "In every Infant's cry of fear,",
+              "zh": "在每个婴儿恐惧的哭声里，"
+            },
+            {
+              "original": "In every voice, in every ban,",
+              "zh": "在每个声音、每道禁令里，"
+            },
+            {
+              "original": "The mind-forg'd manacles I hear.",
+              "zh": "我听见心灵锻造的镣铐。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "How the Chimney-sweeper's cry",
+              "zh": "扫烟囱孩子的哭声，"
+            },
+            {
+              "original": "Every black'ning Church appalls;",
+              "zh": "让每座熏黑的教堂蒙羞；"
+            },
+            {
+              "original": "And the hapless Soldier's sigh",
+              "zh": "不幸士兵的叹息，"
+            },
+            {
+              "original": "Runs in blood down Palace walls.",
+              "zh": "化作血，流下宫殿的墙。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "But most thro' midnight streets I hear",
+              "zh": "但在午夜的街道上，我听得最真切的，"
+            },
+            {
+              "original": "How the youthful Harlot's curse",
+              "zh": "是年轻妓女的咒骂，"
+            },
+            {
+              "original": "Blasts the new-born Infant's tear,",
+              "zh": "它玷污新生婴儿的眼泪，"
+            },
+            {
+              "original": "And blights with plagues the Marriage hearse.",
+              "zh": "也以瘟疫玷污婚姻的灵车。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
+  "baptism-a-journey-through-our-time::In Guernica": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "In Guernica",
+    "category": "C",
+    "songwriters": [
+      "Norman Rosten",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "格尔尼卡轰炸之后，死去的孩子穿着浆白的裙子整齐躺在人行道上。",
+    "interpretation_zh": "1937年4月，纳粹德国的秃鹰军团轰炸了西班牙小镇格尔尼卡，毕加索为此画下名作。美国诗人诺曼·罗斯滕在1943年的诗集《第四个十年》中写下这首短诗：死去的孩子被整齐摆在人行道上，穿着浆得雪白的裙子，可怜的白裙子；额头和胸口有小小的洞，死亡像雷声一样从那里进来，当时他们正在玩重要的夏日游戏。诗的结尾对母亲说：不要为他们哭，妈妈，他们永远走了，径直去了天堂，上帝会用糖果填满弹孔——这句安慰越甜，越让人心碎。罗斯滕1995年去世，作品仍受保护，本站只给大意。",
+    "key_line_original": "Do not weep for them, madre",
+    "key_line_zh": "不要为他们哭，妈妈",
+    "listening_note_zh": "只有十来行，听她念“白裙子”时的停顿。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://albavolunteer.org/2012/09/guernica-and-guernica-in-british-and-american-poetry/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "在格尔尼卡，死去的孩子被整齐摆在人行道上，穿着浆得雪白的裙子，可怜的白裙子。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他们的额头和胸口有小小的洞，死亡像雷声一样从那里进来——当时他们正在玩重要的夏日游戏。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "不要为他们哭，妈妈。他们永远走了，这些小家伙径直去了天堂去见圣徒，上帝会用糖果填满那些弹孔。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：罗斯滕卒于1995年，仍受保护，只给大意与外链。"
+  },
+  "baptism-a-journey-through-our-time::Who Murdered the Minutes": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Who Murdered the Minutes",
+    "category": "B",
+    "songwriters": [
+      "Henry Treece",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱",
+    "theme_zh": "谁谋杀了金色的分钟？士兵、牧师与情人依次认罪——一首童谣式的拷问。",
+    "interpretation_zh": "特里斯这首诗出自1947年的《闹鬼的花园》，形式像儿童歌谣《谁杀了知更鸟》，内容却一层层揭开权力的面孔。谁谋杀了分钟、青春金色的分钟？士兵说是我，我用号角、剑与旗帜，看黑人如何跪下。谁杀了时辰、信仰紫色的时辰？牧师说是我，我用书、钟与笔，这是我的神圣权利，看人们如何在夜里跪下。谁杀了岁月、真理甜美的岁月？情人说是我，我用嘴唇与眼睛，看你如何跪在我面前求爱。战争、宗教与爱情，三种让人下跪的力量，被贝兹唱得轻快而阴森。",
+    "key_line_original": "Who murdered the minutes, the bright golden minutes",
+    "key_line_zh": "谁谋杀了分钟，那明亮金色的分钟",
+    "listening_note_zh": "听她唱问答句式时的轻快，与内容形成反差。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·士兵",
+        "meaning_zh": "谁谋杀了分钟、青春明亮金色的分钟？穿红外套的士兵说：是我，我用号角、剑与旗帜谋杀了分钟；看我做了多大的好事——黑人如何跪下。"
+      },
+      {
+        "label_zh": "第二节·牧师",
+        "meaning_zh": "谁杀了时辰、信仰欢乐紫色的时辰？披黑斗篷的牧师说：是我，我用书、钟与笔杀了时辰，这是我的神圣权利；看人们如何在夜里跪下。"
+      },
+      {
+        "label_zh": "第三节·情人",
+        "meaning_zh": "谁杀了岁月、真理甜美珍贵的岁月？穿艳丽长裙的情人说：是我，我用嘴唇、胸膛与眼睛杀了岁月，我的小傻鸽；看你如何跪在我面前求爱。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，按受保护处理。"
+  },
+  "baptism-a-journey-through-our-time::Oh, Little Child": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Oh, Little Child",
+    "category": "B",
+    "songwriters": [
+      "Henry Treece",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱",
+    "theme_zh": "孩子摘下的花在铁地上流血；放下剑吧，看看被你杀死的兄弟。",
+    "interpretation_zh": "特里斯这首短诗出自1945年的《黑色季节》，内页致谢里题作“Oh Child”。它只有八行，却把全碟的反战主题说得最温柔：哦，小孩子，看你摘下的花如何在铁地上流血，俯下身，耳朵也许能听见它低低的、无怨的呜咽。然后话锋转向大人：哦，人，放下你的剑，看看被你置于死地的兄弟——他的眼里没有仇恨，呼吸里没有咒骂。孩子摘花与士兵杀人被并置，暴力原来从小处开始，怜悯也可以。贝兹唱得像摇篮曲，让责备听起来像劝告。",
+    "key_line_original": "put up your sword and see the brother",
+    "key_line_zh": "放下你的剑，看看那位兄弟",
+    "listening_note_zh": "两节对照着听：前半对孩子，后半对大人。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "哦，小孩子，看你摘下的花如何在铁地上流血；俯下身，你的耳朵也许能听见它的声音——一种无怨的、低低的呜咽。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "哦，人，放下你的剑，看看被你置于死地的兄弟；他的眼里没有仇恨，呼吸里没有咒骂的爆裂声。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，按受保护处理。"
+  },
+  "baptism-a-journey-through-our-time::No Man Is an Iland": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "No Man Is an Iland",
+    "category": "A",
+    "songwriters": [
+      "John Donne",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "没有人是一座孤岛；丧钟为谁而鸣？它为你而鸣。",
+    "interpretation_zh": "这是英国诗人、圣保罗大教堂教长约翰·邓恩1623年重病时写的《紧急场合的沉思》第十七篇中的一段，1624年出版。专辑保留了古拼写“Iland”。他说：没有人是一座自成一体的孤岛，每个人都是大陆的一片；一块土被海冲走，欧洲就变小；任何人的死亡都使我受损，因为我与整个人类息息相关；所以不要派人去打听丧钟为谁而鸣——它为你而鸣。海明威的小说题名正出自这里。放在第一面的结尾，它像为前面所有战争之诗作注脚：别人的死，从来与我们有关。文本为公有领域，本站全译。",
+    "key_line_original": "never send to know for whom the bell tolls",
+    "key_line_zh": "不要派人去打听丧钟为谁而鸣",
+    "listening_note_zh": "不到一分钟，听她念最后一句时的平静。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://en.wikisource.org/w/index.php?title=Devotions/Meditation_17&oldid=13309804"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "约翰·邓恩（1572–1631）《紧急场合的沉思》（Devotions upon Emergent Occasions, 1624）第十七篇中的著名段落，公有领域；Peter Schickele 的配乐另有权利，本站只译文本。专辑题名保留1624年古拼写 Iland。",
+      "verse_selection_note_zh": "原文为散文，以下按专辑内页的分行全译，保留古拼写。",
+      "source_url": "https://en.wikisource.org/w/index.php?title=Devotions/Meditation_17&oldid=13309804",
+      "sections": [
+        {
+          "heading_zh": "全文",
+          "lines": [
+            {
+              "original": "No man is an Iland, intire of it selfe;",
+              "zh": "没有人是一座孤岛，自成一体；"
+            },
+            {
+              "original": "every man is a peece of the Continent, a part of the maine;",
+              "zh": "每个人都是大陆的一片，是主体的一部分；"
+            },
+            {
+              "original": "if a Clod bee washed away by the Sea, Europe is the lesse,",
+              "zh": "如果一块土被海冲走，欧洲就变小了，"
+            },
+            {
+              "original": "as well as if a Promontorie were,",
+              "zh": "如同失去一座海岬，"
+            },
+            {
+              "original": "as well as if a Mannor of thy friends or of thine owne were;",
+              "zh": "如同失去你朋友的庄园，或你自己的庄园；"
+            },
+            {
+              "original": "any mans death diminishes me, because I am involved in Mankinde;",
+              "zh": "任何人的死亡都使我受损，因为我与整个人类息息相关；"
+            },
+            {
+              "original": "And therefore never send to know for whom the bell tolls;",
+              "zh": "所以，不要派人去打听丧钟为谁而鸣；"
+            },
+            {
+              "original": "It tolls for thee.",
+              "zh": "它为你而鸣。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
+  "baptism-a-journey-through-our-time::From Portrait of the Artist as a Young Man": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "From Portrait of the Artist as a Young Man",
+    "category": "A",
+    "songwriters": [
+      "James Joyce",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵与演唱交织（叙述）",
+    "theme_zh": "乔伊斯小说的开头：小斯蒂芬听父亲讲哞哞牛的故事，唱野玫瑰，躲到桌下。",
+    "interpretation_zh": "第二面以童年开场。乔伊斯1916年的小说《一个青年艺术家的画像》开头，是文学史上最著名的童年叙述之一：从前有一个很好的时候，一头哞哞牛沿路走来，遇见一个名叫小塔库的乖乖小男孩——那是父亲讲的故事，父亲透过玻璃看他，脸上有毛。他唱野玫瑰的歌，把歌词唱成幼儿的口齿；尿了床先暖后凉；母亲铺油布，父亲跳水手角笛舞，查尔斯叔叔和丹特鼓掌。最后他躲到桌子底下，大人们说斯蒂芬要道歉，否则老鹰会来啄他的眼睛。艺术家的诞生就藏在这几分钟里。小说1916年出版，文本为公有领域，本站全译所选段落。",
+    "key_line_original": "Once upon a time and a very good time it was",
+    "key_line_zh": "从前有一个很好的时候",
+    "listening_note_zh": "听她模仿幼儿口齿唱野玫瑰的那一句。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://www.gutenberg.org/cache/epub/4217/pg4217.txt"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "詹姆斯·乔伊斯（1882–1941）小说《一个青年艺术家的画像》（1916）第一章开头选段。小说1916年出版，美国95年期限已过，中国 life+50 已过，文本为公有领域；Peter Schickele 的配乐另有权利，本站只译文本。",
+      "verse_selection_note_zh": "按专辑内页所选段落全译（小说开头至“啄出他的眼睛”），幼儿口齿的唱词保留原样并在译文中说明。",
+      "source_url": "https://www.gutenberg.org/cache/epub/4217/pg4217.txt",
+      "sections": [
+        {
+          "heading_zh": "选段",
+          "lines": [
+            {
+              "original": "Once upon a time and a very good time it was there was a moocow coming down along the road and this moocow that was coming down along the road met a nicens little boy named baby tuckoo....",
+              "zh": "从前，有一个很好的时候，有一头哞哞牛沿着路走来，这头沿着路走来的哞哞牛遇见一个乖乖的小男孩，名叫小塔库……"
+            },
+            {
+              "original": "His father told him that story: his father looked at him through a glass: he had a hairy face.",
+              "zh": "父亲给他讲那个故事：父亲透过玻璃看他：他脸上长着毛。"
+            },
+            {
+              "original": "He was baby tuckoo. The moocow came down the road where Betty Byrne lived: she sold lemon platt.",
+              "zh": "他就是小塔库。哞哞牛沿着贝蒂·伯恩住的那条路走来：她卖柠檬软糖。"
+            },
+            {
+              "original": "O, the wild rose blossoms / On the little green place.",
+              "zh": "哦，野玫瑰开花了，/ 在小小的绿地上。"
+            },
+            {
+              "original": "He sang that song. That was his song.",
+              "zh": "他唱那首歌。那是他的歌。"
+            },
+            {
+              "original": "O, the green wothe botheth.",
+              "zh": "哦，绿色的玫瑰花（幼儿把 rose blossoms 唱成了 wothe botheth）。"
+            },
+            {
+              "original": "When you wet the bed, first it is warm then it gets cold.",
+              "zh": "尿床的时候，先是暖的，然后变凉。"
+            },
+            {
+              "original": "His mother put on the oilsheet. That had the queer smell.",
+              "zh": "母亲铺上油布。那有一种怪怪的味道。"
+            },
+            {
+              "original": "His mother had a nicer smell than his father.",
+              "zh": "母亲的味道比父亲好闻。"
+            },
+            {
+              "original": "She played on the piano the sailor's hornpipe for him to dance.",
+              "zh": "她在钢琴上弹水手的角笛舞曲，让他跳舞。"
+            },
+            {
+              "original": "He danced: Tralala lala, / Tralala tralaladdy, / Tralala lala, / Tralala lala.",
+              "zh": "他跳着：特拉拉拉拉，/ 特拉拉特拉拉迪，/ 特拉拉拉拉，/ 特拉拉拉拉。"
+            },
+            {
+              "original": "Uncle Charles and Dante clapped. They were older than his father and mother but Uncle Charles was older than Dante.",
+              "zh": "查尔斯叔叔和丹特鼓掌。他们比他的父母年纪大，但查尔斯叔叔比丹特还要大。"
+            },
+            {
+              "original": "Dante had two brushes in her press. The brush with the maroon velvet back was for Michael Davitt and the brush with the green velvet back was for Parnell.",
+              "zh": "丹特的柜子里有两把刷子。栗色天鹅绒背的那把是给迈克尔·戴维特的，绿色天鹅绒背的那把是给帕内尔的。"
+            },
+            {
+              "original": "Whenever he brought her a piece of tissue paper she gave him a cachou.",
+              "zh": "每当他给她拿来一张薄纸，她就给他一颗香口糖。"
+            },
+            {
+              "original": "The Vances lived in number seven. They had a different father and mother. They were Eileen's father and mother.",
+              "zh": "万斯一家住在七号。他们有不同的父母。他们是艾琳的父母。"
+            },
+            {
+              "original": "When they were grown up he was going to marry Eileen.",
+              "zh": "等他们长大了，他要娶艾琳。"
+            },
+            {
+              "original": "He hid under the table. His mother said: —O, Stephen will apologise.",
+              "zh": "他躲到桌子底下。母亲说：——哦，斯蒂芬会道歉的。"
+            },
+            {
+              "original": "Dante said: —O, if not, the eagles will come and pull out his eyes.",
+              "zh": "丹特说：——哦，如果不道歉，老鹰会来啄出他的眼睛。"
+            },
+            {
+              "original": "Pull out his eyes, / Apologise, / Apologise, / Pull out his eyes.",
+              "zh": "啄出他的眼睛，/ 道歉，/ 道歉，/ 啄出他的眼睛。"
+            },
+            {
+              "original": "Apologise. / Pull out his eyes, / Pull out his eyes, / Apologise.",
+              "zh": "道歉。/ 啄出他的眼睛，/ 啄出他的眼睛，/ 道歉。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": "专辑内页选段与1916年小说原文有个别标点差异；译文据公有领域原文并按内页选段范围。"
+  },
+  "baptism-a-journey-through-our-time::All the Pretty Little Horses": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "All the Pretty Little Horses",
+    "category": "A",
+    "songwriters": [
+      "Traditional",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱（摇篮曲）",
+    "theme_zh": "睡吧小宝贝，醒来你将拥有所有漂亮的小马——而草地上躺着一只哭着找妈妈的小羊。",
+    "interpretation_zh": "这首美国传统摇篮曲又名《Hush-a-bye》，常被认为源于非裔美国人的传统：被奴役的黑人保姆哄着主人的孩子入睡，自己的孩子却无人照看。专辑内页把它标作“黑人摇篮曲”。歌的前半是许诺：别哭，睡吧，醒来你将拥有所有漂亮的小马。后半却陡然转暗：远处草地上躺着一只可怜的小羊，蜜蜂和蝴蝶在啄它的眼睛，小东西哭着喊妈妈——那正是被忽略的孩子。摇篮曲的温柔与残酷同在一首歌里，贝兹唱得极轻，让第二段自己刺痛听众。传统歌曲为公有领域，本站全译专辑所唱版本。",
+    "key_line_original": "Go to sleepy little baby",
+    "key_line_zh": "睡吧，小宝贝",
+    "listening_note_zh": "听第二段“小羊”出现时，她的声音几乎没有变化，刺痛感正来自平静。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "美国传统摇篮曲，常被认为源于非裔美国人传统，专辑内页标作“Negro Lullaby [Anon]”（黑人摇篮曲，佚名）。底层歌曲为公有领域；Peter Schickele 的编配另有权利，本站只译歌词文本。",
+      "verse_selection_note_zh": "按专辑内页所印版本全译；流传版本众多，有的还有“黑的、枣红的、花斑的、灰的”一段，本碟未唱。",
+      "source_url": "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "Hush a bye",
+              "zh": "嘘——睡吧，"
+            },
+            {
+              "original": "Don't you cry",
+              "zh": "别哭，"
+            },
+            {
+              "original": "Go to sleepy little baby",
+              "zh": "睡吧，小宝贝。"
+            },
+            {
+              "original": "When you wake",
+              "zh": "等你醒来，"
+            },
+            {
+              "original": "you shall have",
+              "zh": "你将拥有"
+            },
+            {
+              "original": "All the pretty little horses",
+              "zh": "所有漂亮的小马。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Way down yender in the meadow",
+              "zh": "在那边远处的草地上，"
+            },
+            {
+              "original": "Lies a poor little lambie",
+              "zh": "躺着一只可怜的小羊，"
+            },
+            {
+              "original": "Bees and the butterflies picking out its eyes",
+              "zh": "蜜蜂和蝴蝶在啄它的眼睛，"
+            },
+            {
+              "original": "Poor little thing is crying mamma.",
+              "zh": "可怜的小东西哭着喊妈妈。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "重现",
+          "lines": [
+            {
+              "original": "Hush a bye",
+              "zh": "嘘——睡吧，"
+            },
+            {
+              "original": "Don't you cry",
+              "zh": "别哭，"
+            },
+            {
+              "original": "Go to sleepy little baby...",
+              "zh": "睡吧，小宝贝……"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
+  "baptism-a-journey-through-our-time::Childhood III": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Childhood III",
+    "category": "C",
+    "songwriters": [
+      "Arthur Rimbaud",
+      "Louise Varèse (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "林中有一只鸟，它的歌让你停步脸红；还有一座从不敲响的钟。",
+    "interpretation_zh": "法国诗人阿尔蒂尔·兰波少年时写下散文诗集《彩画集》，《童年》是其中一组。这首第三首用一连串“有……”的句子搭起童年的梦境：林中有一只鸟，歌声让你停步、让你脸红；有一座从不敲响的钟；有一片沼泽，巢里有白色的野兽；有一座沉下去的大教堂和一面升起来的湖；有一辆被遗弃在小树林里的马车，或沿路奔跑、系着缎带；有一队穿戏装的流浪演员在林边一闪而过。最后，当你又饿又渴，有人把你赶走。贝兹用的是路易丝·瓦雷兹的英译。兰波原诗为公有领域，译文仍受保护，本站只给大意。",
+    "key_line_original": "There is a clock that never strikes",
+    "key_line_zh": "有一座从不敲响的钟",
+    "listening_note_zh": "听她念一连串“有……”时的梦境感，最后一句突然变冷。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://en.wikipedia.org/wiki/Illuminations_(poetry_collection)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "林中有一只鸟；它的歌让你停步，让你脸红。有一座从不敲响的钟。"
+      },
+      {
+        "label_zh": "中段",
+        "meaning_zh": "有一片沼泽，巢里有白色的野兽。有一座沉下去的大教堂，和一面升起来的湖。"
+      },
+      {
+        "label_zh": "后段",
+        "meaning_zh": "有一辆小马车被遗弃在小树林里，或系着缎带沿路奔跑。有一队穿着戏装的流浪演员，在林边的小路上被瞥见。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "然后，当你又饿又渴的时候，有一个人把你赶走。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：兰波（卒于1891年）原诗为公有领域，瓦雷兹（卒于1989年）英译仍受保护，只给大意与外链。"
+  },
+  "baptism-a-journey-through-our-time::The Magic Wood": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "The Magic Wood",
+    "category": "B",
+    "songwriters": [
+      "Henry Treece",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱（带副歌）",
+    "theme_zh": "树林里满是发亮的眼睛，夜里不要去树林——一首给孩子听的恐怖歌谣。",
+    "interpretation_zh": "特里斯这首诗出自1945年的《黑色季节》，后来还被做成儿童绘本。副歌每节后重复：树林里满是发亮的眼睛，满是爬行的脚步，满是细小的哭声——夜里不要去树林！叙述者遇见一个玻璃眼睛的男人，手指弯得像蠕动的虫，头发沾满腐烂的红叶，手杖嘶嘶作响像夏天的蛇。他用倒着的话唱歌，在空中画龙，用石头变出一便士，还邀孩子去林中与山下诸王跳舞。孩子的眼睛看见他的眼睛变成火、指甲在手上生长，于是急急念完祷告，回到父亲的土地上。贝兹唱得像一首真正的童谣，恐怖与好玩并存。",
+    "key_line_original": "You must not go to the wood at night",
+    "key_line_zh": "夜里不要去树林",
+    "listening_note_zh": "副歌每次回来都更阴森，听她如何处理那句警告。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://pwbeat.publishersweekly.com:443/9780060208028"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌（每节后重复）",
+        "meaning_zh": "树林里满是发亮的眼睛，树林里满是爬行的脚步，树林里满是细小的哭声：夜里不要去树林！"
+      },
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我遇见一个玻璃眼睛的男人，手指弯得像蠕动的虫，头发全是腐烂的红叶，手杖嘶嘶作响，像夏天的蛇。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "他用倒着的话给我唱歌，在空中给我画了一条龙；我透过他的后脑看见他的牙齿，一只老鼠的眼睛从他头发里眨着。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他用一块石头给我变出一便士，告诉我怎样捉云雀——用一根稻草、一颗坚果和一句悄悄话，再加一便士的姜裹在叶子里的价钱。"
+      },
+      {
+        "label_zh": "第四节",
+        "meaning_zh": "他问我的名字、住在哪里，我告诉他一个童话书里的名字；他邀我跟他进树林，与山下诸王跳舞。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "但我看见他的眼睛正变成火，指甲在他蠕动的手上生长；我急急忙忙念完祷告，发现自己已安全回到父亲的土地上。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，按受保护处理。"
+  },
+  "baptism-a-journey-through-our-time::Poems from the Japanese": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Poems from the Japanese",
+    "category": "C",
+    "songwriters": [
+      "Yamabe no Akahito",
+      "Anonymous (Japanese)",
+      "Kakinomoto no Hitomaro (attributed)",
+      "Bunya no Asayasu",
+      "Kenneth Rexroth (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "五首日本古典短歌：飞鸟的雾、春野的紫罗兰、月夜的杜鹃、天河的船桨、秋草上的露。",
+    "interpretation_zh": "这一轨选了五首日本古典短歌，译者是美国诗人肯尼思·雷克斯罗斯，出自他1955年的《日本诗百首》；专辑内页致谢注明选的是该书第II、V、VII、XI、XIX首。诗人有山部赤人（两首）、佚名诗人、传为柿本人麻吕的一首与文屋朝康。内容都是短歌最动人的瞬间：飞鸟静池上升起雾，记忆不易消散；春天去野外采紫罗兰，玩得忘了归、留宿一夜；月光的纯净让夜莺与蟋蟀沉默，只有杜鹃整夜歌唱；等恋人等到听见天河上船桨的声音；秋草上的白露被风吹散，像断了的项链。原诗为公有领域，雷克斯罗斯的英译仍受保护，本站只给大意。",
+    "key_line_original": "Memory does not pass away so easily",
+    "key_line_zh": "记忆不会那么容易消散",
+    "listening_note_zh": "五首之间停顿很长，听她念得像俳句一样留白。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://www.bopsecrets.org/rexroth/translations/japanese.htm"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "其一·山部赤人",
+        "meaning_zh": "雾升起在飞鸟的静池之上。记忆不会那么容易消散。"
+      },
+      {
+        "label_zh": "其二·山部赤人",
+        "meaning_zh": "春天我去野外采紫罗兰，玩得太尽兴，竟在外面过了一夜。"
+      },
+      {
+        "label_zh": "其三·佚名",
+        "meaning_zh": "月光的纯净让夜莺和蟋蟀都沉默了，只有杜鹃独自整夜歌唱。"
+      },
+      {
+        "label_zh": "其四·传柿本人麻吕",
+        "meaning_zh": "我等恋人，一直等到能听见夜里船桨的声音——那船正渡过天河。"
+      },
+      {
+        "label_zh": "其五·文屋朝康",
+        "meaning_zh": "一阵风吹过，秋草上的白露四散，像一条断了的项链。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：日本原诗为公有领域，雷克斯罗斯（卒于1982年）英译仍受保护。内页扫描中五首的编号与署名次序因排版略有含混，诗人归属据内页与雷克斯罗斯译本核对，第四首“传为柿本人麻吕”存疑。"
+  },
+  "baptism-a-journey-through-our-time::Colours": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Colours",
+    "category": "C",
+    "songwriters": [
+      "Yevgeny Yevtushenko",
+      "Robin Milner-Gulland (translator)",
+      "Peter Levi (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "你的脸出现在我皱巴巴的人生之上，世界才开始有颜色——叶夫图申科的情诗。",
+    "interpretation_zh": "先说清楚：这首《Colours》不是多诺万的歌，而是苏联诗人叶夫根尼·叶夫图申科的情诗，译者是罗宾·米尔纳-古兰德与彼得·莱维，出自企鹅版《叶夫图申科诗选》。诗里说：当你的脸出现在我皱巴巴的人生之上，我先只懂得自己拥有的贫乏；然后那张脸的光落在树林、河流与大海上，成为我在彩色世界里的开端——在此之前，我还没有真正开始。他害怕日出结束、害怕启示与眼泪结束，却说我的爱就是这恐惧，我滋养它，像一个邋遢的守夜人。最后：我眼中的颜色，将在你的脸落下时消失。贝兹的朗诵温柔而克制。",
+    "key_line_original": "the colours in my eyes will vanish",
+    "key_line_zh": "我眼中的颜色将会消失",
+    "listening_note_zh": "与1965年她唱的多诺万《Colours》完全不同，听这首的朗诵如何处理恐惧与爱。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://folkways.si.edu/milt-commons/the-poetry-of-yevtushenko-vol-2/album/smithsonian"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "当你的脸出现在我皱巴巴的人生之上，我起初只懂得自己所拥有的贫乏。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "然后，那张脸特有的光落在树林、河流与大海上，成为我在彩色世界里的开端——在此之前，我还没有真正开始。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "我好害怕，害怕意外的日出结束，害怕启示、眼泪与激动结束；我不抗拒它，我的爱就是这恐惧，我滋养它——一个什么也滋养不了的人，爱的邋遢守夜人。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "恐惧围困着我。我意识到这些分钟很短，我眼中的颜色将在你的脸落下时消失。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：叶夫图申科（卒于2017年）与译者作品仍受保护，只给大意与外链。注意与 Donovan 的 Colours 不是同一作品。"
+  },
+  "baptism-a-journey-through-our-time::All in Green Went My Love Riding": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "All in Green Went My Love Riding",
+    "category": "A",
+    "songwriters": [
+      "E. E. Cummings",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "演唱",
+    "theme_zh": "我的爱人一身绿衣骑马猎鹿，最后倒下的是我的心。",
+    "interpretation_zh": "e.e.卡明斯1923年第一本诗集《郁金香与烟囱》中的《歌》之四，美国诗人学会网站明确标注此诗为公有领域。它像一首中世纪猎歌：我的爱人一身绿衣，骑着金色大马进入银色的黎明，四只瘦猎犬伏低微笑，欢快的鹿跑在前面。每一轮猎的场面都在升级——白水边的红狍、号角、金谷中的母鹿、箭、绿山上的雄鹿、猎人——形容词也越来越不祥：比梦更轻、比睡眠更柔、比死亡更苍白。最后一节回到开头，猎犬依然微笑，而“我的心倒在前面死了”：原来被猎的从来是说话人的心。贝兹唱得明亮，最后一下才露出刀锋。本站全译。",
+    "key_line_original": "my heart fell dead before",
+    "key_line_zh": "我的心倒在前面，死了",
+    "listening_note_zh": "听最后一节与第一节几乎相同、只换了最后一行的效果。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://poets.org/poem/songs-iv-1"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "e.e.卡明斯（1894–1962）《郁金香与烟囱》（Tulips and Chimneys, 1923）中《歌》之四。1923年出版，美国95年期限已过，中国 life+50 已过，公有领域（美国诗人学会亦标注为公有领域）；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "verse_selection_note_zh": "按美国诗人学会（poets.org）所载1923年文本全译。",
+      "source_url": "https://poets.org/poem/songs-iv-1",
+      "sections": [
+        {
+          "heading_zh": "第一节",
+          "lines": [
+            {
+              "original": "All in green went my love riding",
+              "zh": "我的爱人一身绿衣，骑马而去，"
+            },
+            {
+              "original": "on a great horse of gold",
+              "zh": "骑着一匹金色的大马，"
+            },
+            {
+              "original": "into the silver dawn.",
+              "zh": "进入银色的黎明。"
+            },
+            {
+              "original": "four lean hounds crouched low and smiling",
+              "zh": "四只瘦猎犬伏低身子，微笑着，"
+            },
+            {
+              "original": "the merry deer ran before.",
+              "zh": "欢快的鹿跑在前面。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第二节",
+          "lines": [
+            {
+              "original": "Fleeter be they than dappled dreams",
+              "zh": "愿它们比斑驳的梦更快，"
+            },
+            {
+              "original": "the swift sweet deer",
+              "zh": "那迅捷甜美的鹿，"
+            },
+            {
+              "original": "the red rare deer.",
+              "zh": "那红色的、稀有的鹿。"
+            },
+            {
+              "original": "Four red roebuck at a white water",
+              "zh": "白水边有四只红狍，"
+            },
+            {
+              "original": "the cruel bugle sang before.",
+              "zh": "残酷的号角在前面歌唱。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第三节",
+          "lines": [
+            {
+              "original": "Horn at hip went my love riding",
+              "zh": "我的爱人腰悬号角，骑马而去，"
+            },
+            {
+              "original": "riding the echo down",
+              "zh": "骑着回声向下，"
+            },
+            {
+              "original": "into the silver dawn.",
+              "zh": "进入银色的黎明。"
+            },
+            {
+              "original": "four lean hounds crouched low and smiling",
+              "zh": "四只瘦猎犬伏低身子，微笑着，"
+            },
+            {
+              "original": "the level meadows ran before.",
+              "zh": "平坦的草地跑在前面。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第四节",
+          "lines": [
+            {
+              "original": "Softer be they than slippered sleep",
+              "zh": "愿它们比穿着拖鞋的睡眠更柔，"
+            },
+            {
+              "original": "the lean lithe deer",
+              "zh": "那瘦而柔韧的鹿，"
+            },
+            {
+              "original": "the fleet flown deer.",
+              "zh": "那飞驰而去的鹿。"
+            },
+            {
+              "original": "Four fleet does at a gold valley",
+              "zh": "金色山谷里有四只迅捷的母鹿，"
+            },
+            {
+              "original": "the famished arrow sang before.",
+              "zh": "饥饿的箭在前面歌唱。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第五节",
+          "lines": [
+            {
+              "original": "Bow at belt went my love riding",
+              "zh": "我的爱人腰悬弓箭，骑马而去，"
+            },
+            {
+              "original": "riding the mountain down",
+              "zh": "骑下山去，"
+            },
+            {
+              "original": "into the silver dawn.",
+              "zh": "进入银色的黎明。"
+            },
+            {
+              "original": "four lean hounds crouched low and smiling",
+              "zh": "四只瘦猎犬伏低身子，微笑着，"
+            },
+            {
+              "original": "the sheer peaks ran before.",
+              "zh": "陡峭的山峰跑在前面。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "第六节",
+          "lines": [
+            {
+              "original": "Paler be they than daunting death",
+              "zh": "愿它们比令人畏惧的死亡更苍白，"
+            },
+            {
+              "original": "the sleek slim deer",
+              "zh": "那光滑苗条的鹿，"
+            },
+            {
+              "original": "the tall tense deer.",
+              "zh": "那高大紧绷的鹿。"
+            },
+            {
+              "original": "Four tall stags at a green mountain",
+              "zh": "绿山上有四只高大的雄鹿，"
+            },
+            {
+              "original": "the lucky hunter sang before.",
+              "zh": "幸运的猎人在前面歌唱。"
+            }
+          ]
+        },
+        {
+          "heading_zh": "结尾",
+          "lines": [
+            {
+              "original": "All in green went my love riding",
+              "zh": "我的爱人一身绿衣，骑马而去，"
+            },
+            {
+              "original": "on a great horse of gold",
+              "zh": "骑着一匹金色的大马，"
+            },
+            {
+              "original": "into the silver dawn.",
+              "zh": "进入银色的黎明。"
+            },
+            {
+              "original": "four lean hounds crouched low and smiling",
+              "zh": "四只瘦猎犬伏低身子，微笑着，"
+            },
+            {
+              "original": "my heart fell dead before.",
+              "zh": "我的心倒在前面，死了。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
+  "baptism-a-journey-through-our-time::Gacela of the Dark Death": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Gacela of the Dark Death",
+    "category": "C",
+    "songwriters": [
+      "Federico García Lorca",
+      "Stephen Spender (translator)",
+      "J. L. Gili (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "我想睡苹果的梦，远离墓地的喧嚣——但所有人必须知道，我还没有死。",
+    "interpretation_zh": "这是洛尔迦《塔马里特诗集》中的《幽暗之死的加泽拉》，与前面的卡西达同出斯彭德与 Gili 的英译。加泽拉本是写爱的阿拉伯诗体，洛尔迦却用它写死：我想睡苹果的梦，远离墓地的喧嚣，睡那个想在公海上剖开自己心脏的孩子的梦。我不想再听人说死者不失去血液、腐烂的嘴还讨水喝。他想睡一会儿——一分钟、一个世纪——但所有人必须知道他没有死：他的唇间有金色的马槽，他是西风的小朋友，是自己眼泪的巨大影子。黎明时请用面纱盖住我，因为黎明会向我扔蚂蚁。1936年洛尔迦遇害，这首诗像预言。",
+    "key_line_original": "I want to sleep the dream of the apples",
+    "key_line_zh": "我想睡苹果的梦",
+    "listening_note_zh": "听她念“睡一会儿”一段时，声音像真的要睡去。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://www.encyclopedia.com/arts/educational-magazines/gacela-dark-death"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "我想睡苹果的梦，远离墓地的喧嚣；我想睡那个孩子的梦——他想在公海上剖开自己的心脏。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "我不想再听人说死者不失去血液，腐烂的嘴还讨水喝；不想知道草的折磨，也不想知道月亮蛇一样的嘴在黎明前劳作。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "我想睡一会儿，一会儿、一分钟、一个世纪；但所有人必须知道我没有死：我的唇间有金色的马槽，我是西风的小朋友，我是自己眼泪的巨大影子。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "黎明时请用面纱盖住我，因为黎明会向我扔来一把把蚂蚁，用硬水打湿我的鞋，让蝎子的钳子滑开。因为我想睡苹果的梦，学会一首能把我从大地上洗净的哀歌；因为我想和那个幽暗的孩子一起活下去——他想在公海上剖开自己的心脏。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "C类：洛尔迦原诗与斯彭德等人的英译按受保护处理，只给大意与外链。"
+  },
+  "baptism-a-journey-through-our-time::The Parable of the Old Man and the Young": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "The Parable of the Old Man and the Young",
+    "category": "A",
+    "songwriters": [
+      "Wilfred Owen",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "亚伯拉罕拒绝天使的替代祭品，杀了儿子，也杀了欧洲一半的种子。",
+    "interpretation_zh": "威尔弗雷德·欧文是一战诗人，1918年停战前一周阵亡，诗集1920年身后出版。这首诗重写《创世记》亚伯拉罕献以撒的故事，只改结局：老人捆好少年、筑起胸墙与战壕——祭坛变成了战场——举刀要杀儿子时，天使喊停，指着灌木丛中的公羊说，献上这只“骄傲之羊”代替他吧。圣经里亚伯拉罕停了手，欧文的老人却不肯，杀了儿子，“也杀了欧洲一半的种子，一个一个地”。最后一行是全诗唯一的押韵，像刀落下。1968年的听众听到的，是送年轻人去越南的老一代。诗文本为公有领域，本站全译。",
+    "key_line_original": "Offer the Ram of Pride instead of him",
+    "key_line_zh": "献上骄傲之羊，代替他",
+    "listening_note_zh": "听最后两行，她念得几乎没有起伏，反而最冷。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://standardebooks.org/ebooks/wilfred-owen/poetry/text/single-page"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "威尔弗雷德·欧文（1893–1918）诗，1920年身后出版，公有领域；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "verse_selection_note_zh": "按专辑内页所印文本全译（含末行“And half the seed of Europe, one by one”；1920年萨松版曾删去此行，后来的版本恢复）。",
+      "source_url": "https://standardebooks.org/ebooks/wilfred-owen/poetry/text/single-page",
+      "sections": [
+        {
+          "heading_zh": "全诗",
+          "lines": [
+            {
+              "original": "So Abram rose, and clave the wood, and went,",
+              "zh": "于是亚伯兰起身，劈了柴，出发了，"
+            },
+            {
+              "original": "And took the fire with him, and a knife.",
+              "zh": "带着火，也带着一把刀。"
+            },
+            {
+              "original": "And as they sojourned both of them together,",
+              "zh": "当他们两人一同行路时，"
+            },
+            {
+              "original": "Isaac the first-born spake and said, My Father,",
+              "zh": "长子以撒开口说：我父啊，"
+            },
+            {
+              "original": "Behold the preparations, fire and iron,",
+              "zh": "看哪，东西都预备好了，火和铁都有，"
+            },
+            {
+              "original": "But where the lamb for this burnt-offering?",
+              "zh": "但燔祭的羊羔在哪里呢？"
+            },
+            {
+              "original": "Then Abram bound the youth with belts and straps,",
+              "zh": "于是亚伯兰用带子捆住少年，"
+            },
+            {
+              "original": "And builded parapets and trenches there,",
+              "zh": "在那里筑起胸墙和战壕，"
+            },
+            {
+              "original": "And stretched forth the knife to slay his son.",
+              "zh": "伸出手中的刀，要杀他的儿子。"
+            },
+            {
+              "original": "When lo! an angel called him out of heaven,",
+              "zh": "看哪！一位天使从天上呼唤他，"
+            },
+            {
+              "original": "Saying, Lay not thy hand upon the lad,",
+              "zh": "说：不要向这少年下手，"
+            },
+            {
+              "original": "Neither do anything to him. Behold,",
+              "zh": "什么也不要对他做。看哪，"
+            },
+            {
+              "original": "A ram, caught in a thicket by its horns;",
+              "zh": "一只公羊，角被灌木丛缠住了；"
+            },
+            {
+              "original": "Offer the Ram of Pride instead of him.",
+              "zh": "献上这骄傲之羊，代替他吧。"
+            },
+            {
+              "original": "But the old man would not so, but slew his son,",
+              "zh": "但老人不肯如此，杀了他的儿子，"
+            },
+            {
+              "original": "And half the seed of Europe, one by one.",
+              "zh": "也杀了欧洲一半的种子，一个一个地。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
+  "baptism-a-journey-through-our-time::Evil": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Evil",
+    "category": "D",
+    "songwriters": [
+      "Arthur Rimbaud",
+      "Norman Cameron (translator)",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵（配乐）",
+    "theme_zh": "炮火把十万人在夏草中捣成烟雾，上帝却在祭坛的锦缎间打盹。",
+    "interpretation_zh": "兰波1870年写的十四行诗《恶》（Le Mal），写普法战争：葡萄弹的红色唾沫整天在无边天空中歌唱，绿色或猩红的营队在国王召集下、在炮火中溃成皱巴巴的一团；一种可憎的疯狂把十万人在夏日的草地上、丰饶的大地上捣成冒烟的糊状物——而自然本是在神圣中造就这些人的。上帝看见这一切，在锦缎祭坛布、香炉与圣杯旁大笑，在崇拜的礼仪中睡去；当某个母亲弯着腰哭泣、旧黑帽子因悲伤颤抖，献上一枚用手帕包着的大硬币时，他才醒来。贝兹用的是诺曼·卡梅伦的英译。译文首刊年份未完全核实，本站按受保护处理，只给大意。",
+    "key_line_original": "a hundred thousand men into a smoking mess",
+    "key_line_zh": "十万人成了一团冒烟的糊状物",
+    "listening_note_zh": "十四行一气呵成，听她念到母亲献硬币的结尾。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://en.wikipedia.org/wiki/Illuminations_(poetry_collection)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "当葡萄弹的红色唾沫整天在无边天空中歌唱，绿色或猩红的营队被国王召集、在炮火下溃成皱巴巴的一团时；"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "当一种可憎的疯狂要把十万人捣成冒烟的糊状物——可怜的死者躺在夏日的草地上、丰饶的大地上，自然本是在神圣中造就他们的；"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "有一位上帝看见这一切，在锦缎祭坛布、香与圣杯旁放声大笑，在崇拜的礼仪声中睡去；"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "当某个母亲在痛苦中弯下腰哭泣，旧黑帽子因悲伤颤抖，献给他一枚用手帕包着的大硬币时，他才醒来。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": null,
+    "uncertainty_zh": "D类：兰波原诗（1870）为公有领域，卡梅伦（1905–1953）英译中国 life+50 已过，美国取决于译文首刊年（其兰波译诗集1942年出版，未逐项核实本诗），按受保护处理。"
+  },
+  "baptism-a-journey-through-our-time::Epitaph for a Poet": {
+    "album": "Baptism: A Journey Through Our Time",
+    "album_year": 1968,
+    "title": "Epitaph for a Poet",
+    "category": "A",
+    "songwriters": [
+      "Countee Cullen",
+      "Peter Schickele (music)"
+    ],
+    "language": "en",
+    "performer_zh": "朗诵/演唱（配乐，未逐曲核实）",
+    "theme_zh": "我把梦想裹在丝绸里，放进金盒子——康蒂·卡伦的诗人墓志铭。",
+    "interpretation_zh": "康蒂·卡伦是哈莱姆文艺复兴的代表诗人，这首八行诗原题《为一位诗人》，出自1925年第一本诗集《颜色》的“墓志铭”组诗，专辑改题《诗人的墓志铭》。形式是三叠句：我把梦想裹在丝绸里，放进金盒子；蛾子的唇会长久停留在那里。我不藏仇恨，也不愤怒——我发现大地的气息如此凛冽寒冷。梦想被珍藏，也被封存，像诗人对自己未来的预感：卡伦1946年去世，年仅42岁。放在专辑倒数第二首，像为前面所有诗人——从布莱克到洛尔迦——写下的墓志铭。1925年出版，文本为公有领域，本站全译。",
+    "key_line_original": "I have wrapped my dreams in a silken cloth",
+    "key_line_zh": "我把梦想裹在丝绸里",
+    "listening_note_zh": "听重复句每次回来时的分量，像把盒子一层层盖上。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
+      "https://www.gutenberg.org/files/70543/70543-0.txt"
+    ],
+    "verse_sections": null,
+    "full_translation": {
+      "background_zh": "康蒂·卡伦（1903–1946）《颜色》（Color, 1925）“墓志铭”组诗中的《为一位诗人》（For a Poet），专辑题作 Epitaph for a Poet。1925年出版，美国95年期限已过，中国 life+50 已过，公有领域；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "verse_selection_note_zh": "按 Project Gutenberg 所载1925年《Color》文本全译。",
+      "source_url": "https://www.gutenberg.org/files/70543/70543-0.txt",
+      "sections": [
+        {
+          "heading_zh": "全诗",
+          "lines": [
+            {
+              "original": "I have wrapped my dreams in a silken cloth,",
+              "zh": "我把梦想裹在丝绸里，"
+            },
+            {
+              "original": "And laid them away in a box of gold;",
+              "zh": "把它们收进一只金盒子；"
+            },
+            {
+              "original": "Where long will cling the lips of the moth,",
+              "zh": "蛾子的唇会在那里长久停留，"
+            },
+            {
+              "original": "I have wrapped my dreams in a silken cloth;",
+              "zh": "我把梦想裹在丝绸里；"
+            },
+            {
+              "original": "I hide no hate; I am not even wroth",
+              "zh": "我不藏仇恨；我甚至不愤怒，"
+            },
+            {
+              "original": "Who found earth's breath so keen and cold;",
+              "zh": "我发现大地的气息如此凛冽寒冷；"
+            },
+            {
+              "original": "I have wrapped my dreams in a silken cloth,",
+              "zh": "我把梦想裹在丝绸里，"
+            },
+            {
+              "original": "And laid them away in a box of gold.",
+              "zh": "把它们收进一只金盒子。"
+            }
+          ]
+        }
+      ]
+    },
+    "lyrics_link": null,
+    "uncertainty_zh": null
+  },
 };
