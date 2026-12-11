@@ -9,6 +9,7 @@ import {
   Heart,
   Library,
   Menu,
+  MessageCircle,
   Music,
   PenTool,
   Search,
@@ -18,7 +19,7 @@ import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, DIAMONDS_VERSE_MEANING, DIAMON
 import { ALBUM_COVERS } from './covers';
 
 type LanguageMode = 'en' | 'zh' | 'dual';
-type View = 'album' | 'tribute';
+type View = 'album' | 'tribute' | 'guestbook' | 'guestbook-admin';
 
 const TYPE_LABEL: Record<ArchiveAlbum['type'], string> = {
   studio: '录音室专辑',
@@ -89,7 +90,8 @@ const Sidebar: React.FC<{
   view: View;
   onSelectAlbum: (id: string) => void;
   onSelectTribute: () => void;
-}> = ({ selectedAlbumId, view, onSelectAlbum, onSelectTribute }) => {
+  onSelectGuestbook: () => void;
+}> = ({ selectedAlbumId, view, onSelectAlbum, onSelectTribute, onSelectGuestbook }) => {
   const grouped = useMemo(() => {
     const groups = new Map<string, ArchiveAlbum[]>();
     for (const album of ALBUMS) {
@@ -134,6 +136,20 @@ const Sidebar: React.FC<{
           <span>
             永恒与一日
             <span className="block text-xs font-medium text-stone-500">献给琼·贝兹 85 岁生日</span>
+          </span>
+        </button>
+        <button
+          onClick={onSelectGuestbook}
+          className={`mt-2 flex w-full items-center gap-2 rounded-xl border px-4 py-3 text-left text-sm font-bold transition ${
+            view === 'guestbook'
+              ? 'border-amber-700 bg-amber-50 text-amber-900'
+              : 'border-stone-200 bg-white text-stone-700 hover:border-amber-300'
+          }`}
+        >
+          <MessageCircle className="h-4 w-4 shrink-0 text-amber-700" />
+          <span>
+            歌迷留言板
+            <span className="block text-xs font-medium text-stone-500">来都来了，留句话</span>
           </span>
         </button>
       </div>
@@ -277,6 +293,166 @@ const TributePanel: React.FC = () => {
 };
 
 
+type GuestMessage = { id: string; name: string; role?: string; content: string; createdAt: string; seed?: boolean };
+
+const GuestbookPanel: React.FC = () => {
+  const [messages, setMessages] = useState<GuestMessage[]>([]);
+  const [token, setToken] = useState('');
+  const [enabledGb, setEnabledGb] = useState(true);
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [content, setContent] = useState('');
+  const [website, setWebsite] = useState('');
+  const [notice, setNotice] = useState('');
+  const [sending, setSending] = useState(false);
+  const [loaded, setLoaded] = useState(false);
+
+  const load = async () => {
+    try {
+      const r = await fetch('/api/guestbook');
+      const d = await r.json();
+      setMessages(d.messages || []);
+      setToken(d.token || '');
+      setEnabledGb(d.enabled !== false);
+    } catch {
+      setNotice('留言板加载失败，刷新试试。');
+    } finally {
+      setLoaded(true);
+    }
+  };
+  React.useEffect(() => { load(); }, []);
+
+  const submit = async () => {
+    if (!name.trim() || !content.trim()) { setNotice('昵称和留言都要填哦。'); return; }
+    setSending(true); setNotice('');
+    try {
+      const r = await fetch('/api/guestbook', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, content, website, token }),
+      });
+      const d = await r.json();
+      if (!d.ok) setNotice(d.error || '发送失败，稍后再试。');
+      else if (d.status === 'published') {
+        setNotice('留言上墙啦，谢谢你来。');
+        setContent('');
+        await load();
+      } else {
+        setNotice('留言已收到，稍后显示。');
+        setContent('');
+      }
+    } catch {
+      setNotice('网络好像不太顺，稍后再试。');
+    } finally { setSending(false); }
+  };
+
+  return (
+    <main className="h-full overflow-y-auto bg-[#fdf8f0] p-5 md:p-12 lg:p-20">
+      <article className="mx-auto max-w-3xl rounded-[2rem] border border-stone-200 bg-white p-6 shadow-xl md:rounded-[3rem] md:p-12">
+        <header className="mb-8 border-b-2 border-amber-800/10 pb-6">
+          <h2 className="serif-font text-3xl font-bold text-stone-900 md:text-4xl">歌迷留言板</h2>
+          <p className="mt-3 leading-relaxed text-stone-600">
+            喜欢琼·贝兹的人不多，能在这里相认很难得。你第一次听到她是什么时候？最喜欢哪一首？留句话吧。
+          </p>
+        </header>
+
+        {enabledGb ? (
+          <div className="mb-10 rounded-2xl border border-amber-200 bg-amber-50 p-5">
+            <div className="grid gap-3 md:grid-cols-2">
+              <input value={name} onChange={(e) => setName(e.target.value)} maxLength={30} placeholder="你的昵称（必填）"
+                className="rounded-xl border border-stone-200 bg-white px-4 py-2.5 text-sm outline-none focus:border-amber-500" />
+              <input value={email} onChange={(e) => setEmail(e.target.value)} maxLength={80} placeholder="邮箱（可选，不公开）"
+                className="rounded-xl border border-stone-200 bg-white px-4 py-2.5 text-sm outline-none focus:border-amber-500" />
+            </div>
+            <textarea value={content} onChange={(e) => setContent(e.target.value)} maxLength={500} rows={4}
+              placeholder="写点什么……（500 字以内）"
+              className="mt-3 w-full rounded-xl border border-stone-200 bg-white px-4 py-3 text-sm leading-relaxed outline-none focus:border-amber-500" />
+            <input value={website} onChange={(e) => setWebsite(e.target.value)} tabIndex={-1} autoComplete="off"
+              aria-hidden="true" className="hidden" placeholder="website" />
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              <button onClick={submit} disabled={sending}
+                className="rounded-full bg-amber-800 px-6 py-2.5 text-sm font-bold text-white shadow transition hover:bg-amber-900 disabled:opacity-60">
+                {sending ? '正在发送…' : '留言'}
+              </button>
+              {notice && <p className="text-sm text-amber-900">{notice}</p>}
+            </div>
+            <p className="mt-3 text-xs leading-relaxed text-stone-400">
+              无需注册。干净的留言会直接显示；带链接、联系方式或广告词的会被自动扣下待站长查看。邮箱不公开，IP 仅以加密形式保存用于防刷。
+            </p>
+          </div>
+        ) : (
+          <p className="mb-10 rounded-2xl border border-stone-200 bg-stone-50 p-5 text-sm text-stone-500">留言板暂时只读展示，站长休息中。</p>
+        )}
+
+        <div className="space-y-5">
+          {!loaded && <p className="text-sm text-stone-400">正在加载留言…</p>}
+          {messages.map((m) => (
+            <div key={m.id} className="border-b border-stone-100 pb-5">
+              <p className="flex flex-wrap items-baseline gap-2">
+                <span className="font-bold text-stone-800">{m.name}</span>
+                {m.role && <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-900">{m.role}</span>}
+                <span className="text-xs text-stone-400">{new Date(m.createdAt).toLocaleDateString('zh-CN')}</span>
+              </p>
+              <p className="serif-font mt-2 whitespace-pre-line leading-loose text-stone-700">{m.content}</p>
+            </div>
+          ))}
+        </div>
+      </article>
+      <SiteFooter />
+    </main>
+  );
+};
+
+const GuestbookAdmin: React.FC = () => {
+  const [password, setPassword] = useState('');
+  const [items, setItems] = useState<any[]>([]);
+  const [notice, setNotice] = useState('');
+  const call = async (action: string, id?: string) => {
+    const r = await fetch('/api/guestbook-admin', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password, action, id }),
+    });
+    const d = await r.json();
+    if (!d.ok) { setNotice(d.error || '操作失败'); return null; }
+    return d;
+  };
+  const load = async () => { const d = await call('list'); if (d) { setItems(d.items); setNotice(''); } };
+  const act = async (action: string, id: string) => { const d = await call(action, id); if (d) load(); };
+  const label: Record<string, string> = { held: '待审', published: '已上墙', rejected: '已自动拒绝', deleted: '已删除' };
+  return (
+    <main className="h-full overflow-y-auto bg-[#fdf8f0] p-5 md:p-12">
+      <article className="mx-auto max-w-3xl rounded-[2rem] border border-stone-200 bg-white p-6 shadow-xl md:p-10">
+        <h2 className="serif-font text-2xl font-bold">留言板后台</h2>
+        <p className="mt-2 text-sm text-stone-500">站长专用。待审留言点“通过上墙”即可，广告点“删除”，刷屏的点“删除并封禁”。</p>
+        <div className="mt-4 flex gap-2">
+          <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="后台密码"
+            className="flex-1 rounded-xl border border-stone-200 px-4 py-2.5 text-sm outline-none focus:border-amber-500" />
+          <button onClick={load} className="rounded-full bg-amber-800 px-5 py-2.5 text-sm font-bold text-white">查看留言</button>
+        </div>
+        {notice && <p className="mt-3 text-sm text-red-700">{notice}</p>}
+        <div className="mt-6 space-y-4">
+          {items.map((m) => (
+            <div key={m.id} className="rounded-2xl border border-stone-200 p-4">
+              <p className="flex flex-wrap gap-2 text-sm">
+                <span className="font-bold">{m.name}</span>
+                <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[11px] font-bold">{label[m.status] || m.status}</span>
+                <span className="text-xs text-stone-400">{new Date(m.createdAt).toLocaleString('zh-CN')}</span>
+              </p>
+              <p className="mt-2 whitespace-pre-line leading-relaxed text-stone-700">{m.content}</p>
+              {(m.hits?.length > 0) && <p className="mt-1 text-xs text-stone-400">被拦原因：{m.hits.join('、')}</p>}
+              {m.email && <p className="mt-1 text-xs text-stone-400">邮箱：{m.email}</p>}
+              <div className="mt-3 flex flex-wrap gap-2">
+                {m.status !== 'published' && <button onClick={() => act('approve', m.id)} className="rounded-full bg-emerald-700 px-4 py-1.5 text-xs font-bold text-white">通过上墙</button>}
+                {m.status !== 'deleted' && <button onClick={() => act('delete', m.id)} className="rounded-full bg-stone-600 px-4 py-1.5 text-xs font-bold text-white">删除</button>}
+                <button onClick={() => act('ban', m.id)} className="rounded-full bg-red-700 px-4 py-1.5 text-xs font-bold text-white">删除并封禁</button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </article>
+    </main>
+  );
+};
+
 const SiteFooter: React.FC = () => (
   <footer className="mx-auto max-w-5xl px-5 pb-10 pt-2 text-xs leading-relaxed text-stone-500 md:px-10">
     <div className="border-t border-stone-200 pt-6">
@@ -315,7 +491,7 @@ const SiteFooter: React.FC = () => (
 );
 
 export default function App() {
-  const [view, setView] = useState<View>('album');
+  const [view, setView] = useState<View>(() => (typeof window !== 'undefined' && window.location.hash === '#guestbook-admin' ? 'guestbook-admin' : 'album'));
   const [selectedAlbumId, setSelectedAlbumId] = useState(FEATURED_ID);
   const [selectedTrack, setSelectedTrack] = useState<number | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
@@ -394,6 +570,10 @@ export default function App() {
             setView('tribute');
             setMobileNavOpen(false);
           }}
+          onSelectGuestbook={() => {
+            setView('guestbook');
+            setMobileNavOpen(false);
+          }}
         />
       </aside>
 
@@ -414,6 +594,10 @@ export default function App() {
               onSelectAlbum={(id) => selectAlbum(id)}
               onSelectTribute={() => {
                 setView('tribute');
+                setMobileNavOpen(false);
+              }}
+              onSelectGuestbook={() => {
+                setView('guestbook');
                 setMobileNavOpen(false);
               }}
             />
@@ -466,6 +650,10 @@ export default function App() {
               </div>
             </div>
           </main>
+        ) : view === 'guestbook-admin' ? (
+          <GuestbookAdmin />
+        ) : view === 'guestbook' ? (
+          <GuestbookPanel />
         ) : view === 'tribute' ? (
           <TributePanel />
         ) : selectedTrack !== null ? (
