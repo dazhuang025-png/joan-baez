@@ -15,6 +15,7 @@ import {
   X,
 } from 'lucide-react';
 import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, DIAMONDS_VERSE_MEANING, DIAMONDS_MEDLEY_FULL, EARLY_ALBUM_INTROS, EARLY_TRACK_CONTENT, TRIBUTE, ArchiveAlbum } from './archiveData';
+import { ALBUM_COVERS } from './covers';
 
 type LanguageMode = 'en' | 'zh' | 'dual';
 type View = 'album' | 'tribute';
@@ -31,6 +32,57 @@ const FEATURED_ID = 'diamonds-rust';
 function decadeLabel(year: number) {
   return `${Math.floor(year / 10) * 10}s`;
 }
+
+const AlbumThumb: React.FC<{ album: ArchiveAlbum }> = ({ album }) => {
+  const [failed, setFailed] = useState(false);
+  const src = ALBUM_COVERS[album.id];
+  if (!src || failed) {
+    return (
+      <span
+        className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-[10px] font-black ${
+          album.id === FEATURED_ID ? 'bg-amber-800 text-white' : 'bg-stone-200 text-stone-600'
+        }`}
+      >
+        {album.year}
+      </span>
+    );
+  }
+  return (
+    <img
+      src={src}
+      alt={`《${album.title}》专辑封面`}
+      loading="lazy"
+      onError={() => setFailed(true)}
+      className="h-11 w-11 shrink-0 rounded-md object-cover shadow-sm"
+    />
+  );
+};
+
+const AlbumCoverArt: React.FC<{ album: ArchiveAlbum }> = ({ album }) => {
+  const [failed, setFailed] = useState(false);
+  const src = ALBUM_COVERS[album.id];
+  if (src && !failed) {
+    return (
+      <img
+        src={src}
+        alt={`《${album.title}》专辑封面`}
+        loading="lazy"
+        onError={() => setFailed(true)}
+        className="h-44 w-44 shrink-0 rounded-[1.5rem] object-cover shadow-2xl md:h-56 md:w-56"
+      />
+    );
+  }
+  return (
+    <div className="flex h-44 w-44 shrink-0 flex-col justify-between rounded-[1.5rem] bg-stone-900 p-5 text-amber-50 shadow-2xl md:h-56 md:w-56">
+      <Disc className="h-8 w-8 text-amber-300" />
+      <div>
+        <p className="text-[10px] font-black uppercase tracking-[0.3em] text-amber-300">Joan Baez</p>
+        <p className="serif-font mt-2 text-2xl font-bold leading-tight">{album.title}</p>
+        <p className="mt-2 text-sm text-stone-300">{album.year}</p>
+      </div>
+    </div>
+  );
+};
 
 const Sidebar: React.FC<{
   selectedAlbumId: string;
@@ -98,17 +150,11 @@ const Sidebar: React.FC<{
                       active ? 'bg-amber-100 text-amber-950' : 'text-stone-700 hover:bg-white'
                     }`}
                   >
-                    <span
-                      className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-md text-[10px] font-black ${
-                        album.id === FEATURED_ID ? 'bg-amber-800 text-white' : 'bg-stone-200 text-stone-600'
-                      }`}
-                    >
-                      {album.year}
-                    </span>
+                    <AlbumThumb album={album} />
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-sm font-semibold">{album.title}</span>
                       <span className="block text-[11px] text-stone-400">
-                        {TYPE_LABEL[album.type]} · {album.tracks.length} 首
+                        {album.year} · {TYPE_LABEL[album.type]} · {album.tracks.length} 首
                       </span>
                     </span>
                     <ChevronRight className="h-4 w-4 shrink-0 text-stone-300" />
@@ -191,6 +237,9 @@ const SiteFooter: React.FC = () => (
         如您是相关权利方，认为本站任何内容侵犯了您的权益，请发邮件到
         <a className="mx-1 underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a>
         联系站长，我们将在收到通知后尽快核实并删除或更正相关内容。
+      </p>
+      <p className="mt-2">
+        专辑封面图片版权归原唱片公司及相关权利方所有，本站仅作介绍与识别之用，图片由 Apple Music、Cover Art Archive 等来源提供。
       </p>
       <p className="mt-4">
         <span className="font-bold text-stone-700">联系站长</span>
@@ -504,14 +553,7 @@ export default function App() {
           <main className="flex-1 overflow-y-auto">
             <div className="border-b border-stone-200 bg-gradient-to-br from-amber-50 via-[#fdfbf7] to-stone-100 px-5 py-10 md:px-10 md:py-14">
               <div className="mx-auto flex max-w-5xl flex-col gap-8 md:flex-row md:items-end">
-                <div className="flex h-44 w-44 shrink-0 flex-col justify-between rounded-[1.5rem] bg-stone-900 p-5 text-amber-50 shadow-2xl md:h-56 md:w-56">
-                  <Disc className="h-8 w-8 text-amber-300" />
-                  <div>
-                    <p className="text-[10px] font-black uppercase tracking-[0.3em] text-amber-300">Joan Baez</p>
-                    <p className="serif-font mt-2 text-2xl font-bold leading-tight">{album.title}</p>
-                    <p className="mt-2 text-sm text-stone-300">{album.year}</p>
-                  </div>
-                </div>
+                <AlbumCoverArt album={album} />
                 <div className="min-w-0">
                   <p className="flex flex-wrap items-center gap-2 text-xs font-black uppercase tracking-[0.25em] text-amber-800">
                     {isFeatured && <span className="rounded-full bg-amber-800 px-3 py-1 text-white">主打专辑</span>}
