@@ -188,9 +188,18 @@ const SiteFooter: React.FC = () => (
         站内中文内容为歌迷原创的歌曲背景介绍、逐段大意与少量关键句翻译，旨在帮助不懂英文/西班牙文的中国歌迷理解歌曲。受版权保护歌曲的完整原文歌词不在本站刊载，仅提供指向正规平台（Shazam/Apple Music 等）的外部链接，歌词版权归词曲作者及相关权利方所有。已进入公有领域的传统歌曲，本站提供完整中文翻译。
       </p>
       <p className="mt-2">
-        如您是相关权利方，认为本站任何内容侵犯了您的权益，请通过
-        <a className="mx-1 underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="https://github.com/dazhuang025-png/joan-baez" target="_blank" rel="noreferrer">本站 GitHub 仓库</a>
-        联系，我们将在收到通知后尽快核实并删除或更正相关内容。
+        如您是相关权利方，认为本站任何内容侵犯了您的权益，请发邮件到
+        <a className="mx-1 underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a>
+        联系站长，我们将在收到通知后尽快核实并删除或更正相关内容。
+      </p>
+      <p className="mt-4">
+        <span className="font-bold text-stone-700">联系站长</span>
+        <span className="mx-2 text-stone-300">·</span>
+        <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:18208136@qq.com">18208136@qq.com</a>
+        <span className="mx-2 text-stone-300">·</span>
+        <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a>
+        <span className="mx-2 text-stone-300">·</span>
+        微信号：sardus
       </p>
       <p className="mt-4 text-center text-stone-400">一个中国小迷弟，为喜欢了很多年的琼·贝兹做的档案。</p>
     </div>
