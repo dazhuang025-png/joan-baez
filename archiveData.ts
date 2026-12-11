@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1645,6 +1645,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "blowin-away": "《Blowin' Away》是琼·贝兹1977年6月发行的专辑，也是她离开A&M、转投CBS新成立的Portrait厂牌后的第一张唱片，制作人是大卫·克尔申鲍姆，Billboard 200最高第54位。前作《Gulf Winds》全是自创曲，这一张回到自创与翻唱各半：五首自己的歌，加上罗德·斯图尔特唱红的《Sailing》、Traffic的《Many a Mile to Freedom》、史蒂夫·古德曼的《Yellow Coat》、埃里克·卡兹的标题来源曲与标准曲《Cry Me a River》。制作是她当时最光滑主流的一次，乐评褒贬不一；她在自传里自嘲这是“一张好专辑配一幅糟糕封面”——封面上的她戴着飞行头盔、穿着银色飞行服。专辑的焦虑感本身成了主题：《Time Rag》直接唱销量下滑与媒体采访，而《Luba the Baroness》《Altar Boy and the Thief》则显示她写人物的功力正值巅峰。",
   "honest-lullaby": "《Honest Lullaby》是琼·贝兹1979年7月由CBS旗下Portrait发行的专辑，制作人是马斯尔肖尔斯键盘手巴里·贝克特，Billboard 200最高第113位。它是她在Portrait的最后一张专辑，此后她在美国多年没有新专辑，直到1987年的《Recently》；她在自传中猜测被CBS放弃与同总裁的政治分歧有关。继《Blowin' Away》之后，这张碟延续主流流行制作，却装着她最私人的自创歌：写给儿子加布里埃尔的标题曲、回望初恋与民谣生涯的《Michael》、在德国想起大屠杀的《For Sasha》。翻唱横跨贝拉米兄弟、马利、珍妮丝·伊恩、杰克逊·布朗与1934年爵士标准曲，收尾是悼念马丁·路德·金的福音短歌。专辑献给前一年去世的乐评人沃瑟曼，封面出自卡什。未发现格莱美提名记录。",
   "recently": "《Recently》是琼·贝兹1987年7月由Gold Castle发行的专辑，制作人Alan Abrahams，在好莱坞Capitol录制。它是她自1979年《Honest Lullaby》以来、八年间第一张在美国发行的新歌专辑；其间她有只在美国以外发行的作品。九首歌里两首为贝兹原创，其余翻唱Dire Straits、Johnny Clegg、Jimmy Webb、U2、Peter Gabriel等后辈——这些人的政治意识不少受她早期唱片影响。专辑核心是反种族隔离：为狱中曼德拉而唱的《Asimbonanga》获格莱美最佳当代民谣录音提名，收尾《Biko》悼念史蒂夫·比科，中间还有给马丁·路德·金的摇篮曲《MLK》与福音灵歌串联。专辑未登上主要排行榜，但乐评称赞她嗓音更深沉、带摇滚粗粝感。"
+,
+  "speaking-of-dreams": "《Speaking of Dreams》是 Joan Baez 1989 年 11 月由 Gold Castle 发行、Alan Abrahams 制作的录音室专辑，是 Gold Castle 时期的收官之作。全碟在政治与个人之间摆荡：开场《China》为天安门广场学生而写，专辑亦题献给他们；《El Salvador》与 Jackson Browne 合唱声援中美洲，《Rambler Gambler/Whispering Bells》由 Paul Simon 制作合唱，收尾与 Gipsy Kings 以西班牙语欢唱《A Mi Manera》。标题曲写巴黎的年轻恋人，显示她开始把音乐置于多年行动主义之前。九首歌均按受保护处理，本站只给中文大意与外链。",
+  "play-me-backwards": "1992年10月，琼·贝兹在Virgin唱片推出《Play Me Backwards》，这是她时隔二十年重返纳什维尔录音的作品，由Wally Wilson与Kenny Greenberg共同制作，并获格莱美最佳当代民谣录音提名。八十年代她更多投身人道工作，这张专辑因此被视为一次温暖的回归：声音比年轻时更深沉，编曲带民谣流行与乡村色彩。她一面与制作人合写直面童年创伤、信仰与父女之情的歌，一面挑选Janis Ian、Mary Chapin Carpenter、John Hiatt等新一代词作者的作品，唱给儿子，也唱给走过半生的人。整张专辑不喊口号，而是在回望中寻找和解与继续前行的力气。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -16915,6 +16918,955 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "version": "Peter Gabriel 原唱版",
       "language": "en/xh",
       "notes": "官方页面含完整歌词，已打开核实；歌词与琼版基本一致。"
+    }
+  },
+  "speaking-of-dreams::China": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "China",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "为 1989 年天安门广场抗议与镇压而写的悼念与抗议之歌。",
+    "interpretation_zh": "这是 Baez 少数直面当下时事的自作曲，专辑也题献给天安门广场的学生。她以五月的花、湖雾与田野的安宁对照六月的黑暗与坦克，把年轻抗议者写成百花的后代；结尾不止于哀悼，而是把他们的勇气交给下一代，化作反复的自由呼喊。听时请留意季节意象如何一步步由春转入没有夏天的秋。这也是她把新闻现场写成诗的代表作，愤怒与克制并存，值得中国听众细听其立场与情感。细听编曲与人声的对照。",
+    "key_line_original": "China shall be free",
+    "key_line_zh": "中国终将自由",
+    "listening_note_zh": "开场即全碟的政治宣言；西方摇滚编曲里带一点东方五声音阶色彩，副歌的重复如游行口号。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://somethingelsereviews.com/2017/12/01/joan-baez-gimme-five/",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：五月",
+        "meaning_zh": "五月光辉中，年轻人如百花的后代走上广场，笑容与同心让抗议起初充满希望。"
+      },
+      {
+        "label_zh": "第二节：阴影逼近",
+        "meaning_zh": "田野湖泊依旧宁静，权力中心却暗流涌动；古老忠臣的精神仿佛在年轻领袖身上复活，统治者背靠墙壁。"
+      },
+      {
+        "label_zh": "副歌：没有夏天",
+        "meaning_zh": "北京的春天仿佛直接坠入秋天，夏天被夺走，广场上空升起黑色的太阳。"
+      },
+      {
+        "label_zh": "第三节：六月",
+        "meaning_zh": "六月月暗之夜，许多人倒下，如玫瑰花瓣落在残酷的骤雨里，举国与广场同泣。"
+      },
+      {
+        "label_zh": "尾声：交给下一代",
+        "meaning_zh": "她提到独自站在坦克前的人影，又对自己的儿子说：这一代已有广场上的彩虹战士作榜样，随后反复呼喊自由。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《China》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::Warriors of the Sun": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "Warriors of the Sun",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "非暴力行动者以太阳战士自况，在核威胁与生态危机中仍选择照护世界。",
+    "interpretation_zh": "此歌早先出现在现场专辑《Live Europe '83》，到本碟歌词有所改写，日后与该现场版重复时可复用本条但须注意版本差异。Baez 受马丁·路德·金演讲启发，把抗争写成喂饱饥者、照料病人、扶持疲弱者的日常行动；雷鬼节奏让沉重主题带上行进的暖意。歌中孟菲斯的黑天使指金，鲸与绿色和平一段则把和平扩展到生态。它与开场曲构成一对：一个哀悼死者，一个召唤生者继续行动。",
+    "key_line_original": "We are the Warriors of the Sun",
+    "key_line_zh": "我们是太阳的战士",
+    "listening_note_zh": "雷鬼律动与和声把宣言唱成集体合唱；与《China》连听，是从哀悼转向行动。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/Live_Europe_'83",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "主题一：自报家门",
+        "meaning_zh": "歌者与同伴自称太阳的战士，承认这条路近乎疯狂、也许是最后一程，仍不退场。"
+      },
+      {
+        "label_zh": "主题二：核火警告",
+        "meaning_zh": "若世人忽视警告、任战火再临，八十年代的孩子可能化为灰烬而非长大成人。"
+      },
+      {
+        "label_zh": "主题三：照护即战斗",
+        "meaning_zh": "他们会在饥饿、疾病与黑夜最深时出现，搀扶无助、绝望与疲惫的人。"
+      },
+      {
+        "label_zh": "主题四：金的榜样",
+        "meaning_zh": "孟菲斯的黑天使曾以真理行走、登上山巅，教人问我能为你做什么。"
+      },
+      {
+        "label_zh": "主题五：海的战士",
+        "meaning_zh": "鲸比人更懂海洋，人却在陆地上杀戮一切；有些人因此成为守护海洋的绿色和平战士。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Warriors of the Sun》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::Carrickfergus": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "Carrickfergus",
+    "category": "D",
+    "songwriters": [
+      "Traditional",
+      "Alan Connaught"
+    ],
+    "language": "en",
+    "theme_zh": "爱尔兰民歌里，漂泊者隔着宽海思念故乡与爱人，终以酒与衰病自嘲收尾。",
+    "interpretation_zh": "此歌根源传统，却不能简单视为公版：现代通行版本与 Dominic Behan 1960 年代的整理有关，他称从演员 Peter O'Toole 学来首尾两段、自己补了中段，源头与词句讹传仍有争议；本碟署名 Traditional 与 Alan Connaught，另有资料作 Paddy Moloney/Van Morrison，故按 D 类以受保护作品同等对待。竖琴式伴奏下，思乡、求渡与酗酒衰颓层层叠加，叙事并不完全连贯，正是民歌流传的痕迹。",
+    "key_line_original": "I wish I was in Carrickfergus",
+    "key_line_zh": "我愿身在卡里克弗格斯",
+    "listening_note_zh": "慢板如挽歌；地名 Ballygran/Ballygrand 等拼写与含义各版本不一，听意境即可。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/Carrickfergus_(song)",
+      "https://www.irishmusicdaily.com/carrickfergus",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：隔海相望",
+        "meaning_zh": "歌者愿回到北爱尔兰的卡里克弗格斯，愿游过最深的海洋去找爱人；但海太宽、又无翅膀，只盼有船夫渡他过去。"
+      },
+      {
+        "label_zh": "第二节：童年与故乡",
+        "meaning_zh": "童年回忆带来悲伤反省：他愿以金银供养爱人，话锋却转到不喝一杯便不再唱。"
+      },
+      {
+        "label_zh": "第三节：Kilkenny 与衰颓",
+        "meaning_zh": "歌中提到 Kilkenny 如墨的黑色大理石，随后自承今日已醉、很少清醒，在城镇间漂泊，如今病弱、日子无多，请年轻人把他放下安息。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Carrickfergus》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::Hand to Mouth": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "Hand to Mouth",
+    "category": "C",
+    "songwriters": [
+      "George Michael"
+    ],
+    "language": "en",
+    "theme_zh": "乔治·迈克尔笔下的美国梦破产者：暴力、贫困与空洞的信仰。",
+    "interpretation_zh": "原曲出自 George Michael 1987 年《Faith》，是他写英美社会现实的阴暗一页。Baez 以更具打击感、第三人称的唱法翻唱：持枪青年 Jimmy、被迫卖身又不忍孩子受苦的年轻母亲，两个小人物故事之后，副歌质问美国的诸神——他们什么都不信，祈祷者只能空着双手。标题意为勉强糊口、朝不保夕。放在爱尔兰民歌之后，美国的贫困与暴力显得格外刺耳。细听编曲与人声的对照。",
+    "key_line_original": "the gods believe in nothing",
+    "key_line_zh": "那些神什么都不信",
+    "listening_note_zh": "流行旋律包裹社会批判；注意 Baez 把原曲的性感律动改成冷峻叙事。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/Hand_to_Mouth_(song)",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：Jimmy",
+        "meaning_zh": "一无所有的 Jimmy 靠一把枪与电影式台词给自己立名，最终开枪伤人，暴力成了他唯一的出路。"
+      },
+      {
+        "label_zh": "第二节：年轻母亲",
+        "meaning_zh": "深爱孩子的年轻女子不忍看女儿在贫困中长大，作出绝望抉择；歌词以克制笔法写生存逼迫。"
+      },
+      {
+        "label_zh": "副歌：美国的诸神",
+        "meaning_zh": "歌者曾相信自由之地与它的诸神，却发现诸神什么都不信，只能空手祈祷、盼有一天被看见。"
+      },
+      {
+        "label_zh": "尾声：新一代",
+        "meaning_zh": "众人谈论新一代、催人上车免得被抛下，底层者仍在原地等待被社会看见。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Hand to Mouth》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::Speaking of Dreams": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "Speaking of Dreams",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "巴黎雨后与年轻恋人的梦境：年龄、世界与现实的界线都被爱情抹去。",
+    "interpretation_zh": "标题曲是 Baez 在钢琴上写成、次年填词的自传式情歌，写给一位年轻的法国恋人。巴黎街道、丽兹酒店的茶、高更的画、喀麦隆雨林与吉普赛歌声交织成梦；她自称红桃皇后与月亮之女，对方是春天的气息、她是陈年酒。Gene Page 的弦乐让全碟的政治锋芒在此化作柔光，也是她把音乐置于行动之前这一时期的标志。梦在这里不是逃避，而是中年女性坦然承认欲望与幸福的勇气。细听编曲与人声的对照。",
+    "key_line_original": "I couldn't have dreamed you up",
+    "key_line_zh": "我做梦也梦不出你这样的人",
+    "listening_note_zh": "钢琴与弦乐的梦幻慢板；与开场两首对照听，能感到专辑个人与政治的两面。",
+    "sources": [
+      "https://www.alanabrahams.com/joanbaez",
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：巴黎雨后",
+        "meaning_zh": "两人在雨后发亮的巴黎街头听 Gipsy Kings、在丽兹酒店穿靴子牛仔裤喝茶；她说自己做梦也想不到他闯入生活、唤醒沉睡的心魔。"
+      },
+      {
+        "label_zh": "第二节：两个世界",
+        "meaning_zh": "他出生时她的事业已开始；他童年在喀麦隆雨林、父亲是海军上校，她自称红桃皇后、月亮之女，年龄与出身都不成阻隔。"
+      },
+      {
+        "label_zh": "第三节：高更的画",
+        "meaning_zh": "两人看高更笔下的瀑布、火焰般的树与大溪地女子，但真正让她心停、让人生重启的是他而非画家。"
+      },
+      {
+        "label_zh": "尾声：随风起舞",
+        "meaning_zh": "若现实与梦的界线已消失，就带她去吉普赛人唱母亲歌谣的地方，系上彩带、迎风看她跳舞，再带她去雨林。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Speaking of Dreams》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::El Salvador": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "El Salvador",
+    "category": "C",
+    "songwriters": [
+      "Gregory Copeland"
+    ],
+    "language": "en",
+    "theme_zh": "与 Jackson Browne 合唱的萨尔瓦多抗议华尔兹：为消失者与抵抗者作证。",
+    "interpretation_zh": "Greg Copeland 的歌写 1980 年代萨尔瓦多内战与中美洲危机，Baez 与 Jackson Browne 以缓慢华尔兹合唱。歌词把华沙、贝尔法斯特、尼加拉瓜与圣萨尔瓦多并置，指出压迫是全球性的；四位因办土地改革学校被枪杀的姐妹、山中被抓却不肯被统治的人，都是具体的控诉。副歌的 los compañeros（同志们）与 viva 是声援而非旁观。",
+    "key_line_original": "viva El Salvador",
+    "key_line_zh": "萨尔瓦多万岁",
+    "listening_note_zh": "双人声部如守夜合唱；慢华尔兹与沉重题材的反差正是它的力量。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://glidemagazine.com/302163/song-premiere-greg-copeland-sprawls-out-with-feedback-laced-social-commentary-on-we-the-gathered/",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：宵禁之夜",
+        "meaning_zh": "城市沉睡、月光苍白，人们抱着圣经上床；按周领饷的国民警卫队将在宵禁中与生于战争的同志们冲突，地点从华沙延展到圣萨尔瓦多。"
+      },
+      {
+        "label_zh": "第二节：消失者",
+        "meaning_zh": "过去的声音提醒珍惜坚强的心；报纸、秩序与恐惧充斥的日子里，歌者颂扬已埋葬者与消失的勇者，贝尔法斯特与圣萨尔瓦多相连。"
+      },
+      {
+        "label_zh": "桥段：质问",
+        "meaning_zh": "怎样才能让装聋作哑者听见？尼加拉瓜的遭遇又向听者说了什么？"
+      },
+      {
+        "label_zh": "第三节：四姐妹与山中人",
+        "meaning_zh": "想想因办土地改革学校被背后枪杀的四姐妹，想想山中被严酷对待却永不被统治的人，最后高呼萨尔瓦多万岁。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《El Salvador》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::Rambler Gambler/Whispering Bells": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "Rambler Gambler/Whispering Bells",
+    "category": "C",
+    "songwriters": [
+      "Traditional",
+      "Clarence Quick",
+      "Fred Lowry"
+    ],
+    "language": "en",
+    "theme_zh": "美国西部流浪民歌与 1950 年代 doo-wop 情歌的拼接，由 Paul Simon 制作并合唱。",
+    "interpretation_zh": "前半是传统西部歌《Rambler, Gambler》：离家远行者请不喜欢他的人离他远点，雨夜无月、马不能行，又忆起 Belton 与 Saline 的旧爱。后半转入 Del-Vikings 1957 年的《Whispering Bells》，低语的铃声请把爱人带回身边。Paul Simon 以南非音乐色彩的编曲把两首歌缝在一起，流浪的孤绝与情歌的盼归彼此映照。",
+    "key_line_original": "I'm a rambler, I'm a gambler",
+    "key_line_zh": "我是个流浪者，也是个赌徒",
+    "listening_note_zh": "听拼接点：民歌的叙事如何滑入 doo-wop 的和声铃声；Simon 的吉他与和声是亮点。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/The_Rambling_Gambler",
+      "https://en.wikipedia.org/wiki/Whispering_Bells_(song)",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "前半一：离家者",
+        "meaning_zh": "歌者自报是流浪者与赌徒，远离家乡；不喜欢他的人大可不理他。"
+      },
+      {
+        "label_zh": "前半二：雨夜与旧爱",
+        "meaning_zh": "天黑下雨、月亮无光，马无法走夜路；他曾爱过 Belton 之花、Saline 之玫，女方父母反对，如今请她把他的名字从账簿上抹去。"
+      },
+      {
+        "label_zh": "后半：低语的铃",
+        "meaning_zh": "铃声或低或清地响着，歌者反复请求：把我的宝贝带回我身边。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Rambler Gambler/Whispering Bells》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::Fairfax County": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "Fairfax County",
+    "category": "C",
+    "songwriters": [
+      "David Massengill"
+    ],
+    "language": "en",
+    "theme_zh": "女子爱上拦路劫匪，私奔之夜爱泄露了秘密，劫匪被吊死在定情的橡树下。",
+    "interpretation_zh": "David Massengill 的原创故事歌写得太像传统民歌，曾有乐队误标为 traditional，这正是它的魅力。叙事以女子口吻展开：劫匪抢钱却归还、约她私奔，她带嫁妆赴约起舞，警长却循踪而至。橡树既是定情之地也是刑场，首尾相同的哀叹把浪漫与残酷锁在一起；Baez 的原声吉他与曼陀林等伴奏保持民谣的质朴。女子始终不后悔这段爱，悲剧感正来自她的忠贞。细听编曲与人声的对照。",
+    "key_line_original": "love betrays all secrets",
+    "key_line_zh": "爱会泄露所有秘密",
+    "listening_note_zh": "近六分钟的故事歌，适合完整听完；注意首尾呼应的哀叹句。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/David_Massengill",
+      "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开场：哀叹",
+        "meaning_zh": "她曾爱上一个亡命之徒，他偷走了她的心；自从被拆散，她数着时光。"
+      },
+      {
+        "label_zh": "第一节：拦路相遇",
+        "meaning_zh": "去 Fairfax County 的路上她遇见劫匪，交出钱财；他微笑归还钱、礼貌相约，橡树下短暂亲吻。"
+      },
+      {
+        "label_zh": "第二节：私奔之约",
+        "meaning_zh": "他承诺当夜在树下相会，逃往远岛成婚，从此自由生活、头上不再有悬赏。"
+      },
+      {
+        "label_zh": "第三节：泄露与绞刑",
+        "meaning_zh": "她带继承财产赴约，半月下起舞；爱泄露秘密，警长带人追来如猎犬扑狐，他咒骂众人，被吊死在定情的橡树上，她的哀求无人理会。"
+      },
+      {
+        "label_zh": "尾声：回到哀叹",
+        "meaning_zh": "歌回到开头的思念：爱过亡命之徒的人，只能继续数着分离的时光。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Fairfax County》（兜底链接）",
+      "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+      "language": "en",
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    }
+  },
+  "speaking-of-dreams::A Mi Manera (My Way)": {
+    "album": "Speaking of Dreams",
+    "album_year": 1989,
+    "title": "A Mi Manera (My Way)",
+    "category": "C",
+    "songwriters": [
+      "Claude François",
+      "Jacques Revaux",
+      "Gilles Thibaut",
+      "Paul Anka (English)"
+    ],
+    "language": "es",
+    "theme_zh": "与 Gipsy Kings 以 rumba flamenca 节奏唱西班牙语版：知道你不会来，便放手去活、去爱新的人。",
+    "interpretation_zh": "须特别说明：Baez 与 Gipsy Kings 唱的并非通行的西班牙语《My Way》译词（临终回望一生那种），而是 Gipsy Kings 1987 年自有版本——歌词讲失恋者确知对方不会来，于是忘记、迎接新爱，在悲伤世界里以自己的方式活下去，更接近法语原曲《Comme d'habitude》的爱情主题。西班牙语词作者不详（有资料注 adapted by N. Reyes，另有数据库列作者未知），署名仍列法语原作者与 Paul Anka 英文版；勿与英文版混淆。她与 Nic Reyes 如乐队一员般欢快对唱。",
+    "key_line_original": "Yo sé que no vendrás",
+    "key_line_zh": "我知道你不会来",
+    "listening_note_zh": "全碟最欢腾的收尾；拍手与吉他把失恋唱成庆典，注意它与英文《My Way》歌词完全不同。",
+    "sources": [
+      "https://www.alanabrahams.com/joanbaez",
+      "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+      "https://en.wikipedia.org/wiki/Comme_d%27habitude",
+      "https://secondhandsongs.com/performance/4252/all"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节：你不会来",
+        "meaning_zh": "我知道你不会来，所以要忘记你，离开去迎接一段新爱——那会更好，就像我自己的爱一样。"
+      },
+      {
+        "label_zh": "副歌：放手去活",
+        "meaning_zh": "在这个悲伤的世界里，放手、去生活，以我的方式。"
+      },
+      {
+        "label_zh": "第二节：只想活下去",
+        "meaning_zh": "我只想做我自己、别无所求；我会记住新爱，想忘记过去，想活下去，仅此而已——是的，以我的方式。"
+      },
+      {
+        "label_zh": "尾声：重复与呼喊",
+        "meaning_zh": "歌词与旋律重复推进，间以无词的吟唱与 my way 的呼喊，在欢腾节奏中收尾。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "Apple Music：Gipsy Kings《A Mi Manera (Comme D'Habitude)》西班牙语歌词页（原版，非 Baez 版）",
+      "url": "https://music.apple.com/ar/album/a-mi-manera-comme-dhabitude/1512944635?i=1512944831&uo=2",
+      "provider": "Apple Music",
+      "version": "Gipsy Kings 1987 年西班牙语原版，Baez 版与之同词同编曲取向",
+      "language": "es",
+      "notes": "已打开核对曲名、艺人与 1987 年份；Baez 与 Gipsy Kings 合唱版未找到可信单曲歌词页，此链接为同词西班牙语原版。注意勿用英文《My Way》歌词页替代。"
+    }
+  },
+  "play-me-backwards::Play Me Backwards": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Play Me Backwards",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Wally Wilson",
+      "Kenny Greenberg"
+    ],
+    "language": "en",
+    "theme_zh": "直面童年创伤，夺回被偷走的童年",
+    "interpretation_zh": "标题借用“倒放唱片听隐藏讯息”的说法，歌者却说不必倒放、也不必下地狱，她的话已经足够清楚。歌曲以轻快打击乐托起沉重记忆：表面整齐的家庭照片之下，是儿童遭受侵害、呼喊无人回应的恐惧。她后来公开谈到这首歌关乎儿童权利与被夺走的童年。结尾不是报复，而是站出来说清真相、认领自己的过去。欢快的律动与痛苦内容形成反差，更显她拒绝再沉默的决心。这也是专辑最勇敢的开场，奠定了全碟回望与疗愈的基调。",
+    "key_line_original": "Play me backwards",
+    "key_line_zh": "把我倒放来听",
+    "listening_note_zh": "Apple Music署名中另有Karan O'Connor参与创作；聆听时留意轻快节奏与沉重主题的对照。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://music.apple.com/us/song/play-me-backwards/1443110526"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌·不必倒放",
+        "meaning_zh": "她说无需倒放歌曲才能懂她的意思，也无需亲历地狱才知道恶的滋味。"
+      },
+      {
+        "label_zh": "第一节·褪色的全家福",
+        "meaning_zh": "童年看似圣诞卡片般整齐温暖，她却怀疑那幅图景从出生起便开始褪色。"
+      },
+      {
+        "label_zh": "第二节·黑暗仪式",
+        "meaning_zh": "蜡烛、鼓声与令人窒息的场景接连出现，年幼的她寒冷无助、无处可逃。"
+      },
+      {
+        "label_zh": "桥段与结尾·认领童年",
+        "meaning_zh": "她追索记忆与证据，决意公开说出所知，把被夺走的童年重新认领回来。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music，Joan Baez 版）",
+      "url": "https://music.apple.com/us/song/play-me-backwards/1443110526",
+      "provider": "Apple Music",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题与艺人，搜索页显示该单曲页带歌词。"
+    }
+  },
+  "play-me-backwards::Amsterdam": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Amsterdam",
+    "category": "C",
+    "songwriters": [
+      "Janis Ian",
+      "Buddy Mondlock"
+    ],
+    "language": "en",
+    "theme_zh": "异乡一夜情后，记忆里只剩告别",
+    "interpretation_zh": "这是一首极克制的告别歌。阿姆斯特丹并不被描绘成风景明信片，而由建筑上的阳光、窗边的闪光、碎石上的车轮声等碎片拼成；每件小事都指向一次短暂相遇。副歌反复想起对方的唇、眼睛与优雅的道别，却忽然点破那句告别并不真诚。琼·贝兹唱得平静，仿佛多年后路过旧地，伤口已经结痂，只剩细节仍会刺痛。城市名一再落下，像印章盖在一段无疾而终的关系上。短短三分钟里，她把一段感情的余温与凉意都唱尽了。",
+    "key_line_original": "You lied… goodbye",
+    "key_line_zh": "你说了谎……再见",
+    "listening_note_zh": "Janis Ian官网歌词页注明“Joan Baez录制版”；她自己后来也收录了这首歌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://janisian.com/songs/amsterdam-2/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·城市碎片",
+        "meaning_zh": "阳光、窗影与电影般的画面一闪而过，最后只凝结成地名阿姆斯特丹。"
+      },
+      {
+        "label_zh": "副歌·记得与识破",
+        "meaning_zh": "她记得亲吻与告别，却意识到对方的优雅道别里藏着谎言。"
+      },
+      {
+        "label_zh": "第二节·房间余痕",
+        "meaning_zh": "亚麻布上的香气、枕上的掌印、镜中蒸汽，都像幽灵般提醒她回头。"
+      },
+      {
+        "label_zh": "结尾·独自离开",
+        "meaning_zh": "恋人沉睡时她走出房门，心像坠落一样沉重，只剩反复的再见。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Janis Ian 官网）",
+      "url": "https://janisian.com/songs/amsterdam-2/",
+      "provider": "Janis Ian 官网",
+      "version": "词作者官网页，注明 Joan Baez 录制版",
+      "language": "en",
+      "notes": "已打开核对标题与完整歌词。"
+    }
+  },
+  "play-me-backwards::Isaac and Abraham": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Isaac and Abraham",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Wally Wilson",
+      "Kenny Greenberg"
+    ],
+    "language": "en",
+    "theme_zh": "重述献子故事，质疑以信仰之名伤害孩子",
+    "interpretation_zh": "歌曲取材于《圣经》中亚伯拉罕献祭以撒的故事，却把镜头对准父亲内心的声音与孩子的无辜。短短不到两分钟，鼓点与吟唱营造出古老而紧张的气氛。最动人的是改写：亚伯拉罕最终放下刀，并希望自己才是那个救下儿子的人；叙述没有确认命令来自上天，仿佛也在追问，所谓神谕会不会只是人心中的妄念。结尾祝福以撒的光永不熄灭，让故事从顺服的考验转为对生命的守护。它与开场曲遥相呼应，都在为孩子发声、拒绝伤害。",
+    "key_line_original": "Never fade away",
+    "key_line_zh": "永不熄灭",
+    "listening_note_zh": "有学者指出歌中未明言声音来自外界，并把放过以撒归于亚伯拉罕本人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://human.libretexts.org/Bookshelves/Religious_Studies/The_Bible_and_Music_(McGrath)/02%3A_II._Texts/2.03%3A_Isaac_and_Family",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/isaacabrahamlyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·低语",
+        "meaning_zh": "迦南地艰难，一个男人心中烦乱，听见低语催他献上祭品。"
+      },
+      {
+        "label_zh": "第二节·上山",
+        "meaning_zh": "父亲带独生子上山，信仰的考验临到，寒风渐起。"
+      },
+      {
+        "label_zh": "第三节·天使不解",
+        "meaning_zh": "父亲手握利刃，天使也不明白为何正直的孩子要死。"
+      },
+      {
+        "label_zh": "结尾·放下刀",
+        "meaning_zh": "亚伯拉罕放下刀，愿自己是救下儿子的人，并祝福他的光永存。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/isaacabrahamlyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
+    }
+  },
+  "play-me-backwards::Stones in the Road": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Stones in the Road",
+    "category": "C",
+    "songwriters": [
+      "Mary Chapin Carpenter"
+    ],
+    "language": "en",
+    "theme_zh": "一代人的童年理想与成年后的妥协",
+    "interpretation_zh": "Mary Chapin Carpenter写下美国战后一代的成长史：教室里晨间宣誓、为饥饿儿童而愧疚地吃完盘中餐，十岁时看载着哀悼的火车经过，又在电视上目睹城市燃烧。琼·贝兹1992年先唱红了它，Carpenter自己的版本到1994年才成为同名专辑的代表作。成年后，人们匆忙喝咖啡、爬职场阶梯，对街头困苦只掏一美元便避开目光。路上的石头曾如钻石闪光，后来只留下痕迹；那究竟是光点还是羞耻，歌者也不敢断言。",
+    "key_line_original": "Stones in the road",
+    "key_line_zh": "路上的石头",
+    "listening_note_zh": "本曲为专辑首支单曲；词作者Mary Chapin Carpenter的自唱版收于1994年同名专辑。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://music.apple.com/cv/song/stones-in-the-road/313292949"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·教室与餐桌",
+        "meaning_zh": "孩子们宣誓、学习世界，又因想到饥饿儿童而内疚地吃完饭。"
+      },
+      {
+        "label_zh": "副歌一·如钻石",
+        "meaning_zh": "回家的路上，尘土中的石头曾像钻石一样闪亮。"
+      },
+      {
+        "label_zh": "第二节·十岁那年",
+        "meaning_zh": "她骑在父亲肩上看哀悼的火车，又从电视里看见城市动荡。"
+      },
+      {
+        "label_zh": "第三节·成年生活",
+        "meaning_zh": "如今人们忙于生计与地位，对困苦者匆匆施舍、回避目光。"
+      },
+      {
+        "label_zh": "结尾·光或羞耻",
+        "meaning_zh": "石头在车轮下飞溅、留下印记，她分不清那是光还是羞耻。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music，Mary Chapin Carpenter 版）",
+      "url": "https://music.apple.com/cv/song/stones-in-the-road/313292949",
+      "provider": "Apple Music",
+      "version": "词作者 Mary Chapin Carpenter 1994 年版（Joan Baez 版更早）",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与年份，搜索页显示带歌词；非 Joan Baez 版。"
+    }
+  },
+  "play-me-backwards::Steal Across the Border": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Steal Across the Border",
+    "category": "C",
+    "songwriters": [
+      "Ron Davies"
+    ],
+    "language": "en",
+    "theme_zh": "为所爱之人放下骄傲，悄悄越过边界",
+    "interpretation_zh": "这首墨西哥华尔兹般的小歌只有两段，却把承诺唱得极重。月光下，捧着蓝花束的姑娘在岸边祈祷，歌者提醒她小心所愿，因为愿望成真也可能改变一切。旧路消失、熟悉景象重排，人只能问自己如何继续。回答不是豪言壮语，而是放下全部骄傲、倾尽一生努力，为对方“偷偷越过边界”。边界可以是国境，也可以是生死、身份或命运设下的界线；琼·贝兹平静的唱腔让这份越界显得温柔而决绝。编曲简洁克制，让这份承诺显得格外真诚动人。",
+    "key_line_original": "Steal across the border",
+    "key_line_zh": "悄悄越过边界",
+    "listening_note_zh": "Ron Davies之妹Gail Davies曾形容此曲带古典气质；其致敬专辑中以缓慢的墨西哥华尔兹呈现。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://www.onamrecords.com/sites/default/files/2022-02/Gail_Davies_Nashville_Scene_2013_3_28.pdf",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/stealacrosstheborderlyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·月光祈祷",
+        "meaning_zh": "姑娘在岸边祈祷，歌者提醒她：得到所求未必是幸事。"
+      },
+      {
+        "label_zh": "副歌一·放下骄傲",
+        "meaning_zh": "旧路已消失，她愿放下骄傲，为对方越过边界。"
+      },
+      {
+        "label_zh": "第二节·为往事付代价",
+        "meaning_zh": "人在尘影中梦见蓝天，却为自己未做过的事承受代价。"
+      },
+      {
+        "label_zh": "结尾·一生承诺",
+        "meaning_zh": "世界已经改变，她仍愿用一生努力，陪对方跨过去。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/stealacrosstheborderlyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
+    }
+  },
+  "play-me-backwards::I'm with You": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "I'm with You",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "母亲放手让儿子远行，并承诺永远相随",
+    "interpretation_zh": "琼·贝兹在专辑内页写明，这首歌是唱给儿子Gabe的。母亲知道该放手了：看着他扬帆远去，虽然不舍，仍鼓励他迎风而行、追逐梦想，无论胜负都走正直的路。她回顾自己曾在清晨陪伴他，也承诺在最黑暗的夜里、在他跌倒或被逼到墙角时依然在场。爱在这里不是占有，而是退后一步的守望。反复的“我与你同在”简单直接，像母亲在孩子出门前一遍遍叮嘱，也像祝福。旋律温暖上扬，是全碟最明亮、最抚慰人心的一刻。",
+    "key_line_original": "I'm with you",
+    "key_line_zh": "我与你同在",
+    "listening_note_zh": "专辑内页注明唱给儿子Gabe；部分歌词页另署Wally Wilson、Kenny Greenberg与Pat Bunch为合写者。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://www.discogs.com/release/7477431-Joan-Baez-Play-Me-Backwards",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/imwithyoulyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·放手",
+        "meaning_zh": "是时候让他自由远航，她虽不舍，仍说自己与他同在。"
+      },
+      {
+        "label_zh": "第二节·迎风出发",
+        "meaning_zh": "她鼓励他迎着风开始梦想，无论胜负都走高尚的路。"
+      },
+      {
+        "label_zh": "桥段·晨光与暗夜",
+        "meaning_zh": "她曾在晨光中陪伴，也会在他最黑暗的时刻守候。"
+      },
+      {
+        "label_zh": "结尾·跌倒时",
+        "meaning_zh": "当他跌倒、被逼到墙角、众人散去，她仍在身边。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/imwithyoulyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
+    }
+  },
+  "play-me-backwards::I'm with You (Reprise)": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "I'm with You (Reprise)",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "前曲的短暂重现，像祝福的回声",
+    "interpretation_zh": "这是上一首《I'm with You》的重现版，时长不足一分钟，内容与情感都承接前曲：母亲放手让儿子远行，并承诺无论他走到哪里、经历胜负或跌倒，自己始终与他同在。它不展开新的故事，而像祝福说完后在房间里留下的回声，也为专辑前半段收束。把两首连着听，能感到那句承诺被再次确认——不是挽留，而是目送。歌词与前曲相同，故外链沿用前曲页面。短暂的重现也让听众在进入后半张专辑前稍作停留。",
+    "key_line_original": "I'm with you",
+    "key_line_zh": "我与你同在",
+    "listening_note_zh": "重现版（Reprise），与前曲同词同情；建议与前曲连听。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/imwithyoulyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "重现·放手与承诺",
+        "meaning_zh": "重唱放手远航与“我与你同在”的核心句，像母亲祝福的回声。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（同前曲 I'm with You）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/imwithyoulyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
+    }
+  },
+  "play-me-backwards::Strange Rivers": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Strange Rivers",
+    "category": "C",
+    "songwriters": [
+      "John Stewart"
+    ],
+    "language": "en",
+    "theme_zh": "看不见的河流牵引命运与相遇",
+    "interpretation_zh": "John Stewart把人生写成看不见的河流：镜中有声音、门边有面孔，通向从未见过的河；麻雀看似自由高飞，却也被水流牵引。人本可成为建造者，把梦想筑成阳光下的钢结构教堂，却因买了枪而被迫逃亡；人也常在某个街角忽然转弯，多年后仍想若走另一条路会怎样。琼·贝兹唱出其中的神秘与宿命感。副歌说这些河知道我们的命运，并把爱带到彼此面前——相遇既偶然，又仿佛早被水流安排。",
+    "key_line_original": "Strange rivers",
+    "key_line_zh": "奇异的河流",
+    "listening_note_zh": "John Stewart原唱收于1987年《Punch the Big Guy》；Rosanne Cash曾引副歌纪念他。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://en.wikipedia.org/wiki/Punch_the_Big_Guy",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/strangeriverslyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·镜与门",
+        "meaning_zh": "镜中声音、门边面孔，通向未曾见过的河流；麻雀也受牵引。"
+      },
+      {
+        "label_zh": "副歌·命运之河",
+        "meaning_zh": "看不见的河知道人的命运，也把爱带到歌者面前。"
+      },
+      {
+        "label_zh": "第二节·建造者与枪",
+        "meaning_zh": "他本可筑起梦想，却因枪支走上逃亡之路。"
+      },
+      {
+        "label_zh": "第三节·街角转弯",
+        "meaning_zh": "人偶然转弯，多年后仍猜想另一条路的人生。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/strangeriverslyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
+    }
+  },
+  "play-me-backwards::Through Your Hands": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "Through Your Hands",
+    "category": "C",
+    "songwriters": [
+      "John Hiatt"
+    ],
+    "language": "en",
+    "theme_zh": "改变世界不靠声音，而靠双手去做",
+    "interpretation_zh": "John Hiatt写了一个在公园长椅上做梦的人：钟琴声把他的心抛向远方，穿过黑暗与萤火，来到天使怀中。他追问自己还缺什么，天使回答，声音无法命令世界，移山的力量终将经由他的双手实现。琼·贝兹在内页说这首歌也唱给儿子Gabe，于是它既是人生箴言，也是母亲的期许：别空想未来、沉溺过去，简单的伸手相助就能搭起长久的桥；无论双手找到什么事，都要全心去做。编曲层层推进，副歌如圣歌般开阔而有力量。",
+    "key_line_original": "Through your hands",
+    "key_line_zh": "经由你的双手",
+    "listening_note_zh": "John Hiatt原唱收于1990年《Stolen Moments》；外链为其Shazam歌词页。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://www.shazam.com/song/1443458060/through-your-hands"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·长椅上的梦",
+        "meaning_zh": "他在长椅上梦见宽阔公路，钟琴声把心带到天使身边。"
+      },
+      {
+        "label_zh": "副歌·天使的回答",
+        "meaning_zh": "声音不能命令世界，移山之力将经由双手实现。"
+      },
+      {
+        "label_zh": "第二节·别只盘算",
+        "meaning_zh": "人总为未来谋划、为过去做梦，却忘了伸手就能搭桥。"
+      },
+      {
+        "label_zh": "第三节·全心去做",
+        "meaning_zh": "双手找到的事要全心完成，疗愈就在那条公路上。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam，John Hiatt 版）",
+      "url": "https://www.shazam.com/song/1443458060/through-your-hands",
+      "provider": "Shazam",
+      "version": "词作者 John Hiatt 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与完整歌词；非 Joan Baez 版。"
+    }
+  },
+  "play-me-backwards::The Dream Song": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "The Dream Song",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Wally Wilson",
+      "Kenny Greenberg"
+    ],
+    "language": "en",
+    "theme_zh": "梦中之梦里，寻找自己的脸与声音",
+    "interpretation_zh": "这首歌像一连串梦境蒙太奇：歌者跟随赤脚女孩走在环绕世界的溪边，无声交谈；小生灵谈论上帝，叶子变成眼泪，她跪在镜子屋里找不到自己的脸。母亲的发带化作高速公路，蓝吉他没有弦却能触动星辰，千鸟齐飞、天使欢唱，她终于认出自己的脸与安慰她的声音。醒来时她却冻在半途，不知自己是谁——原来是梦中之梦。弦乐四重奏衬托出它的飘忽，追问的仍是身份与信仰。它不提供答案，只把梦的逻辑原样呈现给听众。",
+    "key_line_original": "A dream inside a dream",
+    "key_line_zh": "梦中之梦",
+    "listening_note_zh": "部分资料署名为Joan Baez与Ron Davies合写，与专辑曲目表的三人署名不一致，待核。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://elusivedisc.com/joan-baez-play-me-backwards-180g-2lp/",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/thedreamsonglyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节·赤脚女孩",
+        "meaning_zh": "她跟随女孩走在溪边，无声交谈，奇景不断浮现。"
+      },
+      {
+        "label_zh": "第二节·镜子屋",
+        "meaning_zh": "叶子成泪，她在镜屋中找不到脸，只听见安慰声。"
+      },
+      {
+        "label_zh": "第三节·母亲与蓝吉他",
+        "meaning_zh": "母亲发带化作公路，无弦蓝吉他的音乐触动星辰。"
+      },
+      {
+        "label_zh": "结尾·梦中之梦",
+        "meaning_zh": "千鸟齐飞后她认出自己，醒来却发现仍在梦里。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/thedreamsonglyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
+    }
+  },
+  "play-me-backwards::The Edge of Glory": {
+    "album": "Play Me Backwards",
+    "album_year": 1992,
+    "title": "The Edge of Glory",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez",
+      "Wally Wilson",
+      "Kenny Greenberg"
+    ],
+    "language": "en",
+    "theme_zh": "写给父亲的歌：在荣耀边缘的家等他回来",
+    "interpretation_zh": "琼·贝兹在内页写明，这首歌是怀着爱为父亲而写的。她的房子立在“荣耀的边缘”，四季更替仍安稳，恩典之梦一次次唤她回家。她曾毫无防护地走进狂风暴雨，寻找真理而非完美，途中又看见父亲的脸。她呼唤父亲听见那些未说出口的话，伸手想跨越多年隔阂，请他走出呼啸的风、进入心中的空地。清晨父亲的面容消失，屋里却多了一道明亮倒影——和解不必说尽，爱已留下光。以此收尾，整张专辑的回望最终落回家的安稳。",
+    "key_line_original": "Edge of glory",
+    "key_line_zh": "荣耀的边缘",
+    "listening_note_zh": "专辑内页注明为父亲而写；部分歌词页另署Karen O'Connor参与创作。标题与Lady Gaga同名歌无关。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_Me_Backwards",
+      "https://www.discogs.com/release/7477431-Joan-Baez-Play-Me-Backwards",
+      "https://www.lyricsondemand.com/j/joanbaezlyrics/edgeofglorylyrics.html"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "副歌·荣耀边缘的家",
+        "meaning_zh": "她的家安稳立于荣耀边缘，恩典之梦唤她归来。"
+      },
+      {
+        "label_zh": "第一节·雨中寻真",
+        "meaning_zh": "她无防护地穿过暴雨，寻求真理，又看见父亲的脸。"
+      },
+      {
+        "label_zh": "第二节·呼唤父亲",
+        "meaning_zh": "她请父亲听见未说出口的话，伸手跨越多年隔阂。"
+      },
+      {
+        "label_zh": "结尾·晨光倒影",
+        "meaning_zh": "清晨父亲面容消散，屋中却留下明亮的新倒影。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/edgeofglorylyrics.html",
+      "provider": "Lyrics On Demand",
+      "version": "Joan Baez 版",
+      "language": "en",
+      "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
     }
   }
 };
