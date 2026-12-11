@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks; live batch 1962-1964: 39 tracks; live batch 1969-1976 (In Italy/From Every Stage): 35 tracks; special batch 1959/1968: 41 tracks; live/soundtrack batch 1971-1984 (Carry It On/European Tour/Live Europe '83): 38 tracks; live batch 1988-1996 (Bullring/Ring Them Bells/Live at Newport): 44 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks; batch 7 (1979/1987): 19 tracks; batch 8 (1989/1992): 20 tracks; batch 9 (1997/2003): 20 tracks; batch 10 (2008/2018): 20 tracks; live batch 1962-1964: 39 tracks; live batch 1969-1976 (In Italy/From Every Stage): 35 tracks; special batch 1959/1968: 41 tracks; live/soundtrack batch 1971-1984 (Carry It On/European Tour/Live Europe '83): 38 tracks; live batch 1988-1996 (Bullring/Ring Them Bells/Live at Newport): 44 tracks; final live batch (Bowery Songs/Diamantes/75th Birthday Celebration/Live At Woodstock): 65 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1666,6 +1666,10 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "diamonds-rust-in-the-bullring": "《Diamonds & Rust in the Bullring》是琼·贝兹1988年在西班牙毕尔巴鄂维斯塔阿莱格雷斗牛场的现场录音，Gold Castle 发行；她把唱片献给冒着雷雨间隙来看演出的毕尔巴鄂市民。十二首歌分成两半：前六首英语，从自创名曲、民权自由歌、马利与科恩唱到灵歌与披头士；后五首西班牙语，从她1960年首专就唱过的墨西哥叙事歌、埃尔南德斯的诗、斯汀为智利失踪者家属写的歌，到与梅赛德斯·索萨二重唱的《Gracias a la Vida》；中间用巴斯克语唱当地人人会唱的《Txoria Txori》，全场合唱。发行年份有争议：维基百科作1988年12月，许多再版资料作1989年4月，本站按1988年归档。公有领域歌曲给完整中文翻译，受保护歌曲给逐段大意、关键句与原文外链。",
   "ring-them-bells": "《Ring Them Bells》是琼·贝兹1995年9月发行的现场专辑，录于同年4月纽约格林威治村四百座的The Bottom Line小剧场，经理人Mark Spector制作。五十四岁的贝兹请来一屋子女性歌手同台：妹妹米米·法里尼亚、麦加里格尔姐妹、珍妮丝·伊恩、玛丽·布莱克、达尔·威廉姆斯、蒂什·伊诺霍萨、Indigo Girls与玛丽·查平·卡彭特，许多人是第一次与她合作。曲目像一次生涯回顾：传统叙事歌、迪伦与科恩、她自己的《Sweet Sir Galahad》与《Diamonds & Rust》，也唱后辈艾米·雷与威廉姆斯的新作，末曲清唱收尾。本站采用1995年原版15首；2007年Proper双碟收藏版另加六首，不在此列。",
   "live-at-newport": "《Live at Newport》是琼·贝兹1996年9月由Vanguard发行的存档现场专辑，素材并非新录，而是1963至1965年她在罗得岛纽波特民谣节的演出录音，多数此前未发行。那三年正是民谣复兴的顶点：二十二岁的贝兹已是音乐节头牌，她把刚崭露头角的鲍勃·迪伦带上舞台，两人合唱《It Ain't Me Babe》与《With God on Our Side》；她也与彼得·亚罗、玛丽·特拉弗斯合唱，唱传统叙事歌、灵歌、葡萄牙语小曲与迪伦的新作。1965年迪伦在此插电引发轩然大波，贝兹却仍以一人一琴唱他的《Farewell, Angelina》。这张唱片像一封迟到三十年的信，让人听见年轻的琼与那个时代。",
+  "bowery-songs": "《Bowery Songs》是琼·贝兹2005年9月6日发行的现场专辑，录于2004年11月6日纽约曼哈顿的Bowery Ballroom，共14首、约64分钟。那是美国大选刚结束的秋天，六十三岁的她带着小乐队回到纽约小场馆：开场清唱西贝柳斯旋律的《Finlandia》如祝祷，中间有伍迪·格思里、迪伦、传统叙事歌与《Joe Hill》，也唱格雷格·布朗、娜塔莉·麦钱特、史蒂夫·厄尔等后辈作者，末曲以厄尔的《Jerusalem》收束。它像一份晚年歌单宣言——老歌不怀旧，新歌不赶时髦，始终站在和平与弱者一边；嗓音多了岁月的沙哑与中音区的温暖，现场的呼吸与掌声也让这些歌重新有了当下的重量。",
+  "diamantes": "《Diamantes》（钻石）是琼·贝兹2015年3月9日由Proper Records发行的15首现场／混合专辑，最初为2014年南美巡演而制作，并非一场完整演唱会的实录。它把1988年在西班牙毕尔巴鄂斗牛场录制的《Diamonds and Rust in the Bullring》中的西班牙语歌曲，与近年未发表的现场名曲拼在一起，又新录了两首葡萄牙语歌《O'Cangaceiro》与《Ate Amanha/Te Ador》。因此专辑在英语、西班牙语与葡萄牙语之间穿行：迪伦、列侬、西蒙与加芬克尔、史蒂夫·厄尔，与比奥莱塔·帕拉、西班牙语抗议歌并置，正是她一生跨越语言与国界的缩影，也向拉丁美洲听众致意。",
+  "75th-birthday-celebration": "2016年1月27日，琼·贝兹在纽约历史悠久的灯塔剧院（Beacon Theatre）举行七十五岁生日演唱会——她的生日其实是1月9日，这场演出是迟到的庆生，也是她告别巡演的序章。十二位老友轮番登台与她合唱：保罗·西蒙、朱迪·柯林斯、杰克逊·布朗、艾米卢·哈里斯、梅维丝·斯泰普尔斯、印第戈女孩……曲目横跨她近六十年的歌唱生涯，从传统民谣、灵歌、迪伦与菲尔·奥克斯，到她自己的《钻石与铁锈》。这不是一场炫技的晚会，而是一次朋友间的重聚：每一首二重唱都是一段共同走过的人生。专辑同年6月10日由Razor & Tie发行，演出亦由PBS《Great Performances》播出。",
+  "live-at-woodstock": "《Live at Woodstock》是琼·贝兹1969年伍德斯托克音乐节整场演出的录音，迟至2019年8月2日才由Craft Recordings首次完整发行，共15轨、近一小时。她在8月15日深夜至16日凌晨、雨后的第一夜压轴登场（具体钟点各来源说法不一，厂牌文案称近凌晨1点，演出时序表多记凌晨3点），当时怀有约六个月身孕；丈夫、拒服兵役运动组织者大卫·哈里斯一个月前刚被联邦法警带走服刑，成为整场演出的暗线。她以福音歌《Oh Happy Day》开场，唱迪伦、汤姆·帕克斯顿与传统歌，在歌间讲述哈里斯的遭遇，并与杰弗里·舒特勒夫、理查德·费斯廷格以“斗争山抵抗乐队”之名合唱，最后邀全场合唱《We Shall Overcome》献给狱中的丈夫。专辑保留了三段现场口白，听来不只是一场演唱，更像一封寄往监狱的公开信。",
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -34469,4 +34473,4216 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     },
     "performer_zh": "琼·贝兹与鲍勃·迪伦（Bob Dylan）合唱"
   },
+  "bowery-songs::Finlandia": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "贝兹唱的不是芬兰语的《芬兰颂》原词（科斯肯涅米1940年所写），也不是圣诗《Be Still, My Soul》，而是英文歌《This Is My Song》：劳埃德·斯通1934年写的前两节，配西贝柳斯1899—1900年《芬兰颂》交响诗中宁静的圣咏旋律；专辑署名还包括后来补写圣诗节的乔治亚·哈克尼斯。她清唱开场，像先为整晚定调：我爱我的国家、我的希望与梦想都在这里，但别国人的心也在以同样真实高尚的希望跳动；我的天空再蓝，别处也有阳光与蓝天。爱国在这里不是排外，而是把和平同时许给远方与故乡。",
+  "key_line_original": "a song of peace for lands afar and mine",
+  "key_line_zh": "一首为远方土地、也为我的土地而唱的和平之歌",
+  "language": "en",
+  "listening_note_zh": "全场先安静下来：无伴奏清唱让旋律本身的庄严显露出来。留意她唱到“其他土地的心”时并不煽情，克制反而使祝祷更可信。",
+  "lyrics_link": {
+    "label": "SonicHits：Finlandia（Joan Baez版英文歌词）",
+    "language": "en",
+    "notes": "已搜索核实：页面为贝兹版两节英文词（This Is My Song），非芬兰语原词；页内作者署名与专辑署名略有出入。",
+    "provider": "SonicHits / LyricFind",
+    "url": "https://sonichits.com/video/Joan_Baez/Finlandia",
+    "version": "Joan Baez"
+  },
+  "performer_zh": "琼·贝兹清唱（2004年纽约Bowery Ballroom现场）",
+  "songwriters": [
+    "Jean Sibelius",
+    "Lloyd Stone",
+    "Georgia Harkness"
+  ],
+  "sources": [
+    "http://en.wikipedia.org/wiki/Bowery_Songs",
+    "https://en.wikipedia.org/wiki/This_is_my_song_(1934_song)",
+    "https://www.umcdiscipleship.org/resources/history-of-hymns-this-is-my-song",
+    "https://en.wikipedia.org/wiki/Finlandia_hymn",
+    "https://sonichits.com/video/Joan_Baez/Finlandia"
+  ],
+  "theme_zh": "爱自己的家园，也为所有土地祈求和平",
+  "title": "Finlandia",
+  "uncertainty_zh": "版权按C类（仍受保护）处理：西贝柳斯卒于1957年，斯通卒于1993年、哈克尼斯卒于1974年，英文词1934年发表、哈克尼斯节更晚；本站不做全译。贝兹在其他场合曾误称此词译自科斯肯涅米芬兰语词，实际并非。SonicHits页署名与专辑署名不完全一致，以专辑署名为准。",
+  "verse_sections": [
+    {
+      "label_zh": "第一节·我的歌与别人的心",
+      "meaning_zh": "她向万国之神献上一首和平之歌，既为远方也为自己的土地；这里是她的心之所在、希望梦想与圣所，但其他土地上的人心，也怀着同样真实高尚的希望与梦想跳动。"
+    },
+    {
+      "label_zh": "第二节·蓝天不只属于一国",
+      "meaning_zh": "她说故乡的天空比海洋更蓝，阳光照着三叶草与松树；可别的土地也有阳光、三叶草与同样湛蓝的天空，于是祈求神垂听：愿和平临到他们的土地，也临到我的土地。"
+    }
+  ]
+},
+  "bowery-songs::Rexroth's Daughter": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Rexroth's Daughter",
+  "category": "C",
+  "songwriters": [
+    "Greg Brown"
+  ],
+  "language": "en",
+  "theme_zh": "寻找一位永远擦肩而过的女子",
+  "interpretation_zh": "专辑名正出自此曲。格雷格·布朗的叙述者在冬夜准备告别，云从内布拉斯加涌来，如“大吉他上的暗和弦”；他说自己在寻找“雷克斯罗斯的女儿、朋友的朋友”——一个从未真正得到、也永远找不完的人。她来过又消失，留下“生活是熟透的瓜，又甜又狼藉”之类的话。歌曲后半从私人思念扩展到邻里谋杀、媒体灌输与对孩子的祈祷，寻找因此成为对真诚与慈悲的寻找。贝兹的演唱让这首长歌如夜话般绵延，此曲亦见于《Bowery Songs》现场版。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "Dark chords on a big guitar",
+  "key_line_zh": "大吉他上的暗和弦",
+  "listening_note_zh": "这是专辑的题眼；听贝兹如何处理长句的呼吸，以及每段末尾“我在寻找”如何层层推进。",
+  "sources": [
+    "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+    "http://www.gregbrown.org/gblyricscovenant.html",
+    "http://www.gregbrown.org/gbnews.html"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "开场·冬夜告别",
+      "meaning_zh": "最冷的冬夜，叙述者准备告别，梦见孩子们认识星星的群山；云如暗和弦涌来，他说自己在寻找雷克斯罗斯的女儿。"
+    },
+    {
+      "label_zh": "第二段·雷雨记忆",
+      "meaning_zh": "他难忘密歇根的雷暴与她的亲近，也记得她转身离去时抱臂的姿态；他曾在西北见过她的踪影。"
+    },
+    {
+      "label_zh": "第三段·来去无踪",
+      "meaning_zh": "他想要的不过是路对面的田野与几个朋友；她总是来而复去，最长的爱也不会太长，她站在门口说生活又甜又狼藉。"
+    },
+    {
+      "label_zh": "第四段·城市与街巷",
+      "meaning_zh": "他想了解她，她却说害羞；问候转眼成告别，她回到公路与城市诗篇，他在本街继续寻找。"
+    },
+    {
+      "label_zh": "尾声·慈悲与春天",
+      "meaning_zh": "从隔壁谋杀犯到对孩子的祈祷，他领悟真实不过是慈悲；春天会回来，而他大概永远在寻找。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Greg Brown 官方网站《Covenant》歌词页（含 Rexroth's Daughter）",
+    "url": "http://www.gregbrown.org/gblyricscovenant.html",
+    "provider": "Greg Brown official site (gregbrown.org)",
+    "version": "original songwriter version",
+    "language": "en",
+    "notes": "词曲作者本人网站的整张专辑歌词页，Rexroth's Daughter 为第2首；已打开验证。"
+  }
+},
+  "bowery-songs::Deportee (Plane Wreck at Los Gatos)": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Deportee (Plane Wreck at Los Gatos)",
+  "category": "B",
+  "songwriters": [
+    "Woody Guthrie",
+    "Martin Hoffman"
+  ],
+  "language": "en",
+  "theme_zh": "1948年一架载着28名墨西哥农场工人的飞机坠毁，报道只称他们为“被遣返者”；伍迪·格思里写诗为他们找回名字。",
+  "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "all they will call you will be deportees",
+  "key_line_zh": "他们只会叫你们“被遣返者”。",
+  "listening_note_zh": "听贝兹唱副歌告别名单时的克制——名字一个个念出，正是对无名者的回应。",
+  "sources": [
+    "https://www.patheos.com/blogs/anxiousbench/2025/04/joan-baezs-deportee-a-history-of-the-song/",
+    "https://en.wikipedia.org/wiki/Blessed_Are..."
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "庄稼收完了，桃子在腐烂，橙子堆在杂酚油坑里；他们被飞机送回墨西哥边境，付光所有钱再涉水回来。丰收与驱逐在同一幅画面里。驱逐的循环让工人永远无法安顿。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "再见，我的胡安，再见，罗萨莉塔，再见，我的朋友们；坐上大飞机时你们将没有名字，他们只会叫你们“被遣返者”。念出名字，是对无名报道的直接反驳。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "祖父曾涉过那条河，一生挣的钱都被夺走；兄弟姐妹在果树间劳作，乘着卡车直到倒下死去。移民的苦难是几代人的。家族史说明移民不是一时的选择。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "有些人是非法入境，有些人不受欢迎，合同到期就得走；离边境六百英里，他们像追捕逃犯、小偷一样追赶我们。追捕的描写揭示了制度的残酷。"
+    },
+    {
+      "label_zh": "第四节与结尾",
+      "meaning_zh": "他们在山丘、沙漠、山谷与平原中死去，河两岸一模一样；飞机在洛斯加托斯峡谷起火，广播却只说散落如枯叶的朋友们是“被遣返者”，歌者质问这难道是种出好果园的方式。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，Joan Baez 现场三重唱版）",
+    "url": "https://www.shazam.com/song/1440945321/deportee-plane-wreck-at-los-gatos-live",
+    "provider": "Shazam",
+    "version": "Joan Baez 与 Emmylou Harris、Jackson Browne 现场版",
+    "language": "en",
+    "notes": "未找到1971年录音室版单曲歌词页；此现场版歌词与录音室版大体相同，含少量口头介绍。"
+  }
+},
+  "bowery-songs::Joe Hill": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Joe Hill",
+  "category": "C",
+  "songwriters": [
+    "Alfred Hayes",
+    "Earl Robinson"
+  ],
+  "language": "en",
+  "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
+  "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "I never died, says he",
+  "key_line_zh": "他说：我从未死去。",
+  "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
+    "https://www.songofamerica.net/song/joe-hill",
+    "http://www.historylink.org/File/2029"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "叙述者梦见乔·希尔活生生站在面前，惊讶地说你已死了十年；乔·希尔回答：我从未死去。梦境与现实的界线被一句话打破。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他提起盐湖城的审判：他们以谋杀罪陷害你。乔·希尔平静地否认死亡，仿佛判决从未真正生效。法庭的判决被梦境推翻。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "叙述者说铜矿老板们枪杀了你；他回答，杀死一个人需要的远不止枪炮。肉体可以被消灭，信念不能。这句话是全歌的信条。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "他站在那里微笑着说，他们忘记杀死的东西，后来继续组织工人。他的死反而成了运动的种子。组织工作成为他的复活。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "从圣地亚哥到缅因，每座矿山与工厂里，只要工人在罢工与组织，就能找到乔·希尔；梦境首尾呼应，他仍活着。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，Joan Baez 版）",
+    "url": "https://www.shazam.com/song/1425153663/joe-hill",
+    "provider": "Shazam",
+    "version": "Joan Baez 版",
+    "language": "en",
+    "notes": ""
+  }
+},
+  "bowery-songs::Christmas in Washington": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Christmas in Washington",
+  "category": "C",
+  "songwriters": [
+    "Steve Earle"
+  ],
+  "language": "en",
+  "theme_zh": "呼唤伍迪·格思里归来的政治哀歌",
+  "interpretation_zh": "史蒂夫·厄尔写于1996年大选之夜：华盛顿的政客们为“再来四年、事情不再变坏”排练，叙述者独自在田纳西盯着屏幕，心里发慌，于是呼唤伍迪·格思里从天堂回头、复活归来，顺便请耶稣帮忙。他自陈曾追随格思里的足迹却迷了路，如今工会被击垮、红旗被撕碎，广播却说一切安好。贝兹以此曲收尾，并收入《Bowery Songs》现场版；厄尔后来更成为她下一张专辑的制作人。这既是抗议歌，也是对英雄缺席时代的招魂。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "Come back Woody Guthrie to us now",
+  "key_line_zh": "伍迪·格思里，现在回到我们身边吧",
+  "listening_note_zh": "留意副歌从呼唤格思里扩展到艾玛·戈德曼、乔·希尔、马尔科姆·X与马丁·路德·金的名单式推进。",
+  "sources": [
+    "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+    "https://sonichits.com/video/Steve_Earle/Christmas_in_Washington",
+    "https://www.nonesuch.com/albums/christmas-washington"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段·华盛顿圣诞",
+      "meaning_zh": "圣诞时节，民主党为再执政四年排练，共和党喝着威士忌庆幸不会再有罗斯福式的连任；叙述者在田纳西家中盯着屏幕，心中不安。"
+    },
+    {
+      "label_zh": "副歌·呼唤格思里",
+      "meaning_zh": "他呼唤伍迪·格思里把目光从天堂移开、设法复活归来，若遇见耶稣请他帮忙。"
+    },
+    {
+      "label_zh": "第二段·迷失的追随者",
+      "meaning_zh": "他曾追随格思里的足迹，如今却在迷雾中踉跄；公路上有杀手，他为车轮出卖灵魂，被困在小镇。"
+    },
+    {
+      "label_zh": "第三段·工会与广播",
+      "meaning_zh": "狐狸进了鸡舍，工会被击垮、红旗被撕碎，广播却说一切安好；他与西斯科都知道这正走向地狱。"
+    },
+    {
+      "label_zh": "尾声·英雄名单",
+      "meaning_zh": "他呼唤艾玛·戈德曼、乔·希尔、马尔科姆·X与马丁·路德·金归来，在自由钟声中向塞尔玛进军，副歌收束。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Steve Earle 原版歌词（SonicHits）",
+    "url": "https://sonichits.com/video/Steve_Earle/Christmas_in_Washington",
+    "provider": "SonicHits",
+    "version": "original artist version",
+    "language": "en",
+    "notes": "原唱者版本歌词页；已打开验证标题与艺人。"
+  }
+},
+  "bowery-songs::Farewell, Angelina": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Farewell, Angelina",
+  "category": "C",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "language": "en",
+  "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
+  "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "the sky is on fire and I must go",
+  "key_line_zh": "天空燃着火，我必须走了。",
+  "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。",
+  "sources": [
+    "https://www.bobdylan.com/songs/farewell-angelina/",
+    "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+    "https://www.shazam.com/song/1791831350/farewell-angelina"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "开场便是一幅失序的图景：象征秩序的钟声被夺走，乐声迟缓，天空仿佛燃烧。叙述者没有解释缘由，只说自己必须追随那声音、必须离去，告别从一开始就带着被迫感。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他劝对方不要愤怒或责怪，也无须证明什么；海边一张空桌已经说明关系与生活的空缺。天空在颤抖，他的离开不是惩罚谁，而是承认局面无法挽回。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "纸牌里的王后与侍从离场，大批流浪者穿过守卫，曾经热闹的位置换了主人。世界像一局被打乱的牌，他说不久后再见，却更像给告别留一句体面的空话。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "斜眼海盗在阳光下开枪取乐，邻居还为每一声枪响喝彩。暴力被当成娱乐，天空也随之变色；他意识到再停留只会更危险，必须尽快脱身。"
+    },
+    {
+      "label_zh": "第五节",
+      "meaning_zh": "怪兽与小精灵在屋顶跳着旧式探戈，化妆师替死者合上眼睛，以免场面难堪。荒诞与死亡被粉饰成表演，天空也像感到羞耻，他只能赶快离开这场闹剧。"
+    },
+    {
+      "label_zh": "第六节",
+      "meaning_zh": "最后枪声、投石与绑在时钟上的炸弹一起出现，时间本身也被武器化。他任人给他安任何名字，只求去一个安静的地方；天空已经爆发，告别至此再无回旋。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+    "url": "https://www.bobdylan.com/songs/farewell-angelina/",
+    "provider": "Bob Dylan official site",
+    "version": "Bob Dylan (songwriter)",
+    "language": "en",
+    "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+  }
+},
+  "bowery-songs::Motherland": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Motherland",
+  "category": "C",
+  "songwriters": [
+    "Natalie Merchant"
+  ],
+  "language": "en",
+  "theme_zh": "对故土既批判又依恋的摇篮曲",
+  "interpretation_zh": "娜塔莉·默钱特的“母国”既是被混凝土蔓延与贪婪吞噬的荒原，又是她哀求着“摇我入睡、别离开”的怀抱。这种矛盾在2001年“9·11”之后被赋予新的重量：默钱特原专辑将此曲献给遇难者，她说自己写作时更愤世嫉俗，后来它却成了对天真与安全的绝望祈求。贝兹2003年唱它，正值伊拉克战争爆发之年，摇篮曲般的副歌因此既是安慰，也是对国家的质问。此曲后来亦见于现场专辑《Bowery Songs》。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "Motherland, cradle me, close my eyes",
+  "key_line_zh": "母国啊，摇着我，合上我的眼睛",
+  "listening_note_zh": "留意贝兹在副歌的轻声哀求与主歌批判语气之间的落差；这是全专辑政治意味最含蓄也最深的一首。",
+  "sources": [
+    "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+    "https://music.apple.com/us/album/motherland/182601854",
+    "https://www.thelantern.com/2001/11/merchant-dedicates-motherland/"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段·无处可逃",
+      "meaning_zh": "叙述者问能逃到哪里去，远离熟悉的一切与以惊人速度蔓延的混凝土。"
+    },
+    {
+      "label_zh": "第二段·回望荒原",
+      "meaning_zh": "离开前最后看一眼、记在心里，不要留恋这片荒原；走时把心收好，不要轻易示人。"
+    },
+    {
+      "label_zh": "副歌·摇篮曲祈求",
+      "meaning_zh": "她请求母国像摇篮一样抱着她、哄她入睡、保证她安全、陪在身边不要走。"
+    },
+    {
+      "label_zh": "第三段·贪婪之问",
+      "meaning_zh": "她质问“五分钱商店女王”看见了什么——是否只有欲望、贪婪与无底的攫取。"
+    },
+    {
+      "label_zh": "桥段与尾声·无名者的自由",
+      "meaning_zh": "她愿为对方的幸福做任何事，又羡慕那位“无脸、无名、无辜、无罪而自由”的人，副歌在哀求中结束。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Natalie Merchant 原版专辑页（Apple Music，含 Motherland）",
+    "url": "https://music.apple.com/us/album/motherland/182601854",
+    "provider": "Apple Music",
+    "version": "original artist album page",
+    "language": "en",
+    "notes": "未找到可靠的单曲歌词页，此为原唱者同名专辑的 Apple Music 页面；在 Apple Music 中打开同名曲目可查看歌词。已打开验证专辑与艺人，网页版未直接显示完整歌词。"
+  }
+},
+  "bowery-songs::Carrickfergus": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Carrickfergus",
+  "category": "D",
+  "songwriters": [
+    "Traditional",
+    "Alan Connaught"
+  ],
+  "language": "en",
+  "theme_zh": "爱尔兰民歌里，漂泊者隔着宽海思念故乡与爱人，终以酒与衰病自嘲收尾。",
+  "interpretation_zh": "此歌根源传统，却不能简单视为公版：现代通行版本与 Dominic Behan 1960 年代的整理有关，他称从演员 Peter O'Toole 学来首尾两段、自己补了中段，源头与词句讹传仍有争议；本碟署名 Traditional 与 Alan Connaught，另有资料作 Paddy Moloney/Van Morrison，故按 D 类以受保护作品同等对待。竖琴式伴奏下，思乡、求渡与酗酒衰颓层层叠加，叙事并不完全连贯，正是民歌流传的痕迹。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "I wish I was in Carrickfergus",
+  "key_line_zh": "我愿身在卡里克弗格斯",
+  "listening_note_zh": "慢板如挽歌；地名 Ballygran/Ballygrand 等拼写与含义各版本不一，听意境即可。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
+    "https://en.wikipedia.org/wiki/Carrickfergus_(song)",
+    "https://www.irishmusicdaily.com/carrickfergus",
+    "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节：隔海相望",
+      "meaning_zh": "歌者愿回到北爱尔兰的卡里克弗格斯，愿游过最深的海洋去找爱人；但海太宽、又无翅膀，只盼有船夫渡他过去。"
+    },
+    {
+      "label_zh": "第二节：童年与故乡",
+      "meaning_zh": "童年回忆带来悲伤反省：他愿以金银供养爱人，话锋却转到不喝一杯便不再唱。"
+    },
+    {
+      "label_zh": "第三节：Kilkenny 与衰颓",
+      "meaning_zh": "歌中提到 Kilkenny 如墨的黑色大理石，随后自承今日已醉、很少清醒，在城镇间漂泊，如今病弱、日子无多，请年轻人把他放下安息。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Carrickfergus》（兜底链接）",
+    "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
+    "provider": "Apple Music",
+    "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
+    "language": "en",
+    "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+  }
+},
+  "bowery-songs::Jackaroe": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Jackaroe",
+  "category": "A",
+  "songwriters": [
+    "Traditional"
+  ],
+  "language": "en",
+  "theme_zh": "伦敦富商之女女扮男装追随水手爱人出海，在战场上找到重伤的他，救活他并与他成婚。",
+  "interpretation_zh": "这首传统叙事歌又名《Jack Monroe》《Jack Went A-Sailing》，属于“女扮男装的女水手/女兵”歌谣家族，美国歌片可追溯到1830年前后，苏格兰采集记录也很多。它难得有个圆满结局：姑娘不等待、不殉情，而是换上男装亲自去找人，还当面回敬船长的质疑——腰细手指小，照样不怕炮火。贝兹1963年现场唱得轻快明亮，叙事推进像讲故事，听众的反应也让这份机智更鲜活。它提醒人：传统歌里的女性并不总是受害者。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "They call me Jack-a-Roe",
+  "key_line_zh": "他们叫我杰克-阿-罗。",
+  "listening_note_zh": "留意船长盘问与姑娘回敬那两节的对话感，贝兹用语气而不是变声来分角色。",
+  "sources": [
+    "https://www.contemplator.com/england/jackroe.html",
+    "https://www.whitegum.com/songfile/JACKAROE.HTM",
+    "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert,_Part_2"
+  ],
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "传统叙事民谣，又名 Jack Monroe、Jackie Monroe、Jack Went A-Sailing 等，Roud 编号268；美国歌片约1830年已有，塞西尔·夏普在美国南方阿巴拉契亚采集到多个版本。有些版本还有父亲威胁把女儿关进地牢的段落，贝兹版省略了，故事更紧凑。本站按贝兹演唱的传统文本翻译。",
+    "verse_selection_note_zh": "按贝兹版十个短节合并为五节排版，每节两小节；人名拼写 Jackaroe/Jack-a-Roe 各本不一，本站用专辑曲名拼法。",
+    "source_url": "https://www.contemplator.com/england/jackroe.html",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "There was a wealthy merchant, in London he did dwell",
+            "zh": "从前有个富商，住在伦敦城里，"
+          },
+          {
+            "original": "He had a lovely daughter, the truth to you I'll tell",
+            "zh": "他有个可爱的女儿，我对你们说真话，"
+          },
+          {
+            "original": "Oh the truth to you I'll tell",
+            "zh": "啊，我对你们说真话。"
+          },
+          {
+            "original": "She had sweethearts a-plenty and men of high degree",
+            "zh": "追求她的人很多，不乏身份高贵的人，"
+          },
+          {
+            "original": "There was none but Jack the sailor, her true love e'er could be",
+            "zh": "可除了水手杰克，没有谁能是她的真爱，"
+          },
+          {
+            "original": "Oh her true love e'er could be",
+            "zh": "啊，没有谁能是她的真爱。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "Now Jackie's gone a-sailing with trouble on his mind",
+            "zh": "如今杰基出海去了，心里满是忧愁，"
+          },
+          {
+            "original": "To leave his native country and his darling girl behind",
+            "zh": "要离开故乡，把心爱的姑娘留在身后，"
+          },
+          {
+            "original": "Oh, his darling girl behind",
+            "zh": "啊，把心爱的姑娘留在身后。"
+          },
+          {
+            "original": "She went into a tailor shop and dressed in men's array",
+            "zh": "她走进裁缝铺，换上男人的装束，"
+          },
+          {
+            "original": "And stepped on board a vessel to convey herself away",
+            "zh": "登上一艘船，把自己送往远方，"
+          },
+          {
+            "original": "Oh, to convey herself away",
+            "zh": "啊，把自己送往远方。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "Before you step on board, sir, your name I'd like to know",
+            "zh": "“先生，上船之前，我想知道你的名字。”"
+          },
+          {
+            "original": "She smiled all in her countenance, they call me Jack-a-Roe",
+            "zh": "她满脸含笑：“他们叫我杰克-阿-罗，"
+          },
+          {
+            "original": "Oh, they call me Jack-a-Roe",
+            "zh": "啊，他们叫我杰克-阿-罗。”"
+          },
+          {
+            "original": "Your waist is light and slender, your fingers are neat and small",
+            "zh": "“你的腰肢轻盈纤细，手指灵巧又小，"
+          },
+          {
+            "original": "Your cheeks too red and rosy to face the cannonball",
+            "zh": "脸颊太红润，不像是能面对炮弹的人，"
+          },
+          {
+            "original": "Oh, to face the cannonball",
+            "zh": "啊，不像是能面对炮弹的人。”"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "I know my waist is slender, my fingers neat and small",
+            "zh": "“我知道我腰肢纤细，手指灵巧又小，"
+          },
+          {
+            "original": "But it would not make me tremble to see ten thousand fall",
+            "zh": "可就算看见一万人倒下，我也不会发抖，"
+          },
+          {
+            "original": "Oh, to see ten thousand fall",
+            "zh": "啊，就算看见一万人倒下。”"
+          },
+          {
+            "original": "The war soon being over, they hunted all around",
+            "zh": "战争很快结束了，他们四处搜寻，"
+          },
+          {
+            "original": "And among the dead and dying her darling boy she found",
+            "zh": "在死者和垂死者中间，她找到了心爱的人，"
+          },
+          {
+            "original": "Oh, her darling boy she found",
+            "zh": "啊，她找到了心爱的人。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第五节",
+        "lines": [
+          {
+            "original": "She picked him up all in her arms and carried him to the town",
+            "zh": "她把他抱在怀里，带他回到镇上，"
+          },
+          {
+            "original": "And sent for a physician who quickly healed his wounds",
+            "zh": "请来医生，很快治好了他的伤，"
+          },
+          {
+            "original": "Oh, who quickly healed his wounds",
+            "zh": "啊，很快治好了他的伤。"
+          },
+          {
+            "original": "This couple they got married, and well they did agree",
+            "zh": "这对恋人结了婚，过得十分和美，"
+          },
+          {
+            "original": "This couple they got married, so why not you and me",
+            "zh": "这对恋人结了婚，那你和我为什么不呢？"
+          },
+          {
+            "original": "Oh, so why not you and me",
+            "zh": "啊，你和我为什么不呢？"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null
+},
+  "bowery-songs::Seven Curses": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "迪伦1963年前后改写传统叙事歌《The Maid Freed from the Gallows》（又与《Anathea》《Gallows Pole》同源），却把传统里最后获救的结局彻底反转：老赖利偷马被判绞刑，女儿连夜带着金银来赎，法官不要钱，要她本人；父亲宁死劝她逃走，她却留下，以为能换父亲一命。夜里代价付了，清晨父亲仍被吊死。于是歌的结尾不是眼泪，而是一串数字递进的诅咒：愿医生救不了他、墙壁藏不住他、掘墓人埋不了他，连七次死亡都杀不死他——让罪人永不得解脱。贝兹晚年重唱，冷静如宣读判词。",
+  "key_line_original": "seven deaths shall never kill him",
+  "key_line_zh": "连七次死亡也永远杀不死他",
+  "language": "en",
+  "listening_note_zh": "听最后一段如何一层层数上去：一、二、三……直到七，诅咒从身体、感官、藏身之处一路逼到坟墓与死亡本身，节奏的克制让愤怒更沉。",
+  "lyrics_link": {
+    "label": "Bob Dylan官方站：Seven Curses完整歌词",
+    "language": "en",
+    "notes": "已搜索核实为迪伦官方歌词页，英文；贝兹演唱内容与之基本一致。",
+    "provider": "bobdylan.com（官方）",
+    "url": "https://www.bobdylan.com/songs/seven-curses/",
+    "version": "Bob Dylan原作版"
+  },
+  "performer_zh": "琼·贝兹（2004年纽约Bowery Ballroom现场）",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "sources": [
+    "http://en.wikipedia.org/wiki/Bowery_Songs",
+    "https://www.bobdylan.com/songs/seven-curses/",
+    "https://bohemian.com/joan-baez-1-2/"
+  ],
+  "theme_zh": "女儿为救父亲付出代价，法官却背信——七重诅咒控诉腐败的司法",
+  "title": "Seven Curses",
+  "uncertainty_zh": "迪伦官方页标注版权1963、1964年并已续期，属C类；传统母题虽古老，迪伦的文本为现代改写，不做全译。",
+  "verse_sections": [
+    {
+      "label_zh": "开头·偷马与铁链",
+      "meaning_zh": "老赖利偷了一匹种马，被抓回后躺在牢房地上，脖子上套着铁链，等待绞刑。"
+    },
+    {
+      "label_zh": "女儿夜奔",
+      "meaning_zh": "女儿得知父亲将死，连夜骑马、清晨赶到，手里带着金银，想把父亲赎回来。"
+    },
+    {
+      "label_zh": "法官开价",
+      "meaning_zh": "法官看见女儿便起了邪念，说金子救不了你父亲，价钱是你自己。"
+    },
+    {
+      "label_zh": "父女争执",
+      "meaning_zh": "父亲说自己反正必死，不愿女儿被法官碰触，催她骑马逃走；女儿说若不试一试父亲必死无疑，她必须留下、付出代价。"
+    },
+    {
+      "label_zh": "夜里与清晨",
+      "meaning_zh": "绞架的影子在黄昏摇晃，猎犬吠叫、大地呻吟，代价在夜里付清；清晨她醒来，才知法官从未打算守约，父亲的身体已挂在弯曲的树枝上。"
+    },
+    {
+      "label_zh": "结尾·七重诅咒",
+      "meaning_zh": "她向残酷的法官下七重诅咒：一个医生救不了他、两个疗愈者治不好他、三只眼睛看不见他、四只耳朵听不见他、五堵墙藏不住他、六个掘墓人埋不了他，七次死亡也永远杀不死他。"
+    }
+  ]
+},
+  "bowery-songs::Dink's Song": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "category": "A",
+  "full_translation": {
+    "background_zh": "非裔美国民歌传统，与《Careless Love》等“被抛弃”母题歌曲血脉相连；洛马克斯称丁克唱的告别句像一个被男人抛弃的女人的啜泣。围裙由低到高的三节，民间普遍理解为怀孕进程与情人态度转变的隐喻。",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "Ef I had wings like Norah's dove,",
+            "zh": "要是我有诺亚鸽子那样的翅膀，"
+          },
+          {
+            "original": "I'd fly up the river to the man I love.",
+            "zh": "我就沿河飞向我爱的男人。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "Ise got a man, an' he's long and tall,",
+            "zh": "我有个男人，他身材修长高大，"
+          },
+          {
+            "original": "Moves his body like a cannon ball.",
+            "zh": "走动起来像一颗炮弹。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "One o' dese days, an' it won't be long,",
+            "zh": "总有一天，而且不会太久，"
+          },
+          {
+            "original": "Call my name an' I'll be gone.",
+            "zh": "你呼唤我的名字，我却已不在。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "'Member one night, a-drizzlin' rain,",
+            "zh": "记得有个夜晚，细雨霏霏，"
+          },
+          {
+            "original": "Roun' my heart I felt a pain.",
+            "zh": "我的心头一阵疼痛。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第五节",
+        "lines": [
+          {
+            "original": "When I wo' my ap'ons low,",
+            "zh": "从前我把围裙系得低低的，"
+          },
+          {
+            "original": "Couldn't keep you from my do'.",
+            "zh": "怎么也拦不住你来到我门前。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第六节",
+        "lines": [
+          {
+            "original": "Now I wears my ap'ons high,",
+            "zh": "如今我把围裙系得高高的，"
+          },
+          {
+            "original": "Sca'cely ever see you passin' by.",
+            "zh": "几乎再也见不到你从门前经过。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第七节",
+        "lines": [
+          {
+            "original": "Now my ap'on's up to my chin,",
+            "zh": "如今围裙已系到我的下巴，"
+          },
+          {
+            "original": "You pass my do' an' you won' come in.",
+            "zh": "你路过我的门口，却不肯进来。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第八节",
+        "lines": [
+          {
+            "original": "Ef I had listened to whut my mama said,",
+            "zh": "要是我当初听了妈妈的话，"
+          },
+          {
+            "original": "I'd be at home in my mama's bed.",
+            "zh": "我本该安睡在妈妈家里的床上。"
+          },
+          {
+            "original": "Fare thee well, O Honey, fare thee well.",
+            "zh": "再会吧，亲爱的，再会吧。"
+          }
+        ]
+      }
+    ],
+    "source_url": "https://en.wikipedia.org/wiki/Dink%27s_Song",
+    "verse_selection_note_zh": "全译依据1934年《American Ballads and Folk Songs》所载八节公有领域文本，原文保留方言拼写（如Norah即Noah、ap'on即apron）；贝兹现场版本可能增删或改动个别节。"
+  },
+  "interpretation_zh": "这首美国民歌又名《Fare Thee Well》。民俗学者约翰·洛马克斯自述1908—1909年前后在得州布拉索斯河畔的堤坝工营地，听一位名叫丁克的非裔女子一边洗丈夫的衣服一边唱起它；歌词1917年刊于《The Nation》，曲谱1934年收入洛马克斯父子的民歌集。歌里女子先幻想长出诺亚鸽子般的翅膀飞向爱人，继而以围裙越系越高暗示怀孕与被疏远：从前围裙低系时他总在门口，如今围裙系到下巴，他路过也不进来。每节末尾的告别因此不是洒脱，而是哽咽的挽留与认命。贝兹2005年把它带回现场，像向民歌复兴的源头致意。",
+  "key_line_original": "Fare thee well, O Honey, fare thee well",
+  "key_line_zh": "再会吧，亲爱的，再会吧",
+  "language": "en",
+  "listening_note_zh": "听每节末尾同一句告别的变化：从思念、埋怨到预感自己将要消失。围裙三节是全歌的情感核心，含蓄而残酷。",
+  "lyrics_link": null,
+  "performer_zh": "琼·贝兹（2004年纽约Bowery Ballroom现场）",
+  "songwriters": [
+    "Traditional"
+  ],
+  "sources": [
+    "http://en.wikipedia.org/wiki/Bowery_Songs",
+    "https://en.wikipedia.org/wiki/Dink%27s_Song"
+  ],
+  "theme_zh": "被情人抛弃的女子唱着“再会吧，亲爱的”",
+  "title": "Dink's Song",
+  "uncertainty_zh": "传统歌曲、作者不详，歌词文本1917年已发表，按A类做全译；译文依据洛马克斯1934年民歌集所载文本（保留其方言拼写），不同演唱版本节次与措辞多有出入，不声称与贝兹现场逐节完全一致。洛马克斯采集年份的说法历来有1904/1908/1909等出入。",
+  "verse_sections": null
+},
+  "bowery-songs::Silver Dagger": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "Silver Dagger",
+  "category": "A",
+  "songwriters": [
+    "Traditional"
+  ],
+  "language": "en",
+  "theme_zh": "少女拒绝求爱者，因为母亲以自身被辜负的经历警告她男人不可信，她宁愿终身独眠。",
+  "interpretation_zh": "这首美国民谣与《Drowsy Sleeper》《Katy Dear》等夜访求爱歌同源，版本众多；琼·贝兹1960年唱的是其中一个片段，而非父母阻婚、双双殉情的完整长篇。歌中母亲手握银匕首睡在女儿身边，匕首既是威胁，也是上一代伤痛的象征：父亲被写成拴着五英里长链、每环都挂着被他辜负的少女之心的英俊魔鬼。少女的拒绝因此不只是冷淡，而是把母亲的经验内化成自我保护。十九岁的贝兹以清澈高音唱出这份决绝，让警告听来既像摇篮曲，又像判词。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "All men are false, says my mother",
+  "key_line_zh": "母亲说，男人全都不可信。",
+  "listening_note_zh": "留意开头的低声警告与最后一节的平静决断，情绪不是爆发，而是关门。",
+  "sources": [
+    "https://www.contemplator.com/america/sdagger.html",
+    "https://en.wikipedia.org/wiki/Silver_Dagger_(song)",
+    "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+  ],
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "传统美国民谣，源头可能在英国，与夜访、父母反对、银匕首等母题相连；早期美国刊本可追溯到19世纪中叶。贝兹版为完整叙事民谣的片段。",
+    "verse_selection_note_zh": "以下按传统文本中与贝兹演唱对应的四节翻译；其他版本还有求婚、殉情等情节，节次与措辞不一，不声称与录音逐字完全一致。",
+    "source_url": "https://www.contemplator.com/america/sdagger.html",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "Don't sing love songs, you'll wake my mother",
+            "zh": "别唱情歌，你会吵醒我母亲，"
+          },
+          {
+            "original": "She's sleeping here right by my side",
+            "zh": "她就睡在我身旁；"
+          },
+          {
+            "original": "And in her right hand a silver dagger,",
+            "zh": "她右手握着一把银匕首，"
+          },
+          {
+            "original": "She says that I can't be your bride.",
+            "zh": "她说，我不能做你的新娘。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "All men are false, says my mother,",
+            "zh": "母亲说，男人全都不可信，"
+          },
+          {
+            "original": "They'll tell you wicked, lovin' lies.",
+            "zh": "他们会用甜言蜜语骗你；"
+          },
+          {
+            "original": "The very next evening, they'll court another,",
+            "zh": "转眼到了第二天晚上，他们又去追求别人，"
+          },
+          {
+            "original": "Leave you alone to pine and sigh.",
+            "zh": "留你独自憔悴叹息。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "My daddy is a handsome devil",
+            "zh": "我父亲是个英俊的魔鬼，"
+          },
+          {
+            "original": "He's got a chain five miles long,",
+            "zh": "他有一条五英里长的链子，"
+          },
+          {
+            "original": "And on every link a heart does dangle",
+            "zh": "每一个链环上都悬着一颗心，"
+          },
+          {
+            "original": "Of another maid he's loved and wronged.",
+            "zh": "那是又一个被他爱过又辜负的姑娘。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "Go court another tender maiden,",
+            "zh": "去追求另一个温柔的姑娘吧，"
+          },
+          {
+            "original": "And hope that she will be your wife,",
+            "zh": "盼她能成为你的妻子；"
+          },
+          {
+            "original": "For I've been warned, and I've decided",
+            "zh": "因为我已得到警告，也已下定决心，"
+          },
+          {
+            "original": "To sleep alone all of my life.",
+            "zh": "这一生都独自安眠。"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null
+},
+  "bowery-songs::It's All Over Now, Baby Blue": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "title": "It's All Over Now, Baby Blue",
+  "category": "C",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "language": "en",
+  "theme_zh": "对 Baby Blue 的决绝告别：带上能带走的，离开旧生活，因为一切已经结束，只能重新开始。",
+  "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "key_line_original": "it's all over now, Baby Blue",
+  "key_line_zh": "一切都结束了，宝贝蓝。",
+  "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。",
+  "sources": [
+    "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+    "https://en.wikipedia.org/wiki/It's_All_Over_Now,_Baby_Blue",
+    "https://www.shazam.com/song/295743821/its-all-over-now-baby-blue"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "开场就是逐客令：现在必须走，只能带走自以为能留下的东西，而且要快。持枪的孤儿与走来的圣徒同时出现，旧世界既危险又像在举行一场审判。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "公路属于敢赌的人，叙述者劝对方凭直觉上路，把偶然得来的经验当行囊。空手的画家在床单上涂抹怪图案，连天空都在脚下折叠，熟悉的住所已不再可靠。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "晕船的水手与驯鹿军队都在往家走，刚离开的恋人带走了地板上的毯子，连地毯都在移动。所有依托都在撤退，留下的人只能承认关系与时代一同结束。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "最后他劝对方抛下垫脚石与已逝之人，因为死者不会跟随；门口敲门的流浪汉穿着他旧日的衣服，像过去的自己找上门来。划一根火柴，重新开始，是唯一的出路。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+    "url": "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+    "provider": "Bob Dylan official site",
+    "version": "Bob Dylan (songwriter)",
+    "language": "en",
+    "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+  }
+},
+  "bowery-songs::Jerusalem": {
+  "album": "Bowery Songs",
+  "album_year": 2005,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "史蒂夫·厄尔2002年同名专辑的收尾曲，写于“9·11”之后的战争氛围中。歌者清晨醒来，新闻里全是坏消息，死亡机器碾过耶稣站过的土地，电视里的人说历来如此、无人能改变什么；他几乎被说服、几乎失去理智，却回望内心，重新抓住信念：终有一天，亚伯拉罕的所有子孙——犹太人、基督徒与穆斯林——会在耶路撒冷永远放下刀剑，狮子与羔羊和平同卧，不再有路障、铁丝与墙，人们洗去手上的血与灵魂里的恨。厄尔说，人类两千年来不断回望耶路撒冷，未来将由那里决定。贝兹以此为整张专辑收尾，与开场《Finlandia》的和平祝祷首尾呼应。",
+  "key_line_original": "all the children of Abraham",
+  "key_line_zh": "亚伯拉罕的全部子孙",
+  "language": "en",
+  "listening_note_zh": "听副歌从“我相信”到结尾“我们必须相信”的推进：信念不是天真，而是明知像梦、像傻瓜，仍选择不学仇恨。",
+  "lyrics_link": {
+    "label": "SonicHits：Jerusalem（Joan Baez版英文歌词）",
+    "language": "en",
+    "notes": "已搜索核实：页面为贝兹版歌词，署名Stephen F. Earle，英文。",
+    "provider": "SonicHits / LyricFind",
+    "url": "https://sonichits.com/video/Joan_Baez/Jerusalem",
+    "version": "Joan Baez"
+  },
+  "performer_zh": "琼·贝兹（2004年纽约Bowery Ballroom现场，专辑末曲）",
+  "songwriters": [
+    "Steve Earle"
+  ],
+  "sources": [
+    "http://en.wikipedia.org/wiki/Bowery_Songs",
+    "https://americansongwriter.com/lyric-week-steve-earle-jerusalem/",
+    "https://sonichits.com/video/Joan_Baez/Jerusalem"
+  ],
+  "theme_zh": "在坏消息与仇恨中，仍相信亚伯拉罕的子孙终将放下刀剑",
+  "title": "Jerusalem",
+  "uncertainty_zh": "史蒂夫·厄尔2002年作品，作者在世，属C类，不做全译。",
+  "verse_sections": [
+    {
+      "label_zh": "第一段·坏消息的清晨",
+      "meaning_zh": "他醒来时新闻全是坏消息，死亡机器在耶稣站过的土地上轰鸣；电视里的人断言历来如此、谁也无能为力，他几乎听信、几乎失去理智，随后恢复清醒，回望内心寻找信念。"
+    },
+    {
+      "label_zh": "副歌·放下刀剑",
+      "meaning_zh": "他相信终有美好的一天，亚伯拉罕的全部子孙会在耶路撒冷永远放下刀剑。"
+    },
+    {
+      "label_zh": "第二段·不记得学过仇恨",
+      "meaning_zh": "也许他只是在做梦、只是个傻瓜，但他不记得在主日学里学过仇恨；人生路上他曾偏离、不再回头，却仍偶尔得到慰藉。"
+    },
+    {
+      "label_zh": "桥段·风暴与鼓声",
+      "meaning_zh": "风暴轰然逼近，他无法安睡；鼓声再次响起，他无法忍受那声音——战争的噪音侵入夜晚。"
+    },
+    {
+      "label_zh": "结尾·狮子与羔羊",
+      "meaning_zh": "他相信那一天狮子与羔羊将在耶路撒冷和平同卧，不再有路障、铁丝与墙，人们能洗去手上的血与灵魂中的恨；亚伯拉罕的子孙终将放下刀剑，我们必须如此相信。"
+    }
+  ]
+},
+  "diamantes::God Is God": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "God Is God",
+  "category": "C",
+  "songwriters": [
+    "Steve Earle"
+  ],
+  "language": "en",
+  "theme_zh": "信仰、谦卑与不把自己当上帝",
+  "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "I believe in God, and God ain't me",
+  "key_line_zh": "我信上帝，而上帝不是我",
+  "listening_note_zh": "听副歌三次落点的变化：从“不是我”到“不是我们”，最后只剩“上帝就是上帝”，谦卑一层层扩大。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+    "https://www.allmusic.com/album/mw0000794535",
+    "https://americansongwriter.com/7-songs-you-didnt-know-steve-earle-wrote-for-other-artists/",
+    "https://www.lyricsondemand.com/j/joanbaezlyrics/godisgodlyrics.html"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段·预言与奇迹",
+      "meaning_zh": "有人能看见常人看不见的，并偶尔把秘密传给我们；神圣如火焰藏在草木之中，人人都能学唱天使的歌，但上帝并不等于歌者自己。"
+    },
+    {
+      "label_zh": "第二段·走遍世界",
+      "meaning_zh": "他登高望远，却没见过沙地上的界线或尘土里的钻石；命运展开时他愈发不确定，钱币也提醒他真正该信靠的不是自己或群体。"
+    },
+    {
+      "label_zh": "桥段·名字",
+      "meaning_zh": "以他有限的理解，上帝不在乎他用什么名字呼唤，他信与不信也不改变上帝；这把信仰从宗派争执中解放出来。"
+    },
+    {
+      "label_zh": "尾段·微光",
+      "meaning_zh": "他仍领受祝福：活着的每一天都是把事情做对的新机会，要让小小的光亮起、向黑夜抗争；至于自己为何在此，也许有答案，也许没有。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Lyrics On Demand：God Is God（Joan Baez版，非官方转录）",
+    "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/godisgodlyrics.html",
+    "provider": "Lyrics On Demand",
+    "version": "Joan Baez",
+    "language": "en",
+    "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版，内容可复用。"
+  }
+},
+  "diamantes::It's All Over Now, Baby Blue": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "It's All Over Now, Baby Blue",
+  "category": "C",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "language": "en",
+  "theme_zh": "对 Baby Blue 的决绝告别：带上能带走的，离开旧生活，因为一切已经结束，只能重新开始。",
+  "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "it's all over now, Baby Blue",
+  "key_line_zh": "一切都结束了，宝贝蓝。",
+  "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。",
+  "sources": [
+    "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+    "https://en.wikipedia.org/wiki/It's_All_Over_Now,_Baby_Blue",
+    "https://www.shazam.com/song/295743821/its-all-over-now-baby-blue"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "开场就是逐客令：现在必须走，只能带走自以为能留下的东西，而且要快。持枪的孤儿与走来的圣徒同时出现，旧世界既危险又像在举行一场审判。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "公路属于敢赌的人，叙述者劝对方凭直觉上路，把偶然得来的经验当行囊。空手的画家在床单上涂抹怪图案，连天空都在脚下折叠，熟悉的住所已不再可靠。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "晕船的水手与驯鹿军队都在往家走，刚离开的恋人带走了地板上的毯子，连地毯都在移动。所有依托都在撤退，留下的人只能承认关系与时代一同结束。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "最后他劝对方抛下垫脚石与已逝之人，因为死者不会跟随；门口敲门的流浪汉穿着他旧日的衣服，像过去的自己找上门来。划一根火柴，重新开始，是唯一的出路。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+    "url": "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
+    "provider": "Bob Dylan official site",
+    "version": "Bob Dylan (songwriter)",
+    "language": "en",
+    "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+  }
+},
+  "diamantes::Llego Con Tres Heridas": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Llego Con Tres Heridas",
+  "category": "C",
+  "songwriters": [
+    "Miguel Hernández",
+    "Joan Manuel Serrat"
+  ],
+  "language": "es",
+  "theme_zh": "一个人带着三处伤口而来：爱情之伤、死亡之伤、生命之伤，三者彼此轮换、无法分开。",
+  "interpretation_zh": "歌词出自西班牙诗人米格尔·埃尔南德斯：他站在共和国一边参加内战，战后被佛朗哥政权囚禁，1942年在狱中病逝，年仅31岁。加泰罗尼亚歌手霍安·曼努埃尔·塞拉特后来为他的诗谱曲，让被压制的诗重新被唱出来。全诗极短，只把爱、死、生三处伤口反复排列，顺序每节不同，像伤口在身体里轮流发作。贝兹唱得克制而缓慢，在专辑里紧接感恩之歌之后，提醒听者：肯定生活的人，身上也带着伤。放在政变后的专辑里，西班牙内战的旧伤与智利的新伤彼此映照，听者很难只把它当情诗。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "la del amor, la de la muerte, la de la vida",
+  "key_line_zh": "爱情之伤，死亡之伤，生命之伤。",
+  "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版排在西语曲目一面，西班牙观众对埃尔南德斯的诗想必格外熟悉；留意三处伤口每节顺序的变化，旋律的重复让它像一句无法摆脱的判词。",
+  "sources": [
+    "http://www.britannica.com/eb/article-9040178/Miguel-Hernandez",
+    "https://chords.lacuerda.net/joan_baez/llego_con_tres_heridas",
+    "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_in_the_Bullring"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "他带着三处伤口来到世上，先说爱情，再说死亡，最后是生命本身。爱与死被并置，仿佛相爱从一开始就包含失去。民间歌谣的直白，正是这一段打动人的地方。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他带着三处伤口走来，这次顺序变成生命、爱情、死亡。活着先于一切，爱在中间，死亡收尾，是更接近人生次序的排列。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "最后说话者把伤口认到自己身上：我带着生命、死亡与爱情三处伤。旁观的“他”变成亲历的“我”，诗也从描述变成自白，贝兹重复演唱使这份自认更沉重。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整西班牙语歌词（LaCuerda，Joan Baez 版）",
+    "url": "https://chords.lacuerda.net/joan_baez/llego_con_tres_heridas",
+    "provider": "LaCuerda",
+    "version": "Joan Baez 版",
+    "language": "es",
+    "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。Letras贝兹页抓取时正文为空，故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
+  },
+  "uncertainty_zh": "本专辑曲目表只署诗作者 Miguel Hernández；谱曲者 Joan Manuel Serrat 未列入曲目表署名，本批并列两人。"
+},
+  "diamantes::Diamonds And Rust": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Diamonds And Rust",
+  "category": "C",
+  "songwriters": [
+    "Joan Baez"
+  ],
+  "language": "en",
+  "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
+  "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "we both know what memories can bring",
+  "key_line_zh": "我们都知道，回忆会带来什么",
+  "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。1995年The Bottom Line现场版为贝兹与Mary Chapin Carpenter二重唱：卡彭特的女低音沉稳托底，贝兹的高音在上方盘旋，二十年前的旧情故事被两代女歌手共同讲述。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
+    "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
+    "https://www.allmusic.com/album/diamonds-rust-mw0000653371",
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://en.wikipedia.org/wiki/Ring_Them_Bells_(album)"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "满月之夜，旧情人忽然打来电话。她半开玩笑地把他的声音比作又回来纠缠的幽灵；相隔仿佛光年，她握着听筒，明知回忆一打开，自己就会再次坠落。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "她想起他蓝得像知更鸟蛋的眼睛，也想起他曾取笑她的诗写得差。十年前互赠的小礼物浮上心头，她由此点题：回忆带来的既有钻石般的珍贵，也有铁锈般的腐蚀。"
+    },
+    {
+      "label_zh": "第三段",
+      "meaning_zh": "回望他初登场时，她形容他一出现便像传奇：不修边幅的奇才、漂泊的流浪者。他曾在她怀里停留，她像圣母或贝壳中的少女一样护着他，可那停留终究只是暂时的迷失。"
+    },
+    {
+      "label_zh": "桥段",
+      "meaning_zh": "画面转到华盛顿广场旁简陋旅馆的窗前：落叶、发间的雪、两人呼出的白气交融。她说就自己而言，那一刻幸福得仿佛死在那里也无憾，这是全歌最柔软也最刺痛的定格。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "回到电话里，她反问：你说自己并不怀旧，那请换个词吧——你最擅长用词，也最擅长含糊。她承认自己深爱过，并说若这就是钻石与铁锈，她早已为此付过代价。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Shazam）",
+    "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
+    "provider": "Shazam (Apple)",
+    "version": "Joan Baez",
+    "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+  },
+  "performer_zh": "琼·贝兹与Mary Chapin Carpenter二重唱"
+},
+  "diamantes::El Preso Numero Nueve": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "El Preso Numero Nueve",
+  "category": "C",
+  "songwriters": [
+    "Roberto Cantoral"
+  ],
+  "language": "es",
+  "theme_zh": "九号囚犯黎明前将被处决，他向神父坦承杀了妻子与不忠的朋友，却毫无悔意，誓言来世还要追杀他们。",
+  "interpretation_zh": "此歌由墨西哥词曲作者Roberto Cantoral创作（有些资料署名Cantoral兄弟），是ranchera传统中的名曲，贝兹以西班牙语演唱，为专辑收尾。叙事采用倒叙：先写囚室告解，再回溯他本是正派人、回家撞见爱人在情敌怀中、怒火中烧酿成命案，最后号角响起、行刑队列队，他走向刑场仍重复不悔的誓言。歌的张力在于宗教形式与内容的冲突——告解本应带来忏悔，他却把告解当作宣战书，甚至说要到阴间继续追杀。以现代眼光看，它歌颂的是危险的占有欲，听时宜保持距离。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "Padre, no me arrepiento",
+  "key_line_zh": "神父，我不后悔。",
+  "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版重访她1960年首张专辑就唱过的歌，本专辑曲名未标重音符号；近三十年后在西班牙观众面前唱这首墨西哥叙事歌，听副歌誓言的加重与结尾走向刑场的步伐感。",
+  "sources": [
+    "https://www.letras.com/baez-joan/362004/",
+    "https://mudcat.org/detail.cfm?messages__Message_ID=1317295",
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_in_the_Bullring"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "九号囚犯将被听取告解，他在囚室里与监狱神父祈祷；黎明之前他将被处死，因为他杀了妻子和一个不忠的朋友。开场即交代死刑的时限，告解的场景因此格外紧迫。"
+    },
+    {
+      "label_zh": "告白",
+      "meaning_zh": "他在告解中直言：人是我杀的，没错；若能重生，我还会再杀他们。这不是忏悔，而是当着神父的面重申杀意，把告解仪式变成了对自己行为的再次确认。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "他对神父说自己不后悔，也不惧怕永恒；他相信天上的至高者自会审判，而他要追随那两人的脚步，到阴间去寻找他们。复仇的执念甚至超越了死亡本身。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "回溯往事：九号囚犯本是个很正派的人，那夜他满心欢喜地回到小屋，却看见爱人躺在情敌怀里，胸中怒火燃起，再也无法忍耐。命案的缘由至此交代清楚。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "号角响起，行刑队列队，他走向刑场时仍重复那段誓言：不后悔、不惧永恒、要到阴间追寻他们。歌在走向死亡的步伐中结束，没有救赎，也没有动摇。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整西班牙语歌词（Letras，琼·贝兹版）",
+    "url": "https://www.letras.com/baez-joan/362004/",
+    "provider": "Letras.com",
+    "version": "Joan Baez",
+    "language": "es",
+    "notes": "已打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词。未找到可信的Shazam/Apple琼版歌词页，故采用Letras琼版页。"
+  },
+  "uncertainty_zh": "本专辑曲目表署 Hermanos Cantoral（坎托拉尔兄弟），复用内容署 Roberto Cantoral 一人；曲名在本专辑未标重音（Numero），正名作 Número。"
+},
+  "diamantes::Suzanne": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Suzanne",
+  "category": "C",
+  "songwriters": [
+    "Leonard Cohen"
+  ],
+  "language": "en",
+  "theme_zh": "苏珊带你去河边：一段介于爱情、信仰与顿悟之间的相遇，圣与俗在同一首歌里交汇。",
+  "interpretation_zh": "这是伦纳德·科恩最著名的歌之一，最初是1966年发表的诗，后来才谱成歌。原型是蒙特利尔的舞者苏珊·韦达尔，她住在圣劳伦斯河边，常请科恩喝茶、吃橙子，两人沿着港口散步；科恩说他们之间从未有过肉体关系，亲密只存在于想象。歌里因此有一种奇特的张力：苏珊既是真实的女人，又像引路的圣母；中间一段又转向耶稣，把他写成在水上行走的水手。三段最后都落到同一种领悟——你被对方以心灵触碰，于是愿意闭着眼睛跟她走。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "she's touched your perfect body with her mind",
+  "key_line_zh": "她已用她的心灵，触碰了你完美的身体",
+  "listening_note_zh": "1995年The Bottom Line现场版为贝兹独唱。科恩原唱的低沉呢喃到了她这里变成清亮而绵长的高音，诗的意象因此更像圣歌；近二十年后再唱，嗓音添了岁月的颗粒，苏珊的河边之约更像回望而非初遇。留意每段结尾“与她同行、盲目地同行”时声音的收束。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://en.wikipedia.org/wiki/Suzanne_(Leonard_Cohen_song)",
+    "https://americansongwriter.com/behind-the-song-suzanne/",
+    "https://www.shazam.com/id-id/song/712071079/suzanne",
+    "https://en.wikipedia.org/wiki/Ring_Them_Bells_(album)"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段：河边的苏珊",
+      "meaning_zh": "苏珊带你到她河边的住处，看船只经过，仿佛可以整夜待下去。她有点“疯”，却正因如此你想留在那里；她用来自中国的茶和橙子招待你。"
+    },
+    {
+      "label_zh": "第一段副歌：让河流来回答",
+      "meaning_zh": "当你正想告诉她自己无爱可给，她却让你与她同频，让河流替她回答：你一直是她的爱人。于是你愿意与她同行，哪怕闭着眼睛，也相信她。"
+    },
+    {
+      "label_zh": "第二段：作为水手的耶稣",
+      "meaning_zh": "画面转到耶稣：他是走在水面上的水手，在孤独的木塔上久久瞭望，直到确信只有溺水的人才能看见他。他说众人都要做水手，直到大海使人自由。"
+    },
+    {
+      "label_zh": "第二段副歌：破碎的救主",
+      "meaning_zh": "但耶稣自己早在天开之前就已破碎，被遗弃得近乎凡人，如石头般沉入人的智慧之下。即便如此，你仍愿意与他同行、信任他，因为他以心灵触碰过你。"
+    },
+    {
+      "label_zh": "第三段：牵手走向河流",
+      "meaning_zh": "苏珊再次出现，牵着你的手走向河边。她穿着救世军柜台买来的破衣与羽毛，阳光如蜜洒在港口的圣母像上；她教你在哪里寻找——在垃圾与花丛之间。"
+    },
+    {
+      "label_zh": "结尾：海藻中的英雄",
+      "meaning_zh": "在海藻里有英雄，清晨有孩子，他们为爱探出身子，并将永远如此探身，而苏珊举着镜子。歌在同样的副歌中结束：你知道你会信任她。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Joan Baez 版完整英文歌词（外部链接）",
+    "notes": "Shazam 此页为贝兹较早的录音室版本（页面标注1971年），歌词与1975年现场版基本相同，个别措辞略有出入。",
+    "provider": "Shazam",
+    "url": "https://www.shazam.com/id-id/song/712071079/suzanne",
+    "version": "Joan Baez 版（非本专辑现场版）"
+  },
+  "performer_zh": "琼·贝兹独唱（曲目表未标注嘉宾）"
+},
+  "diamantes::O'Cangaceiro": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "O'Cangaceiro",
+  "category": "C",
+  "songwriters": [
+    "Alfredo Ricardo do Nascimento",
+    "Zé do Norte"
+  ],
+  "language": "pt",
+  "theme_zh": "巴西东北部匪帮之歌：《编织蕾丝的女人》",
+  "interpretation_zh": "这首歌原名《Mulher Rendeira》（编织蕾丝的女人），与巴西东北部传奇匪首Lampião及其cangaceiros匪帮有关，Zé do Norte将其改编用于1953年获戛纳大奖的电影《O Cangaceiro》，成为国际知名的巴西旋律；专辑署名为Alfredo Ricardo do Nascimento，即Zé do Norte本人。贝兹以葡萄牙语演唱，节奏明快，副歌反复呼唤编织蕾丝的女人，歌词带有东北部民间歌谣的质朴与挑逗。署名与来源说法不一，此处按专辑署名并注明原名。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "Olê, mulher rendeira",
+  "key_line_zh": "哦，编织蕾丝的女人",
+  "listening_note_zh": "听副歌呼唤式的重复与吉他节奏——这是全专辑最具舞曲感的一首。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joan_Baez/5",
+    "https://en.wikipedia.org/wiki/Lampião",
+    "https://www.allmusic.com/artist/z%C3%A9-do-norte-mn0001775156"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "歌者反复呼唤编织蕾丝的女人，语气亲昵而热烈，副歌的重复像民间舞曲的口号，把听众带进巴西东北部的集市与节庆气氛。"
+    },
+    {
+      "label_zh": "主歌",
+      "meaning_zh": "主歌以民间歌谣的方式表达倾慕与相邀，意象来自日常生活与手工劳作；蕾丝编织既是女子的手艺，也成为歌者借以接近她的由头。"
+    },
+    {
+      "label_zh": "整体",
+      "meaning_zh": "全歌结构简单、靠副歌推进，重点不在叙事而在节奏与呼唤感；贝兹的葡语发音与轻快的吉他，让这首匪帮之歌显得明亮而非凶悍。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": null
+},
+  "diamantes::Imagine": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Imagine",
+  "category": "C",
+  "songwriters": [
+    "John Lennon",
+    "Yoko Ono"
+  ],
+  "language": "en",
+  "theme_zh": "想象没有天堂、没有国家、没有财产：列侬与小野洋子的和平宣言，成为专辑的收尾祈祷。",
+  "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，本站按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "you may say I'm a dreamer",
+  "key_line_zh": "你可以说我是个梦想家。",
+  "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Imagine_(song)",
+    "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "想象没有天堂，试一试并不难；脚下没有地狱，头顶只有天空；想象所有的人都为今天而活。信仰的框架先被轻轻移开。这一段把人物写得具体，听者无法把他当成抽象的数字。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "想象没有国家，这不难做到；没有什么值得杀戮或牺牲，也没有宗教；想象所有的人都生活在和平之中。边界随之消失。细节越日常，制度的残酷就越显得无可辩驳。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "你可以说我是梦想家，但我不是唯一的一个；希望有一天你会加入我们，世界将成为一体。梦想被说成邀请而非命令。歌声在此保持克制，反而让事实本身更有重量。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "想象没有财产，你能做到吗？没有贪婪与饥饿的需要，人类皆兄弟；想象所有的人共享整个世界，副歌再次响起作结。这一笔是全歌情感的转折，值得反复聆听体会。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，John Lennon 原唱版）",
+    "url": "https://www.shazam.com/song/1443221878/imagine",
+    "provider": "Shazam",
+    "version": "John Lennon 原唱版",
+    "language": "en",
+    "notes": "未找到贝兹版单曲歌词页；此为列侬原唱版，歌词与贝兹版相同。"
+  }
+},
+  "diamantes::Ellas Danzan Solas (Cueca Sola)": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Ellas Danzan Solas (Cueca Sola)",
+  "category": "C",
+  "songwriters": [
+    "Sting",
+    "Roberto Livi (Spanish adaptation)"
+  ],
+  "language": "es",
+  "theme_zh": "智利失踪者家属的女人们独自跳着本应双人共舞的库埃卡舞，与看不见的亲人共舞。",
+  "interpretation_zh": "库埃卡（cueca）是智利的国舞，本是男女双人对舞。皮诺切特独裁时期，成千上万的人被秘密逮捕后“失踪”，他们的母亲、妻子与女儿组成失踪者家属协会，在公共场合独自跳起库埃卡：怀里抱着或胸前别着失踪亲人的照片，与空无一人的舞伴位置共舞——这就是“cueca sola”（独舞的库埃卡），是当时少数被容许的抗议形式。斯汀（Sting）1987年在专辑《...Nothing Like the Sun》中发表英文版《They Dance Alone》，次年推出罗伯托·利维（Roberto Livi）改编的西语版《Ellas Danzan Solas》。贝兹唱的是西语版：歌里先发问为何她们独自起舞、眼中为何悲伤，士兵们为何对痛苦无动于衷；随后点明她们是与失踪者、与死者、与看不见的爱共舞。她们的沉默本身就是呐喊——若再多说一句，又一个女人会被带去受刑。结尾转向未来：终有一天我们将在他们的坟墓上自由起舞，并直接向皮诺切特喊话。1988年毕尔巴鄂现场时皮诺切特仍在台上，这首歌不是纪念，而是当下的控诉；它与贝兹1974年为智利而唱的《Gracias a la Vida》一脉相承。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "ellas danzan con los desaparecidos",
+  "key_line_zh": "她们与失踪者共舞",
+  "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版长约5分35秒，是西语曲目一面的重心；听贝兹如何压低声音唱发问的段落，再在“终有一天”处把情绪推向誓言，结尾反复的“起舞吧”像舞步本身不肯停下。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/They_Dance_Alone_(Cueca_Solo)",
+    "https://magazine.nd.edu/stories/la-cueca-sola/",
+    "https://www.shazam.com/song/1442592798/ellas-danzan-solas-cueca-solo",
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_in_the_Bullring"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "发问·为何独舞",
+      "meaning_zh": "歌者连声发问：她们为何在这里独自起舞，眼中为何有悲伤？士兵们也在场，却对她们的痛苦视而不见——他们为何如此鄙视爱？"
+    },
+    {
+      "label_zh": "副歌·与看不见的人共舞",
+      "meaning_zh": "她们与死者共舞，与那些已经不在的人、与看不见的爱共舞，不肯停下；她们与父亲、与孩子、与丈夫共舞，在孤独中，在孤独中。"
+    },
+    {
+      "label_zh": "沉默的呐喊",
+      "meaning_zh": "歌者说，我见过她们在沉默中呐喊——这是唯一被容许的抗议方式；若她们再多说一点点，必定又有一个女人会被带去受刑。"
+    },
+    {
+      "label_zh": "终有一天",
+      "meaning_zh": "终有一天，我们将在他们的坟墓上自由地起舞；终有一天，我们将边舞边唱。哀悼在此转为对未来的誓言。"
+    },
+    {
+      "label_zh": "向皮诺切特喊话",
+      "meaning_zh": "结尾直接点名独裁者：你的播种散发着恶臭，你收到的钱终将耗尽，你将再也买不起武器、付不起刽子手；想象你的母亲，也这样永远独自起舞吧。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整西班牙语歌词（Shazam，Sting 西语版）",
+    "url": "https://www.shazam.com/song/1442592798/ellas-danzan-solas-cueca-solo",
+    "provider": "Shazam",
+    "version": "Sting 西班牙语版（Ellas Danzan Solas）",
+    "language": "es",
+    "notes": "已打开验证，含完整西班牙语歌词；贝兹唱的即此西语版，个别词句与斯汀版或有出入。"
+  },
+  "uncertainty_zh": "西语改编者本专辑只署 R. Livi，一般作 Roberto Livi（本站版权普查曾误记为 Rubén Livi）；英文原版另有 Rubén Blades 的西语念白段，贝兹版为全西语演唱。"
+},
+  "diamantes::Farewell, Angelina": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Farewell, Angelina",
+  "category": "C",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "language": "en",
+  "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
+  "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "the sky is on fire and I must go",
+  "key_line_zh": "天空燃着火，我必须走了。",
+  "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。",
+  "sources": [
+    "https://www.bobdylan.com/songs/farewell-angelina/",
+    "https://en.wikipedia.org/wiki/Farewell,_Angelina",
+    "https://www.shazam.com/song/1791831350/farewell-angelina"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "开场便是一幅失序的图景：象征秩序的钟声被夺走，乐声迟缓，天空仿佛燃烧。叙述者没有解释缘由，只说自己必须追随那声音、必须离去，告别从一开始就带着被迫感。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他劝对方不要愤怒或责怪，也无须证明什么；海边一张空桌已经说明关系与生活的空缺。天空在颤抖，他的离开不是惩罚谁，而是承认局面无法挽回。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "纸牌里的王后与侍从离场，大批流浪者穿过守卫，曾经热闹的位置换了主人。世界像一局被打乱的牌，他说不久后再见，却更像给告别留一句体面的空话。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "斜眼海盗在阳光下开枪取乐，邻居还为每一声枪响喝彩。暴力被当成娱乐，天空也随之变色；他意识到再停留只会更危险，必须尽快脱身。"
+    },
+    {
+      "label_zh": "第五节",
+      "meaning_zh": "怪兽与小精灵在屋顶跳着旧式探戈，化妆师替死者合上眼睛，以免场面难堪。荒诞与死亡被粉饰成表演，天空也像感到羞耻，他只能赶快离开这场闹剧。"
+    },
+    {
+      "label_zh": "第六节",
+      "meaning_zh": "最后枪声、投石与绑在时钟上的炸弹一起出现，时间本身也被武器化。他任人给他安任何名字，只求去一个安静的地方；天空已经爆发，告别至此再无回旋。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Bob Dylan 官方站，作者版）",
+    "url": "https://www.bobdylan.com/songs/farewell-angelina/",
+    "provider": "Bob Dylan official site",
+    "version": "Bob Dylan (songwriter)",
+    "language": "en",
+    "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+  }
+},
+  "diamantes::Swing Low, Sweet Chariot": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "category": "A",
+  "full_translation": {
+    "background_zh": "非裔美国人传统灵歌，传为被奴役者华莱士·威利斯所作，最早印行于1872年费斯克大学朱比利歌手的《Jubilee Songs》，属公有领域。以下按1872年印本的副歌加四节翻译；口头流传中个别词句有异文（如末节末句亦有“still I know I'm heavenward bound”的唱法），贝兹现场所唱节数与顺序也可能与印本略有出入。",
+    "sections": [
+      {
+        "heading_zh": "副歌",
+        "lines": [
+          {
+            "original": "Swing low, sweet chariot,",
+            "zh": "低低荡来吧，甜美的车驾，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          },
+          {
+            "original": "Swing low, sweet chariot,",
+            "zh": "低低荡来吧，甜美的车驾，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "I looked over Jordan, and what did I see,",
+            "zh": "我望向约旦河彼岸，看见了什么，"
+          },
+          {
+            "original": "Coming for to carry me home?",
+            "zh": "来载我回家？"
+          },
+          {
+            "original": "A band of angels coming after me,",
+            "zh": "一队天使正向我而来，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "If you get there before I do,",
+            "zh": "如果你比我先到那里，"
+          },
+          {
+            "original": "Coming for to carry me home,",
+            "zh": "来载我回家，"
+          },
+          {
+            "original": "Tell all my friends I'm coming too,",
+            "zh": "告诉我所有的朋友，我也正在路上，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "The brightest day that ever I saw,",
+            "zh": "我见过最明亮的一天，"
+          },
+          {
+            "original": "Coming for to carry me home,",
+            "zh": "来载我回家，"
+          },
+          {
+            "original": "When Jesus washed my sins away,",
+            "zh": "是耶稣洗去我罪孽的那一天，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "I'm sometimes up and sometimes down,",
+            "zh": "我有时振作，有时低沉，"
+          },
+          {
+            "original": "Coming for to carry me home;",
+            "zh": "来载我回家；"
+          },
+          {
+            "original": "But still my soul feels heavenly bound,",
+            "zh": "但我的灵魂仍感到正向天国而去，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      }
+    ],
+    "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+    "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
+  },
+  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
+  "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
+  "language": "en",
+  "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版中，这首灵歌排在英语曲目后段，与下一首《Let It Be》连成一组福音气息的段落；贝兹唱得庄重舒展，乐队伴奏下仍保有圣歌的呼吸感。",
+  "lyrics_link": null,
+  "songwriters": [
+    "Traditional (attributed to Wallace Willis)"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+    "https://stackapella.com/songs/swing-low",
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_in_the_Bullring"
+  ],
+  "theme_zh": "黑人灵歌：盼望天国的车驾来接自己回家",
+  "title": "Swing Low, Sweet Chariot",
+  "verse_sections": null
+},
+  "diamantes::Ate Amanha/Te Ador": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "category": "D",
+  "full_translation": null,
+  "interpretation_zh": "这是《Diamantes》为南美巡演新录的两首葡萄牙语歌之一，把贝兹早年唱过的两首传统小曲串成一轨：前半《Até Amanhã》（专辑拼作Ate Amanha，意为“到明天见”）她1962年现场专辑里就唱过，开头是“到明天、或再晚些，我的爱”，带着歉意说自己不能久留的告别；后半《Te Ador》（我崇拜你）1963年曾接在《狂欢节清晨》之后，反复咏叹你的爱在我们身上留下了印记、像纹身一样，中间穿插无词哼唱。两首歌一别一恋，旋律轻盈，显示她六十年代初的曲目早已伸向巴西与葡萄牙语世界；半个世纪后重录，是向南美听众的亲切致意。",
+  "key_line_original": "Até amanhã ou depois, meu amor",
+  "key_line_zh": "到明天、或再晚些，我的爱",
+  "language": "pt",
+  "listening_note_zh": "听两首小曲之间的衔接：前半是依依惜别的告别，后半转入重复句的催眠式咏叹与哼唱，情绪由离别沉入眷恋。",
+  "lyrics_link": {
+    "label": "TopTesti：Joan Baez歌词索引（Diamantes专辑条目兜底）",
+    "language": "pt",
+    "notes": "已打开核实：索引页列有Diamantes（2015）及Ate amanha/te ador条目，请点入查看；未找到Shazam/Apple/Musixmatch/Genius等更可靠的单曲歌词页，故诚实标注为索引兜底。歌词为葡萄牙语，非官方转录可能有讹误。",
+    "provider": "TopTesti",
+    "url": "https://www.toptesti.it/albums-joan-baez-8812",
+    "version": "Joan Baez《Diamantes》版条目"
+  },
+  "performer_zh": "琼·贝兹（为2014年南美巡演新录，2015年发行）",
+  "songwriters": [
+    "Traditional"
+  ],
+  "sources": [
+    "https://propermusic.com/collections/proper-records/products/joanbaez-diamantes?_pos=2&_fid=3241ce193&_ss=c",
+    "https://de.wikipedia.org/wiki/Liste_der_Lieder_von_Joan_Baez",
+    "https://muzikum.eu/en/joan-baez/manha-de-carnavalte-ador-lyrics",
+    "https://www.toptesti.it/albums-joan-baez-8812"
+  ],
+  "theme_zh": "葡萄牙语串烧：道别到明天，与“我崇拜你”的咏叹",
+  "title": "Ate Amanha/Te Ador",
+  "uncertainty_zh": "两首均署名传统歌曲，但未找到可靠的作者与首刊年份来源，按D类（不确定）以受保护歌曲方式处理，不做全译；切勿与诺埃尔·罗萨、贝尔希奥尔等人的同名《Até Amanhã》混淆。葡语转录在各站多有讹误（如Te ador的规范写法应为Te adoro），逐段大意仅就可辨认的词句概括。",
+  "verse_sections": [
+    {
+      "label_zh": "前半·Até Amanhã（到明天见）",
+      "meaning_zh": "歌者向爱人道别：到明天、或再晚些吧，我的爱；很抱歉，我不能留下来。告别说得轻柔，把重逢推向明天，带着不舍与歉意反复咏唱。"
+    },
+    {
+      "label_zh": "后半·Te Ador（我崇拜你）",
+      "meaning_zh": "我崇拜你，你的爱在我们身上留下了印记——为什么？因为我们像被纹了身一样。这几句反复出现，中间穿插啦啦啦的哼唱，把爱说成刻在身体上、抹不掉的记号。"
+    }
+  ]
+},
+  "diamantes::The Boxer": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "The Boxer",
+  "category": "C",
+  "songwriters": [
+    "Paul Simon"
+  ],
+  "language": "en",
+  "theme_zh": "离乡青年在纽约的贫困、孤独与羞辱中挣扎，最后化作擂台上不肯倒下的拳手。",
+  "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "but the fighter still remains",
+  "key_line_zh": "但那个拳手依然站着。",
+  "listening_note_zh": "注意贝兹如何处理无词的哼唱段落：它不是装饰，而是叙述者说不下去时剩下的呼吸。",
+  "sources": [
+    "https://www.shazam.com/song/1440945462/the-boxer-live",
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "贫穷的男孩说自己的故事很少有人讲述：他把抵抗的力气耗在空洞的承诺上，渐渐明白人只听自己想听的，其余一概不理。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他少年时离家，在陌生人中间、寂静的车站里战战兢兢，躲向只有穷人才知道的破败街区。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "他只求一份工人的工钱，却得不到工作，只在第七大道得到廉价的招徕；他承认，孤独到极处时，自己也在那里寻求过慰藉。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "冬天里他收拾冬衣，渴望回家，逃离纽约寒冬对他的消耗。“回家”在这里既是地名，也是对安稳生活的想象。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "空地上站着一位以打拳为生的拳手，身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整歌词外链（Shazam）",
+    "url": "https://www.shazam.com/song/1440945462/the-boxer-live",
+    "provider": "Shazam",
+    "version": "Joan Baez 与 Paul Simon 现场合唱版（非1980年独唱版）",
+    "language": "en",
+    "notes": "歌词文本与本专辑版相同歌曲；演唱版本不同，已如实标注。"
+  }
+},
+  "diamantes::Gracias A La Vida": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "Gracias A La Vida",
+  "category": "B",
+  "songwriters": [
+    "Violeta Parra"
+  ],
+  "language": "es",
+  "theme_zh": "逐一感谢生活赐予的眼睛、耳朵、语言、双脚、心与笑泪，最后把自己的歌汇入众人的歌。",
+  "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "Gracias a la vida que me ha dado tanto",
+  "key_line_zh": "感谢生活，它给了我这么多。",
+  "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版是全碟最长的一首（约6分钟），贝兹与阿根廷歌手梅赛德斯·索萨二重唱——这首歌正是索萨的标志曲；听两位歌手如何交替领唱每节开头的感恩，到结尾由“我”扩大为“我们所有人”。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
+    "https://faroutmagazine.co.uk/joan-baez-theme-song/",
+    "https://www.letras.com/baez-joan/362016/",
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_in_the_Bullring"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节·眼睛",
+      "meaning_zh": "她感谢生活给了她一双眼睛：睁开时能分辨黑与白，望见高空的星辰，也能在人群中找到所爱之人。观看既是认识世界，也是认出爱人的能力。"
+    },
+    {
+      "label_zh": "第二节·耳朵",
+      "meaning_zh": "她感谢听觉能收纳广阔的声音，从夜里的虫鸣、鸟叫到锤子、涡轮、犬吠与暴雨，最后落到爱人温柔的嗓音。世界先以嘈杂进入，再被亲密的声音安放。"
+    },
+    {
+      "label_zh": "第三节·语言",
+      "meaning_zh": "声音与字母让她能思考、能宣告，能说出母亲、朋友、兄弟这些关系之名；语言像光，照亮她所爱之人灵魂要走的路。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+    },
+    {
+      "label_zh": "第四节·双脚",
+      "meaning_zh": "她感谢疲惫的双脚带她走过城市、水洼、海滩、荒漠、山岭与平原，也走进爱人的房子、街道和院子。人生阅历被写成脚步的累积。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+    },
+    {
+      "label_zh": "第五节·心",
+      "meaning_zh": "心脏在胸中震动，是因为她看见人类智慧的成果，看见善与恶相距多远，也看见爱人清澈眼睛的深处。感受与判断在这里合而为一。短短几句，把全歌的情绪又往深处推了一步。"
+    },
+    {
+      "label_zh": "第六节·笑与泪",
+      "meaning_zh": "生活给了她笑，也给了她哭，使她能分辨幸福与破碎；两者是构成她歌声的两种材料，而她的歌最终与听众、与所有人的歌成为同一首。这一段与前后段落呼应，合起来才是完整的画面。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+    "url": "https://www.letras.com/baez-joan/362016/",
+    "provider": "Letras.com",
+    "version": "Joan Baez 版",
+    "language": "es",
+    "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+  },
+  "performer_zh": "琼·贝兹与梅赛德斯·索萨二重唱",
+  "uncertainty_zh": "B类：帕拉1967年去世，中国法下保护期已届满，美国法下（以1966年发表计）仍在保护期内，故本站仍只给逐段大意与外链，不刊完整原文。"
+},
+  "diamantes::No Nos Moveran": {
+  "album": "Diamantes",
+  "album_year": 2015,
+  "title": "No Nos Moveran",
+  "category": "D",
+  "songwriters": [
+    "Traditional spiritual"
+  ],
+  "language": "es",
+  "theme_zh": "“他们动摇不了我们”：团结在斗争与罢工中，如河边坚固的树。",
+  "interpretation_zh": "旋律源自美国黑人灵歌《I Shall Not Be Moved》，经劳工与民权运动成为《We Shall Not Be Moved》，1960年代传入西班牙反佛朗哥的学生运动，又流传到智利。贝兹1974年的录音室版在歌前加了聂鲁达《马丘比丘之巅》的长篇朗诵；1988年毕尔巴鄂现场版只有约1分22秒，省去朗诵，只留下合唱式的誓言本身，放在全碟最后，像一句与西班牙观众共同喊出的结语。西班牙佛朗哥末期的首版《Gracias a la Vida》中，此曲曾被审查删去。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "key_line_original": "como un árbol firme junto al río, no nos moverán",
+  "key_line_zh": "如河边坚固的树，他们动摇不了我们。",
+  "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版只有约1分22秒，是全碟的收尾短歌：没有1974年版开头的聂鲁达朗诵，直接以合唱式的誓言作结，哀悼转为集体宣言，干净利落。",
+  "sources": [
+    "https://faculty.trinity.edu/dspener/no-nos-moveran/ch6_en.html",
+    "https://www.letras.com/baez-joan/363069/",
+    "https://es.wikipedia.org/wiki/Gracias_a_la_vida_(%C3%A1lbum_de_Joan_Baez)",
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_in_the_Bullring"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "合唱·副歌",
+      "meaning_zh": "合唱唱道：不，他们动摇不了我们，如河边坚固的树。灵歌的意象在此成为抵抗的姿态，扎根而非逃离。"
+    },
+    {
+      "label_zh": "合唱·团结",
+      "meaning_zh": "团结在斗争中，他们动摇不了我们；团结在罢工中，他们动摇不了我们。两个场景把誓言落到具体的集体行动上，歌在反复中结束。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+    "url": "https://www.letras.com/baez-joan/363069/",
+    "provider": "Letras.com",
+    "version": "Joan Baez 版（含1974年版聂鲁达朗诵段）",
+    "language": "es",
+    "notes": "已打开验证为贝兹版完整西班牙语文本；该页含1974年录音室版的聂鲁达朗诵段，1988年毕尔巴鄂现场版时长仅约1分22秒，未唱朗诵段，请对照时注意。"
+  },
+  "uncertainty_zh": "D类：底层灵歌为传统作品，但通行西语歌词出自1938/1966年前后的运动版本，译配层权利不确定。毕尔巴鄂版具体唱了哪几节未逐字核实；由时长推断无聂鲁达朗诵段。"
+},
+  "75th-birthday-celebration::God Is God": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "God Is God",
+  "category": "C",
+  "songwriters": [
+    "Steve Earle"
+  ],
+  "language": "en",
+  "theme_zh": "信仰、谦卑与不把自己当上帝",
+  "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "I believe in God, and God ain't me",
+  "key_line_zh": "我信上帝，而上帝不是我",
+  "listening_note_zh": "听副歌三次落点的变化：从“不是我”到“不是我们”，最后只剩“上帝就是上帝”，谦卑一层层扩大。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Day_After_Tomorrow_(Joan_Baez_album)",
+    "https://www.allmusic.com/album/mw0000794535",
+    "https://americansongwriter.com/7-songs-you-didnt-know-steve-earle-wrote-for-other-artists/",
+    "https://www.lyricsondemand.com/j/joanbaezlyrics/godisgodlyrics.html"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段·预言与奇迹",
+      "meaning_zh": "有人能看见常人看不见的，并偶尔把秘密传给我们；神圣如火焰藏在草木之中，人人都能学唱天使的歌，但上帝并不等于歌者自己。"
+    },
+    {
+      "label_zh": "第二段·走遍世界",
+      "meaning_zh": "他登高望远，却没见过沙地上的界线或尘土里的钻石；命运展开时他愈发不确定，钱币也提醒他真正该信靠的不是自己或群体。"
+    },
+    {
+      "label_zh": "桥段·名字",
+      "meaning_zh": "以他有限的理解，上帝不在乎他用什么名字呼唤，他信与不信也不改变上帝；这把信仰从宗派争执中解放出来。"
+    },
+    {
+      "label_zh": "尾段·微光",
+      "meaning_zh": "他仍领受祝福：活着的每一天都是把事情做对的新机会，要让小小的光亮起、向黑夜抗争；至于自己为何在此，也许有答案，也许没有。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "Lyrics On Demand：God Is God（Joan Baez版，非官方转录）",
+    "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/godisgodlyrics.html",
+    "provider": "Lyrics On Demand",
+    "version": "Joan Baez",
+    "language": "en",
+    "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版，内容可复用。"
+  },
+  "performer_zh": "琼·贝兹独唱、吉他（无嘉宾）。"
+},
+  "75th-birthday-celebration::There But For Fortune": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "There But For Fortune",
+  "category": "C",
+  "songwriters": [
+    "Phil Ochs"
+  ],
+  "language": "en",
+  "theme_zh": "命运与同情：若非际遇不同，你我也可能落到同样境地",
+  "interpretation_zh": "Phil Ochs写于1963年前后的这首歌，是贝兹早期最著名的当代作品之一，单曲曾进入美国与英国榜单。它不用说教口吻，而是逐一请听者看监狱、流浪者、醉汉与战火废墟，再把判断收回到一句谦卑的自省：人与人的差别常常只隔着一层运气。贝兹清亮而克制的演唱，让同情不流于怜悯，而成为对自身位置的清醒认识，也为整张专辑定下基调。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "There, but for fortune, go you or I",
+  "key_line_zh": "若不是命运眷顾，落到那地步的便是你或我",
+  "listening_note_zh": "注意每段结尾同一句的回落，最后一段由“你或我”变成“你和我”，视野从个人扩大到整个国家。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joan_Baez/5",
+    "https://www.shazam.com/song/713902219/there-but-for-fortune"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "歌者请人去看监狱与牢房，看那个生命已经枯萎的囚犯；她说自己能举出许多理由说明，换作命运稍有不同，站在那里的可能就是你我。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "画面转到小巷与火车旁，流浪者在雨中露宿。贫困不再是抽象概念，而是一个具体的人；歌者再次提醒，安全与体面并不全靠个人努力得来。"
+    },
+    {
+      "label_zh": "第三段",
+      "meaning_zh": "地板上的威士忌污渍与踉跄走出酒馆的醉汉，成为第三个例子。成瘾与堕落被写得平静，没有猎奇，也没有居高临下的责备。"
+    },
+    {
+      "label_zh": "第四段",
+      "meaning_zh": "最后她把目光投向遭受轰炸的国家与曾经高耸建筑的废墟，称呼对象也从年轻人变成年轻的土地：战争的受害者同样可能是我们。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，Joan Baez版）",
+    "url": "https://www.shazam.com/song/713902219/there-but-for-fortune",
+    "provider": "Shazam (Apple)",
+    "version": "Joan Baez版（页面标注收录于The First 10 Years）",
+    "language": "en",
+    "notes": "已实际打开验证标题、演唱者、作者与完整歌词。"
+  },
+  "performer_zh": "琼·贝兹独唱、吉他（无嘉宾）。"
+},
+  "75th-birthday-celebration::Freight Train": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Freight Train",
+  "category": "C",
+  "songwriters": [
+    "Elizabeth Cotten"
+  ],
+  "language": "en",
+  "theme_zh": "货运列车飞驰而过，歌者请它别泄露自己的行踪；她想象死后葬在栗树街尽头，仍能听见九号列车驶过。",
+  "interpretation_zh": "伊丽莎白·科顿（Elizabeth Cotten）十几岁时在北卡罗来纳家附近听着火车写下这首歌，后来长期做家政，直到六十多岁才被民谣界发现。歌词极简，却同时装着逃离与归宿：活着时要悄悄上车、不让人知道路线，死后又想留在熟悉的街道边，听列车声陪伴长眠。火车既是自由，也是她一生的声音地标。这首歌曾在英国被他人冒名登记版权，经西格一家等人的努力才恢复科顿的署名——一个黑人少女的作品被白人乐坛拿走又讨回，本身就是民谣史的一部分。贝兹年轻时就唱它，七十五岁再唱，轻快的指弹里多了对故乡与身后事的平静安排。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "please don't tell what train I'm on",
+  "key_line_zh": "请别告诉别人我在哪列火车上",
+  "listening_note_zh": "本场由大卫·布朗伯格（David Bromberg）吉他伴奏，贝兹自弹自唱；听那滚动的低音如何模拟车轮，也听她把谈论死亡的段落唱得像日常心愿一样轻。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://en.wikipedia.org/wiki/Freight_Train_(song)",
+    "https://www.shazam.com/song/323449132/freight-train"
+  ],
+  "performer_zh": "琼·贝兹主唱、吉他；嘉宾大卫·布朗伯格（David Bromberg）吉他伴奏。",
+  "verse_sections": [
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "歌者呼唤货运列车快跑，并请求不要泄露她搭乘哪一班、要走哪条路线——离开要悄无声息，不被任何人追踪。"
+    },
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "她说当自己死去入土，便不再贪恋人间的好时光；请在她头脚两端立石，告诉众人她只是睡着了。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "她祈求主把她深埋在老栗树街的尽头，这样她还能听见“老九号”列车轰隆驶过——死后也要留在熟悉的声音里。"
+    },
+    {
+      "label_zh": "副歌再现",
+      "meaning_zh": "货运列车的呼唤再次响起，行踪保密的请求与安葬的心愿并置：远行与安息，原来是同一个愿望的两面。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Shazam，他人版本）",
+    "url": "https://www.shazam.com/song/323449132/freight-train",
+    "provider": "Shazam (Apple)",
+    "version": "Cranes Skiffle Group",
+    "notes": "已核实页面含完整英文歌词并署名 Elizabeth Cotten；非贝兹本场版，个别用词与现场演唱可能略有出入。"
+  },
+  "uncertainty_zh": "科顿卒于1987年，中国口径保护期未满、美国口径亦未满，按仍受保护（C类）处理，只做大意与外链。专辑内页将作者拼作 Elizabeth Cotton，通行拼写为 Cotten。"
+},
+  "75th-birthday-celebration::Blackbird": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Blackbird",
+  "category": "C",
+  "songwriters": [
+    "John Lennon",
+    "Paul McCartney"
+  ],
+  "language": "en",
+  "theme_zh": "深夜歌唱的黑鸟被劝说：带着折断的翅膀学飞，带着沉陷的眼睛学看——你一生都在等待这一刻到来。",
+  "interpretation_zh": "保罗·麦卡特尼多次说，这首歌表面写鸟，心里想的是美国南方民权运动中受压迫的黑人女性，尤其是小石城九人事件；“黑鸟”在俚语中也可指黑人姑娘。他把直白的声援藏进寓言，让任何身处困境的人都能把自己放进去。吉他伴奏源自巴赫《e小调布雷舞曲》的和声练习，古典的骨架托着最朴素的鼓励：不是替你飞，而是说你等的那一刻就是现在。贝兹一生为民权歌唱，与大卫·克罗斯比合唱此曲，像两位老战友把半个世纪前的暗号再对一遍。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "you were only waiting for this moment to arise",
+  "key_line_zh": "你一生都在等待这一刻到来",
+  "listening_note_zh": "贝兹与克罗斯比双声部交织，德克·鲍威尔（Dirk Powell）吉他伴奏；听两人的和声如何在“飞吧”处收紧又放开，像互相搀扶起飞。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://en.wikipedia.org/wiki/Blackbird_(Beatles_song)",
+    "https://mccartney.com/?p=17871",
+    "https://www.shazam.com/song/1742972070/blackbird"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾大卫·克罗斯比（David Crosby）合唱；德克·鲍威尔（Dirk Powell）吉他伴奏。",
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "黑鸟在深夜歌唱，歌者劝它带着折断的翅膀学飞：你一生等待的，正是这一刻的来临。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "同样的呼唤换了意象：带着沉陷的眼睛学着去看，你一生等待的，是这一刻的自由。"
+    },
+    {
+      "label_zh": "桥段",
+      "meaning_zh": "歌者反复催促黑鸟飞向黑暗夜空中的光——夜再黑，方向也是向光。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "第一段再现并三度重复等待的句子，像把鼓励一遍遍说给还不敢起飞的人听。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Shazam，他人版本）",
+    "url": "https://www.shazam.com/song/1742972070/blackbird",
+    "provider": "Shazam (Apple)",
+    "version": "The King's Singers",
+    "notes": "已核实页面含完整英文歌词并署名 John Lennon、Paul McCartney；非贝兹本场版。"
+  }
+},
+  "75th-birthday-celebration::She Moved Through The Fair": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "She Moved Through The Fair",
+  "category": "A",
+  "songwriters": [
+    "Traditional",
+    "Padraic Colum"
+  ],
+  "language": "en",
+  "theme_zh": "年轻恋人说父母不会嫌弃他贫穷，婚期将近；她穿过集市离去，再见时已是亡魂夜访，仍说婚期不远了。",
+  "interpretation_zh": "这是爱尔兰传统歌谣，词由诗人帕德里克·科勒姆（Padraic Colum）据多尼戈尔的传统片段整理补写，1909年由赫伯特·休斯刊出。歌里没有明说死亡：集市上的人议论“没有哪对新人不是怀着未说出口的忧伤”，她带着货物走过，那是他最后一次见她活着。末段她在夜里无声而至，手放在他身上，重复婚期的许诺——听者这才明白，婚礼只能在另一个世界举行。贝兹素爱爱尔兰音乐，与爱尔兰歌手达米恩·莱斯以风琴（harmonium）伴奏合唱，空灵的持续音像雾气，把集市的热闹与亡魂的安静连在一起。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "it will not be long, love, 'til our wedding day",
+  "key_line_zh": "不会太久了，亲爱的，就到我们的婚礼那天",
+  "listening_note_zh": "莱斯边弹风琴边与贝兹轮唱、和声；听持续的风琴声如何让每一节都像悬在半空，末段的许诺因此格外像梦话。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://en.wikipedia.org/wiki/She_Moved_Through_the_Fair",
+    "https://www.contemplator.com/ireland/shemoved.html"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾达米恩·莱斯（Damien Rice）合唱；莱斯兼弹风琴（harmonium）。",
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "爱尔兰传统歌谣，曲调源于多尼戈尔，歌词由帕德里克·科勒姆（1881–1972）据传统片段整理补写，1909年首次刊于休斯《爱尔兰乡间歌曲》；美国口径已逾95年、中国口径科勒姆卒后已逾50年，按公有领域（A类）自译。部分实行作者终生加70年保护期的法域（如爱尔兰、欧盟）科勒姆作品可能仍受保护，转载时请留意。",
+    "verse_selection_note_zh": "译文依据流传最广的四节文本（含科勒姆补写的第三节）；许多演唱版本省略第三节，本场演唱节次可能与译文不完全一致。",
+    "source_url": "https://www.contemplator.com/ireland/shemoved.html",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "My young love said to me, \"My mother won't mind",
+            "zh": "我年轻的爱人对我说：“我母亲不会介意"
+          },
+          {
+            "original": "And my father won't slight you for your lack of kine.\"",
+            "zh": "我父亲也不会因你没有牲口家产而轻看你。”"
+          },
+          {
+            "original": "And she stepped away from me, and this she did say:",
+            "zh": "她从我身边走开，这样说道："
+          },
+          {
+            "original": "\"It will not be long, love, 'til our wedding day.\"",
+            "zh": "“不会太久了，亲爱的，就到我们的婚礼那天。”"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "She stepped away from me, and she moved through the fair,",
+            "zh": "她从我身边走开，穿过集市，"
+          },
+          {
+            "original": "And fondly I watched her move here and move there.",
+            "zh": "我痴痴地看着她在人群中走来走去。"
+          },
+          {
+            "original": "And then she turned homeward with one star awake,",
+            "zh": "然后她转身回家，天上只剩一颗星醒着，"
+          },
+          {
+            "original": "Like the swan in the evening moves over the lake.",
+            "zh": "像天鹅在傍晚滑过湖面。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "The people were saying that no two were e'er wed",
+            "zh": "人们都在说，没有哪一对新人结了婚，"
+          },
+          {
+            "original": "But one had a sorrow that never was said.",
+            "zh": "不是有一方怀着从未说出口的忧伤。"
+          },
+          {
+            "original": "And I smiled as she passed with her goods and her gear,",
+            "zh": "她带着她的货物和行装走过时，我微笑着，"
+          },
+          {
+            "original": "And that was the last that I saw of my dear.",
+            "zh": "那是我最后一次见到我的爱人。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "Last night she came to me, my dead love came in,",
+            "zh": "昨夜她来到我身边，我死去的爱人进来了，"
+          },
+          {
+            "original": "So softly she came that her feet made no din.",
+            "zh": "她来得那样轻，脚步没有一点声响。"
+          },
+          {
+            "original": "And she laid her hand on me, and this she did say:",
+            "zh": "她把手放在我身上，这样说道："
+          },
+          {
+            "original": "\"It will not be long, love, 'til our wedding day.\"",
+            "zh": "“不会太久了，亲爱的，就到我们的婚礼那天。”"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null,
+  "uncertainty_zh": "科勒姆自述除末节外均为他所写；其卒于1972年，在作者终生加70年的法域保护期未满，本站按中美口径归A类并在此注明。"
+},
+  "75th-birthday-celebration::Catch The Wind": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Catch The Wind",
+  "category": "C",
+  "songwriters": [
+    "Donovan Leitch"
+  ],
+  "language": "en",
+  "theme_zh": "在寒冷而不确定的时刻，歌者想躲进爱人的心、牵她的手走过沙滩，却自知这愿望如同伸手去抓风。",
+  "interpretation_zh": "多诺万1965年的成名作，写的是求而不得的爱：他后来坦言，歌中人是他当时尚未真正结识的琳达，近乎预言式的单恋。贝兹与妹妹米米·法里尼亚曾合唱此歌；米米早逝后，这首歌在贝兹的演唱会上成了纪念妹妹的曲目——抓不住的风，于是既是爱人，也是逝者。本场她与玛丽·查平·卡彭特合唱，官方介绍特别提到这首二重唱献给已故的米米。两位歌手都以“厨房里的四重唱”著称的亲密关系，把一首情歌唱成了姐妹与朋友之间的守望。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "I may as well try and catch the wind",
+  "key_line_zh": "我还不如试着去抓住风",
+  "listening_note_zh": "贝兹与卡彭特各抱吉他、声部交叠；听副歌句尾两人如何一起放轻，像真的伸手去抓又任它溜走。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://themusicuniverse.com/joan-baez-75th-birthday-celebration-set-air-june/",
+    "https://en.wikipedia.org/wiki/Catch_the_Wind_(song)",
+    "https://music.apple.com/in/song/catch-the-wind-single-version-with-strings/1441803277"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾玛丽·查平·卡彭特（Mary Chapin Carpenter）合唱，两人均弹吉他；献给贝兹已故的妹妹米米·法里尼亚。",
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "在寒冷而不确定的时分，歌者想栖身于爱人温暖的心意里，感受她环绕自己，牵着她的手走过沙滩——但他自知，这无异于伸手抓风。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "夕阳使天空褪色时，他想躲在她的微笑之后，无论望向哪里都看见她的眼睛；此刻爱她会是最甜美、能让他歌唱的事——然而仍是抓风。"
+    },
+    {
+      "label_zh": "第三段",
+      "meaning_zh": "雨让树叶挂满泪珠时，他想她在身边驱散恐惧、抛开忧郁；站在她心里是他想去、也渴望去的地方——可他还是只能去抓风。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Apple Music，作者原唱版）",
+    "url": "https://music.apple.com/in/song/catch-the-wind-single-version-with-strings/1441803277",
+    "provider": "Apple Music",
+    "version": "Donovan（作者原唱）",
+    "notes": "已核实页面为多诺万1965年单曲版并载歌词、署名 Donovan Leitch；非贝兹本场版。"
+  }
+},
+  "75th-birthday-celebration::Hard Times Come Again No More": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Hard Times Come Again No More",
+  "category": "A",
+  "songwriters": [
+    "Stephen Foster"
+  ],
+  "language": "en",
+  "theme_zh": "歌者请人们在欢愉中停一停，与穷人分尝忧伤；疲惫者的叹息汇成一句话：苦日子啊，别再来了。",
+  "interpretation_zh": "斯蒂芬·福斯特1854年发表的客厅歌曲（parlor song），是他少数不带滑稽或方言色彩、直面贫困的作品。歌里有在门口晕倒的孱弱身影、终日劳作的苍白少女、掠过波涛与低坟的叹息——苦难不是抽象词，而是一张张具体的脸。副歌把愿望说得极卑微：不求富贵，只求苦日子不要再来。艾米卢·哈里斯1992年现场专辑就唱过它，本场与贝兹双吉他加钢琴合唱，两位以“替弱者发声”为志业的歌手唱这首一百六十年前的歌，毫无怀旧感，倒像当下仍适用的祈祷。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "hard times, come again no more",
+  "key_line_zh": "苦日子啊，别再来了",
+  "listening_note_zh": "贝兹与哈里斯双声部、双吉他，德克·鲍威尔钢琴伴奏；听副歌里两人的和声如何像叹息一样落下。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://en.wikipedia.org/wiki/Hard_Times_Come_Again_No_More",
+    "https://sites.pitt.edu/~amerimus/lyrics.htm"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾艾米卢·哈里斯（Emmylou Harris）合唱，两人均弹吉他；德克·鲍威尔钢琴伴奏。",
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "斯蒂芬·福斯特（1826–1864）作词作曲，1854年在纽约发表，中美口径均已进入公有领域（A类），译文据1854年原版歌词自译。",
+    "verse_selection_note_zh": "译文为原版四节加副歌；现场演唱可能选唱部分段落，个别版本用词（如 drooping/weeping maiden）略有差异。",
+    "source_url": "https://en.wikipedia.org/wiki/Hard_Times_Come_Again_No_More",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "Let us pause in life's pleasures and count its many tears,",
+            "zh": "让我们在人生的欢愉中停一停，数一数它的许多眼泪，"
+          },
+          {
+            "original": "While we all sup sorrow with the poor;",
+            "zh": "与穷人一起分尝忧伤；"
+          },
+          {
+            "original": "There's a song that will linger forever in our ears;",
+            "zh": "有一首歌将永远萦绕在我们耳边；"
+          },
+          {
+            "original": "Oh! Hard times come again no more.",
+            "zh": "哦！苦日子啊，别再来了。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "副歌",
+        "lines": [
+          {
+            "original": "'Tis the song, the sigh of the weary,",
+            "zh": "这是疲惫者的歌、疲惫者的叹息，"
+          },
+          {
+            "original": "Hard times, hard times, come again no more.",
+            "zh": "苦日子，苦日子啊，别再来了。"
+          },
+          {
+            "original": "Many days you have lingered around my cabin door;",
+            "zh": "许多日子以来，你徘徊在我的小屋门口；"
+          },
+          {
+            "original": "Oh! Hard times come again no more.",
+            "zh": "哦！苦日子啊，别再来了。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "While we seek mirth and beauty and music light and gay,",
+            "zh": "当我们追寻欢笑、美丽与轻快明朗的音乐时，"
+          },
+          {
+            "original": "There are frail forms fainting at the door;",
+            "zh": "有孱弱的身影在门口晕倒；"
+          },
+          {
+            "original": "Though their voices are silent, their pleading looks will say",
+            "zh": "他们的声音沉默，哀求的目光却在说："
+          },
+          {
+            "original": "Oh! Hard times come again no more.",
+            "zh": "哦！苦日子啊，别再来了。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "There's a pale weeping maiden who toils her life away,",
+            "zh": "有一位苍白哭泣的少女，终日劳作耗尽生命，"
+          },
+          {
+            "original": "With a worn heart whose better days are o'er:",
+            "zh": "一颗疲惫的心，好日子已经过去："
+          },
+          {
+            "original": "Though her voice would be merry, 'tis sighing all the day,",
+            "zh": "她的声音本该欢快，却整日叹息，"
+          },
+          {
+            "original": "Oh! Hard times come again no more.",
+            "zh": "哦！苦日子啊，别再来了。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "'Tis a sigh that is wafted across the troubled wave,",
+            "zh": "这叹息飘过动荡的波涛，"
+          },
+          {
+            "original": "'Tis a wail that is heard upon the shore,",
+            "zh": "这哀号在岸边回响，"
+          },
+          {
+            "original": "'Tis a dirge that is murmured around the lowly grave,",
+            "zh": "这挽歌在低矮的坟墓旁低语，"
+          },
+          {
+            "original": "Oh! Hard times come again no more.",
+            "zh": "哦！苦日子啊，别再来了。"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null
+},
+  "75th-birthday-celebration::Deportee (Plane Wreck At Los Gatos)": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Deportee (Plane Wreck At Los Gatos)",
+  "category": "B",
+  "songwriters": [
+    "Woody Guthrie",
+    "Martin Hoffman"
+  ],
+  "language": "en",
+  "theme_zh": "1948年一架载着28名墨西哥农场工人的飞机坠毁，报道只称他们为“被遣返者”；伍迪·格思里写诗为他们找回名字。",
+  "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "all they will call you will be deportees",
+  "key_line_zh": "他们只会叫你们“被遣返者”。",
+  "listening_note_zh": "听贝兹唱副歌告别名单时的克制——名字一个个念出，正是对无名者的回应。",
+  "sources": [
+    "https://www.patheos.com/blogs/anxiousbench/2025/04/joan-baezs-deportee-a-history-of-the-song/",
+    "https://en.wikipedia.org/wiki/Blessed_Are..."
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "庄稼收完了，桃子在腐烂，橙子堆在杂酚油坑里；他们被飞机送回墨西哥边境，付光所有钱再涉水回来。丰收与驱逐在同一幅画面里。驱逐的循环让工人永远无法安顿。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "再见，我的胡安，再见，罗萨莉塔，再见，我的朋友们；坐上大飞机时你们将没有名字，他们只会叫你们“被遣返者”。念出名字，是对无名报道的直接反驳。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "祖父曾涉过那条河，一生挣的钱都被夺走；兄弟姐妹在果树间劳作，乘着卡车直到倒下死去。移民的苦难是几代人的。家族史说明移民不是一时的选择。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "有些人是非法入境，有些人不受欢迎，合同到期就得走；离边境六百英里，他们像追捕逃犯、小偷一样追赶我们。追捕的描写揭示了制度的残酷。"
+    },
+    {
+      "label_zh": "第四节与结尾",
+      "meaning_zh": "他们在山丘、沙漠、山谷与平原中死去，河两岸一模一样；飞机在洛斯加托斯峡谷起火，广播却只说散落如枯叶的朋友们是“被遣返者”，歌者质问这难道是种出好果园的方式。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，Joan Baez 现场三重唱版）",
+    "url": "https://www.shazam.com/song/1440945321/deportee-plane-wreck-at-los-gatos-live",
+    "provider": "Shazam",
+    "version": "Joan Baez 与 Emmylou Harris、Jackson Browne 现场版",
+    "language": "en",
+    "notes": "未找到1971年录音室版单曲歌词页；此现场版歌词与录音室版大体相同，含少量口头介绍。"
+  },
+  "performer_zh": "琼·贝兹与嘉宾艾米卢·哈里斯（Emmylou Harris）、杰克逊·布朗（Jackson Browne）三人合唱，均弹吉他。"
+},
+  "75th-birthday-celebration::Seven Curses": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "迪伦1963年前后改写传统叙事歌《The Maid Freed from the Gallows》（又与《Anathea》《Gallows Pole》同源），却把传统里最后获救的结局彻底反转：老赖利偷马被判绞刑，女儿连夜带着金银来赎，法官不要钱，要她本人；父亲宁死劝她逃走，她却留下，以为能换父亲一命。夜里代价付了，清晨父亲仍被吊死。于是歌的结尾不是眼泪，而是一串数字递进的诅咒：愿医生救不了他、墙壁藏不住他、掘墓人埋不了他，连七次死亡都杀不死他——让罪人永不得解脱。贝兹晚年重唱，冷静如宣读判词。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "seven deaths shall never kill him",
+  "key_line_zh": "连七次死亡也永远杀不死他",
+  "language": "en",
+  "listening_note_zh": "听最后一段如何一层层数上去：一、二、三……直到七，诅咒从身体、感官、藏身之处一路逼到坟墓与死亡本身，节奏的克制让愤怒更沉。",
+  "lyrics_link": {
+    "label": "Bob Dylan官方站：Seven Curses完整歌词",
+    "language": "en",
+    "notes": "已搜索核实为迪伦官方歌词页，英文；贝兹演唱内容与之基本一致。",
+    "provider": "bobdylan.com（官方）",
+    "url": "https://www.bobdylan.com/songs/seven-curses/",
+    "version": "Bob Dylan原作版"
+  },
+  "performer_zh": "琼·贝兹独唱、吉他；其子加布里埃尔·哈里斯（Gabriel Harris）打击乐伴奏。",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "sources": [
+    "http://en.wikipedia.org/wiki/Bowery_Songs",
+    "https://www.bobdylan.com/songs/seven-curses/",
+    "https://bohemian.com/joan-baez-1-2/"
+  ],
+  "theme_zh": "女儿为救父亲付出代价，法官却背信——七重诅咒控诉腐败的司法",
+  "title": "Seven Curses",
+  "uncertainty_zh": "迪伦官方页标注版权1963、1964年并已续期，属C类；传统母题虽古老，迪伦的文本为现代改写，不做全译。",
+  "verse_sections": [
+    {
+      "label_zh": "开头·偷马与铁链",
+      "meaning_zh": "老赖利偷了一匹种马，被抓回后躺在牢房地上，脖子上套着铁链，等待绞刑。"
+    },
+    {
+      "label_zh": "女儿夜奔",
+      "meaning_zh": "女儿得知父亲将死，连夜骑马、清晨赶到，手里带着金银，想把父亲赎回来。"
+    },
+    {
+      "label_zh": "法官开价",
+      "meaning_zh": "法官看见女儿便起了邪念，说金子救不了你父亲，价钱是你自己。"
+    },
+    {
+      "label_zh": "父女争执",
+      "meaning_zh": "父亲说自己反正必死，不愿女儿被法官碰触，催她骑马逃走；女儿说若不试一试父亲必死无疑，她必须留下、付出代价。"
+    },
+    {
+      "label_zh": "夜里与清晨",
+      "meaning_zh": "绞架的影子在黄昏摇晃，猎犬吠叫、大地呻吟，代价在夜里付清；清晨她醒来，才知法官从未打算守约，父亲的身体已挂在弯曲的树枝上。"
+    },
+    {
+      "label_zh": "结尾·七重诅咒",
+      "meaning_zh": "她向残酷的法官下七重诅咒：一个医生救不了他、两个疗愈者治不好他、三只眼睛看不见他、四只耳朵听不见他、五堵墙藏不住他、六个掘墓人埋不了他，七次死亡也永远杀不死他。"
+    }
+  ]
+},
+  "75th-birthday-celebration::Swing Low, Sweet Chariot": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "category": "A",
+  "full_translation": {
+    "background_zh": "非裔美国人传统灵歌，传为被奴役者华莱士·威利斯所作，最早印行于1872年费斯克大学朱比利歌手的《Jubilee Songs》，属公有领域。以下按1872年印本的副歌加四节翻译；口头流传中个别词句有异文（如末节末句亦有“still I know I'm heavenward bound”的唱法），贝兹现场所唱节数与顺序也可能与印本略有出入。",
+    "sections": [
+      {
+        "heading_zh": "副歌",
+        "lines": [
+          {
+            "original": "Swing low, sweet chariot,",
+            "zh": "低低荡来吧，甜美的车驾，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          },
+          {
+            "original": "Swing low, sweet chariot,",
+            "zh": "低低荡来吧，甜美的车驾，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "I looked over Jordan, and what did I see,",
+            "zh": "我望向约旦河彼岸，看见了什么，"
+          },
+          {
+            "original": "Coming for to carry me home?",
+            "zh": "来载我回家？"
+          },
+          {
+            "original": "A band of angels coming after me,",
+            "zh": "一队天使正向我而来，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "If you get there before I do,",
+            "zh": "如果你比我先到那里，"
+          },
+          {
+            "original": "Coming for to carry me home,",
+            "zh": "来载我回家，"
+          },
+          {
+            "original": "Tell all my friends I'm coming too,",
+            "zh": "告诉我所有的朋友，我也正在路上，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "The brightest day that ever I saw,",
+            "zh": "我见过最明亮的一天，"
+          },
+          {
+            "original": "Coming for to carry me home,",
+            "zh": "来载我回家，"
+          },
+          {
+            "original": "When Jesus washed my sins away,",
+            "zh": "是耶稣洗去我罪孽的那一天，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "I'm sometimes up and sometimes down,",
+            "zh": "我有时振作，有时低沉，"
+          },
+          {
+            "original": "Coming for to carry me home;",
+            "zh": "来载我回家；"
+          },
+          {
+            "original": "But still my soul feels heavenly bound,",
+            "zh": "但我的灵魂仍感到正向天国而去，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      }
+    ],
+    "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+    "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
+  },
+  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
+  "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
+  "language": "en",
+  "listening_note_zh": "1975年夏巡演现场，排在专辑电声乐队后半程的福音歌段落，与下一首《Oh, Happy Day》连成一组。贝兹的唱法庄重而舒展，让这首灵歌在摇滚乐队伴奏下仍保有圣歌的呼吸感。",
+  "lyrics_link": null,
+  "songwriters": [
+    "Traditional (attributed to Wallace Willis)"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+    "https://stackapella.com/songs/swing-low"
+  ],
+  "theme_zh": "黑人灵歌：盼望天国的车驾来接自己回家",
+  "title": "Swing Low, Sweet Chariot",
+  "verse_sections": null
+},
+  "75th-birthday-celebration::Oh, Freedom / Ain't Gonna Let Nobody Turn Me Around": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Oh, Freedom / Ain't Gonna Let Nobody Turn Me Around",
+  "category": "D",
+  "songwriters": [
+    "Traditional"
+  ],
+  "language": "en",
+  "theme_zh": "两首自由之歌串烧：宁可埋进坟墓也不做奴隶；无论谁阻拦，都不回头，一直走、一直说，向着自由之地行进。",
+  "interpretation_zh": "《Oh, Freedom》源于内战后非裔美国人的自由歌，由灵歌《Before I'd Be a Slave》改编而来，贝兹1963年在华盛顿大游行上唱过它。《Ain't Gonna Let Nobody Turn Me Around》源于更早的灵歌《Don't You Let Nobody Turn You Around》（1927年已有刊本），1962年夏在佐治亚州奥尔巴尼的民权运动中，经拉尔夫·阿伯纳西牧师在群众集会上推广而成为自由之歌，歌词可即兴填入阻拦者的名字——警察局长、监狱、禁令、种族隔离。两首歌一首说“宁死不屈”，一首说“绝不回头”，是民权运动的两种姿态。梅维丝·斯泰普尔斯来自斯泰普尔歌手家族，本身就是这段历史的亲历者；两人无伴奏对唱，是全场的高潮之一。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "ain't gonna let nobody turn me around",
+  "key_line_zh": "我不会让任何人使我回头",
+  "listening_note_zh": "全曲无伴奏（a cappella），接在贝兹独唱《Swing Low, Sweet Chariot》之后；听两位七旬歌手的呼应与拍手律动如何把音乐厅变成群众集会。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://en.wikipedia.org/wiki/Oh_Freedom",
+    "https://voices.pitt.edu/TeachersGuide/Unit8/AintGonnaLetNobodyTurnMeRound%20.htm"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾梅维丝·斯泰普尔斯（Mavis Staples）无伴奏合唱。",
+  "verse_sections": [
+    {
+      "label_zh": "《Oh, Freedom》副歌",
+      "meaning_zh": "歌者呼唤自由降临到自己身上，并宣告：与其做奴隶，宁可被埋进坟墓，回到主那里得自由。"
+    },
+    {
+      "label_zh": "《Oh, Freedom》各段",
+      "meaning_zh": "以“不再……”的排比逐段推进：不再哀叹、不再哭泣、不再下跪，取而代之的将是歌唱与欢呼——每一遍都回到宁死不做奴隶的誓言。"
+    },
+    {
+      "label_zh": "《Ain't Gonna Let Nobody Turn Me Around》副歌",
+      "meaning_zh": "歌者宣告不让任何人使自己回头，要一直走下去、一直说下去，向着自由之地行进。"
+    },
+    {
+      "label_zh": "《Ain't Gonna…》各段",
+      "meaning_zh": "阻拦者被逐一点名：种族隔离、监狱、消防水龙、禁令乃至具体的官员——无论换成谁，回答都是同一句不回头；这正是民权集会上即兴填词的传统。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看《Ain't Gonna Let Nobody Turn Me Around》英文歌词（卡内基音乐厅）",
+    "url": "https://www.carnegiehall.org/-/media/CarnegieHall/Files/PDFs/Education/Educators/Musical-Explorers/Imani-Uzuri/2017-2018/ME-Program-1-Imani-Aint-Gonna-Let-Nobody-Turn-Me-Around-lyrics.pdf",
+    "provider": "Carnegie Hall",
+    "version": "传统自由之歌（教育材料版）",
+    "notes": "已核实为卡内基音乐厅教育材料，载该曲常见歌词；不含《Oh, Freedom》部分，且现场即兴填词与此版本可能不同。"
+  },
+  "uncertainty_zh": "《Oh, Freedom》为传统自由歌，底层属公有领域；但《Ain't Gonna…》的民权改编版形成于1962年，改编者与权利状况不明确（类似《We Shall Overcome》的情形：传统素材与现代改编、登记权利交织），专辑内页仅署 Traditional、贝兹编曲。按不确定（D类）处理：只做大意与外链，不做全文翻译。"
+},
+  "75th-birthday-celebration::The Water Is Wide": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "The Water Is Wide",
+  "category": "A",
+  "songwriters": [
+    "Traditional"
+  ],
+  "language": "en",
+  "theme_zh": "水太宽，渡不过去，又没有翅膀；请给我一条能载两人的船，让我和爱人一起划。爱如珠宝，新时明亮，老了便冷如晨露消散。",
+  "interpretation_zh": "这首歌的现代形态由民歌采集家塞西尔·夏普1906年在《萨默塞特民歌集》中拼合刊定，部分诗句可追溯到1724年苏格兰的《Waly, Waly》。它用四个意象讲完一段感情：宽水是距离与无力，深载的船是爱的重量，靠着的橡树弯折断裂是信任的崩塌，晨露则是爱冷却后的消散。贝兹早年就唱它，本场与印第戈女孩、玛丽·查平·卡彭特重聚——四人正是1990年代“四重唱”（Four Voices）的阵容，内页称她们为贝兹的“厨房内阁”。四个声音一起划那条小船，歌里的孤单被友情托住了。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "give me a boat that can carry two",
+  "key_line_zh": "给我一条能载两个人的船",
+  "listening_note_zh": "贝兹、印第戈女孩（艾米·雷与艾米丽·萨利尔斯）弹吉他合唱，卡彭特加入和声；听四声部如何在末节“如晨露消散”处一起收轻。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://efolkMusic.org/songs/the-water-is-wide/",
+    "https://stackapella.com/songs/the-water-is-wide"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾印第戈女孩（Indigo Girls）、玛丽·查平·卡彭特（Mary Chapin Carpenter）合唱；贝兹与印第戈女孩弹吉他。",
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "传统英格兰/苏格兰民歌，现代文本由塞西尔·夏普（1859–1924）采集拼合，1906年刊于《萨默塞特民歌集》第三集，部分诗句见于1724年苏格兰歌集；中美口径均已进入公有领域（A类），译文据传统文本自译。现代编曲与录音权利另计。",
+    "verse_selection_note_zh": "译文依据流传最广的四节文本；夏普原刊六节，另有“草甸采花”“手指被刺”等节，各演唱版本选节与用词不一，不声称与本场演唱逐节一致。",
+    "source_url": "https://efolkMusic.org/songs/the-water-is-wide/",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "The water is wide, I can't cross o'er,",
+            "zh": "水太宽，我渡不过去，"
+          },
+          {
+            "original": "And neither have I wings to fly.",
+            "zh": "我也没有翅膀可以飞。"
+          },
+          {
+            "original": "Give me a boat that can carry two,",
+            "zh": "给我一条能载两个人的船，"
+          },
+          {
+            "original": "And both shall row, my love and I.",
+            "zh": "让我和我的爱人一起划。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "A ship there is and she sails the sea,",
+            "zh": "有一条船在海上航行，"
+          },
+          {
+            "original": "She's loaded deep as deep can be,",
+            "zh": "她装得满得不能再满，"
+          },
+          {
+            "original": "But not so deep as the love I'm in;",
+            "zh": "却不及我陷进去的爱那样深；"
+          },
+          {
+            "original": "I know not if I sink or swim.",
+            "zh": "我不知道自己会沉下去，还是能游过去。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "I leaned my back against an oak,",
+            "zh": "我把背靠在一棵橡树上，"
+          },
+          {
+            "original": "Thinking it was a trusty tree,",
+            "zh": "以为它是一棵可靠的树，"
+          },
+          {
+            "original": "But first it bent and then it broke,",
+            "zh": "它却先弯曲，然后折断，"
+          },
+          {
+            "original": "And so did my false love to me.",
+            "zh": "我那虚假的爱人对我也是如此。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "Oh, love is handsome and love is kind,",
+            "zh": "哦，爱是美丽的，爱是温柔的，"
+          },
+          {
+            "original": "Bright as a jewel when first it's new,",
+            "zh": "初次到来时像珠宝一样明亮，"
+          },
+          {
+            "original": "But love grows old and waxes cold,",
+            "zh": "但爱会变老，渐渐冷却，"
+          },
+          {
+            "original": "And fades away like morning dew.",
+            "zh": "像晨露一样消散。"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null
+},
+  "75th-birthday-celebration::Don't Think Twice, It's All Right": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Don't Think Twice, It's All Right",
+  "category": "C",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "language": "en",
+  "theme_zh": "分手之歌：别再想了，没关系——温柔的告别里藏着一句句不动声色的责备。",
+  "interpretation_zh": "这是贝兹专辑里第一次出现迪伦的歌，1963年现场版甚至早于许多听众认识迪伦本人。歌词四节，每节以“别再想了，没关系”收尾，表面宽慰，实则层层算账：你不懂、你不说话、你要我的灵魂、你浪费了我的时间。旋律开头借自传统歌，个别句子也来自保罗·克莱顿的歌，迪伦把民谣的现成材料拧成了极私人的告别。贝兹唱得比迪伦更清亮克制，责备因此更冷：她不哭诉，只是转身走进黎明。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "Don't think twice, it's all right",
+  "key_line_zh": "别再想了，没关系。",
+  "listening_note_zh": "听每节最后一句的语气变化：从安慰到讥讽再到决绝，同一句话四种温度。1995年纽约The Bottom Line现场版：贝兹与Indigo Girls三重唱：1963年她独自唱迪伦的分手歌，32年后由她提携的后辈姐妹陪她一起转身走进黎明，和声让责备变成了释然。",
+  "sources": [
+    "https://www.bobdylan.com/songs/dont-think-twice-its-all-right/",
+    "https://en.wikipedia.org/wiki/Don%27t_Think_Twice,_It%27s_All_Right",
+    "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert,_Part_2",
+    "https://en.wikipedia.org/wiki/Ring_Them_Bells_(album)"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "别再坐着纳闷为什么了，反正你到现在还不懂；公鸡破晓啼叫时，你望向窗外，我已经走了——是你让我踏上旅途。别再想了，没关系。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "别再为我点灯了，那灯光我从未真正见过，我已在路的阴暗一侧。本希望你做点什么让我改变主意，可我们反正从来没好好说过话。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "别再像从前那样呼唤我的名字，我已经听不见了。走在路上我一路想：我曾爱过一个女人，我给了她我的心，她却想要我的灵魂。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "我要走上那条漫长孤寂的路，去向不明；“再见”太郑重，就说一声珍重吧。我不是说你待我不好，只是你浪费了我宝贵的时间。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Bob Dylan 官方站）",
+    "url": "https://www.bobdylan.com/songs/dont-think-twice-its-all-right/",
+    "provider": "Bob Dylan 官方站",
+    "version": "Bob Dylan 原版歌词页",
+    "notes": "贝兹1963年现场版歌词与迪伦原版大体相同，个别词句（如首节语序、末节开头）有出入；Shazam 上贝兹版为1995年与 Indigo Girls 的现场版，故优先链接迪伦官方歌词页。"
+  },
+  "performer_zh": "琼·贝兹与嘉宾印第戈女孩（Indigo Girls）合唱，均弹吉他。"
+},
+  "75th-birthday-celebration::House Of The Rising Sun": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "House Of The Rising Sun",
+  "category": "A",
+  "songwriters": [
+    "Traditional"
+  ],
+  "language": "en",
+  "theme_zh": "叙述者警告妹妹远离新奥尔良那座毁了许多穷姑娘的“旭日之屋”，自己却仍要回去耗尽余生。",
+  "interpretation_zh": "这首歌源头不详，在美国南方口传已久；1937年Alan Lomax在肯塔基录下十六岁矿工女儿Georgia Turner的演唱，女性叙述的版本由此广为流传。贝兹1960年的演唱早于动物乐队1964年的电声版，她保留了女性视角：母亲是裁缝，心上人是酒鬼或赌徒，屋子究竟是赌场还是妓院，歌里并不明说。最刺痛的是结尾的自相矛盾——她劝妹妹避开，自己却一脚在站台、一脚在火车上，要回去戴上镣铐。警告与沉沦同在一个人身上，使它不只是道德训诫，而是成瘾与命运的自白。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "It's been the ruin of many a poor girl",
+  "key_line_zh": "它毁了许多可怜的姑娘。",
+  "listening_note_zh": "对比她劝妹妹时的清醒与结尾回去时的无力，同一嗓音两种命运。",
+  "sources": [
+    "https://www.cpdl.org/wiki/index.php?title=The_House_of_the_Rising_Sun_(Traditional)&oldid=859610",
+    "https://h2g2.com/edited_entry/A12460772",
+    "https://concord.com/news/craft-recordings-to-re-issue-joan-baezs-historic-debut-album-on-october-12th/"
+  ],
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "美国传统民歌，源头不详；1930年代的采集文本多为女性叙述，后来的著名版本有改成男性叙述者者。现代编曲与录音另有权利，此处只译传统文本。",
+    "verse_selection_note_zh": "以下按传统女性叙述文本翻译；各版本在酒鬼/赌徒、节次顺序上有差异，不声称与贝兹录音逐节完全一致。",
+    "source_url": "https://www.cpdl.org/wiki/index.php?title=The_House_of_the_Rising_Sun_(Traditional)&oldid=859610",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "There is a house in New Orleans",
+            "zh": "新奥尔良有一座房子，"
+          },
+          {
+            "original": "They call the Rising Sun.",
+            "zh": "人们叫它“旭日之屋”；"
+          },
+          {
+            "original": "It's been the ruin of many a poor girl,",
+            "zh": "它毁了许多可怜的姑娘，"
+          },
+          {
+            "original": "And me, O God, was one.",
+            "zh": "天哪，我就是其中之一。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "If I had listened what Mamma said,",
+            "zh": "要是我当初听了妈妈的话，"
+          },
+          {
+            "original": "I had been at home today.",
+            "zh": "今天我还会待在家里；"
+          },
+          {
+            "original": "But being a young and foolish poor girl,",
+            "zh": "可我年轻又愚蠢，是个可怜的姑娘，"
+          },
+          {
+            "original": "A gambler lead me astray.",
+            "zh": "被一个赌徒引上了歧路。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "My mother is a tailor;",
+            "zh": "我母亲是个裁缝，"
+          },
+          {
+            "original": "She sews those new blue jeans.",
+            "zh": "她缝制那些新蓝牛仔裤；"
+          },
+          {
+            "original": "My sweetheart, he's a drunkard,",
+            "zh": "我的心上人是个酒鬼，"
+          },
+          {
+            "original": "Lord, lives down in New Orleans.",
+            "zh": "主啊，他就住在新奥尔良。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "The only thing a drunkard needs",
+            "zh": "酒鬼唯一需要的，"
+          },
+          {
+            "original": "Is a suitcase and a trunk",
+            "zh": "是一只手提箱和一只大箱子；"
+          },
+          {
+            "original": "And the only time he's satisfied",
+            "zh": "他唯一满足的时候，"
+          },
+          {
+            "original": "Is when he's on a drunk.",
+            "zh": "是他喝醉的时候。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第五节",
+        "lines": [
+          {
+            "original": "He fills his glasses to the brim,",
+            "zh": "他把酒杯斟得满满的，"
+          },
+          {
+            "original": "He passes them around",
+            "zh": "一杯杯传给众人；"
+          },
+          {
+            "original": "And the only pleasure he gets out of life",
+            "zh": "他生活中唯一的乐趣，"
+          },
+          {
+            "original": "Is bumming from town to town.",
+            "zh": "就是从一个镇子流浪到另一个镇子。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第六节",
+        "lines": [
+          {
+            "original": "Go tell my baby sister",
+            "zh": "去告诉我的小妹妹，"
+          },
+          {
+            "original": "Never do like I have done",
+            "zh": "永远不要像我这样，"
+          },
+          {
+            "original": "To shun that house in New Orleans",
+            "zh": "要避开新奥尔良那座房子，"
+          },
+          {
+            "original": "They call the Rising Sun.",
+            "zh": "那座叫“旭日之屋”的房子。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第七节",
+        "lines": [
+          {
+            "original": "It's one foot on the platform",
+            "zh": "我一只脚踏在站台上，"
+          },
+          {
+            "original": "And the other one on the train.",
+            "zh": "另一只脚踏上了火车；"
+          },
+          {
+            "original": "I'm going back to New Orleans",
+            "zh": "我要回到新奥尔良，"
+          },
+          {
+            "original": "To wear that ball and chain.",
+            "zh": "去戴上那副镣铐。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第八节",
+        "lines": [
+          {
+            "original": "I'm going back to New Orleans,",
+            "zh": "我要回到新奥尔良，"
+          },
+          {
+            "original": "My race is almost run.",
+            "zh": "我的人生之路已近终点；"
+          },
+          {
+            "original": "I'm going back to spend my life",
+            "zh": "我要回去耗尽余生，"
+          },
+          {
+            "original": "Beneath that Rising Sun.",
+            "zh": "在那轮“旭日”之下。"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null,
+  "performer_zh": "琼·贝兹主唱、吉他；嘉宾理查德·汤普森（Richard Thompson）与大卫·布朗伯格（David Bromberg）吉他伴奏；德克·鲍威尔贝斯、加布里埃尔·哈里斯打击乐。"
+},
+  "75th-birthday-celebration::She Never Could Resist A Winding Road": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "She Never Could Resist A Winding Road",
+  "category": "C",
+  "songwriters": [
+    "Richard Thompson"
+  ],
+  "language": "en",
+  "theme_zh": "她永远抗拒不了一条蜿蜒的路：在一个地方待不久，不停留才是她的归宿；爱她的人只能爱她此刻，然后放她走。",
+  "interpretation_zh": "理查德·汤普森2015年专辑《Still》的开场曲。他说歌中人取材于他认识的某个永远不安分的人，也承认写完后发现写的也是自己：蜿蜒的路看不见拐弯处，正因如此诱人，人生亦然。叙述者是被留下的人——站在门口，望着她车停过的地方，知道自己在一百英里之后追赶。贝兹把人称翻转过来唱（“你四处寻找我”），于是她成了那个抗拒不了弯路的人：七十五岁仍在巡演的她，唱这首歌等于自画像。汤普森与她双吉他合唱，是老朋友之间的心照不宣。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "she never could resist a winding road",
+  "key_line_zh": "她永远抗拒不了一条蜿蜒的路",
+  "listening_note_zh": "贝兹与汤普森双吉他、轮唱和声；特别留意贝兹把叙述视角翻转到自己身上，以及汤普森吉他间奏如何像弯路一样盘旋。",
+  "sources": [
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html",
+    "https://americansongwriter.com/richard-thompson-seeker/",
+    "https://www.shazam.com/song/1440945338/she-never-could-resist-a-winding-road-live"
+  ],
+  "performer_zh": "琼·贝兹与嘉宾理查德·汤普森（Richard Thompson，作者本人）合唱，两人均弹吉他。",
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "岁末的寒灰里，欢乐与安慰消失；寻找她的人发现自己落后了一百英里——大路在她耳边低语，她永远抗拒不了一条蜿蜒的路，也许拐弯处就等着彩虹。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "她在任何地方都待不久，不停留才是她的归宿；爱她的人要明白：她此刻需要你，但很快就会离开。"
+    },
+    {
+      "label_zh": "第三段",
+      "meaning_zh": "这不是她不在乎你，你说爱她她也不怀疑；但当召唤响起，她能学会没有你也活下去。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "爱她此刻，然后放她自由，不要束缚她；她想看的东西太多——整个世界，仅此而已。副歌再现，弯路仍在前方。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Shazam，本场现场版）",
+    "url": "https://www.shazam.com/song/1440945338/she-never-could-resist-a-winding-road-live",
+    "provider": "Shazam (Apple)",
+    "version": "Joan Baez & Richard Thompson (Live)",
+    "notes": "已核实页面为本场现场版并载完整英文歌词；注意贝兹演唱时人称与汤普森原版有翻转。"
+  }
+},
+  "75th-birthday-celebration::Before The Deluge": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Before The Deluge",
+  "category": "C",
+  "songwriters": [
+    "Jackson Browne"
+  ],
+  "language": "en",
+  "theme_zh": "洪水来临之前：一代理想主义者曾想回到自然，最终却在疲惫与妥协中被洪水卷走。",
+  "interpretation_zh": "杰克逊·布朗1974年专辑《Late for the Sky》的收尾曲，写于水门事件与环保运动兴起之时；布朗说灵感来自作家保罗·埃利希。歌里的一代人怀着天真收集工具、想重返自然，却在青春的翅膀破损后，用爱明亮脆弱的光换来浮华的胭脂。贝兹四年前唱过布朗的《Fountain of Sorrow》，这次在马斯尔肖尔斯乐队的伴奏下唱得更开阔；两人后来多次同台合唱此歌。副歌的祈愿——让音乐振奋精神、让房屋护住孩子——是全碟最接近她公共身份的一刻。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "let the music keep our spirits high",
+  "key_line_zh": "让音乐使我们的精神高昂。",
+  "listening_note_zh": "听副歌两次出现时编曲的推进，末段的幸存者意象让祈愿带上末世感。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Honest_Lullaby",
+    "https://www.shazam.com/en-us/song/192660961/before-the-deluge",
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节·梦想者与傻瓜",
+      "meaning_zh": "有些人是梦想者，有些人是傻瓜，他们以天真者的精力计划未来、收集重返自然所需的工具。沙粒在指缝流走，他们伸手去够金环，在动荡的岁月里彼此的心成为避难所。"
+    },
+    {
+      "label_zh": "第二节·疲惫的翅膀",
+      "meaning_zh": "有些人尝过欢愉，有些人尝过痛苦，他们乘着青春勇敢疯狂的翅膀在雨中飞翔，羽毛渐渐破损。最终他们用疲惫的翅膀换来生活带来的认命，用爱的光芒换来浮华，转瞬被洪水卷走。"
+    },
+    {
+      "label_zh": "副歌·祈愿",
+      "meaning_zh": "她祈愿音乐使精神高昂、房屋护住孩子干燥，造物终将揭示秘密——当我们内心失落的光抵达天空。洪水之后，歌声成了方舟。"
+    },
+    {
+      "label_zh": "后段·愤怒与幸存",
+      "meaning_zh": "有些人因大地被滥用而愤怒，奋力保护她，却被她最后时刻的狂怒震慑。沙漏流尽、黎明赤裸时只剩少数人幸存，他们相信自己注定要在洪水之后活下去。副歌再次响起。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，Joan Baez 版）",
+    "url": "https://www.shazam.com/en-us/song/192660961/before-the-deluge",
+    "provider": "Shazam",
+    "version": "Joan Baez 版",
+    "language": "en",
+    "notes": "已打开验证，页面标题、演唱者与歌词对应无误。"
+  },
+  "performer_zh": "琼·贝兹与嘉宾杰克逊·布朗（Jackson Browne，作者本人）合唱；布朗兼弹钢琴，德克·鲍威尔小提琴、加布里埃尔·哈里斯打击乐伴奏。"
+},
+  "75th-birthday-celebration::Diamonds & Rust": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Diamonds & Rust",
+  "category": "C",
+  "songwriters": [
+    "Joan Baez"
+  ],
+  "language": "en",
+  "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
+  "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "we both know what memories can bring",
+  "key_line_zh": "我们都知道，回忆会带来什么",
+  "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。1995年The Bottom Line现场版为贝兹与Mary Chapin Carpenter二重唱：卡彭特的女低音沉稳托底，贝兹的高音在上方盘旋，二十年前的旧情故事被两代女歌手共同讲述。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
+    "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
+    "https://www.allmusic.com/album/diamonds-rust-mw0000653371",
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://en.wikipedia.org/wiki/Ring_Them_Bells_(album)"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "满月之夜，旧情人忽然打来电话。她半开玩笑地把他的声音比作又回来纠缠的幽灵；相隔仿佛光年，她握着听筒，明知回忆一打开，自己就会再次坠落。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "她想起他蓝得像知更鸟蛋的眼睛，也想起他曾取笑她的诗写得差。十年前互赠的小礼物浮上心头，她由此点题：回忆带来的既有钻石般的珍贵，也有铁锈般的腐蚀。"
+    },
+    {
+      "label_zh": "第三段",
+      "meaning_zh": "回望他初登场时，她形容他一出现便像传奇：不修边幅的奇才、漂泊的流浪者。他曾在她怀里停留，她像圣母或贝壳中的少女一样护着他，可那停留终究只是暂时的迷失。"
+    },
+    {
+      "label_zh": "桥段",
+      "meaning_zh": "画面转到华盛顿广场旁简陋旅馆的窗前：落叶、发间的雪、两人呼出的白气交融。她说就自己而言，那一刻幸福得仿佛死在那里也无憾，这是全歌最柔软也最刺痛的定格。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "回到电话里，她反问：你说自己并不怀旧，那请换个词吧——你最擅长用词，也最擅长含糊。她承认自己深爱过，并说若这就是钻石与铁锈，她早已为此付过代价。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Shazam）",
+    "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
+    "provider": "Shazam (Apple)",
+    "version": "Joan Baez",
+    "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+  },
+  "performer_zh": "琼·贝兹与嘉宾朱迪·柯林斯（Judy Collins）合唱；贝兹弹吉他，德克·鲍威尔钢琴伴奏。"
+},
+  "75th-birthday-celebration::Gracias A La Vida": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "Gracias A La Vida",
+  "category": "B",
+  "songwriters": [
+    "Violeta Parra"
+  ],
+  "language": "es",
+  "theme_zh": "逐一感谢生活赐予的眼睛、耳朵、语言、双脚、心与笑泪，最后把自己的歌汇入众人的歌。",
+  "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "Gracias a la vida que me ha dado tanto",
+  "key_line_zh": "感谢生活，它给了我这么多。",
+  "listening_note_zh": "听每节开头同一句感恩如何层层推进，到结尾由“我”扩大为“我们所有人”。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
+    "https://faroutmagazine.co.uk/joan-baez-theme-song/",
+    "https://www.letras.com/baez-joan/362016/"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节·眼睛",
+      "meaning_zh": "她感谢生活给了她一双眼睛：睁开时能分辨黑与白，望见高空的星辰，也能在人群中找到所爱之人。观看既是认识世界，也是认出爱人的能力。"
+    },
+    {
+      "label_zh": "第二节·耳朵",
+      "meaning_zh": "她感谢听觉能收纳广阔的声音，从夜里的虫鸣、鸟叫到锤子、涡轮、犬吠与暴雨，最后落到爱人温柔的嗓音。世界先以嘈杂进入，再被亲密的声音安放。"
+    },
+    {
+      "label_zh": "第三节·语言",
+      "meaning_zh": "声音与字母让她能思考、能宣告，能说出母亲、朋友、兄弟这些关系之名；语言像光，照亮她所爱之人灵魂要走的路。意象虽简单，情绪却被推进了一层，值得对照原文慢慢读。"
+    },
+    {
+      "label_zh": "第四节·双脚",
+      "meaning_zh": "她感谢疲惫的双脚带她走过城市、水洼、海滩、荒漠、山岭与平原，也走进爱人的房子、街道和院子。人生阅历被写成脚步的累积。贝兹的演唱在这里放慢，让这一层意思沉下来。"
+    },
+    {
+      "label_zh": "第五节·心",
+      "meaning_zh": "心脏在胸中震动，是因为她看见人类智慧的成果，看见善与恶相距多远，也看见爱人清澈眼睛的深处。感受与判断在这里合而为一。短短几句，把全歌的情绪又往深处推了一步。"
+    },
+    {
+      "label_zh": "第六节·笑与泪",
+      "meaning_zh": "生活给了她笑，也给了她哭，使她能分辨幸福与破碎；两者是构成她歌声的两种材料，而她的歌最终与听众、与所有人的歌成为同一首。这一段与前后段落呼应，合起来才是完整的画面。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整西班牙语歌词（Letras.com，Joan Baez 版）",
+    "url": "https://www.letras.com/baez-joan/362016/",
+    "provider": "Letras.com",
+    "version": "Joan Baez 版",
+    "language": "es",
+    "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+  },
+  "performer_zh": "琼·贝兹与嘉宾纳诺·斯特恩（Nano Stern）合唱；斯特恩兼吉他与钢琴，德克·鲍威尔贝斯、加布里埃尔·哈里斯打击乐伴奏。"
+},
+  "75th-birthday-celebration::The Boxer": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "The Boxer",
+  "category": "C",
+  "songwriters": [
+    "Paul Simon"
+  ],
+  "language": "en",
+  "theme_zh": "离乡青年在纽约的贫困、孤独与羞辱中挣扎，最后化作擂台上不肯倒下的拳手。",
+  "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "but the fighter still remains",
+  "key_line_zh": "但那个拳手依然站着。",
+  "listening_note_zh": "注意贝兹如何处理无词的哼唱段落：它不是装饰，而是叙述者说不下去时剩下的呼吸。",
+  "sources": [
+    "https://www.shazam.com/song/1440945462/the-boxer-live",
+    "https://mediakits.concord.com/p/75th-birthday-celebration-/liner-notes.html"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "贫穷的男孩说自己的故事很少有人讲述：他把抵抗的力气耗在空洞的承诺上，渐渐明白人只听自己想听的，其余一概不理。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他少年时离家，在陌生人中间、寂静的车站里战战兢兢，躲向只有穷人才知道的破败街区。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "他只求一份工人的工钱，却得不到工作，只在第七大道得到廉价的招徕；他承认，孤独到极处时，自己也在那里寻求过慰藉。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "冬天里他收拾冬衣，渴望回家，逃离纽约寒冬对他的消耗。“回家”在这里既是地名，也是对安稳生活的想象。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "空地上站着一位以打拳为生的拳手，身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整歌词外链（Shazam）",
+    "url": "https://www.shazam.com/song/1440945462/the-boxer-live",
+    "provider": "Shazam",
+    "version": "Joan Baez 与 Paul Simon 现场合唱版（非1980年独唱版）",
+    "language": "en",
+    "notes": "歌词文本与本专辑版相同歌曲；演唱版本不同，已如实标注。"
+  },
+  "performer_zh": "琼·贝兹与嘉宾保罗·西蒙（Paul Simon，作者本人）合唱；西蒙弹吉他，理查德·汤普森亦弹吉他伴奏。"
+},
+  "75th-birthday-celebration::The Night They Drove Old Dixie Down": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "title": "The Night They Drove Old Dixie Down",
+  "category": "C",
+  "songwriters": [
+    "Robbie Robertson"
+  ],
+  "language": "en",
+  "theme_zh": "内战末期一个南方穷白人铁路工人的自述：饥饿、弟弟战死与故土陷落，副歌却像节日合唱。",
+  "interpretation_zh": "罗比·罗伯逊为乐队The Band写的这首歌1969年发表，利文·赫尔姆主唱；贝兹1971年的翻唱成为她最大的单曲成功，美国流行榜第3位、英国第6位。她当年是听唱片学歌、没看过印刷歌词，唱错了几处：把斯通曼骑兵听成“许多骑兵”，把罗伯特·E·李唱得像一艘船，后来演出时改回原词。歌中主人公维吉尔·凯恩是虚构的丹维尔铁路工人，弟弟十八岁死于北方士兵之手。贝兹明亮的大合唱让挽歌带上庆典感，这正是它走红也惹争议的原因。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "the night they drove old Dixie down",
+  "key_line_zh": "他们攻陷旧南方迪克西的那一夜。",
+  "listening_note_zh": "听副歌里她从录音室里召集的大合唱如何涌起，与主歌的个人叙述形成人群与个体的对照。",
+  "sources": [
+    "https://americansongwriter.com/remembering-when-joan-baez-messed-up-the-lyrics-to-a-classic-by-the-band-and-walked-away-with-her-biggest-hit-in-1971/",
+    "https://theband.hiof.no/albums/blessed_are.html",
+    "https://en.wikipedia.org/wiki/Blessed_Are..."
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "维吉尔·凯恩在丹维尔铁路工作，直到北方骑兵来拆毁铁轨。1865年冬天他们饥饿濒死，里士满陷落的那一刻他记得清清楚楚。战争先以生计被毁的方式到来。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "“他们攻陷迪克西的那一夜”钟声响起、人群歌唱，只剩下无词的哼唱。败亡被唱成一场众人参与的仪式，欢腾与哀伤难以分辨，哼唱代替了说不出口的话。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "回到田纳西的妻子身边，她喊他来看罗伯特·E·李经过。他不介意劈柴、不在乎钱作废，只说人们可以拿走所需，却不该夺走最好的东西。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "他像父亲一样靠劳动生活，弟弟却在十八岁时以叛军身份战死。他对着脚下的泥土发誓：一个凯恩倒下后，再也扶不起来。家族的伤口就此定型。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Apple Music，Joan Baez 版）",
+    "url": "https://music.apple.com/us/album/the-night-they-drove-old-dixie-down/711619430?i=711619575&uo=4",
+    "provider": "Apple Music",
+    "version": "Joan Baez 版",
+    "language": "en",
+    "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+  },
+  "performer_zh": "琼·贝兹主唱；格蕾丝·斯坦伯格（Grace Stumberg）演唱、吉他，德克·鲍威尔钢琴、加布里埃尔·哈里斯打击乐伴奏（无明星嘉宾）。"
+},
+  "75th-birthday-celebration::Forever Young": {
+  "album": "75th Birthday Celebration",
+  "album_year": 2016,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "迪伦在1970年代初写下这首歌，想着自己的一个儿子，又不想写得太感伤；1974年的《Planet Waves》里收了快慢两个版本。它几乎没有叙事，全是祝福的排比：愿你为他人做事，也让他人为你做事；愿你搭一架通往星星的梯子，一级一级爬上去；愿你在风向转变时有坚固的根基。所谓“永远年轻”不是不老，而是心里始终有喜悦、口中始终有歌。贝兹唱它时，祝福的对象从迪伦的孩子扩大到台下所有人，也包括她自己那一代正在步入中年的听众。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "key_line_original": "May you stay forever young",
+  "key_line_zh": "愿你永远年轻",
+  "language": "en",
+  "listening_note_zh": "这首歌在专辑下半部，由电声乐队伴奏，与上半部的独唱形成对照；1975年巡演时它还是新歌（迪伦1974年才发表）。贝兹的版本比迪伦的慢版更明亮，副歌的重复像全场一起许愿。留意她与乐队在每段结尾的呼应。",
+  "lyrics_link": {
+    "label": "Bob Dylan 原唱版完整英文歌词（外部链接）",
+    "notes": "迪伦官网歌词页，标注版权为1973年 Ram's Horn Music；贝兹现场版歌词与此一致。",
+    "provider": "Bob Dylan 官方网站",
+    "url": "https://www.bobdylan.com/songs/forever-young/",
+    "version": "Bob Dylan 原唱版（词曲作者版）"
+  },
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://www.bobdylan.com/songs/forever-young/",
+    "https://faroutmagazine.co.uk/genius-bob-dylan-wrote-for-children/"
+  ],
+  "theme_zh": "父亲写给孩子的祝福：愿你正直、勇敢、心里常有歌，愿你永远年轻。",
+  "title": "Forever Young",
+  "verse_sections": [
+    {
+      "label_zh": "第一段：祝福与梯子",
+      "meaning_zh": "愿上帝永远祝福你、守护你，愿你的愿望都实现；愿你常为他人做事，也让他人为你做事；愿你搭一架通往星星的梯子，一级一级爬上去。"
+    },
+    {
+      "label_zh": "副歌：永远年轻",
+      "meaning_zh": "每段祝福最后都归结为同一句愿望：愿你永远年轻。这句重复三遍，像祈祷的叠句。"
+    },
+    {
+      "label_zh": "第二段：正直与勇敢",
+      "meaning_zh": "愿你长大后正直而真诚，永远知道真相，看见环绕你的光；愿你永远勇敢，站得笔直而坚强。"
+    },
+    {
+      "label_zh": "第三段：双手与根基",
+      "meaning_zh": "愿你的双手永远忙碌，双脚永远轻快；当变革之风转向时，愿你有坚固的根基，不被吹倒。"
+    },
+    {
+      "label_zh": "结尾：心中有歌",
+      "meaning_zh": "愿你的心永远喜悦，愿你的歌永远被唱下去——然后再次回到那句祝福：愿你永远年轻。"
+    }
+  ],
+  "performer_zh": "琼·贝兹独唱、吉他收尾（无嘉宾）。"
+},
+  "live-at-woodstock::Oh Happy Day": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "D",
+  "full_translation": null,
+  "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以本站只作大意并外链歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "Oh happy day, when Jesus washed my sins away",
+  "key_line_zh": "哦，快乐的日子，耶稣洗去了我的罪",
+  "language": "en",
+  "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+  "lyrics_link": {
+    "label": "在 Apple Music 查看歌词（The Edwin Hawkins Singers）",
+    "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故外链其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
+    "provider": "Apple Music",
+    "url": "https://music.apple.com/gb/song/oh-happy-day/1492500492",
+    "version": "The Edwin Hawkins Singers 现代福音版（1969年热门录音）"
+  },
+  "songwriters": [
+    "Edwin Hawkins",
+    "Philip Doddridge"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://www.classical-music.com/articles/o-happy-day-lyrics",
+    "https://music.apple.com/gb/song/oh-happy-day/1492500492"
+  ],
+  "theme_zh": "福音歌：罪被洗净的快乐日子",
+  "title": "Oh Happy Day",
+  "verse_sections": [
+    {
+      "label_zh": "主歌：快乐的日子",
+      "meaning_zh": "反复高唱“哦，快乐的日子”，庆祝耶稣洗去歌者罪孽的那一刻；呼应式的重复本身就是福音歌的喜乐表达。"
+    },
+    {
+      "label_zh": "桥段：学会警醒与祷告",
+      "meaning_zh": "他教导歌者如何警醒、奋斗与祷告，并从此每日喜乐地生活——信仰不只是一次性的感动，而是日常的功课。"
+    },
+    {
+      "label_zh": "呼应段：罪被洗净",
+      "meaning_zh": "领唱与应答交替确认同一件事：耶稣洗去了歌者的罪。这段反复是全曲的情感核心，也是现场听众最容易跟唱的部分。"
+    },
+    {
+      "label_zh": "主歌重现与收束",
+      "meaning_zh": "“快乐的日子”一再回环、层层推高，在现场合唱般的氛围中结束；整首歌靠重复与律动而非叙事打动人。"
+    }
+  ]
+},
+  "live-at-woodstock::The Last Thing On My Mind": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "这是汤姆·帕克斯顿1964年首录于《Ramblin' Boy》的代表作，后来被无数歌手翻唱。歌里的人眼看爱人要走，才明白自己疏于照料这段感情：杂草在花园里悄悄长高，歌声在胸口还没出生就死去。他没有指责对方，只一遍遍问“你真的要不告而别吗”，并承认自己本可以爱得更好、从未想过要刻薄待人——那恰恰是他最没想到的事。放在这张关于分离的原声专辑里，它与哈里斯入狱的背景轻轻共振：有些告别不是出于不爱，而是来得太突然，让人来不及好好说再见。琼的演唱克制而清澈，把悔意唱得像一声叹息。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "that was the last thing on my mind",
+  "key_line_zh": "那是我最没想到的事",
+  "language": "English",
+  "listening_note_zh": "留意副歌每次回来时语气的变化：从挽留、认错到近乎自言自语，像一个人站在门口，话越说越轻。",
+  "lyrics_link": {
+    "label": "查看完整英文歌词（Joan Baez演唱版）",
+    "language": "English",
+    "notes": "已核实该页为本歌完整歌词；同站Woodstock版页面标注歌词由LyricFind授权提供、词曲为Tom Paxton。未检得Shazam/Apple Music的琼·贝兹版歌词页。",
+    "provider": "SonicHits",
+    "url": "https://sonichits.com/video/Joan_Baez/Last_Thing_On_My_MInd",
+    "version": "Joan Baez演唱版（非本专辑现场版次标注）"
+  },
+  "songwriters": [
+    "Tom Paxton"
+  ],
+  "sources": [
+    "http://en.wikipedia.org/wiki/Carry_It_On",
+    "https://classicsongoftheday.com/the-last-thing-on-my-mind-tom-paxton/",
+    "https://americansongwriter.com/the-last-thing-on-my-mind-tom-paxton-behind-the-song/",
+    "https://sonichits.com/video/Joan_Baez/Last_Thing_On_My_MInd"
+  ],
+  "theme_zh": "离别在即的悔意：我本可以爱得更好",
+  "title": "The Last Thing On My Mind",
+  "uncertainty_zh": "词曲作者汤姆·帕克斯顿1964年首录此歌，作品仍在保护期内，列为C类。外链为琼·贝兹演唱版歌词页，未标注是否为《Carry It On》同一次现场录音，段落顺序以该页为准。",
+  "verse_sections": [
+    {
+      "label_zh": "第一段",
+      "meaning_zh": "唱者说这是一堂学得太晚的课，感情脆弱得像沙子；转瞬之间，自己的心仿佛被握在对方手里，任其去留。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "他问对方是否要不告而别、是否连一点痕迹都不留下；他承认自己本可以爱得更好，也从未想过要刻薄——伤害对方，是他最没想到的事。"
+    },
+    {
+      "label_zh": "第二段",
+      "meaning_zh": "他知道对方有充分的理由离开：被忽视的感情像杂草一样在暗处生长。他只能低声请求：请不要走。"
+    },
+    {
+      "label_zh": "第三段",
+      "meaning_zh": "清晨独自躺在床上，没有了对方，连心里刚要诞生的歌也随之死去；孤单让悔意变得具体而日常。"
+    },
+    {
+      "label_zh": "副歌再现与收尾",
+      "meaning_zh": "副歌反复出现，最后一句被轻轻重复，像挽留无果后只剩下对自己说的话。"
+    }
+  ]
+},
+  "live-at-woodstock::I Shall Be Released": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "I Shall Be Released",
+  "category": "C",
+  "songwriters": [
+    "Bob Dylan"
+  ],
+  "language": "en",
+  "theme_zh": "囚徒望见自西向东的光，相信“就在这一两天，我将被释放”——专辑标题即取自此歌副歌。",
+  "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "any day now, I shall be released",
+  "key_line_zh": "就在这一两天，我将被释放。",
+  "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
+    "https://www.bobdylan.com/songs/i-shall-be-released/",
+    "https://bestclassicbands.com/joan-baez-any-day-now-review-dylan-1-31-22/"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节与副歌",
+      "meaning_zh": "人们说一切都能被替代，却不是所有距离都近；叙述者记得每一个把他送到这里的人的脸。他看见自己的光自西向东照来，相信就在这一两天，他将被释放。"
+    },
+    {
+      "label_zh": "第二节与副歌",
+      "meaning_zh": "人们说人人需要保护、人人终将跌倒；他却发誓看见自己的倒影，在高墙之上的某处。副歌再起，释放的盼望越过墙头，照向墙外。"
+    },
+    {
+      "label_zh": "第三节与副歌",
+      "meaning_zh": "孤独人群中站在他身旁的人发誓自己无辜，整天高喊自己被陷害。叙述者不评判，只再次望见那道光，把个人的冤屈汇入共同的等待。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "迪伦官方歌词页（作者版）",
+    "url": "https://www.bobdylan.com/songs/i-shall-be-released/",
+    "provider": "bobdylan.com",
+    "version": "Bob Dylan official song page",
+    "language": "en",
+    "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+  }
+},
+  "live-at-woodstock::He's Fine, And We're Fine, Too": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "这不是一首歌，而是专辑第4轨、长约3分钟的现场讲述，夹在《I Shall Be Released》与《Joe Hill》之间。贝兹先安慰观众：狱中的哈里斯很好，她和腹中孩子也很好；随后以近乎幽默的口吻转述联邦法警上门带走哈里斯的情形。哈里斯是拒服兵役运动组织“抵抗”（The Resistance）的创办人之一，1969年7月16日被带往联邦监狱，判刑三年（实际服刑约15至20个月后假释）。据现场记述，她还提到哈里斯入狱不久便参与组织狱中绝食抗议。这段口白把私人牵挂变成了公开的政治陈述，也为紧接着献给哈里斯的工运歌曲《Joe Hill》作了铺垫：一个是历史上的工运烈士，一个是当下狱中的丈夫，两条线在此交汇。",
+  "key_line_original": "He's fine, and we're fine too",
+  "key_line_zh": "他很好，我们也很好",
+  "language": "en",
+  "listening_note_zh": "注意她语气的克制与幽默：越是轻描淡写，越能听出强撑的镇定；观众的笑声与掌声也是这段录音的一部分。本站只作内容概述，不转录口白全文。",
+  "lyrics_link": null,
+  "performer_zh": "琼·贝兹（口白）",
+  "songwriters": [
+    "Joan Baez (spoken)"
+  ],
+  "sources": [
+    "https://concord.com/concord-albums/live-at-woodstock-2/",
+    "https://www.udiscovermusic.com/news/woodstock-joan-baez-available-first-time/",
+    "https://library.stanford.edu/news/david-v-harris-papers-are-now-available-researchers",
+    "https://en.wikipedia.org/wiki/List_of_performances_and_events_at_Woodstock_Festival"
+  ],
+  "theme_zh": "现场口白：向观众报平安，并讲述丈夫大卫·哈里斯被带走服刑的经过",
+  "title": "He's Fine, And We're Fine, Too",
+  "uncertainty_zh": "口白细节（法警带走经过、狱中绝食）主要依据厂牌文案与现场记述类二手来源概述，未逐字核对录音转录；哈里斯刑期说法不一：判刑三年，实际服刑月数各来源记为15至20个月不等。",
+  "verse_sections": [
+    {
+      "label_zh": "报平安",
+      "meaning_zh": "贝兹先告诉观众，狱中的哈里斯安好，她自己也安好——标题即取自这句安慰。怀孕六个月的她站在雨夜的舞台上，这句平静的报平安本身就是一种姿态：不诉苦，也不退让。"
+    },
+    {
+      "label_zh": "讲述被带走",
+      "meaning_zh": "她转述约一个月前联邦法警来到家中、把哈里斯带走服刑的经过，语气带着调侃，把国家机器的严厉场面讲成一则近乎荒诞的小故事，观众不时发笑。"
+    },
+    {
+      "label_zh": "狱中抗争与转场",
+      "meaning_zh": "据现场记述，她提到哈里斯在狱中仍不消停，参与组织囚犯绝食抗议。讲述至此自然过渡到下一首《Joe Hill》——献给狱中丈夫的工运之歌。"
+    }
+  ]
+},
+  "live-at-woodstock::Joe Hill": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "Joe Hill",
+  "category": "C",
+  "songwriters": [
+    "Alfred Hayes",
+    "Earl Robinson"
+  ],
+  "language": "en",
+  "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
+  "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "I never died, says he",
+  "key_line_zh": "他说：我从未死去。",
+  "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
+    "https://www.songofamerica.net/song/joe-hill",
+    "http://www.historylink.org/File/2029"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "叙述者梦见乔·希尔活生生站在面前，惊讶地说你已死了十年；乔·希尔回答：我从未死去。梦境与现实的界线被一句话打破。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他提起盐湖城的审判：他们以谋杀罪陷害你。乔·希尔平静地否认死亡，仿佛判决从未真正生效。法庭的判决被梦境推翻。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "叙述者说铜矿老板们枪杀了你；他回答，杀死一个人需要的远不止枪炮。肉体可以被消灭，信念不能。这句话是全歌的信条。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "他站在那里微笑着说，他们忘记杀死的东西，后来继续组织工人。他的死反而成了运动的种子。组织工作成为他的复活。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "从圣地亚哥到缅因，每座矿山与工厂里，只要工人在罢工与组织，就能找到乔·希尔；梦境首尾呼应，他仍活着。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，Joan Baez 版）",
+    "url": "https://www.shazam.com/song/1425153663/joe-hill",
+    "provider": "Shazam",
+    "version": "Joan Baez 版",
+    "language": "en",
+    "notes": ""
+  }
+},
+  "live-at-woodstock::We Three Together Constitute The Struggle Mountain Resistance Band": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "专辑第6轨、长约2分11秒的口白，位于《Joe Hill》之后、《Sweet Sir Galahad》之前。贝兹介绍加入演出的两位伙伴——吉他手理查德·费斯廷格与吉他兼演唱的杰弗里·舒特勒夫，两人都是哈里斯“抵抗”运动的成员；她戏称三人合起来就是“斗争山抵抗乐队”（Struggle Mountain Resistance Band）。这个名字源自加利福尼亚一处拒服兵役者聚居的公社，贝兹与哈里斯曾住在那里。玩笑里藏着严肃的自我定位：这不只是一支临时伴奏乐队，而是抵抗运动本身走上了伍德斯托克的舞台。此后数首歌，包括《Drug Store Truck Drivin' Man》与《One Day at a Time》，都是三人合作的段落。",
+  "key_line_original": "We three together constitute the Struggle Mountain Resistance Band",
+  "key_line_zh": "我们三个人合起来，就是斗争山抵抗乐队",
+  "language": "en",
+  "listening_note_zh": "听她一本正经念出这个长得滑稽的乐队名时观众的反应；这段介绍之后，演出的声场从独唱变为三人合奏，气氛明显热闹起来。本站只作内容概述，不转录口白全文。",
+  "lyrics_link": null,
+  "performer_zh": "琼·贝兹（口白）",
+  "songwriters": [
+    "Joan Baez (spoken)"
+  ],
+  "sources": [
+    "https://concord.com/concord-albums/live-at-woodstock-2/",
+    "https://www.udiscovermusic.com/news/woodstock-joan-baez-available-first-time/",
+    "https://music.apple.com/bb/album/live-at-woodstock/1474127589"
+  ],
+  "theme_zh": "现场口白：介绍同台伙伴，戏称三人组成“斗争山抵抗乐队”",
+  "title": "We Three Together Constitute The Struggle Mountain Resistance Band",
+  "uncertainty_zh": "乐队名来源（加州拒服兵役公社）依据厂牌文案；口白其余细节未逐字核对录音转录，仅按标题与二手记述概述。",
+  "verse_sections": [
+    {
+      "label_zh": "介绍伙伴",
+      "meaning_zh": "贝兹向观众介绍同台的费斯廷格与舒特勒夫——两人并非职业伴奏乐手，而是哈里斯拒服兵役运动中的同道。"
+    },
+    {
+      "label_zh": "乐队命名",
+      "meaning_zh": "她宣布三人合起来构成“斗争山抵抗乐队”，名字取自她与哈里斯在加州住过的拒服兵役者公社；戏谑的命名把政治身份直接写进了乐队招牌。"
+    },
+    {
+      "label_zh": "转入合奏段落",
+      "meaning_zh": "介绍完毕，演出进入三人合作的曲目段落，从她自己的《Sweet Sir Galahad》一路唱到乡村与灵魂乐翻唱。"
+    }
+  ]
+},
+  "live-at-woodstock::Sweet Sir Galahad": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "Sweet Sir Galahad",
+  "category": "C",
+  "songwriters": [
+    "Joan Baez"
+  ],
+  "language": "en",
+  "theme_zh": "贝兹写给妹妹米米·法里尼亚的歌：丧夫之后，新的爱人如骑士般出现，悲伤未消，黎明已至。",
+  "interpretation_zh": "这是贝兹最早广为人知的自创曲之一，1969年已在伍德斯托克演唱。米米的第一任丈夫、作家理查德·法里尼亚1966年死于摩托车事故；后来音乐制作人米兰·梅尔文追求她，夜里从窗户进入她的房间，两人1968年在 Big Sur 民谣节结婚。贝兹把这段真实求爱写成中世纪骑士故事，却始终把目光放在妹妹身上：她白天强颜欢笑、夜里哭泣，担心自己生得太晚、什么都做不好。骑士并不拯救谁，只是陪伴；副歌向“他们日子的黎明”举杯，祝福的是她重新开始的权利。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "here's to the dawn of their days",
+  "key_line_zh": "为他们日子的黎明干杯。",
+  "listening_note_zh": "听贝兹指弹吉他如何像流水一样托着叙事，以及副歌的哼唱如何把祝福唱得轻而不煽情。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sweet_Sir_Galahad",
+    "https://faroutmagazine.co.uk/joan-baez-wedding-gift-sister/",
+    "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "月夜里，“加拉哈德”从窗户进来，握住她的手，说她工作得太辛苦了。自从亡夫离世，她白天与人说笑，到了晚上却总忍不住哭泣，强撑与悲伤并存。"
+    },
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "叙述者为两人的新日子举杯，祝愿黎明到来。祝福出现得很早，像姐姐先一步替妹妹相信：生活还可以重新开始。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "她靠在他膝边放下笑容，诉说三年的悲伤与自我怀疑：怕命运迟到，怕自己生得太晚，怕做什么都会失败。他的回应不是劝慰，而是倾听。"
+    },
+    {
+      "label_zh": "第三节与结尾",
+      "meaning_zh": "八个月后叙述者再见到她，他的手臂环着她，泪痕被笑意抚平，笑容终于能停留。两人如新婚伴侣走向新生活，副歌的黎明至此落到实处。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+    "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+    "provider": "Apple Music",
+    "version": "Joan Baez 专辑版",
+    "language": "en",
+    "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+  }
+},
+  "live-at-woodstock::Hickory Wind": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "Hickory Wind",
+  "category": "C",
+  "songwriters": [
+    "Gram Parsons",
+    "Bob Buchanan"
+  ],
+  "language": "en",
+  "theme_zh": "远离故乡的人在异乡城市里，靠想象山核桃风吹过南卡罗来纳松林来慰藉乡愁。",
+  "interpretation_zh": "Gram Parsons与Bob Buchanan 1968年初在从佛罗里达开往洛杉矶的火车上写成此曲，同年由飞鸟乐队收入《Sweetheart of the Rodeo》，成为Parsons的标志作；贝兹次年翻唱，是极早的致敬。歌里南卡罗来纳的高松、童年攀爬的橡树，与远方城市的陌生感对照：年少时什么都有，富贵享乐却填不满，唯有想象山核桃风吹来、唤他回家，才稍感好受。在这张写给即将入狱丈夫的专辑里，“风唤我回家”听来格外切肤。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "callin' me home, hickory wind",
+  "key_line_zh": "山核桃风啊，唤我回家",
+  "listening_note_zh": "听踏板钢吉他如何模拟风声，贝兹的长音像风穿过松林。",
+  "sources": [
+    "https://www.gramparsons.com/index.php?page=lyrics",
+    "https://en.wikipedia.org/wiki/Hickory_Wind",
+    "https://en.wikipedia.org/wiki/David%27s_Album"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "南卡罗来纳有许多高大的松树，他记得童年攀爬过的橡树；如今孤单时，他总假装感受到山核桃风吹过，靠想象把故乡带到身边。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他年少时几乎拥有一切，富贵与享乐应有尽有，却仍不满足；每当山核桃风开始吹、唤他回家，他才觉得好受一些，物质填不满乡愁。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "在遥远的城市里以艰难方式明白麻烦是真的，异乡感无处不在；但山核桃风一吹、唤他回家，他便得到慰藉，风成了与故乡的纽带。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整英文歌词（Gram Parsons官方网站）",
+    "url": "https://www.gramparsons.com/index.php?page=lyrics",
+    "provider": "Gram Parsons official site",
+    "version": "Gram Parsons (songwriter)",
+    "language": "en",
+    "notes": "已核：Gram Parsons官方网站歌词页含Hickory Wind全文；为词曲作者版，贝兹版段落大体相同，须标注版本。"
+  }
+},
+  "live-at-woodstock::Drug Store Truck Drivin' Man": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "这首歌由飞鸟乐队（The Byrds）的罗杰·麦圭恩与格拉姆·帕森斯合写，1968年在伦敦写成，1969年收入飞鸟专辑《Dr. Byrds & Mr. Hyde》。它回击的是纳什维尔深夜乡村电台主持人拉尔夫·埃默里——注意，埃默里是歌中被讽刺的对象，不是作者。1968年飞鸟乐队带着乡村摇滚专辑《Sweetheart of the Rodeo》去纳什维尔，遭到乡村乐坛的冷遇与嘲弄，埃默里拒绝播放他们的歌；两人于是写了这首“公开信”式的讽刺歌，标题里的“药房卡车司机”俚语指装腔作势的假牛仔。歌词把DJ描绘成住在山丘豪宅里、播着自己并不认同的乡村唱片、讨厌年轻人、还夸耀战功勋章的守旧人物，副歌更用极重的指控把偏见推到台前。伍德斯托克现场由舒特勒夫与贝兹合唱；据现场记述，舒特勒夫开唱前还向观众致意抵抗运动，并把歌戏献给时任加州州长罗纳德·里根，结尾一句“这首是给你的，拉尔夫”则点名了真正的靶子。",
+  "key_line_original": "He sure does think different from the records he plays",
+  "key_line_zh": "他心里的想法，和他播的唱片可完全不是一回事",
+  "language": "en",
+  "listening_note_zh": "听舒特勒夫领唱时那种戏谑的乡村腔调与贝兹的和声；这首歌放在《Hickory Wind》之后连听，正好构成帕森斯乡村摇滚的双联画——一首思乡，一首骂人。",
+  "lyrics_link": {
+    "label": "完整英文歌词（SoundHound，琼·贝兹与杰弗里·舒特勒夫伍德斯托克版）",
+    "language": "en",
+    "notes": "已打开验证：页面标题为 Drug Store Truck Drivin' Man [Live At The Woodstock Music & Art Fair / 1969] by Joan Baez, Jeffrey Shurtleff，含完整歌词，标注 Writer(s): GRAM PARSONS, ROGER MCGUINN。",
+    "provider": "SoundHound",
+    "url": "https://music.soundhound.com/?t=100765709532424807",
+    "version": "Joan Baez & Jeffrey Shurtleff (Live at Woodstock, 1969)"
+  },
+  "performer_zh": "琼·贝兹与杰弗里·舒特勒夫合唱",
+  "songwriters": [
+    "Roger McGuinn",
+    "Gram Parsons"
+  ],
+  "sources": [
+    "https://music.soundhound.com/?t=100765709532424807",
+    "https://concord.com/concord-albums/live-at-woodstock-2/",
+    "https://music.apple.com/bb/album/live-at-woodstock/1474127589"
+  ],
+  "theme_zh": "讽刺守旧的纳什维尔乡村电台DJ：假牛仔、真偏见",
+  "title": "Drug Store Truck Drivin' Man",
+  "uncertainty_zh": "舒特勒夫开场致意与献给里根的细节依据现场记述类二手来源；歌词正文以外部链接的伍德斯托克版为准，现场演唱可能有个别改词。",
+  "verse_sections": [
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "反复出现的副歌给这位DJ下了判语：他是个“药房卡车司机”式的假牛仔，歌词用“三K党头目”这样极重的说法指控他的偏见，并嘲讽他到了夏天最好别留在镇上。指控是修辞性的夸张，意在揭露其种族与文化上的守旧。"
+    },
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "他住在山丘上的房子里，整夜播放乡村唱片直到听众厌倦；他是消防员的朋友、通宵的DJ，可他心里的想法与他播放的唱片完全不是一回事——言行不一是全歌的核心讽刺。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "他不喜欢年轻人，曾在自己的电台节目里亲口这么说；他还有一枚战争勋章，歌词夸张地说它重达五百磅、睡在地板上，讽刺他把资历与荣誉当作压人的资本。"
+    },
+    {
+      "label_zh": "第三节与结尾",
+      "meaning_zh": "叙述者半真半假地说他像父亲一样、是凌晨三点后唯一能听到的DJ，自己身为通宵演出的摇滚乐手，不明白为何不被喜欢；结尾一句“这首是给你的，拉尔夫”点名埃默里，讽刺至此图穷匕见。"
+    }
+  ]
+},
+  "live-at-woodstock::One Day At A Time": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "One Day At A Time",
+  "category": "C",
+  "songwriters": [
+    "Willie Nelson"
+  ],
+  "language": "en",
+  "theme_zh": "威利·纳尔逊的处世哲学：一次过一天、一次做一个梦，昨天已死、明天盲目，只活在今天。",
+  "interpretation_zh": "这首歌由威利·纳尔逊创作，收录于他1965年的专辑《Country Willie》，贝兹与舒特勒夫合唱的版本为专辑收尾并成为标题来源。需澄清一个常见混淆：玛丽约翰·威尔金与克里斯·克里斯托弗森1974年另有一首同名福音歌《One Day at a Time》，与本曲无关，本曲作者只有纳尔逊一人。在丈夫入狱、独自育儿的处境里，这首歌对贝兹想必不只是乡村小调：不问要等多久、不计划停留多久，把漫长的刑期切成一天一天来过。燕子追逐阳光的意象，让坚持带上了一点自由的影子。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "I live one day at a time",
+  "key_line_zh": "我一次只过一天。",
+  "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像对话一样交替，副歌的重复正是歌词所说的活法。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/One_Day_at_a_Time",
+    "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "副歌",
+      "meaning_zh": "叙述者宣告自己的活法：一次过一天、一次做一个梦；昨天已经死去，明天一片盲目，所以只活在今天。这正是专辑标题的由来。"
+    },
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "他回到家，惊讶于对方的惊讶，说你不知道你不在时我多想你；不要问我打算停留多久，我从未想过——因为我一次只过一天。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "一只燕子飞过阴云密布的天空，寻找高处的一片阳光；不要问我要跟随它多久，也许我来不及，但我仍一次只过一天。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+    "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
+    "provider": "Apple Music",
+    "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
+    "language": "en",
+    "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+  }
+},
+  "live-at-woodstock::Take Me Back To The Sweet Sunny South": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "Take Me Back To The Sweet Sunny South",
+  "category": "A",
+  "songwriters": [
+    "Traditional"
+  ],
+  "language": "en",
+  "theme_zh": "离乡者对南方故土的怀念：想回到出生地，看看还剩下什么，哪怕亲人多已长眠地下。",
+  "interpretation_zh": "与此歌相关的早期版本见于1853年，署名布鲁姆菲尔德（同名老歌的源流有争议），后在民间流传中成为传统歌曲，蓝草与民谣歌手世代传唱。贝兹1969年在伍德斯托克唱过它，专辑中与杰弗里·舒特勒夫合唱。歌的表面是思乡：橘子树、模仿鸟、河边花香；底里却是死亡——小路长草、老屋无存、童年好友所剩无几，归乡更像赴一场与亡者的约。歌中“主人”一词留下奴隶制时代的痕迹，提醒听者：这份乡愁来自一个并不甜美的南方。本站提供完整中文翻译。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "take me back to the sweet sunny south",
+  "key_line_zh": "带我回到那甜美的阳光南方。",
+  "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像老式乡村二重唱一样交叠，轻快的节奏与歌词的哀伤形成反差。",
+  "sources": [
+    "https://balladindex.org/Ballads/LA23.html",
+    "https://www.deaddisc.com/songs/Sweet_Sunny_South.htm",
+    "https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)"
+  ],
+  "verse_sections": null,
+  "full_translation": {
+    "background_zh": "与此歌相关的早期版本可追溯到1853年，署名威廉·利奇·布鲁姆菲尔德（William Leach Bloomfield）；民谣索引提醒，同名的两首老歌在流传中常被混淆，确切源流仍有争议，后成为流传甚广的传统歌曲，贝兹在专辑中署为 Traditional，并与杰弗里·舒特勒夫合唱。歌词以离乡者的口吻怀念南方故土：橘子树、模仿鸟、已故的亲人。需注意，歌中提及“主人”（massa）的段落带有奴隶制时代的印记，是理解这首老歌历史语境时不应回避的部分。本站译文依据下方公开流传的传统文本，与贝兹演唱版本在个别词句与段落顺序上可能略有出入。",
+    "verse_selection_note_zh": "译文按公开传统文本的段落顺序完整译出，包括提及“主人”的末段，以保留原歌的历史面貌；贝兹版演唱时段落取舍与个别用词可能不同（如 wife and children / dear ones 等异文）。",
+    "source_url": "https://www.deaddisc.com/songs/Sweet_Sunny_South.htm",
+    "sections": [
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "Take me back to the place where I first saw the light",
+            "zh": "带我回到我第一次看见光明的地方"
+          },
+          {
+            "original": "To the sweet sunny south, take me home",
+            "zh": "回到那甜美的阳光南方，带我回家"
+          },
+          {
+            "original": "Where the mocking birds sing me to rest every night",
+            "zh": "那里模仿鸟每夜唱着歌哄我安睡"
+          },
+          {
+            "original": "Oh why was I tempted to roam",
+            "zh": "啊，我为什么曾被诱惑去漂泊"
+          },
+          {
+            "original": "I think with regret of the dear home I left",
+            "zh": "我满怀悔意想起离开的亲爱家园"
+          },
+          {
+            "original": "Of the warm hearts that sheltered me there",
+            "zh": "想起曾庇护我的那些温暖的心"
+          },
+          {
+            "original": "Of wife and of dear ones of whom I'm bereft",
+            "zh": "想起妻子和亲人，我已与他们失散"
+          },
+          {
+            "original": "For the old place again I do sigh",
+            "zh": "我为那旧地方再次叹息"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "Take me back to the place where the orange trees grow",
+            "zh": "带我回到橘子树生长的地方"
+          },
+          {
+            "original": "To my cot in the evergreen shade",
+            "zh": "回到常青树荫下的小屋"
+          },
+          {
+            "original": "Where the flowers from the river's green margin do grow",
+            "zh": "河边绿岸上的花儿在那里开放"
+          },
+          {
+            "original": "And spread their sweet scent through the glade",
+            "zh": "把甜香洒满林间空地"
+          },
+          {
+            "original": "Oh the path to our cottage they say has grown green",
+            "zh": "听说通往我们小屋的小路已长满青草"
+          },
+          {
+            "original": "And the place is quite lonely around",
+            "zh": "那地方四周已十分冷清"
+          },
+          {
+            "original": "I know that the smiles and the forms that I've seen",
+            "zh": "我知道我曾见过的笑容与身影"
+          },
+          {
+            "original": "Now lie in the dark mossy ground",
+            "zh": "如今都躺在幽暗的苔藓地里"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "Take me back, let me see, what is left that I knew",
+            "zh": "带我回去，让我看看还剩下什么熟悉的"
+          },
+          {
+            "original": "Can it be that the old house is gone",
+            "zh": "难道老房子已经不在了吗"
+          },
+          {
+            "original": "Dear friends of my childhood indeed must be few",
+            "zh": "童年的好友想必已所剩无几"
+          },
+          {
+            "original": "And I must face death all alone",
+            "zh": "而我必须独自面对死亡"
+          },
+          {
+            "original": "But yet I'll return to the place of my birth",
+            "zh": "但我仍要回到出生的地方"
+          },
+          {
+            "original": "Where the children have played round the door",
+            "zh": "孩子们曾在门边玩耍"
+          },
+          {
+            "original": "And they gathered wild blossoms that grew round the path",
+            "zh": "采摘小路边生长的野花"
+          },
+          {
+            "original": "That'll echo our footsteps no more",
+            "zh": "那小路再也不会回响我们的脚步"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "Take me back to the place where my little one sleeps",
+            "zh": "带我回到我的孩子安睡的地方"
+          },
+          {
+            "original": "For old massa lies buried close by",
+            "zh": "老主人就埋在不远处"
+          },
+          {
+            "original": "Oh the graves of my loved ones I long for to weep",
+            "zh": "啊，我渴望在亲人的坟前哭泣"
+          },
+          {
+            "original": "And among them to rest when I die",
+            "zh": "死后与他们一起安息"
+          }
+        ]
+      }
+    ]
+  },
+  "lyrics_link": null
+},
+  "live-at-woodstock::Warm And Tender Love": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "这是一首1960年代中期的南方灵魂乐情歌，珀西·斯莱奇1966年的版本在美国R&B榜打到第5位，是他《When a Man Loves a Woman》之后的又一首热门慢歌。歌词极简，几乎全靠一句恳求反复推进：让我用温暖而温柔的爱把你包裹起来；我爱你已经很久了，请说你愿意属于我。没有故事、没有转折，只有把爱说成一床毯子、一种可以把人裹住的温度。贝兹在伍德斯托克的雨夜凌晨唱它，放在南方思乡歌《Take Me Back to the Sweet Sunny South》与灵歌《Swing Low, Sweet Chariot》之间：民谣歌手的清澈嗓音唱灵魂乐的缠绵，少了铜管与合唱的烘托，反而更像一句对远方某人的私语——在丈夫身陷囹圄的语境里，这首情歌听来别有意味，但这只是听者的联想，歌本身写的只是爱情。",
+  "key_line_original": "Let me wrap you in my warm and tender love",
+  "key_line_zh": "让我用我温暖而温柔的爱把你包裹起来",
+  "language": "en",
+  "listening_note_zh": "注意她如何处理反复的恳求句：每一次重复都比上一次更轻、更近。也可以对照珀西·斯莱奇1966年的原版，听民谣与灵魂乐两种唱法如何塑造同一句情话。",
+  "lyrics_link": {
+    "label": "完整英文歌词（Shazam，珀西·斯莱奇版）",
+    "language": "en",
+    "notes": "已打开验证：页面为 Percy Sledge 的 Warm and Tender Love (Rerecorded)，含完整歌词，标注 Written by: Bobby Robinson, Irral Berger。贝兹现场版词句可能有个别出入。",
+    "provider": "Shazam",
+    "url": "https://www.shazam.com/song/274685240/warm-and-tender-love-rerecorded",
+    "version": "Percy Sledge（原唱者的重录版；未找到可靠的琼·贝兹版歌词页）"
+  },
+  "performer_zh": "琼·贝兹",
+  "songwriters": [
+    "Bobby Robinson",
+    "Clara Thompson"
+  ],
+  "sources": [
+    "https://www.shazam.com/song/274685240/warm-and-tender-love-rerecorded",
+    "https://www.deaddisc.com/songs/Warm_And_Tender_Love.htm",
+    "https://secondhandsongs.com/work/11706/all",
+    "https://concord.com/concord-albums/live-at-woodstock-2/"
+  ],
+  "theme_zh": "灵魂乐情歌：请让我用温暖而温柔的爱把你包裹起来",
+  "title": "Warm And Tender Love",
+  "uncertainty_zh": "作者署名历来混乱：早期唱片只署鲍比·罗宾逊，后来版本多署罗宾逊与克拉拉·汤普森，Shazam等数据库则署罗宾逊与伊拉尔·伯杰；另有说法称灵魂歌手乔·海伍德（1965年先录此歌）才是真正作者，其家人称歌是为女儿出生而写。本站按常见唱片署名列罗宾逊与汤普森，并在此注明争议；无论作者为谁，均为现代作品，受版权保护。",
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "开门见山地恳求：让我用温暖而温柔的爱把你包裹起来；我爱你已经很久很久，亲爱的，请说你愿意属于我。爱被写成可以裹住人的织物，温柔而具体。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "恳求再次重复，理由换成对方的可爱与美好，请她以触碰回应这份爱；歌词的推进不靠新信息，而靠重复本身积蓄的情意。"
+    },
+    {
+      "label_zh": "结尾",
+      "meaning_zh": "尾声反复保证：只要你让我这样爱你，一切都会好起来。承诺与恳求交织，歌曲在“把你裹进我温暖而温柔的爱里”的吟唱中收束。"
+    }
+  ]
+},
+  "live-at-woodstock::Swing Low, Sweet Chariot": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "A",
+  "full_translation": {
+    "background_zh": "非裔美国人传统灵歌，传为被奴役者华莱士·威利斯所作，最早印行于1872年费斯克大学朱比利歌手的《Jubilee Songs》，属公有领域。以下按1872年印本的副歌加四节翻译；口头流传中个别词句有异文（如末节末句亦有“still I know I'm heavenward bound”的唱法），贝兹现场所唱节数与顺序也可能与印本略有出入。",
+    "sections": [
+      {
+        "heading_zh": "副歌",
+        "lines": [
+          {
+            "original": "Swing low, sweet chariot,",
+            "zh": "低低荡来吧，甜美的车驾，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          },
+          {
+            "original": "Swing low, sweet chariot,",
+            "zh": "低低荡来吧，甜美的车驾，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第一节",
+        "lines": [
+          {
+            "original": "I looked over Jordan, and what did I see,",
+            "zh": "我望向约旦河彼岸，看见了什么，"
+          },
+          {
+            "original": "Coming for to carry me home?",
+            "zh": "来载我回家？"
+          },
+          {
+            "original": "A band of angels coming after me,",
+            "zh": "一队天使正向我而来，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第二节",
+        "lines": [
+          {
+            "original": "If you get there before I do,",
+            "zh": "如果你比我先到那里，"
+          },
+          {
+            "original": "Coming for to carry me home,",
+            "zh": "来载我回家，"
+          },
+          {
+            "original": "Tell all my friends I'm coming too,",
+            "zh": "告诉我所有的朋友，我也正在路上，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第三节",
+        "lines": [
+          {
+            "original": "The brightest day that ever I saw,",
+            "zh": "我见过最明亮的一天，"
+          },
+          {
+            "original": "Coming for to carry me home,",
+            "zh": "来载我回家，"
+          },
+          {
+            "original": "When Jesus washed my sins away,",
+            "zh": "是耶稣洗去我罪孽的那一天，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      },
+      {
+        "heading_zh": "第四节",
+        "lines": [
+          {
+            "original": "I'm sometimes up and sometimes down,",
+            "zh": "我有时振作，有时低沉，"
+          },
+          {
+            "original": "Coming for to carry me home;",
+            "zh": "来载我回家；"
+          },
+          {
+            "original": "But still my soul feels heavenly bound,",
+            "zh": "但我的灵魂仍感到正向天国而去，"
+          },
+          {
+            "original": "Coming for to carry me home.",
+            "zh": "来载我回家。"
+          }
+        ]
+      }
+    ],
+    "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+    "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
+  },
+  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
+  "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
+  "language": "en",
+  "listening_note_zh": "1975年夏巡演现场，排在专辑电声乐队后半程的福音歌段落，与下一首《Oh, Happy Day》连成一组。贝兹的唱法庄重而舒展，让这首灵歌在摇滚乐队伴奏下仍保有圣歌的呼吸感。",
+  "lyrics_link": null,
+  "songwriters": [
+    "Traditional (attributed to Wallace Willis)"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/From_Every_Stage",
+    "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
+    "https://stackapella.com/songs/swing-low"
+  ],
+  "theme_zh": "黑人灵歌：盼望天国的车驾来接自己回家",
+  "title": "Swing Low, Sweet Chariot",
+  "verse_sections": null
+},
+  "live-at-woodstock::I Think It's Amazing That You People Are Still Awake": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "category": "C",
+  "full_translation": null,
+  "interpretation_zh": "专辑第14轨、仅42秒的短口白，位于清唱的《Swing Low, Sweet Chariot》之后、终曲《We Shall Overcome》之前。此时已是8月16日凌晨，雨后的泥泞中，数十万观众熬过了漫长的第一夜；贝兹打趣说，你们居然还醒着，真是了不起。这句玩笑既是体贴——承认所有人的疲惫——也是动员：她随即邀请全场一起唱《We Shall Overcome》，并把这首歌献给狱中的哈里斯。厂牌文案还提到，专辑末轨在歌后保留了司仪奇普·蒙克当晚的收尾广播，让听者仿佛仍置身贝瑟尔的农场。短短一句口白，是整场演出从独白走向集体合唱的铰链。",
+  "key_line_original": "I think it's amazing that you people are still awake",
+  "key_line_zh": "你们居然还醒着，我觉得真是了不起",
+  "language": "en",
+  "listening_note_zh": "只有42秒，注意笑声之后她如何顺势把疲惫的人群带进终曲的合唱；听完这一轨再听《We Shall Overcome》，献歌的指向会格外清楚。本站只作内容概述，不转录口白全文。",
+  "lyrics_link": null,
+  "performer_zh": "琼·贝兹（口白）",
+  "songwriters": [
+    "Joan Baez (spoken)"
+  ],
+  "sources": [
+    "https://concord.com/concord-albums/live-at-woodstock-2/",
+    "https://music.apple.com/bb/album/live-at-woodstock/1474127589",
+    "https://en.wikipedia.org/wiki/List_of_performances_and_events_at_Woodstock_Festival"
+  ],
+  "theme_zh": "现场口白：终曲前打趣深夜未眠的观众，引出全场合唱",
+  "title": "I Think It's Amazing That You People Are Still Awake",
+  "uncertainty_zh": "口白内容主要依据曲目标题与厂牌文案概述，未逐字核对录音转录；登台钟点各来源说法不一（近凌晨1点或凌晨3点），故只称凌晨。",
+  "verse_sections": [
+    {
+      "label_zh": "打趣观众",
+      "meaning_zh": "贝兹对熬到凌晨、淋过雨的观众说，你们还醒着真是了不起——一句玩笑承认了全场的疲惫，也拉近了舞台与泥泞中人群的距离。"
+    },
+    {
+      "label_zh": "邀唱终曲",
+      "meaning_zh": "随即她邀请大家一起唱《We Shall Overcome》，并将歌献给狱中的哈里斯；个人的牵挂至此变成数十万人的合唱。"
+    }
+  ]
+},
+  "live-at-woodstock::We Shall Overcome": {
+  "album": "Live At Woodstock",
+  "album_year": 2019,
+  "title": "We Shall Overcome",
+  "category": "D",
+  "songwriters": [
+    "Traditional",
+    "Zilphia Horton",
+    "Guy Carawan",
+    "Frank Hamilton",
+    "Pete Seeger"
+  ],
+  "language": "en",
+  "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
+  "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "key_line_original": "We shall overcome some day",
+  "key_line_zh": "我们终有一天会克服一切。",
+  "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。",
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/copyright-struck-down-we-shall-overcome-180964865/",
+    "https://cspd.law.duke.edu/publicdomainday/shrinking/",
+    "https://www.african-american-civil-rights.org/we-shall-overcome/",
+    "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert,_Part_2"
+  ],
+  "verse_sections": [
+    {
+      "label_zh": "第一节",
+      "meaning_zh": "我们终将克服，终有一天会克服；内心深处我确信，我们终有一天会克服。"
+    },
+    {
+      "label_zh": "第二节",
+      "meaning_zh": "我们将手牵手同行，终有一天；内心深处我确信，我们终有一天会克服。"
+    },
+    {
+      "label_zh": "第三节",
+      "meaning_zh": "我们将和平地生活，终有一天；内心深处我确信，我们终有一天会克服。"
+    },
+    {
+      "label_zh": "第四节",
+      "meaning_zh": "我们都将获得自由，终有一天；内心深处我确信，我们终有一天会克服。"
+    },
+    {
+      "label_zh": "第五节",
+      "meaning_zh": "我们不害怕——不是将来，就是今天；内心深处我确信，我们终有一天会克服。"
+    }
+  ],
+  "full_translation": null,
+  "lyrics_link": {
+    "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+    "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
+    "provider": "Apple Music",
+    "version": "Joan Baez 1963 现场专辑版",
+    "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+  }
+},
 };
