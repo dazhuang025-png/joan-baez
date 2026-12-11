@@ -1,0 +1,1089 @@
+// Prebuilt archive data. Generated for the static Joan Baez archive.
+// Album/track titles are factual discography data. Chinese interpretations are
+// original summaries with short key-line quotations only; no full lyrics.
+
+export type AlbumType = 'studio' | 'live' | 'soundtrack';
+
+export interface ArchiveAlbum {
+  id: string;
+  title: string;
+  year: number;
+  type: AlbumType;
+  tracks: string[];
+}
+
+export interface TrackDetail {
+  title: string;
+  songwriters: string[];
+  theme_zh: string;
+  interpretation_zh: string;
+  key_line_en: string;
+  key_line_zh: string;
+  listening_note_zh: string;
+  sources: string[];
+}
+
+export const ALBUMS: ArchiveAlbum[] = [
+  {
+    "id": "folksingers-round-harvard-square",
+    "title": "Folksingers 'Round Harvard Square",
+    "year": 1959,
+    "type": "studio",
+    "tracks": [
+      "On the Banks of the Ohio",
+      "O What a Beautiful City",
+      "Sail Away Ladies",
+      "Black Is the Color",
+      "Lowlands",
+      "What You Gonna Call Your Pretty Little Baby",
+      "Kitty",
+      "So Soon in the Morning",
+      "Careless Love",
+      "Le Cheval dans la baignoire (The Horse in the Bathtub)",
+      "John Henry",
+      "Travellin' Shoes",
+      "The Bold Soldier",
+      "Walie Walie",
+      "Rejected Lover",
+      "Astrapsen (The Sun Is Risen)",
+      "Lass from the Low Country",
+      "Don't Weep After Me"
+    ]
+  },
+  {
+    "id": "joan-baez",
+    "title": "Joan Baez",
+    "year": 1960,
+    "type": "studio",
+    "tracks": [
+      "Silver Dagger",
+      "East Virginia",
+      "Fare Thee Well (Ten Thousand Miles)",
+      "House of the Rising Sun",
+      "All My Trials",
+      "Wildwood Flower",
+      "Donna Donna",
+      "John Riley",
+      "Rake and Rambling Boy",
+      "Little Moses",
+      "Mary Hamilton",
+      "Henry Martin",
+      "El Preso Número Nueve"
+    ]
+  },
+  {
+    "id": "joan-baez-vol-2",
+    "title": "Joan Baez, Vol. 2",
+    "year": 1961,
+    "type": "studio",
+    "tracks": [
+      "Wagoner's Lad",
+      "The Trees They Do Grow High",
+      "The Lily of the West",
+      "Silkie",
+      "Engine 143",
+      "Once I Knew a Pretty Girl",
+      "Lonesome Road",
+      "Banks of the Ohio",
+      "Pal of Mine",
+      "Barbara Allen",
+      "The Cherry Tree Carol",
+      "Old Blue",
+      "Railroad Boy",
+      "Plaisir d'Amour"
+    ]
+  },
+  {
+    "id": "joan-baez-in-concert",
+    "title": "Joan Baez in Concert",
+    "year": 1962,
+    "type": "live",
+    "tracks": [
+      "Babe, I'm Gonna Leave You",
+      "Geordie",
+      "Copper Kettle",
+      "Kumbaya",
+      "What Have They Done to the Rain",
+      "Black Is the Color of My True Love's Hair",
+      "Danger Waters",
+      "Gospel Ship",
+      "The House Carpenter",
+      "Pretty Boy Floyd",
+      "Lady Mary",
+      "Até Amanhã",
+      "Matty Groves"
+    ]
+  },
+  {
+    "id": "joan-baez-in-concert-part-2",
+    "title": "Joan Baez in Concert, Part 2",
+    "year": 1963,
+    "type": "live",
+    "tracks": [
+      "Once I Had a Sweetheart",
+      "Jack-a-Roe",
+      "Don't Think Twice It's Alright",
+      "We Shall Overcome",
+      "Portland Town",
+      "Queen of Hearts",
+      "Manhã de Carnaval / Te Ador",
+      "Long Black Veil",
+      "Fennario",
+      "'Nu Bello Cardillo",
+      "With God on Our Side",
+      "Three Fishers",
+      "Hush Little Baby",
+      "Battle Hymn of the Republic"
+    ]
+  },
+  {
+    "id": "joan-baez-in-san-francisco",
+    "title": "Joan Baez in San Francisco",
+    "year": 1964,
+    "type": "live",
+    "tracks": [
+      "Island in the Sun",
+      "Water Boy",
+      "Annie Had a Baby",
+      "Oh Freedom",
+      "Man Smart, Woman Smarter",
+      "Scarlet Ribbons",
+      "Dark as a Dungeon",
+      "Told My Captain",
+      "Young Blood",
+      "I Gave My Love a Cherry",
+      "La Bamba",
+      "Every Night"
+    ]
+  },
+  {
+    "id": "joan-baez-5",
+    "title": "Joan Baez/5",
+    "year": 1964,
+    "type": "studio",
+    "tracks": [
+      "There but for Fortune",
+      "Stewball",
+      "It Ain't Me Babe",
+      "The Death of Queen Jane",
+      "Bachianas Brasileiras No. 5: Aria",
+      "Go 'Way from My Window",
+      "I Still Miss Someone",
+      "When You Hear Them Cuckoos Hollerin'",
+      "Birmingham Sunday",
+      "So We'll Go No More A-Roving",
+      "O'Cangaceiro",
+      "The Unquiet Grave"
+    ]
+  },
+  {
+    "id": "farewell-angelina",
+    "title": "Farewell, Angelina",
+    "year": 1965,
+    "type": "studio",
+    "tracks": [
+      "Farewell, Angelina",
+      "Daddy, You Been on My Mind",
+      "It's All Over Now, Baby Blue",
+      "The Wild Mountain Thyme",
+      "Ranger's Command",
+      "Colours",
+      "A Satisfied Mind",
+      "The River in the Pines",
+      "Pauvre Ruteboeuf",
+      "Sagt Mir wo die Blumen sind",
+      "A Hard Rain's A-Gonna Fall"
+    ]
+  },
+  {
+    "id": "noel",
+    "title": "Noël",
+    "year": 1966,
+    "type": "studio",
+    "tracks": [
+      "O Come, O Come, Emmanuel",
+      "Coventry Carol",
+      "Good King Wenceslas",
+      "The Little Drummer Boy",
+      "I Wonder as I Wander",
+      "Bring a Torch, Jeanette, Isabella",
+      "Down in Yon Forest",
+      "The Carol of the Birds",
+      "Angels We Have Heard on High",
+      "Ave Maria",
+      "Mary's Wandering",
+      "Deck the Halls",
+      "Away in a Manger",
+      "Adeste Fidelis",
+      "Cantique de Noël (O Holy Night)",
+      "What Child Is This",
+      "Silent Night"
+    ]
+  },
+  {
+    "id": "joan",
+    "title": "Joan",
+    "year": 1967,
+    "type": "studio",
+    "tracks": [
+      "Be Not Too Hard",
+      "Eleanor Rigby",
+      "Turquoise",
+      "La Colombe (The Dove)",
+      "Dangling Conversation",
+      "The Lady Came from Baltimore",
+      "North",
+      "Children of Darkness",
+      "The Greenwood Side",
+      "If You Were a Carpenter",
+      "Annabel Lee",
+      "Saigon Bride"
+    ]
+  },
+  {
+    "id": "any-day-now",
+    "title": "Any Day Now",
+    "year": 1968,
+    "type": "studio",
+    "tracks": [
+      "Love Minus Zero/No Limit",
+      "North Country Blues",
+      "You Ain't Goin' Nowhere",
+      "Drifter's Escape",
+      "I Pity the Poor Immigrant",
+      "Tears of Rage",
+      "Sad Eyed Lady of the Lowlands",
+      "Love Is Just a Four-Letter Word",
+      "I Dreamed I Saw St. Augustine",
+      "Walls of Red Wing",
+      "Dear Landlord",
+      "One Too Many Mornings",
+      "I Shall Be Released",
+      "Boots of Spanish Leather",
+      "Walkin' Down the Line",
+      "Restless Farewell"
+    ]
+  },
+  {
+    "id": "baptism-a-journey-through-our-time",
+    "title": "Baptism: A Journey Through Our Time",
+    "year": 1968,
+    "type": "studio",
+    "tracks": [
+      "Old Welsh Song",
+      "I Saw the Vision of Armies",
+      "Minister of War",
+      "Song in the Blood",
+      "Casida of the Lament",
+      "Of the Dark Past (Ecce Puer)",
+      "London",
+      "In Guernica",
+      "Who Murdered the Minutes",
+      "Oh, Little Child",
+      "No Man Is an Iland",
+      "From Portrait of the Artist as a Young Man",
+      "All the Pretty Little Horses",
+      "Childhood III",
+      "The Magic Wood",
+      "Poems from the Japanese",
+      "Colours",
+      "All in Green Went My Love Riding",
+      "Gacela of the Dark Death",
+      "The Parable of the Old Man and the Young",
+      "Evil",
+      "Epitaph for a Poet",
+      "Old Welsh Song"
+    ]
+  },
+  {
+    "id": "david-s-album",
+    "title": "David's Album",
+    "year": 1969,
+    "type": "studio",
+    "tracks": [
+      "If I Knew",
+      "Rock Salt and Nails",
+      "Glad Bluebird of Happiness",
+      "Green, Green Grass of Home",
+      "Will the Circle Be Unbroken",
+      "The Tramp on the Street",
+      "Poor Wayfaring Stranger",
+      "Just a Closer Walk with Thee",
+      "Hickory Wind",
+      "My Home's Across the Blue Ridge Mountains"
+    ]
+  },
+  {
+    "id": "joan-baez-in-italy",
+    "title": "Joan Baez In Italy",
+    "year": 1969,
+    "type": "live",
+    "tracks": [
+      "Farewel Angelina",
+      "Oh! Freedom",
+      "Yesterday",
+      "Blowin' in the Wind",
+      "There But for Fortune",
+      "Kumbaya",
+      "A City Called Heaven",
+      "Saigon Bridge",
+      "It's All Over Now, Baby Blue",
+      "Where Have All the Flowers Gone",
+      "God's On Our Side",
+      "(We Want Our) Freedom Now",
+      "We Shall Overcome",
+      "Dona Dona",
+      "C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones"
+    ]
+  },
+  {
+    "id": "one-day-at-a-time",
+    "title": "One Day at a Time",
+    "year": 1970,
+    "type": "studio",
+    "tracks": [
+      "Sweet Sir Galahad",
+      "No Expectations",
+      "Long Black Veil",
+      "Ghetto",
+      "Carry It On",
+      "Take Me Back to the Sweet Sunny South",
+      "Seven Bridges Road",
+      "Jolie Blonde",
+      "Joe Hill",
+      "A Song for David",
+      "(I Live) One Day at a Time"
+    ]
+  },
+  {
+    "id": "blessed-are",
+    "title": "Blessed Are...",
+    "year": 1971,
+    "type": "studio",
+    "tracks": [
+      "Blessed Are...",
+      "The Night They Drove Old Dixie Down",
+      "Salt of the Earth",
+      "Three Horses",
+      "The Brand New Tennessee Waltz",
+      "Last, Lonely and Wretched",
+      "Lincoln Freed Me Today (The Slave)",
+      "Outside the Nashville City Limits",
+      "San Francisco Mabel Joy",
+      "When Time Is Stolen",
+      "Heaven Help Us All",
+      "Angeline",
+      "Help Me Make It Through the Night",
+      "Let It Be",
+      "Put Your Hand in the Hand",
+      "Gabriel and Me",
+      "Milanese Waltz / Marie Flore",
+      "The Hitchhikers' Song",
+      "The 33rd of August",
+      "Fifteen Months",
+      "Maria Dolores",
+      "Plane Wreck at Los Gatos (Deportee)"
+    ]
+  },
+  {
+    "id": "carry-it-on",
+    "title": "Carry It On",
+    "year": 1971,
+    "type": "soundtrack",
+    "tracks": [
+      "Oh Happy Day",
+      "Carry It On",
+      "In Forty Days",
+      "Hickory Wind",
+      "The Last Thing on My Mind",
+      "Life Is Sacred",
+      "Joe Hill",
+      "I Shall Be Released",
+      "Do Right Woman, Do Right Man",
+      "Love Is Just a Four-Letter Word",
+      "Suzanne",
+      "Idols and Heroes",
+      "We Shall Overcome"
+    ]
+  },
+  {
+    "id": "come-from-the-shadows",
+    "title": "Come from the Shadows",
+    "year": 1972,
+    "type": "studio",
+    "tracks": [
+      "Prison Trilogy (Billy Rose)",
+      "Rainbow Road",
+      "Love Song to a Stranger",
+      "Myths",
+      "In the Quiet Morning",
+      "All the Weary Mothers of the Earth (People's Union #1)",
+      "To Bobby",
+      "Song of Bangladesh",
+      "A Stranger in My Place",
+      "Tumbleweed",
+      "The Partisan",
+      "Imagine"
+    ]
+  },
+  {
+    "id": "where-are-you-now-my-son",
+    "title": "Where Are You Now, My Son?",
+    "year": 1973,
+    "type": "studio",
+    "tracks": [
+      "Only Heaven Knows",
+      "Less Than the Song",
+      "A Young Gypsy",
+      "Mary Call",
+      "Rider, Pass By",
+      "Best of Friends",
+      "Windrose",
+      "Where Are You Now, My Son?"
+    ]
+  },
+  {
+    "id": "gracias-a-la-vida",
+    "title": "Gracias a la Vida",
+    "year": 1974,
+    "type": "studio",
+    "tracks": [
+      "Gracias a la Vida",
+      "Llegó Con Tres Heridas",
+      "La Llorona",
+      "El Preso Número Nueve",
+      "Guantanamera",
+      "Te Recuerdo Amanda",
+      "Dida",
+      "Cucurrucucú Paloma",
+      "Paso Río",
+      "El Rossinyol",
+      "De Colores",
+      "Las Madres Cansadas",
+      "No Nos Moverán",
+      "Esquinazo Del Guerrillero"
+    ]
+  },
+  {
+    "id": "diamonds-rust",
+    "title": "Diamonds & Rust",
+    "year": 1975,
+    "type": "studio",
+    "tracks": [
+      "Diamonds & Rust",
+      "Fountain of Sorrow",
+      "Never Dreamed You'd Leave in Summer",
+      "Children and All That Jazz",
+      "Simple Twist of Fate",
+      "Blue Sky",
+      "Hello in There",
+      "Jesse",
+      "Winds of the Old Days",
+      "Dida",
+      "I Dream of Jeannie / Danny Boy (Medley)"
+    ]
+  },
+  {
+    "id": "from-every-stage",
+    "title": "From Every Stage",
+    "year": 1976,
+    "type": "live",
+    "tracks": [
+      "Ain't Gonna Let Nobody Turn Me 'Round",
+      "Blessed Are...",
+      "Suzanne",
+      "Love Song to a Stranger, Part Two",
+      "I Shall Be Released",
+      "Blowin' in the Wind",
+      "Stewball",
+      "Natalya",
+      "The Ballad of Sacco and Vanzetti",
+      "Joe Hill",
+      "Love Is Just a Four-Letter Word",
+      "Forever Young",
+      "Diamonds & Rust",
+      "Boulder to Birmingham",
+      "Swing Low, Sweet Chariot",
+      "Oh Happy Day",
+      "Please Come to Boston",
+      "Lily, Rosemary and the Jack of Hearts",
+      "The Night They Drove Old Dixie Down",
+      "Amazing Grace"
+    ]
+  },
+  {
+    "id": "gulf-winds",
+    "title": "Gulf Winds",
+    "year": 1976,
+    "type": "studio",
+    "tracks": [
+      "Sweeter for Me",
+      "Seabirds",
+      "Caruso",
+      "Still Waters at Night",
+      "Kingdom of Childhood",
+      "O Brother!",
+      "Time Is Passing Us By",
+      "Stephanie's Room",
+      "Gulf Winds"
+    ]
+  },
+  {
+    "id": "blowin-away",
+    "title": "Blowin' Away",
+    "year": 1977,
+    "type": "studio",
+    "tracks": [
+      "Sailing",
+      "Many a Mile to Freedom",
+      "Miracles",
+      "Yellow Coat",
+      "Time Rag",
+      "A Heartfelt Line or Two",
+      "I'm Blowin' Away",
+      "Luba the Baroness",
+      "Altar Boy and the Thief",
+      "Cry Me a River"
+    ]
+  },
+  {
+    "id": "honest-lullaby",
+    "title": "Honest Lullaby",
+    "year": 1979,
+    "type": "studio",
+    "tracks": [
+      "Let Your Love Flow",
+      "No Woman No Cry",
+      "Light a Light",
+      "Song at the End of the Movie",
+      "Before the Deluge",
+      "Honest Lullaby",
+      "Michael",
+      "For Sasha",
+      "For All We Know",
+      "Free at Last"
+    ]
+  },
+  {
+    "id": "european-tour",
+    "title": "European Tour",
+    "year": 1980,
+    "type": "live",
+    "tracks": [
+      "The Boxer",
+      "Don't Cry For Me Argentina",
+      "Gracias A La Vida (Here's To Life)",
+      "The Rose",
+      "Donna Donna",
+      "Diamonds & Rust",
+      "Jari Ya Hamouda",
+      "Cambodia",
+      "Soyuz Druzyei (Circle Of Friends)",
+      "Here's To You",
+      "Blowin' In The Wind"
+    ]
+  },
+  {
+    "id": "live-europe-83",
+    "title": "Live Europe '83",
+    "year": 1984,
+    "type": "live",
+    "tracks": [
+      "Farewell Angelina",
+      "Warriors of the Sun",
+      "A Hard Rain's A-Gonna Fall",
+      "Lady Di and I",
+      "A Tous Les Enfants",
+      "Prendre Un Enfant",
+      "(For the) Children of the Eighties",
+      "The Love Inside",
+      "Me And Bobby McGee",
+      "No Woman, No Cry",
+      "Imagine",
+      "Jaria Hamuda",
+      "Here's to You",
+      "Land of a Thousand Dances"
+    ]
+  },
+  {
+    "id": "recently",
+    "title": "Recently",
+    "year": 1987,
+    "type": "studio",
+    "tracks": [
+      "Brothers in Arms",
+      "Recently",
+      "Asimbonanga",
+      "The Moon Is a Harsh Mistress",
+      "James & the Gang",
+      "Let Us Break Bread Together/Freedom",
+      "MLK",
+      "Do Right Woman, Do Right Man",
+      "Biko"
+    ]
+  },
+  {
+    "id": "diamonds-rust-in-the-bullring",
+    "title": "Diamonds & Rust in the Bullring",
+    "year": 1988,
+    "type": "live",
+    "tracks": [
+      "Diamonds & Rust",
+      "Ain't Gonna Let Nobody Turn Me Around",
+      "No Woman, No Cry",
+      "Famous Blue Raincoat",
+      "Swing Low, Sweet Chariot",
+      "Let It Be",
+      "El Preso Numero Nueve",
+      "Llegó Con Tres Heridas",
+      "Txoria Txori",
+      "Ellas Danzan Solas (Cueca Sola)",
+      "Gracias a la Vida",
+      "No Nos Moverán"
+    ]
+  },
+  {
+    "id": "speaking-of-dreams",
+    "title": "Speaking of Dreams",
+    "year": 1989,
+    "type": "studio",
+    "tracks": [
+      "China",
+      "Warriors of the Sun",
+      "Carrickfergus",
+      "Hand to Mouth",
+      "Speaking of Dreams",
+      "El Salvador",
+      "Rambler Gambler/Whispering Bells",
+      "Fairfax County",
+      "A Mi Manera (My Way)"
+    ]
+  },
+  {
+    "id": "play-me-backwards",
+    "title": "Play Me Backwards",
+    "year": 1992,
+    "type": "studio",
+    "tracks": [
+      "Play Me Backwards",
+      "Amsterdam",
+      "Isaac and Abraham",
+      "Stones in the Road",
+      "Steal Across the Border",
+      "I'm with You",
+      "I'm with You (Reprise)",
+      "Strange Rivers",
+      "Through Your Hands",
+      "The Dream Song",
+      "The Edge of Glory"
+    ]
+  },
+  {
+    "id": "ring-them-bells",
+    "title": "Ring Them Bells",
+    "year": 1995,
+    "type": "live",
+    "tracks": [
+      "Lily of the West",
+      "Sweet Sir Galahad",
+      "And the Band Played Waltzing Matilda",
+      "Willie Moore",
+      "The Swallow Song",
+      "Don't Make Promises",
+      "Jesse",
+      "Ring Them Bells",
+      "Welcome Me",
+      "Suzanne",
+      "You're Aging Well",
+      "Pajarillo Barranqueño",
+      "Don't Think Twice, It's Alright",
+      "Diamonds & Rust",
+      "The Night They Drove Old Dixie Down"
+    ]
+  },
+  {
+    "id": "live-at-newport",
+    "title": "Live at Newport",
+    "year": 1996,
+    "type": "live",
+    "tracks": [
+      "Farewell, Angelina",
+      "Long Black Veil",
+      "Wild Mountain Thyme",
+      "Come All Ye Fair and Tender Maidens",
+      "Lonesome Valley",
+      "Hush Little Baby",
+      "Te Ador/Te Manha",
+      "All My Trials",
+      "It's All Over Now, Baby Blue",
+      "The Unquiet Grave",
+      "Oh, Freedom",
+      "Satisfied Mind",
+      "Fennario",
+      "Don't Think Twice, It's Alright",
+      "Johnny Cuckoo",
+      "It Ain't Me Babe",
+      "With God on Our Side"
+    ]
+  },
+  {
+    "id": "gone-from-danger",
+    "title": "Gone from Danger",
+    "year": 1997,
+    "type": "studio",
+    "tracks": [
+      "No Mermaid",
+      "Reunion Hill",
+      "Crack in the Mirror",
+      "February",
+      "Fishing",
+      "If I Wrote You",
+      "Lily",
+      "Who Do You Think I Am",
+      "Mercy Bound",
+      "Money for Floods"
+    ]
+  },
+  {
+    "id": "dark-chords-on-a-big-guitar",
+    "title": "Dark Chords on a Big Guitar",
+    "year": 2003,
+    "type": "studio",
+    "tracks": [
+      "Sleeper",
+      "In My Time of Need",
+      "Rosemary Moore",
+      "Caleb Meyer",
+      "Motherland",
+      "Wings",
+      "Rexroth's Daughter",
+      "Elvis Presley Blues",
+      "King's Highway",
+      "Christmas in Washington"
+    ]
+  },
+  {
+    "id": "bowery-songs",
+    "title": "Bowery Songs",
+    "year": 2005,
+    "type": "live",
+    "tracks": [
+      "Finlandia",
+      "Rexroth's Daughter",
+      "Deportee (Plane Wreck at Los Gatos)",
+      "Joe Hill",
+      "Christmas in Washington",
+      "Farewell, Angelina",
+      "Motherland",
+      "Carrickfergus",
+      "Jackaroe",
+      "Seven Curses",
+      "Dink's Song",
+      "Silver Dagger",
+      "It's All Over Now, Baby Blue",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "day-after-tomorrow",
+    "title": "Day After Tomorrow",
+    "year": 2008,
+    "type": "studio",
+    "tracks": [
+      "God Is God",
+      "Rose of Sharon",
+      "Scarlet Tide",
+      "Day After Tomorrow",
+      "Henry Russell's Last Words",
+      "I Am a Wanderer",
+      "Mary",
+      "Requiem",
+      "The Lower Road",
+      "Jericho Road"
+    ]
+  },
+  {
+    "id": "diamantes",
+    "title": "Diamantes",
+    "year": 2015,
+    "type": "live",
+    "tracks": [
+      "God Is God",
+      "It's All Over Now, Baby Blue",
+      "Llego Con Tres Heridas",
+      "Diamonds And Rust",
+      "El Preso Numero Nueve",
+      "Suzanne",
+      "O'Cangaceiro",
+      "Imagine",
+      "Ellas Danzan Solas (Cueca Sola)",
+      "Farewell, Angelina",
+      "Swing Low, Sweet Chariot",
+      "Ate Amanha/Te Ador",
+      "The Boxer",
+      "Gracias A La Vida",
+      "No Nos Moveran"
+    ]
+  },
+  {
+    "id": "75th-birthday-celebration",
+    "title": "75th Birthday Celebration",
+    "year": 2016,
+    "type": "live",
+    "tracks": [
+      "God Is God",
+      "There But For Fortune",
+      "Freight Train",
+      "Blackbird",
+      "She Moved Through The Fair",
+      "Catch The Wind",
+      "Hard Times Come Again No More",
+      "Deportee (Plane Wreck At Los Gatos)",
+      "Seven Curses",
+      "Swing Low, Sweet Chariot",
+      "Oh, Freedom / Ain't Gonna Let Nobody Turn Me Around",
+      "The Water Is Wide",
+      "Don't Think Twice, It's All Right",
+      "House Of The Rising Sun",
+      "She Never Could Resist A Winding Road",
+      "Before The Deluge",
+      "Diamonds & Rust",
+      "Gracias A La Vida",
+      "The Boxer",
+      "The Night They Drove Old Dixie Down",
+      "Forever Young"
+    ]
+  },
+  {
+    "id": "whistle-down-the-wind",
+    "title": "Whistle Down the Wind",
+    "year": 2018,
+    "type": "studio",
+    "tracks": [
+      "Whistle Down the Wind",
+      "Be of Good Heart",
+      "Another World",
+      "Civil War",
+      "The Things That We Are Made Of",
+      "The President Sang Amazing Grace",
+      "Last Leaf",
+      "Silver Blade",
+      "The Great Correction",
+      "I Wish the Wars Were All Over"
+    ]
+  },
+  {
+    "id": "live-at-woodstock",
+    "title": "Live At Woodstock",
+    "year": 2019,
+    "type": "live",
+    "tracks": [
+      "Oh Happy Day",
+      "The Last Thing On My Mind",
+      "I Shall Be Released",
+      "He's Fine, And We're Fine, Too",
+      "Joe Hill",
+      "We Three Together Constitute The Struggle Mountain Resistance Band",
+      "Sweet Sir Galahad",
+      "Hickory Wind",
+      "Drug Store Truck Drivin' Man",
+      "One Day At A Time",
+      "Take Me Back To The Sweet Sunny South",
+      "Warm And Tender Love",
+      "Swing Low, Sweet Chariot",
+      "I Think It's Amazing That You People Are Still Awake",
+      "We Shall Overcome"
+    ]
+  }
+];
+
+export const DIAMONDS_ALBUM = {
+  "title": "Diamonds & Rust",
+  "title_zh": "钻石与铁锈",
+  "artist": "Joan Baez",
+  "year": 1975,
+  "album_intro_zh": "1975年的《钻石与铁锈》是琼·贝兹生涯里一个温柔的转弯。越战渐渐落幕，她不再只是站在集会前线唱抗议歌的年轻歌手，而是一个走过爱情、婚姻、母职与理想幻灭的女人。她请来洛杉矶的爵士与录音室乐手，把民谣放进更宽广、更现代的编曲里；选的歌来自杰克逊·布朗、约翰·普赖恩、史蒂维·旺德、鲍勃·迪伦，也第一次如此集中地唱自己写的歌。专辑登上美国排行榜第11位并获得金唱片，同名歌更成为她最广为人知的作品。它动人的地方不在技巧，而在诚实：她回望旧爱、旧时代和老去的人，不煽情，也不躲闪。钻石是珍贵，铁锈是岁月留下的痕迹，两样她都收下了。对第一次认真听她的人来说，这张专辑像一扇门：从这里进去，你会遇见六十年代的她，也会遇见一个在岁月里慢慢学会原谅与告别的她。",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diamonds_%26_Rust",
+    "https://www.allmusic.com/album/diamonds-rust-mw0000653371"
+  ]
+};
+
+export const DIAMONDS_TRACKS: TrackDetail[] = [
+  {
+    "title": "Diamonds & Rust",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
+    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。",
+    "key_line_en": "we both know what memories can bring",
+    "key_line_zh": "我们都知道，回忆会带来什么",
+    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
+      "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371"
+    ]
+  },
+  {
+    "title": "Fountain of Sorrow",
+    "songwriters": [
+      "Jackson Browne"
+    ],
+    "theme_zh": "翻到旧情人的照片后，歌手看清了爱情里的幻象。悲伤像泉水一样涌出，却也带来一点清醒的光。",
+    "interpretation_zh": "杰克逊·布朗这首歌来自《Late for the Sky》，常被认为与他和琼妮·米切尔的短暂关系有关。照片是入口：年轻时以为对方完美无缺，后来才发现，所谓完美有一半是自己投射的想象。贝兹紧接在同名歌之后唱它，像把同一段回望换了个角度——刚才还在说钻石与铁锈，这里说泉水既是悲伤也是光。她唱得明亮而不苦涩，让“看清”不等于“否定”，而是终于能带着理解继续往前走。",
+    "key_line_en": "fountain of sorrow, fountain of light",
+    "key_line_zh": "悲伤之泉，也是光之泉",
+    "listening_note_zh": "听副歌里“悲伤”与“光”并置时，她声音里那种释然的亮度。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fountain_of_Sorrow",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371"
+    ]
+  },
+  {
+    "title": "Never Dreamed You'd Leave in Summer",
+    "songwriters": [
+      "Stevie Wonder",
+      "Syreeta Wright"
+    ],
+    "theme_zh": "歌者原以为分离会发生在寒冷的冬天，没想到爱人却在夏天离开。用季节的错位，写失去来得毫无预兆。",
+    "interpretation_zh": "这是史蒂维·旺德与西丽塔·赖特合写的灵魂乐小品。它的痛不在于“你走了”，而在于“怎么会在这个时候走”：夏天本该是花开、温暖、一切正好的时候，告别却偏偏发生。贝兹没有模仿旺德的唱腔，而是把旋律唱得清澈、克制，像一个人站在阳光里发愣。放在这张多为回望的专辑里，它提醒我们，失去并不按季节排队，人生最难接受的往往是毫无准备的那一次。",
+    "key_line_en": "never dreamed you'd leave in summer",
+    "key_line_zh": "从没想过，你会在夏天离开",
+    "listening_note_zh": "留意她处理高音时的轻盈，越轻，越显得那份错愕。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Never_Dreamed_You%27d_Leave_in_Summer",
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust"
+    ]
+  },
+  {
+    "title": "Children and All That Jazz",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "theme_zh": "一首轻快的爵士小品，写做母亲的日常与喜悦。它让专辑在回望旧爱之外，也照见她当下的生活。",
+    "interpretation_zh": "贝兹自己的作品里，这首最俏皮。AllMusic称它是一首关于母职的可爱爵士歌。经历了六十年代的抗议、巡演与婚姻之后，她在七十年代成为母亲，生活重心悄悄改变。歌里没有把母爱写成伟大的宣言，而是带着摇摆的节奏，把孩子、日常和那些“爵士乐一样即兴”的琐碎唱得生机勃勃。贝兹在这张专辑里不只是迪伦的旧情人或民谣女王，也是一个正在过日子、会笑的女人，这首歌正是那一面。",
+    "key_line_en": "children and all that jazz",
+    "key_line_zh": "孩子们，还有那一切爵士般的热闹",
+    "listening_note_zh": "听爵士钢琴与她略带笑意的咬字，这是全碟最松弛的时刻之一。",
+    "sources": [
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371",
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust"
+    ]
+  },
+  {
+    "title": "Simple Twist of Fate",
+    "songwriters": [
+      "Bob Dylan"
+    ],
+    "theme_zh": "一对男女在偶然中相遇、亲近，又在命运的轻轻一扭中错过。故事没有大起大落，只有回头时才懂的遗憾。",
+    "interpretation_zh": "迪伦《Blood on the Tracks》里的名作，写相遇与错过如何只隔着一个小小的转折。贝兹唱它有特别的意味：她与迪伦的故事人尽皆知，她却不借歌诉苦，而是像讲别人的故事一样娓娓道来，甚至有一段带着幽默模仿迪伦的唱腔。那一点调侃很重要——它说明她已经能笑着看待那段关系。命运的“轻轻一扭”在她口中不沉重，却让人听完后忍不住想起自己错过的那些人。",
+    "key_line_en": "a simple twist of fate",
+    "key_line_zh": "命运轻轻一扭",
+    "listening_note_zh": "留意中间一段她模仿迪伦嗓音的地方，幽默里藏着亲昵。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371"
+    ]
+  },
+  {
+    "title": "Blue Sky",
+    "songwriters": [
+      "Dickey Betts"
+    ],
+    "theme_zh": "一首明亮的感恩之歌，把所爱之人比作蓝天与晴日。没有阴影，只有珍惜当下的喜悦。",
+    "interpretation_zh": "迪基·贝茨为女友桑迪·“蓝天”·瓦贝吉吉格而写，后来特意去掉性别指向，让它变成对美好一天的感谢。原曲是奥尔曼兄弟乐队的南方摇滚，贝兹把它唱得更清澈、更民谣，像推开窗看见晴空。在一张满是回望与告别的专辑里，这首歌是难得的纯粹快乐，也曾作为单曲发行。她唱的不是占有，而是感激：你在这里，日子就亮了起来。对听众来说，这是整张唱片里最适合在清晨听的一首。",
+    "key_line_en": "you're my blue sky",
+    "key_line_zh": "你是我的蓝天",
+    "listening_note_zh": "听她声音与吉他一起往上走的感觉，像阳光一点点铺开。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blue_Sky_(song)",
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust"
+    ]
+  },
+  {
+    "title": "Hello in There",
+    "songwriters": [
+      "John Prine"
+    ],
+    "theme_zh": "一对老夫妻的孩子长大离家，朋友也渐渐不在。歌里呼吁人们向孤独的老人打声招呼，不要让他们被遗忘。",
+    "interpretation_zh": "约翰·普赖恩二十二岁时写下这首歌，灵感来自他送报时遇到的养老院老人——他们会把送报的年轻人假装成来探望的亲人。歌中的老夫妻失去了儿子，日子只剩下重复与沉默。贝兹唱它时没有煽情，她的声音像一位晚辈轻轻敲门。那句“向里面打声招呼”因此不只是歌词，而是一种提醒：老去最怕的不是皱纹，而是没人再叫你的名字。这首歌让专辑的回望从个人扩散到所有人。",
+    "key_line_en": "hello in there, hello",
+    "key_line_zh": "里面的人，你好啊，你好",
+    "listening_note_zh": "留意副歌像轻声呼唤的唱法，不要错过那份克制的温柔。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hello_In_There_(song)",
+      "https://americansongwriter.com/4-songs-that-explain-why-john-prine-was-your-favorite-songwriters-favorite-songwriter/"
+    ]
+  },
+  {
+    "title": "Jesse",
+    "songwriters": [
+      "Janis Ian"
+    ],
+    "theme_zh": "一个人在空房子里等爱人回家，楼梯上留着灯。她不知道对方会不会回来，只能一遍遍呼唤他的名字。",
+    "interpretation_zh": "珍妮丝·伊恩十几岁开始写这首歌，最初想写等待越战老兵归来的人，后来变成更普遍的等待。床上空出的位置、留着的灯、收拾好的房间，都是孤独的具体形状。贝兹的版本被许多乐迷视为经典：她的颤音在这里不是技巧，而是忍住眼泪的声音。她唱的等待没有期限，也没有保证，正因为如此才真实。放在《Hello in There》之后，两首歌像一对姐妹篇——一个写老人的孤独，一个写爱人的孤独。",
+    "key_line_en": "Jesse, I'm lonely, come home",
+    "key_line_zh": "杰西，我很孤单，回家吧",
+    "listening_note_zh": "听她每次呼唤“Jesse”时气息的变化，越到后面越像忍不住。",
+    "sources": [
+      "https://americansongwriter.com/the-heartbreaking-janis-ian-lyric-about-a-reunion-that-might-never-happen/",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371"
+    ]
+  },
+  {
+    "title": "Winds of the Old Days",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "theme_zh": "贝兹回望与迪伦及抗议年代的往事，选择原谅对方离开运动、走自己的路。旧日的风吹过，怨气也随之散去。",
+    "interpretation_zh": "AllMusic说，这首歌里贝兹原谅了迪伦放弃抗议运动。六十年代她曾带着迪伦走进公众视野，也曾期待他与自己并肩站在时代前线；后来他转向个人化的创作，两人的道路分开。与同名歌写爱情不同，这首写的是理想与同伴之情的告别。她没有站在道德高处指责，而是承认风已经变了，人也各有方向。能把失望唱成原谅，需要时间，也需要胸怀，这是她作为创作者成熟的证明。",
+    "key_line_en": "winds of the old days",
+    "key_line_zh": "旧日子的风",
+    "listening_note_zh": "留意旋律里民谣式的平静，那是放下之后才有的语气。",
+    "sources": [
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371",
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust"
+    ]
+  },
+  {
+    "title": "Dida",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "theme_zh": "一首几乎无词的歌，贝兹与琼妮·米切尔用声音即兴交织。没有故事，只有旋律、节奏与两位歌手的默契。",
+    "interpretation_zh": "“Dida”早先出现在《Gracias a la Vida》，这一版更明快，由汤姆·斯科特与洛杉矶快车乐队伴奏，琼妮·米切尔加入即兴人声。两位以嗓音著称的女歌手不唱词，只用声音彼此回应，像两只鸟在空中盘旋。它提醒我们，贝兹的乐器首先是她的声音本身——清澈、带颤音、能飞翔。在一张情感浓重的专辑后段，这首无词歌像一次深呼吸，让听众从故事里抬起头，单纯享受声音之美。",
+    "key_line_en": "dida",
+    "key_line_zh": "嘀嗒（无词的吟唱）",
+    "listening_note_zh": "分清两个声音如何交替领唱，米切尔的即兴像水纹一样绕着主旋律。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust",
+      "https://www.allmusic.com/album/diamonds-rust-mw0000653371"
+    ]
+  },
+  {
+    "title": "I Dream of Jeannie / Danny Boy (Medley)",
+    "songwriters": [
+      "Stephen Foster",
+      "Frederic Weatherly"
+    ],
+    "theme_zh": "两首老歌连成组曲：一首梦见逝去的爱人，一首向远行的人告别并承诺等待。专辑以思念与祝福收尾。",
+    "interpretation_zh": "史蒂芬·福斯特的《I Dream of Jeannie》是十九世纪美国歌曲，写梦中重逢；《Danny Boy》用爱尔兰民谣《伦敦德里小调》，弗雷德里克·韦瑟利填词，写送别与等待，常被理解为父母送儿子远行。这首组曲在唱片封底题献给贝兹的外祖母芭芭拉·布里奇。把两首老歌放在专辑最后，像她向家族、向民谣传统致意：无论时代怎么变，人总在梦见失去的人，也总在等远行的人回家。她的声音在这里回归最纯粹的民谣唱法。",
+    "key_line_en": "Oh Danny boy, I love you so",
+    "key_line_zh": "哦，丹尼，我是如此爱你",
+    "listening_note_zh": "听两首歌衔接处情绪如何从梦境转入告别，结尾的长音尤其动人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamonds_%26_Rust",
+      "https://www.classical-music.com/articles/danny-boy-lyrics"
+    ]
+  }
+];
+
+export const TRIBUTE = {
+  "title": "永恒与一日：献给琼·贝兹85岁生日",
+  "author": "Anonymous Poet",
+  "date": "2026-01-09",
+  "content_zh": "是的，我深爱着你\n不像钻石与铁锈\n在现实中权衡得失\n如果过去不够清晰\n那是因为未来仍一片迷离\n我好想对你说\n对整个世界\n我多么怀念\n怀念那些美好时光\n如今，你头上覆满白雪\n你的声音\n不再如往日般闪亮\n那又如何？\n\n是的，我深爱着你\n你手中的吉他\n你曾经瀑布般的黑发 \n你灼灼的目光\n你深情的歌唱\n仿佛能让灵魂烫伤\n你轻柔地走上舞台\n像一个古老的喝彩\n你手中就那样流淌出月光\n如清泉洗涤纠缠的过往\n让所有沉重的昨天\n在风中抖落\n化作轻盈的传说\n\n那时我们多么热情\n像你那双宝石蓝的眼睛\n装得下整个世界的黎明\n是的，我深爱着你\n即便铁锈\n已经爬上了永恒的门框\n即使岁月腐蚀了琴弦\n只要你还在歌唱\n那一日，就永远自由",
+  "content_en": "Eternity and a Day: For Joan Baez on Her 85th Birthday\n\nYes, I love you deeply —\nnot like diamonds and rust,\nweighing gain and loss in the real world.\nIf the past is not clear enough,\nit is because the future is still a mist.\nHow I want to tell you,\nto tell the whole world,\nhow much I miss —\nmiss those beautiful times.\nNow snow covers your head,\nand your voice\nno longer shines as it once did.\nSo what?\n\nYes, I love you deeply —\nthe guitar in your hands,\nyour hair once falling like a waterfall,\nyour burning gaze,\nyour tender singing,\nas if it could scorch the soul.\nYou walk gently onto the stage,\nlike an ancient ovation,\nand from your hands moonlight simply flows,\nlike a clear spring washing away the tangled past,\nletting every heavy yesterday\nshake loose in the wind\nand become a light legend.\n\nHow ardent we were then,\nlike your sapphire eyes,\nholding the dawn of the whole world.\nYes, I love you deeply —\neven if rust\nhas climbed onto the doorframe of eternity,\neven if the years have corroded the strings,\nas long as you are still singing,\nthat one day will be forever free."
+};
