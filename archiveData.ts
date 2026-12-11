@@ -1647,7 +1647,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "recently": "《Recently》是琼·贝兹1987年7月由Gold Castle发行的专辑，制作人Alan Abrahams，在好莱坞Capitol录制。它是她自1979年《Honest Lullaby》以来、八年间第一张在美国发行的新歌专辑；其间她有只在美国以外发行的作品。九首歌里两首为贝兹原创，其余翻唱Dire Straits、Johnny Clegg、Jimmy Webb、U2、Peter Gabriel等后辈——这些人的政治意识不少受她早期唱片影响。专辑核心是反种族隔离：为狱中曼德拉而唱的《Asimbonanga》获格莱美最佳当代民谣录音提名，收尾《Biko》悼念史蒂夫·比科，中间还有给马丁·路德·金的摇篮曲《MLK》与福音灵歌串联。专辑未登上主要排行榜，但乐评称赞她嗓音更深沉、带摇滚粗粝感。"
 ,
   "speaking-of-dreams": "《Speaking of Dreams》是 Joan Baez 1989 年 11 月由 Gold Castle 发行、Alan Abrahams 制作的录音室专辑，是 Gold Castle 时期的收官之作。全碟在政治与个人之间摆荡：开场《China》为天安门广场学生而写，专辑亦题献给他们；《El Salvador》与 Jackson Browne 合唱声援中美洲，《Rambler Gambler/Whispering Bells》由 Paul Simon 制作合唱，收尾与 Gipsy Kings 以西班牙语欢唱《A Mi Manera》。标题曲写巴黎的年轻恋人，显示她开始把音乐置于多年行动主义之前。九首歌均按受保护处理，本站只给中文大意与外链。",
-  "play-me-backwards": "1992年10月，琼·贝兹在Virgin唱片推出《Play Me Backwards》，这是她时隔二十年重返纳什维尔录音的作品，由Wally Wilson与Kenny Greenberg共同制作，并获格莱美最佳当代民谣录音提名。八十年代她更多投身人道工作，这张专辑因此被视为一次温暖的回归：声音比年轻时更深沉，编曲带民谣流行与乡村色彩。她一面与制作人合写直面童年创伤、信仰与父女之情的歌，一面挑选Janis Ian、Mary Chapin Carpenter、John Hiatt等新一代词作者的作品，唱给儿子，也唱给走过半生的人。整张专辑不喊口号，而是在回望中寻找和解与继续前行的力气。"
+  "play-me-backwards": "1992年10月，琼·贝兹在Virgin唱片推出《Play Me Backwards》，这是她时隔二十年重返纳什维尔录音的作品，由Wally Wilson与Kenny Greenberg共同制作，并获格莱美最佳当代民谣录音提名。八十年代她更多投身人道工作，这张专辑因此被视为一次温暖的回归：声音比年轻时更深沉，编曲带民谣流行与乡村色彩。她一面与制作人合写直面童年创伤、信仰与父女之情的歌，一面挑选Janis Ian、Mary Chapin Carpenter、John Hiatt等新一代词作者的作品，唱给儿子，也唱给走过半生的人。整张专辑不喊口号，而是在回望中寻找和解与继续前行的力气。",
+  "gone-from-danger": "《Gone from Danger》是琼·贝兹1997年9月23日由Guardian唱片发行的录音室专辑，在纳什维尔录制，Wally Wilson与Kenny Greenberg制作。五十六岁的琼坦言已写不出歌，索性回归诠释者本行，选唱年轻一代作者的作品：Richard Shindell三首、Dar Williams与Sinéad Lohan各两首，另有Betty Elders与Mark Addison各一首，唯一有她署名的是《Lily》。她还带Shindell与Williams巡演提携后辈。专辑未登上主要排行榜，却被BBC乐评称为她九十年代最好的录音室专辑；2009年再版附赠1997年现场碟，原作者同台助阵。十首歌证明她的选歌眼光与歌声一样未老。",
+  "dark-chords-on-a-big-guitar": "《Dark Chords on a Big Guitar》是琼·贝兹相隔六年的录音室专辑，2003年9月9日由Koch唱片发行，Mark Spector制作。六十二岁的贝兹没有回望黄金年代，而是整张翻唱比她年轻一代的另类乡村与Americana作者，如布朗、亚当斯、韦尔奇、默钱特、里特、亨利与厄尔。专辑名取自布朗《Rexroth's Daughter》中的一句歌词，整张唱片也献给纪录片导演迈克尔·摩尔。电吉他的阴郁氛围与她沉稳的嗓音相遇，歌曲多写失去与对国家的失望——在“9·11”之后、伊拉克战争爆发之年听来，别有重量。专辑曾登美国独立专辑榜第39位、英国独立专辑榜第29位，乐评普遍肯定她选歌的眼光与日渐深沉的诠释。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -17868,5 +17870,983 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "language": "en",
       "notes": "已打开核对标题、艺人与歌词；该站为非官方转录，未找到更优先的官方/Shazam/Apple单曲/Musixmatch/Genius页，个别词句可能有转录误差。"
     }
+  },
+  "gone-from-danger::No Mermaid": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "No Mermaid",
+      "category": "C",
+      "songwriters": [
+          "Sinéad Lohan"
+      ],
+      "language": "en",
+      "theme_zh": "爱情中的自由与边界",
+      "interpretation_zh": "爱尔兰歌手Sinéad Lohan的作品。歌中人总想纵身去体验，伴侣却处处担心危险、想把她留在视线与掌控之内。她反复声明自己不是美人鱼，也不是渔夫的奴隶：她爱水、爱冒险，却不会为爱情变成被捕获、被豢养的生物。琼·贝兹以成熟女性的从容唱这首年轻人的歌，少了叛逆的尖锐，多了看透关系权力拉扯后的坚定——亲密不等于占有，自由也不是逃离，而是始终把头露出水面。这也是全专辑的开场宣言。",
+      "key_line_original": "I keep my head above the waves",
+      "key_line_zh": "我始终让头露出水面",
+      "listening_note_zh": "副歌的重复像一次次浮出水面呼吸；听琼如何把倔强唱得轻盈而不咄咄逼人。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/nomermaidlyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·海边",
+              "meaning_zh": "两人来到水边，一人怕鲨鱼与危险，一人只想下水游泳；她游得时隐时现，对方又警告红旗危险，坦言不在她身边便孤单。"
+          },
+          {
+              "label_zh": "副歌·声明",
+              "meaning_zh": "她回答：我不是美人鱼，也不是渔夫的奴隶，我会自己把头露出水面——拒绝被爱情捕获与驯服。"
+          },
+          {
+              "label_zh": "第二段·天花板与沙漠",
+              "meaning_zh": "场景换成吊灯下与沙漠中：她愿为感受而活、宁可被晒成愉悦的颜色，也不愿像对方那样在压制下旁观人生。"
+          },
+          {
+              "label_zh": "尾段·回到海边",
+              "meaning_zh": "开场画面重现，争执没有解决，但她的立场更清楚：可以相爱，却不能以恐惧为名束缚她。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Lyrics On Demand：No Mermaid（Joan Baez版，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/nomermaidlyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "未找到官方/Shazam/Musixmatch/Genius等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Reunion Hill": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Reunion Hill",
+      "category": "C",
+      "songwriters": [
+          "Richard Shindell"
+      ],
+      "language": "en",
+      "theme_zh": "内战遗孀的哀悼与守望",
+      "interpretation_zh": "Richard Shindell专为琼·贝兹而写，以美国内战遗孀的第一人称叙述。丈夫离去十年，田野里仍能捡到士兵遗落的眼镜、钱币与金戒指；她当年给过溃兵面包、白兰地和时间，也曾擦拭许多士兵的额头，只盼其中一张脸是丈夫。最后她把思念托付给山丘上空盘旋的鹰，愿它飞得更高，替她继续看着那份爱。琼的演唱克制而深沉，让历史的伤痛落在一个女人的日常里。这是Shindell为她量身而写的代表作。",
+      "key_line_original": "He might just keep our love in view",
+      "key_line_zh": "也许它能替我继续守望我们的爱",
+      "listening_note_zh": "注意结尾鹰的意象：哀悼没有变成绝望，而是把目光交给了天空。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://www.shazam.com/song/1565032045/reunion-hill"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·九月登山",
+              "meaning_zh": "她在九月末登上团聚山，在巨石上睡去、做了一个不愿说出的梦；黄昏回家时仍低头寻找士兵遗物。"
+          },
+          {
+              "label_zh": "第二段·十年之后",
+              "meaning_zh": "衣衫褴褛的军队十年前曾穿过她的田地，她给他们食物、酒和时间，并为伤兵擦脸，暗暗寻找丈夫。"
+          },
+          {
+              "label_zh": "桥段·告别",
+              "meaning_zh": "她忘不了告别那天，自己跑上山丘，只为看丈夫穿过山谷、消失在树林里。"
+          },
+          {
+              "label_zh": "尾段·鹰",
+              "meaning_zh": "一只鹰每天在蓝天中盘旋，她祈愿它飞得更高，从高处替她守望那份未曾熄灭的爱。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Shazam：Reunion Hill（Richard Shindell原唱版）",
+          "url": "https://www.shazam.com/song/1565032045/reunion-hill",
+          "provider": "Shazam",
+          "version": "Richard Shindell（原唱/词曲作者版）",
+          "language": "en",
+          "notes": "未找到琼版Shazam页；此为词曲作者本人的版本，歌词与琼版一致。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Crack in the Mirror": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Crack in the Mirror",
+      "category": "C",
+      "songwriters": [
+          "Betty Elders"
+      ],
+      "language": "en",
+      "theme_zh": "儿童性虐待、沉默与否认",
+      "interpretation_zh": "Betty Elders写儿童遭受性侵害的沉重作品，也是全专辑最令人不安的一首。镇边大房子里，雇工多年侵害小女孩，大人或不在场、或装作不知；多年后面对质问，对方仍说不记得、劝她埋葬过去，甚至暗示孩子会夸大其词。镜子上的裂缝象征家庭与自我的破碎，儿歌式的“全部倒下”更显残酷。琼清澈的嗓音不渲染悲情，反而让否认者的冷漠与受害者的孤独无所遁形。听时请留意内容可能令人不适。",
+      "key_line_original": "There's a crack in the mirror",
+      "key_line_zh": "镜子上有一道裂缝",
+      "listening_note_zh": "这是全专辑最沉重的一首；听琼如何以平静的歌声控诉大人的沉默与否认。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://beta.critiquebrainz.org/review/53b2fe94-49b6-47a8-a177-4bfaa9a1fce3/revisions/1?l=en",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/crackinthemirrorlyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "开场·否认",
+              "meaning_zh": "有人说记不起那个她永远忘不掉的男人，劝她放下过去，还说若道歉有用早就道歉了。"
+          },
+          {
+              "label_zh": "副歌·裂镜",
+              "meaning_zh": "镇边房子里有一面镜子，镜上有裂缝，一切随之倒塌——家庭的体面与孩子的世界一同破碎。"
+          },
+          {
+              "label_zh": "童年段落",
+              "meaning_zh": "她还是个小女孩，父亲常年在外，雇工留在家中；没人听见她哭，大人以无知掩盖罪责。"
+          },
+          {
+              "label_zh": "十年侵害",
+              "meaning_zh": "雇工被继续留用，十年间看着她长大并侵害她；歌中直言所有人手上都沾着血。"
+          },
+          {
+              "label_zh": "尾段·再次否认",
+              "meaning_zh": "对方仍说不记得、称孩子爱夸大；最后只剩她低语：没人能找到我了。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Lyrics On Demand：Crack in the Mirror（Joan Baez版，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/crackinthemirrorlyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "未找到官方/Shazam/Musixmatch/Genius等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::February": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "February",
+      "category": "C",
+      "songwriters": [
+          "Dar Williams"
+      ],
+      "language": "en",
+      "theme_zh": "严冬中冻结的爱情",
+      "interpretation_zh": "Dar Williams把一段关系的寒冬写得具体入骨：钥匙被扔进水里、冻在冰层中间，愤怒过后只剩沉默；两人先忘记球茎种在哪里，再忘记种过花，最后连花是什么都忘了。圣诞只剩红色眩光与无卡片的礼物，日子在铲雪与疲惫中循环。直到二月长得拖进三月，他指着番红花说“我仍爱你”，她却已记不起花为何物。结尾她与新恋人备柴过冬——不是不爱了，而是输给了那个二月。这也是Williams自己最钟爱的作品之一。",
+      "key_line_original": "Can we live through February?",
+      "key_line_zh": "我们能熬过这个二月吗？",
+      "listening_note_zh": "番红花一段是全歌的心脏：他还记得爱，她却已忘记花是什么。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://jamesbellcentral.net/2018/10/30/eulogize-this-the-honesty-room-mortal-city-by-dar-williams/",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/februarylyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·冻住的钥匙",
+              "meaning_zh": "她把他的钥匙扔进水里，钥匙冻在冰层半途；愤怒之后一切沉默，日常变得孤单，二月就此到来。"
+          },
+          {
+              "label_zh": "第二段·遗忘",
+              "meaning_zh": "他们先忘记球茎种处，再忘记种过，最后忘记植物是什么；她责怪他让自己冻结与遗忘，夜晚又长又冷。"
+          },
+          {
+              "label_zh": "第三段·圣诞与雪",
+              "meaning_zh": "圣诞像警告的红光，礼物没有卡片；雪不停下，他们总在铲雪，累极睡去，醒来仍在下雪。"
+          },
+          {
+              "label_zh": "第四段·番红花",
+              "meaning_zh": "二月拖进三月，他指着番红花说是花，她却问花是什么；他说：我仍爱你。"
+          },
+          {
+              "label_zh": "尾段·新生活",
+              "meaning_zh": "秋天她与新恋人配了新钥匙、一起劈柴备冬，承认自己已经输给了二月。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Lyrics On Demand：February（Joan Baez版，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/februarylyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "未找到官方/Shazam/Musixmatch/Genius等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Fishing": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Fishing",
+      "category": "C",
+      "songwriters": [
+          "Richard Shindell"
+      ],
+      "language": "en",
+      "theme_zh": "移民审讯与人性尊严",
+      "interpretation_zh": "Richard Shindell以移民官员的第一人称写审讯：他客气地请对方坐下，转眼便以遣返、录音机、钢笔和亲人的藏身处相威胁，逼无证渔民说出照片中同伴的名字，还以种族偏见和钓鱼消遣来套近乎。“钓鱼”既是官员口中的休闲，也是把人当鱼来钓的残忍比喻。结尾渔民终于开口，谈的却是故乡丰满的渔网与逃亡时留在珊瑚礁外的生活。琼唱出了官员的油滑与被审者的尊严，怒意压在平静之下。",
+      "key_line_original": "You give them names and I won't deport you",
+      "key_line_zh": "你说出他们的名字，我就不遣返你",
+      "listening_note_zh": "全歌几乎是官员的独白，直到最后一节渔民才开口——那一刻的转换最动人。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://revkin.substack.com/p/a-1994-song-about-the-interrogation",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/fishinglyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "开场·交易",
+              "meaning_zh": "官员迟到致歉，随即提出交易：说出照片里的人名，就不遣返他；录音机与钢笔都是威胁。"
+          },
+          {
+              "label_zh": "威胁升级",
+              "meaning_zh": "他暗示知道其亲人藏在哪里，逼问照片中挥手的人是谁，软硬兼施。"
+          },
+          {
+              "label_zh": "套近乎",
+              "meaning_zh": "得知对方是渔民后，他以偏见调侃，又聊起湖边钓鱼，试图拉近距离、诱其开口。"
+          },
+          {
+              "label_zh": "逼问与钓鱼比喻",
+              "meaning_zh": "他催促对方在“好公民”与“可怜农民”之间选择，讲起父亲教钓鱼，并把招供比作咬钩。"
+          },
+          {
+              "label_zh": "尾段·渔民开口",
+              "meaning_zh": "渔民终于说话：故乡渔网曾经丰满，逃亡时把网留在珊瑚礁外，它们还在深处等他。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Lyrics On Demand：Fishing（Joan Baez版，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/fishinglyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "未找到官方/Shazam/Musixmatch/Genius等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::If I Wrote You": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "If I Wrote You",
+      "category": "C",
+      "songwriters": [
+          "Dar Williams"
+      ],
+      "language": "en",
+      "theme_zh": "书信、坦白与怕被看透",
+      "interpretation_zh": "Dar Williams写一封不敢寄出的信。对方意外地写了信来，她便回信谈雪中的树与一只叫不出名字的鸟；可她心里清楚，若真把自己写透，对方认识了真实的她，便不会再回信。春水、梦想、被冰压弯的谷仓屋顶，都是两人之间说不清的隐喻。最后她坦言离开并非原计划，只是觉得世界需要爱与稳定的手；如今她安定、幸福，也爱着对方——而对方终将不再回信。琼把这份欲言又止唱得温柔而清醒。",
+      "key_line_original": "And you would not write me again",
+      "key_line_zh": "而你便不会再给我回信",
+      "listening_note_zh": "副歌的假设句反复出现；听最后一节语气如何从害怕变成坦然的告别。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "http://www.soundhound.com/?t=100889397884719073"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·回信",
+              "meaning_zh": "她没想到对方会写信，看着他的字句，她开始回信，写雪中的树和一只认不出的鸟。"
+          },
+          {
+              "label_zh": "副歌·害怕",
+              "meaning_zh": "她想：若我真的写给你，你便会认识我，然后再也不会回信。"
+          },
+          {
+              "label_zh": "第二段·隐喻",
+              "meaning_zh": "春水漫过溪流、谷仓屋顶被冰压弯，都像对方说出梦想、认清真相时的模样。"
+          },
+          {
+              "label_zh": "尾段·坦白",
+              "meaning_zh": "她说离开并非原计划，她曾想给世界爱与稳定的手；如今她安定幸福、依然爱他，而他不会再回信。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "SoundHound：If I Wrote You（Dar Williams原唱版）",
+          "url": "http://www.soundhound.com/?t=100889397884719073",
+          "provider": "SoundHound",
+          "version": "Dar Williams（原唱/词曲作者版）",
+          "language": "en",
+          "notes": "页面标注版权为BMG Rights Management、作者Dar Williams。未找到琼版Shazam页，此为作者本人版本。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Lily": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Lily",
+      "category": "C",
+      "songwriters": [
+          "Joan Baez",
+          "Sharon Vaughn",
+          "Wally Wilson",
+          "Kenny Greenberg"
+      ],
+      "language": "en",
+      "theme_zh": "童年友谊与女性的人生轨迹",
+      "interpretation_zh": "全专辑唯一有琼署名的作品，源自她写童年朋友的诗。Lily住在镇边农舍，长辫像锚链一样沉重，父亲严厉；她是琼二年级时最好的朋友，十六岁离家结婚，只为逃离。一生之后琼在布法罗找到她，她仍是那个甜美的Lily，送上一朵用丝绸与回忆做成的玫瑰。副歌问她为何剪掉头发，称她为田野的公主、月亮的女儿——既怀念少女时代的彼此，也惋惜命运对她的磨损。署名各版本不一，见外链说明。",
+      "key_line_original": "Princess of the field and daughter of the moon",
+      "key_line_zh": "田野的公主，月亮的女儿",
+      "listening_note_zh": "这是琼写给童年朋友的歌；听副歌里既亲昵又惋惜的呼唤。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://sonichits.com/video/Joan_Baez/Lily",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/lilylyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·童年",
+              "meaning_zh": "Lily住在镇边农舍，长黑辫沉重如锚链，父亲严厉；她是“我”二年级时最好的朋友。"
+          },
+          {
+              "label_zh": "第二段·逃离",
+              "meaning_zh": "她有四个哥哥，孩子们在单间校舍上学；十六岁她离家结婚，那是她第一次逃离的机会。"
+          },
+          {
+              "label_zh": "副歌·呼唤",
+              "meaning_zh": "“我”问Lily为何剪掉头发，怀念两人从前的样子，称她为田野的公主、月亮的女儿。"
+          },
+          {
+              "label_zh": "尾段·重逢",
+              "meaning_zh": "一生之后“我”在布法罗找到她的家，她的眼神仍是当年的Lily，并送上一朵丝绸玫瑰。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "SonicHits（LyricFind授权）：Lily（Joan Baez版）",
+          "url": "https://sonichits.com/video/Joan_Baez/Lily",
+          "provider": "SonicHits / LyricFind",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "页面标注歌词由LyricFind授权提供，作者为Joan C. Baez、Sharon Vaughn、Kenny Greenberg、Walter Henry Jr. Wilson；但Lyrics On Demand等转录署名为Sharon Rice（她亦是本专辑和声歌手），维基则只列Baez/Wilson/Greenberg三人，署名存在出入。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Who Do You Think I Am": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Who Do You Think I Am",
+      "category": "C",
+      "songwriters": [
+          "Sinéad Lohan"
+      ],
+      "language": "en",
+      "theme_zh": "身份、误解与远离危险",
+      "interpretation_zh": "Sinéad Lohan的另一首作品，也是专辑标题的出处。她用一连串否定来定义自己：不在山顶、不在地下、不易被找到，也不在冬天的庇护所里；那些贩卖秘密的人，何必向她解释她早已明白的事。副歌反复追问：你以为我是谁？你说我是谁？她曾飞过教堂尖塔、数着心碎的人，却不沉溺悲伤、不扔苦涩的石头。最后她说自己在沉默中远离危险，朝着太阳扭转生长。琼唱来，像一位走过半生的人对世人标签的温和回绝。",
+      "key_line_original": "I am in silence gone from danger",
+      "key_line_zh": "我在沉默中远离了危险",
+      "listening_note_zh": "专辑名即出自这一句；听副歌的追问如何从质问变成自在。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/whodoyouthinkiamlyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·否定",
+              "meaning_zh": "她说自己不在山顶、不在地下、不溢出边缘、不易被找到，也不在冬日庇护所里。"
+          },
+          {
+              "label_zh": "副歌·追问",
+              "meaning_zh": "她问对方：你以为我是谁？你说我是谁？拒绝被他人的定义框住。"
+          },
+          {
+              "label_zh": "第二段·飞翔",
+              "meaning_zh": "她曾飞过教堂尖塔，听着钟声，数着心碎的人、追随他们的眼泪，却不沉溺悲伤。"
+          },
+          {
+              "label_zh": "尾段·远离危险",
+              "meaning_zh": "她说结束从未真正结束，空无也从未真正消失；她在沉默中远离危险，裹着善意朝太阳生长。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Lyrics On Demand：Who Do You Think I Am（Joan Baez版，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/whodoyouthinkiamlyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "未找到官方/Shazam/Musixmatch/Genius等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Mercy Bound": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Mercy Bound",
+      "category": "C",
+      "songwriters": [
+          "Mark Addison"
+      ],
+      "language": "en",
+      "theme_zh": "无家可归者与慈悲的归宿",
+      "interpretation_zh": "Mark Addison移居洛杉矶后，目睹贫富咫尺之隔而写下此歌。梦中一个近乎尖叫的声音来自城市街道：他在门廊里发抖、在小巷里藏身，却相信自己终将被救赎、走向慈悲。第二个梦是西洛杉矶街头孤单的孕妇，无人可打电话、无家可归，叙述者认出那也是自己。醒来后他有人安慰，许多人却彻夜绝望。结尾的祈愿把个人梦境推向所有人：请不要停止做梦，总有一天我们都将走向慈悲。琼的演唱让这份祈愿显得格外真诚。",
+      "key_line_original": "Someday we'll all be mercy bound",
+      "key_line_zh": "总有一天，我们都将走向慈悲",
+      "listening_note_zh": "“mercy bound”可理解为“注定得到慈悲/走向慈悲的归宿”；听结尾如何把祈愿扩大到所有人。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://markaddisonproducer.com/interview",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/mercyboundlyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·梦中之声",
+              "meaning_zh": "深夜梦中传来近乎尖叫的声音，来自寒冷的城市街道；那声音说自己在门廊发抖、在小巷藏身。"
+          },
+          {
+              "label_zh": "副歌·信念",
+              "meaning_zh": "声音相信自己终将被救赎，总有一天会走向慈悲的归宿。"
+          },
+          {
+              "label_zh": "第二段·孕妇",
+              "meaning_zh": "又梦见西洛杉矶街头孤单的年轻孕妇，无人可求助、无家可归；叙述者意识到那也是自己。"
+          },
+          {
+              "label_zh": "桥段·森林之子",
+              "meaning_zh": "他梦见自己如孩童在森林中徘徊呼喊，却穿不透周围的沉默。"
+          },
+          {
+              "label_zh": "尾段·祈愿",
+              "meaning_zh": "醒来他有人安慰，别人却彻夜绝望；他祈愿大家不要停止做梦，总有一天人人走向慈悲。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Lyrics On Demand：Mercy Bound（Joan Baez版，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/mercyboundlyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "未找到官方/Shazam/Musixmatch/Genius等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。"
+      }
+  },
+  "gone-from-danger::Money for Floods": {
+      "album": "Gone from Danger",
+      "album_year": 1997,
+      "title": "Money for Floods",
+      "category": "C",
+      "songwriters": [
+          "Richard Shindell"
+      ],
+      "language": "en",
+      "theme_zh": "洪水、救灾与被抛弃的母亲",
+      "interpretation_zh": "Richard Shindell以河边母亲Eliza的口吻叙述。女儿Louise七月将满三岁——如果七月还会来；洪水久久不退，田野不肯被水交还。副歌反复唱：人人都知道河会涨，但他们总能找到钱，总能找到治洪水的钱。总统乘直升机来视察、拥抱哭泣的姐姐，承诺尽力而为；可Eliza十六岁时被男友抛弃、独自生女的往事提醒听众：灾难时有钱有人来，日常的贫困与抛弃却无人过问。琼的演唱平静得近乎克制，讽刺因此更锋利。",
+      "key_line_original": "They always find money for floods",
+      "key_line_zh": "他们总能找到治洪水的钱",
+      "listening_note_zh": "副歌每重复一次，讽刺就深一层；注意最后一段往事如何点题。",
+      "sources": [
+          "https://en.wikipedia.org/wiki/Gone_from_Danger",
+          "https://sonichits.com/video/Joan_Baez/Money_for_Floods"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·Eliza",
+              "meaning_zh": "Eliza住在河边，女儿Louise七月满三岁——如果七月还会来；洪水久久不退。"
+          },
+          {
+              "label_zh": "副歌·治洪水的钱",
+              "meaning_zh": "人人都知道河会涨，但他们总能找到钱，总能找到治洪水的钱。"
+          },
+          {
+              "label_zh": "第二段·视察",
+              "meaning_zh": "总统乘绿色直升机与州长一同视察，拥抱崩溃的姐姐，承诺会尽力而为。"
+          },
+          {
+              "label_zh": "尾段·往事",
+              "meaning_zh": "Eliza十六岁时男友说爱她却抛弃了她，她肚子越大，他跑得越快；副歌再起，意味更深。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "SonicHits（LyricFind授权）：Money for Floods（Joan Baez版）",
+          "url": "https://sonichits.com/video/Joan_Baez/Money_for_Floods",
+          "provider": "SonicHits / LyricFind",
+          "version": "Joan Baez",
+          "language": "en",
+          "notes": "页面标注歌词由LyricFind授权提供、版权BMG Rights Management、作者Shindell。已打开核实歌名与演唱者。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Sleeper": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Sleeper",
+      "category": "C",
+      "songwriters": [
+          "Greg Brown"
+      ],
+      "language": "en",
+      "theme_zh": "梦中旧爱与未曾实现的生活",
+      "interpretation_zh": "格雷格·布朗把旧爱写成一位总在梦里来去的“沉睡者”。叙述者一会儿记得她站在门口的样子，一会儿想象威斯康星小农场、孩子与溪流构成的安稳日子，可这些画面始终像春梦一样明亮而抓不住。琼·贝兹六十二岁唱来，不再是年轻人的痴缠，而像回望一生中几次擦肩而过的人生：爱过的人、没有走成的路，最后都沉进黎明前的冷风里。反复的邀请既温柔又无奈——她只能在梦里同行。整首歌没有激烈的控诉，只有春日、农场与溪流等明亮意象反衬失去，使开场既温柔又带着整张专辑的暗色。",
+      "key_line_original": "Sleeper, come and go with me",
+      "key_line_zh": "沉睡的人啊，来与我同去吧",
+      "listening_note_zh": "开场曲明亮的原声吉他与忧伤歌词形成对照；留意每段末尾同一句邀请如何一次比一次更像告别。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "http://www.gregbrown.org/gbdream1.html",
+          "http://www.gregbrown.org/gbnews.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·四月的梦",
+              "meaning_zh": "春天里，旧爱如鳟鱼穿过水潭般滑进梦境，叙述者为自己的遐想而羞赧，只能请她在梦中同行。"
+          },
+          {
+              "label_zh": "第二段·门口的画家",
+              "meaning_zh": "她曾是画家，留下行李箱便离去；叙述者仍记得她醉意朦胧地站在门口的模样。"
+          },
+          {
+              "label_zh": "第三段·农场幻象",
+              "meaning_zh": "他想象小农场、餐桌与爱人的手，可她终究为城里的工作离开了他的盐与柴烟。"
+          },
+          {
+              "label_zh": "第四段·孩子与溪流",
+              "meaning_zh": "他许诺带她和孩子穿过三叶草走向溪边，在星空下彼此相爱，如茶中的糖一样自然。"
+          },
+          {
+              "label_zh": "第五段·黎明冷风",
+              "meaning_zh": "最后的狂欢结束，冷风带来黎明、停车计时器与无意义梦中的身影，随后回到开头的梦。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Greg Brown 官方网站《Dream Café》歌词页（含 Sleeper）",
+          "url": "http://www.gregbrown.org/gbdream1.html",
+          "provider": "Greg Brown official site (gregbrown.org)",
+          "version": "original songwriter version",
+          "language": "en",
+          "notes": "词曲作者本人网站的整张专辑歌词页，Sleeper 为第2首；已打开验证。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::In My Time of Need": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "In My Time of Need",
+      "category": "C",
+      "songwriters": [
+          "Ryan Adams"
+      ],
+      "language": "en",
+      "theme_zh": "贫穷夫妻一生的相互扶持",
+      "interpretation_zh": "瑞安·亚当斯借一位老农夫的口吻，写一对早婚夫妻如何在干旱、债务与衰老中彼此依靠。雨是全曲的隐喻：最需要时天偏不下雨，人只能向身边的人讨一句“小雨会来的”安慰。叙述者并非单向索取，他也承诺在自己时日无多时仍去安慰对方，让她的微笑把自己带走。贝兹的演唱收敛而慈悲，把年轻作者笔下的老夫妻唱成了对长久陪伴的祈祷。这种把爱情写成生计与衰老中互相搀扶的视角，正是贝兹晚年最擅长的诠释：不浪漫化苦难，却让人相信陪伴本身就是答案。",
+      "key_line_original": "Will you comfort me in my time of need",
+      "key_line_zh": "在我需要的时候，你会安慰我吗",
+      "listening_note_zh": "注意副歌里“雨”的意象与贝兹克制的颤音；她不煽情，反而让这句请求更显沉重。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://sonichits.com/video/Ryan_Adams/01_In_My_Time_Of_Need"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·旱地祈求",
+              "meaning_zh": "叙述者请求伴侣在困顿时安慰自己、抚平伤害；最需要雨时偏偏无雨，尘土落在饲料上。"
+          },
+          {
+              "label_zh": "副歌·小雨会来",
+              "meaning_zh": "他希望她能说一句小雨将至，哪怕天空给不了什么；他也承诺以她的微笑为慰藉，彼此扶持到底。"
+          },
+          {
+              "label_zh": "第二段·操持生计",
+              "meaning_zh": "风平浪静时他开车进城买种不出的东西，双手劳作到出血，只因要养活家人，炉子上还藏着一点积蓄。"
+          },
+          {
+              "label_zh": "第三段·时代变迁",
+              "meaning_zh": "过去邻里互助，如今人老骨头累，他自知时日将近，再次请求陪伴。"
+          },
+          {
+              "label_zh": "尾声·早婚一生",
+              "meaning_zh": "两人年轻时结婚、留在故乡，把一切给了孩子；他问她是否愿意留下，尽管留给彼此相爱的时间太少。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Ryan Adams 原版歌词（SonicHits / LyricFind 授权）",
+          "url": "https://sonichits.com/video/Ryan_Adams/01_In_My_Time_Of_Need",
+          "provider": "SonicHits (LyricFind licensed)",
+          "version": "original artist version",
+          "language": "en",
+          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权；已打开验证标题与作者。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Rosemary Moore": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Rosemary Moore",
+      "category": "C",
+      "songwriters": [
+          "Caitlin Cary"
+      ],
+      "language": "en",
+      "theme_zh": "丧偶之后，重新获得自由",
+      "interpretation_zh": "凯特琳·凯莉以近乎刻薄的幽默劝一位刚丧偶的老妇人：别再哭了，你自由了。歌词表面轻佻——摘下助听器去喝一杯、穿上漂亮裙子去跳舞——底下却是对一段耗尽半生的婚姻的同情：她照顾、哭泣了那么多年，葬礼上的眼泪早已多余。贝兹用带蓝调味的嗓音唱出这种“不合时宜”的诚实，让听众分不清这是安慰还是揭伤疤，而这正是歌曲动人之处。她既不替亡者辩护，也不要求寡妇表演悲伤，而是把“活下去”说得理直气壮；笑声里藏着的体贴，比眼泪更难得。",
+      "key_line_original": "I think you're free now, Rosemary Moore",
+      "key_line_zh": "我想你现在自由了，罗丝玛丽·摩尔",
+      "listening_note_zh": "听贝兹如何用慵懒的乡村酒廊腔调处理尖刻歌词；提琴间奏像酒吧里的一次喘息。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://sonichits.com/video/Joan_Baez/Rosemary_Moore"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·去喝一杯",
+              "meaning_zh": "叙述者劝她摘下助听器去喝酒，不必听旁人议论；亡夫即便死得不快乐，至少不贫穷，而她依然美丽，何必再哭。"
+          },
+          {
+              "label_zh": "第二段·葬礼之后",
+              "meaning_zh": "她多年的照顾与眼泪已在葬礼上耗尽，不必再扮悲伤；穿上裙子去城里跳舞，没有他的拖累会跳得更好。"
+          },
+          {
+              "label_zh": "第三段·日常小乐趣",
+              "meaning_zh": "廉价香烟、咖啡、纸牌、庭院甩卖与破车，构成她余生简单而自在的生活图景。"
+          },
+          {
+              "label_zh": "尾声·重申自由",
+              "meaning_zh": "开头的劝酒再次响起，落点从“你孤单了”转为“你自由了”，语气由调侃转为祝福。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Joan Baez 版歌词（SonicHits）",
+          "url": "https://sonichits.com/video/Joan_Baez/Rosemary_Moore",
+          "provider": "SonicHits",
+          "version": "Joan Baez version",
+          "language": "en",
+          "notes": "琼·贝兹演唱版歌词页，标注词曲作者 Caitlin Cary；已打开验证。页面为用户贡献文本，个别词句请与录音对照。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Caleb Meyer": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Caleb Meyer",
+      "category": "C",
+      "songwriters": [
+          "Gillian Welch",
+          "David Rawlings"
+      ],
+      "language": "en",
+      "theme_zh": "山间民谣式的自卫杀人叙事",
+      "interpretation_zh": "吉莉安·韦尔奇与大卫·罗林斯写了一首宛如古老阿巴拉契亚民谣的歌：丈夫外出之夜，独居酿酒的凯莱布·迈耶闯入内莉·凯恩家企图强暴，她在祈祷中摸到碎瓶颈，割断了他的喉咙。副歌里她警告亡魂不要在夜里呼唤她的名字——得救并不等于安宁。贝兹以低沉克制的演唱和持续的电吉他和弦，把两分半钟唱得如一场噩梦，延续了她自六十年代以来的谋杀民谣传统。叙事不渲染施暴细节，却让每一次副歌都像夜里反复惊醒，幸存者的创伤因此成为歌曲真正的主题。",
+      "key_line_original": "But when I go to sleep at night",
+      "key_line_zh": "但当我夜里入睡时",
+      "listening_note_zh": "全曲仅两分半，叙事极快；留意副歌每次出现时，恐惧如何从威胁转为亡魂的纠缠。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://www.shazam.com/id-id/song/79764941/caleb-meyer"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "开场·独居者",
+              "meaning_zh": "凯莱布独自住在松林间，自己酿酒打发时间；某个傍晚他来到叙述者屋后，一再呼唤她的名字。"
+          },
+          {
+              "label_zh": "副歌·亡魂警告",
+              "meaning_zh": "她警告凯莱布的亡魂将戴着 哗啦作响的锁链，但夜里不要再呼唤她的名字。"
+          },
+          {
+              "label_zh": "中段·闯入",
+              "meaning_zh": "他盘问她丈夫去向，得知丈夫去了鲍灵格林办事，便摔碎酒瓶、揪住她的头发施暴。"
+          },
+          {
+              "label_zh": "高潮·祈祷与反击",
+              "meaning_zh": "她被按倒在松针床上祈求天使降临，指尖摸到瓶颈，如刀刃般划过他的脖子，鲜血涌出。"
+          },
+          {
+              "label_zh": "尾声·阴魂不散",
+              "meaning_zh": "副歌重复两遍，幸存者的恐惧并未随施暴者之死结束。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Gillian Welch 原版歌词（Shazam）",
+          "url": "https://www.shazam.com/id-id/song/79764941/caleb-meyer",
+          "provider": "Shazam",
+          "version": "original artist version",
+          "language": "en",
+          "notes": "原唱者版本 Shazam 歌词页；已打开验证。链接为印尼语界面，歌词本身为英文。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Motherland": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Motherland",
+      "category": "C",
+      "songwriters": [
+          "Natalie Merchant"
+      ],
+      "language": "en",
+      "theme_zh": "对故土既批判又依恋的摇篮曲",
+      "interpretation_zh": "娜塔莉·默钱特的“母国”既是被混凝土蔓延与贪婪吞噬的荒原，又是她哀求着“摇我入睡、别离开”的怀抱。这种矛盾在2001年“9·11”之后被赋予新的重量：默钱特原专辑将此曲献给遇难者，她说自己写作时更愤世嫉俗，后来它却成了对天真与安全的绝望祈求。贝兹2003年唱它，正值伊拉克战争爆发之年，摇篮曲般的副歌因此既是安慰，也是对国家的质问。此曲后来亦见于现场专辑《Bowery Songs》。",
+      "key_line_original": "Motherland, cradle me, close my eyes",
+      "key_line_zh": "母国啊，摇着我，合上我的眼睛",
+      "listening_note_zh": "留意贝兹在副歌的轻声哀求与主歌批判语气之间的落差；这是全专辑政治意味最含蓄也最深的一首。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://music.apple.com/us/album/motherland/182601854",
+          "https://www.thelantern.com/2001/11/merchant-dedicates-motherland/"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·无处可逃",
+              "meaning_zh": "叙述者问能逃到哪里去，远离熟悉的一切与以惊人速度蔓延的混凝土。"
+          },
+          {
+              "label_zh": "第二段·回望荒原",
+              "meaning_zh": "离开前最后看一眼、记在心里，不要留恋这片荒原；走时把心收好，不要轻易示人。"
+          },
+          {
+              "label_zh": "副歌·摇篮曲祈求",
+              "meaning_zh": "她请求母国像摇篮一样抱着她、哄她入睡、保证她安全、陪在身边不要走。"
+          },
+          {
+              "label_zh": "第三段·贪婪之问",
+              "meaning_zh": "她质问“五分钱商店女王”看见了什么——是否只有欲望、贪婪与无底的攫取。"
+          },
+          {
+              "label_zh": "桥段与尾声·无名者的自由",
+              "meaning_zh": "她愿为对方的幸福做任何事，又羡慕那位“无脸、无名、无辜、无罪而自由”的人，副歌在哀求中结束。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Natalie Merchant 原版专辑页（Apple Music，含 Motherland）",
+          "url": "https://music.apple.com/us/album/motherland/182601854",
+          "provider": "Apple Music",
+          "version": "original artist album page",
+          "language": "en",
+          "notes": "未找到可靠的单曲歌词页，此为原唱者同名专辑的 Apple Music 页面；在 Apple Music 中打开同名曲目可查看歌词。已打开验证专辑与艺人，网页版未直接显示完整歌词。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Wings": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Wings",
+      "category": "C",
+      "songwriters": [
+          "Josh Ritter"
+      ],
+      "language": "en",
+      "theme_zh": "边境之旅与长出翅膀的梦",
+      "interpretation_zh": "年轻的乔希·里特写了一场穿越爱达荷边境的奇幻旅程：传教士、保留地、圣徒与殉道者、偷来的骡子、开凿隧道的爆破声，宗教与拓荒史交织。叙述者与安妮一路寻找“家”，梦里长出翅膀，找到一个能听见自己歌唱的地方。结尾一群人消失在雾中，安妮说看见他们夹克下藏着翅膀——自由也许属于那些被迫迁徙的人。贝兹以民谣式的平静演唱，让这首歌成为专辑中最轻盈的梦境。地名与宗教意象的堆叠并不指向确切答案，反而像美国西部本身：辽阔、混杂，人人都在寻找可以落脚之处。",
+      "key_line_original": "Last night I dreamt that I grew wings",
+      "key_line_zh": "昨夜我梦见自己长出了翅膀",
+      "listening_note_zh": "地名密集，不必逐一查考；把它们当作节奏与风景，留意副歌两次出现时“家”的含义变化。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://sonichits.com/video/Josh_Ritter/Wings"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·夜渡边境",
+              "meaning_zh": "两人夜里跟着黑袍传教士越过边境，来到保留地边缘的卡塔尔多传教站，圣徒俯视着垂死的皈依者。"
+          },
+          {
+              "label_zh": "第二段·骡背之旅",
+              "meaning_zh": "叙述者偷了骡子载安妮骑向科达伦，途经小镇，隧道爆破声中谈起耶稣乘火车归来的想象。"
+          },
+          {
+              "label_zh": "副歌·翅膀之梦",
+              "meaning_zh": "他说这是他的家：昨夜梦见长出翅膀，找到一个能听见自己歌唱的地方。"
+          },
+          {
+              "label_zh": "第三段·河流与市集",
+              "meaning_zh": "他们乘木材船漂向汉福德，途经渔场与工厂镇；市集上银子、秋海棠、炸药与牲口混杂，他感叹镀金笼中的歌鸟显得平凡。"
+          },
+          {
+              "label_zh": "尾声·雾中人群",
+              "meaning_zh": "记者与商人涌来时，他们只看见低地与云；一群人冒雨奔向边境消失在雾中，安妮说他们夹克下有翅膀。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Josh Ritter 原版歌词（SonicHits / LyricFind 授权）",
+          "url": "https://sonichits.com/video/Josh_Ritter/Wings",
+          "provider": "SonicHits (LyricFind licensed)",
+          "version": "original artist version",
+          "language": "en",
+          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权；已打开验证标题与作者。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Rexroth's Daughter": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Rexroth's Daughter",
+      "category": "C",
+      "songwriters": [
+          "Greg Brown"
+      ],
+      "language": "en",
+      "theme_zh": "寻找一位永远擦肩而过的女子",
+      "interpretation_zh": "专辑名正出自此曲。格雷格·布朗的叙述者在冬夜准备告别，云从内布拉斯加涌来，如“大吉他上的暗和弦”；他说自己在寻找“雷克斯罗斯的女儿、朋友的朋友”——一个从未真正得到、也永远找不完的人。她来过又消失，留下“生活是熟透的瓜，又甜又狼藉”之类的话。歌曲后半从私人思念扩展到邻里谋杀、媒体灌输与对孩子的祈祷，寻找因此成为对真诚与慈悲的寻找。贝兹的演唱让这首长歌如夜话般绵延，此曲亦见于《Bowery Songs》现场版。",
+      "key_line_original": "Dark chords on a big guitar",
+      "key_line_zh": "大吉他上的暗和弦",
+      "listening_note_zh": "这是专辑的题眼；听贝兹如何处理长句的呼吸，以及每段末尾“我在寻找”如何层层推进。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "http://www.gregbrown.org/gblyricscovenant.html",
+          "http://www.gregbrown.org/gbnews.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "开场·冬夜告别",
+              "meaning_zh": "最冷的冬夜，叙述者准备告别，梦见孩子们认识星星的群山；云如暗和弦涌来，他说自己在寻找雷克斯罗斯的女儿。"
+          },
+          {
+              "label_zh": "第二段·雷雨记忆",
+              "meaning_zh": "他难忘密歇根的雷暴与她的亲近，也记得她转身离去时抱臂的姿态；他曾在西北见过她的踪影。"
+          },
+          {
+              "label_zh": "第三段·来去无踪",
+              "meaning_zh": "他想要的不过是路对面的田野与几个朋友；她总是来而复去，最长的爱也不会太长，她站在门口说生活又甜又狼藉。"
+          },
+          {
+              "label_zh": "第四段·城市与街巷",
+              "meaning_zh": "他想了解她，她却说害羞；问候转眼成告别，她回到公路与城市诗篇，他在本街继续寻找。"
+          },
+          {
+              "label_zh": "尾声·慈悲与春天",
+              "meaning_zh": "从隔壁谋杀犯到对孩子的祈祷，他领悟真实不过是慈悲；春天会回来，而他大概永远在寻找。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Greg Brown 官方网站《Covenant》歌词页（含 Rexroth's Daughter）",
+          "url": "http://www.gregbrown.org/gblyricscovenant.html",
+          "provider": "Greg Brown official site (gregbrown.org)",
+          "version": "original songwriter version",
+          "language": "en",
+          "notes": "词曲作者本人网站的整张专辑歌词页，Rexroth's Daughter 为第2首；已打开验证。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Elvis Presley Blues": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Elvis Presley Blues",
+      "category": "C",
+      "songwriters": [
+          "Gillian Welch",
+          "David Rawlings"
+      ],
+      "language": "en",
+      "theme_zh": "猫王之死与约翰·亨利的对照",
+      "interpretation_zh": "韦尔奇与罗林斯在猫王去世之夜的回望中，写一个梳好头发、穿着母亲缝的衬衫上电台的乡下男孩，如何以身体的扭动打破黑白界限、仿佛把灵魂押在舞台上。后半曲笔锋一转：晚年的埃尔维斯孤独衰败，竟羡慕民谣英雄约翰·亨利倒下死去的干脆——亨利赢了蒸汽钻，埃尔维斯却输给了漫长的下坡路。贝兹以蓝调的摇摆唱出这首悼歌，既致敬摇滚之王，也哀悼所有被名声耗尽的人。歌曲不猎奇地消费他的陨落，而是把巨星还原为普通人，这份克制与贝兹的嗓音相得益彰。",
+      "key_line_original": "Just a country boy that combed his hair",
+      "key_line_zh": "不过是个梳好头发的乡下男孩",
+      "listening_note_zh": "留意每段重复的“我想起埃尔维斯去世那天”如丧钟；贝兹的蓝调处理比原版更显沧桑。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://sonichits.com/video/Gillian_Welch/Elvis_Presley_Blues"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·乡下男孩",
+              "meaning_zh": "叙述者想起埃尔维斯去世那天：他原只是梳好头发、穿母亲缝的衬衫上电台的乡下男孩，扭动得前所未见。"
+          },
+          {
+              "label_zh": "第二段·打破黑白",
+              "meaning_zh": "他把一切带出黑白世界，紧握魔杖般的力量，扭动如飓风、如狂热的布道者，仿佛押上灵魂。"
+          },
+          {
+              "label_zh": "第三段·漫长衰败",
+              "meaning_zh": "晚年的他孤独地走下坡路，羡慕约翰·亨利倒下死去的幸福；亨利的锤声如银如金，赢了蒸汽钻。"
+          },
+          {
+              "label_zh": "尾声·回到起点",
+              "meaning_zh": "副歌式回望再次响起，乡下男孩的形象与死亡之夜重叠，悼念无从收束。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Gillian Welch 原版歌词（SonicHits / LyricFind 授权）",
+          "url": "https://sonichits.com/video/Gillian_Welch/Elvis_Presley_Blues",
+          "provider": "SonicHits (LyricFind licensed)",
+          "version": "original artist version",
+          "language": "en",
+          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权与两位作者；已打开验证。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::King's Highway": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "King's Highway",
+      "category": "C",
+      "songwriters": [
+          "Joe Henry"
+      ],
+      "language": "en",
+      "theme_zh": "杀人者第一人称的公路独白",
+      "interpretation_zh": "乔·亨利以第一人称写一个在“国王公路”上随机杀人的男子：他可能改变主意，也可能不；受害者只是路过小镇、“看起来合适”、在他招手时停下，便被他亲手杀死，他甚至抱着对方倒下，并把抢走的一点财物说成事后才想起的细节。这种平静的任意性比血腥更令人发冷。贝兹不带评判地唱完，如同她早年唱谋杀民谣——不替人物辩护，也不替听众安心，让黑暗自己说话。公路在此不再象征自由，而成为任意暴力发生的场所；听众被迫直视人性中无法解释的冷漠。",
+      "key_line_original": "I might just change my mind",
+      "key_line_zh": "我也许会改变主意",
+      "listening_note_zh": "听贝兹近乎耳语的叙述与电吉他的鸣响；恐怖感来自语气的平常，而非高声。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://www.lyricsondemand.com/j/joanbaezlyrics/kingshighwaylyrics.html"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·可能改变主意",
+              "meaning_zh": "叙述者说自己也许会改变主意，故事如何展开无人能料；有人只是虚张声势，有人会在今夜的公路上迷失。"
+          },
+          {
+              "label_zh": "第二段·麻木的夜",
+              "meaning_zh": "他像许多人一样躺在床上麻木无感，醒来发现天色已如此之暗，只能等待一个陌生人出现在公路上。"
+          },
+          {
+              "label_zh": "第三段·杀人经过",
+              "meaning_zh": "事情并非按计划发生：他亲手杀了一个人，却抱着对方倒下；对方来不及害怕，脸上只有惊讶。"
+          },
+          {
+              "label_zh": "尾声·任意的理由",
+              "meaning_zh": "他拿走对方仅有的一点东西只是事后之举；杀人只因对方路过、看起来合适、停下了车。开头的话再次响起，循环未止。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Joan Baez 版歌词（Lyrics On Demand，非官方转录）",
+          "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/kingshighwaylyrics.html",
+          "provider": "Lyrics On Demand",
+          "version": "Joan Baez version (unofficial transcription)",
+          "language": "en",
+          "notes": "未找到官方或授权歌词页，此为非官方转录，标注作者 Joe Henry；已打开验证标题与艺人，个别词句请与录音对照。"
+      }
+  },
+  "dark-chords-on-a-big-guitar::Christmas in Washington": {
+      "album": "Dark Chords on a Big Guitar",
+      "album_year": 2003,
+      "title": "Christmas in Washington",
+      "category": "C",
+      "songwriters": [
+          "Steve Earle"
+      ],
+      "language": "en",
+      "theme_zh": "呼唤伍迪·格思里归来的政治哀歌",
+      "interpretation_zh": "史蒂夫·厄尔写于1996年大选之夜：华盛顿的政客们为“再来四年、事情不再变坏”排练，叙述者独自在田纳西盯着屏幕，心里发慌，于是呼唤伍迪·格思里从天堂回头、复活归来，顺便请耶稣帮忙。他自陈曾追随格思里的足迹却迷了路，如今工会被击垮、红旗被撕碎，广播却说一切安好。贝兹以此曲收尾，并收入《Bowery Songs》现场版；厄尔后来更成为她下一张专辑的制作人。这既是抗议歌，也是对英雄缺席时代的招魂。",
+      "key_line_original": "Come back Woody Guthrie to us now",
+      "key_line_zh": "伍迪·格思里，现在回到我们身边吧",
+      "listening_note_zh": "留意副歌从呼唤格思里扩展到艾玛·戈德曼、乔·希尔、马尔科姆·X与马丁·路德·金的名单式推进。",
+      "sources": [
+          "http://en.wikipedia.org/wiki/Dark_Chords_on_a_Big_Guitar",
+          "https://sonichits.com/video/Steve_Earle/Christmas_in_Washington",
+          "https://www.nonesuch.com/albums/christmas-washington"
+      ],
+      "verse_sections": [
+          {
+              "label_zh": "第一段·华盛顿圣诞",
+              "meaning_zh": "圣诞时节，民主党为再执政四年排练，共和党喝着威士忌庆幸不会再有罗斯福式的连任；叙述者在田纳西家中盯着屏幕，心中不安。"
+          },
+          {
+              "label_zh": "副歌·呼唤格思里",
+              "meaning_zh": "他呼唤伍迪·格思里把目光从天堂移开、设法复活归来，若遇见耶稣请他帮忙。"
+          },
+          {
+              "label_zh": "第二段·迷失的追随者",
+              "meaning_zh": "他曾追随格思里的足迹，如今却在迷雾中踉跄；公路上有杀手，他为车轮出卖灵魂，被困在小镇。"
+          },
+          {
+              "label_zh": "第三段·工会与广播",
+              "meaning_zh": "狐狸进了鸡舍，工会被击垮、红旗被撕碎，广播却说一切安好；他与西斯科都知道这正走向地狱。"
+          },
+          {
+              "label_zh": "尾声·英雄名单",
+              "meaning_zh": "他呼唤艾玛·戈德曼、乔·希尔、马尔科姆·X与马丁·路德·金归来，在自由钟声中向塞尔玛进军，副歌收束。"
+          }
+      ],
+      "full_translation": null,
+      "lyrics_link": {
+          "label": "Steve Earle 原版歌词（SonicHits）",
+          "url": "https://sonichits.com/video/Steve_Earle/Christmas_in_Washington",
+          "provider": "SonicHits",
+          "version": "original artist version",
+          "language": "en",
+          "notes": "原唱者版本歌词页；已打开验证标题与艺人。"
+      }
   }
 };
