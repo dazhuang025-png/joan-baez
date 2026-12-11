@@ -12,7 +12,6 @@ import {
   Music,
   PenTool,
   Search,
-  Sparkles,
   X,
 } from 'lucide-react';
 import { ALBUMS, DIAMONDS_ALBUM, DIAMONDS_TRACKS, DIAMONDS_VERSE_MEANING, DIAMONDS_MEDLEY_FULL, EARLY_ALBUM_INTROS, EARLY_TRACK_CONTENT, TRIBUTE, ArchiveAlbum } from './archiveData';
@@ -57,8 +56,6 @@ const Sidebar: React.FC<{
         </h1>
         <p className="mt-2 text-xs leading-relaxed text-stone-500">
           琼·贝兹歌词档案 · {ALBUMS.length} 张专辑 · {TOTAL_TRACKS} 首歌
-          <br />
-          打开就能看，不用等待。
         </p>
         <button
           onClick={() => onSelectAlbum(FEATURED_ID)}
@@ -324,9 +321,6 @@ export default function App() {
               className="w-full rounded-full border border-stone-200 bg-white py-2.5 pl-10 pr-4 text-sm shadow-sm outline-none transition focus:border-amber-500 focus:ring-2 focus:ring-amber-100"
             />
           </div>
-          <span className="hidden items-center gap-1 text-xs font-semibold text-stone-400 lg:flex">
-            <Sparkles className="h-4 w-4 text-amber-600" /> 预先做好 · 打开就能看
-          </span>
         </header>
 
         {query ? (
@@ -468,7 +462,7 @@ export default function App() {
                   </div>
 
                   <p className="text-xs leading-relaxed text-stone-400">
-                    本页为中文解读、逐段大意与短句引用；受保护歌曲不收录完整歌词，完整原文请点上方正规平台链接。背景来源：
+                    完整原文歌词请点上方链接到正规平台查看。背景来源：
                     {detail.sources.map((source, index) => (
                       <span key={source}>
                         {index > 0 ? ' · ' : ' '}
@@ -482,10 +476,9 @@ export default function App() {
               ) : (
                 <article className="mt-8 rounded-[2rem] border border-dashed border-amber-300 bg-amber-50 p-8 text-center shadow-sm md:p-12">
                   <Music className="mx-auto h-10 w-10 text-amber-700" />
-                  <h3 className="serif-font mt-4 text-2xl font-bold">中文解读正在准备中</h3>
+                  <h3 className="serif-font mt-4 text-2xl font-bold">这首歌的中文介绍还没写好</h3>
                   <p className="mx-auto mt-3 max-w-xl leading-relaxed text-stone-600">
-                    这首歌已经收录在《{album.title}》（{album.year}）的曲目里。已完成的专辑已经做好，
-                    其他专辑会一张张慢慢补齐，不会用现编的内容糊弄你。
+                    这首歌收录在《{album.title}》（{album.year}）里，中文介绍还在慢慢写。
                   </p>
                   <button
                     onClick={() => selectAlbum(FEATURED_ID, 0)}
@@ -525,8 +518,7 @@ export default function App() {
                     <p className="mt-5 max-w-3xl leading-loose text-stone-700">{EARLY_ALBUM_INTROS[album.id]}</p>
                   ) : (
                     <p className="mt-5 max-w-3xl leading-loose text-stone-600">
-                      这张专辑的完整曲目已经预先收录好，点开任意一首就能看。中文解读正在按专辑一张张准备，
-                      主打专辑《钻石与铁锈》和 1960–1967 年的录音室专辑已经完成。
+                      点开任意一首歌，看看它在唱什么。
                     </p>
                   )}
                 </div>
@@ -549,12 +541,12 @@ export default function App() {
                       <span className="block truncate font-semibold text-stone-800">{track}</span>
                       <span className="block text-xs text-stone-400">
                         {isFeatured
-                          ? `词曲：${DIAMONDS_TRACKS[index].songwriters.join('、')} · 中文解读已完成`
+                          ? `词曲：${DIAMONDS_TRACKS[index].songwriters.join('、')}`
                           : EARLY_TRACK_CONTENT[`${album.id}::${track}`]
                             ? EARLY_TRACK_CONTENT[`${album.id}::${track}`].category === 'A'
-                              ? '完整中文翻译已完成（公有领域）'
-                              : '逐段中文大意 + 原文链接已完成'
-                            : '曲目已收录 · 中文解读准备中'}
+                              ? '完整中文翻译'
+                              : '逐段中文大意 · 原文链接'
+                            : ''}
                       </span>
                     </span>
                     <ChevronRight className="h-4 w-4 shrink-0 text-stone-300" />

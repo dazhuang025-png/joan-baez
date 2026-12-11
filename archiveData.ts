@@ -1,6 +1,4 @@
-// Prebuilt archive data. Generated for the static Joan Baez archive.
-// Album/track titles are factual discography data. Chinese interpretations are
-// original summaries with short key-line quotations only; no full lyrics.
+// Joan Baez archive: albums, tracks and Chinese song guides.
 
 export type AlbumType = 'studio' | 'live' | 'soundtrack';
 
@@ -1084,7 +1082,7 @@ export const TRIBUTE = {
   "title": "永恒与一日：献给琼·贝兹85岁生日",
   "author": "Anonymous Poet",
   "date": "2026-01-09",
-  "content_zh": "是的，我深爱着你\n不像钻石与铁锈\n在现实中权衡得失\n如果过去不够清晰\n那是因为未来仍一片迷离\n我好想对你说\n对整个世界\n我多么怀念\n怀念那些美好时光\n如今，你头上覆满白雪\n你的声音\n不再如往日般闪亮\n那又如何？\n\n是的，我深爱着你\n你手中的吉他\n你曾经瀑布般的黑发 \n你灼灼的目光\n你深情的歌唱\n仿佛能让灵魂烫伤\n你轻柔地走上舞台\n像一个古老的喝彩\n你手中就那样流淌出月光\n如清泉洗涤纠缠的过往\n让所有沉重的昨天\n在风中抖落\n化作轻盈的传说\n\n那时我们多么热情\n像你那双宝石蓝的眼睛\n装得下整个世界的黎明\n是的，我深爱着你\n即便铁锈\n已经爬上了永恒的门框\n即使岁月腐蚀了琴弦\n只要你还在歌唱\n那一日，就永远自由",
+  "content_zh": "是的，我深爱着你\n不像钻石与铁锈\n在现实中权衡得失\n如果过去不够清晰\n那是因为未来仍一片迷离\n我好想对你说\n对整个世界\n我多么怀念\n怀念那些美好时光\n如今，你头上覆满白雪\n你的声音\n不再如往日般闪亮\n那又如何？ 是的，我深爱着你\n你手中的吉他\n你曾经瀑布般的黑发 你灼灼的目光\n你深情的歌唱\n仿佛能让灵魂烫伤\n你轻柔地走上舞台\n像一个古老的喝彩\n你手中就那样流淌出月光\n如清泉洗涤纠缠的过往\n让所有沉重的昨天\n在风中抖落\n化作轻盈的传说 那时我们多么热情\n像你那双宝石蓝的眼睛\n装得下整个世界的黎明\n是的，我深爱着你\n即便铁锈\n已经爬上了永恒的门框\n即使岁月腐蚀了琴弦\n只要你还在歌唱\n那一日，就永远自由",
   "content_en": "Eternity and a Day: For Joan Baez on Her 85th Birthday\n\nYes, I love you deeply —\nnot like diamonds and rust,\nweighing gain and loss in the real world.\nIf the past is not clear enough,\nit is because the future is still a mist.\nHow I want to tell you,\nto tell the whole world,\nhow much I miss —\nmiss those beautiful times.\nNow snow covers your head,\nand your voice\nno longer shines as it once did.\nSo what?\n\nYes, I love you deeply —\nthe guitar in your hands,\nyour hair once falling like a waterfall,\nyour burning gaze,\nyour tender singing,\nas if it could scorch the soul.\nYou walk gently onto the stage,\nlike an ancient ovation,\nand from your hands moonlight simply flows,\nlike a clear spring washing away the tangled past,\nletting every heavy yesterday\nshake loose in the wind\nand become a light legend.\n\nHow ardent we were then,\nlike your sapphire eyes,\nholding the dawn of the whole world.\nYes, I love you deeply —\neven if rust\nhas climbed onto the doorframe of eternity,\neven if the years have corroded the strings,\nas long as you are still singing,\nthat one day will be forever free."
 };
 
@@ -1122,7 +1120,7 @@ export const DIAMONDS_VERSE_MEANING: Record<string, TrackVerseMeaning> = {
       "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
-      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+      "notes": ""
     }
   },
   "Fountain of Sorrow": {
@@ -1242,7 +1240,7 @@ export const DIAMONDS_VERSE_MEANING: Record<string, TrackVerseMeaning> = {
       "url": "https://www.shazam.com/en-us/song/1425151622/simple-twist-of-fate",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
-      "notes": "琼·贝兹版完整英文歌词。未找到 Dylan 官方站的直接歌词页，故用琼版 Shazam 页，与本站演唱版本一致。"
+      "notes": "琼·贝兹版完整英文歌词。"
     }
   },
   "Blue Sky": {
@@ -1270,7 +1268,7 @@ export const DIAMONDS_VERSE_MEANING: Record<string, TrackVerseMeaning> = {
       "url": "https://www.shazam.com/song/1469585646/blue-sky",
       "provider": "Shazam (Apple)",
       "version": "The Allman Brothers Band（原唱版）",
-      "notes": "未找到可信的琼·贝兹版直接歌词页（Genius/Musixmatch/Apple 均无琼版直达页，搜索到的琼版多为来历不明的歌词站，已弃用）。改链原唱 The Allman Brothers Band 1972 年版 Shazam 歌词页，词曲 Dickey Betts，歌词文本与琼版基本一致；本站标注时应注明为原唱版歌词页。"
+      "notes": ""
     }
   },
   "Hello in There": {
@@ -1384,9 +1382,9 @@ export const DIAMONDS_VERSE_MEANING: Record<string, TrackVerseMeaning> = {
     "lyrics_link": {
       "label": "无词哼唱 · 聆听链接（Apple Music）",
       "url": "https://music.apple.com/us/album/diamonds-rust/1469550332",
-      "provider": "Apple Music（专辑页兜底）",
+      "provider": "Apple Music（专辑页）",
       "version": "Joan Baez feat. Joni Mitchell",
-      "notes": "本曲基本无词：全曲为 di-da/la-la 式哼唱与人声即兴，1975 年黑胶内页亦未印歌词，因此不存在有意义的完整歌词页；搜索中出现的所谓歌词多为误配其他歌曲，已弃用。本站应直接说明无词哼唱，并以 Apple Music 专辑页作为聆听/曲目兜底链接，而非歌词链接。"
+      "notes": "并以 Apple Music 专辑页作为聆听/曲目链接，而非歌词链接。"
     }
   }
 };
@@ -1628,18 +1626,18 @@ export interface EarlyTrackContent {
   lyrics_link: LyricsLink | null;
 }
 export const EARLY_ALBUM_INTROS: Record<string, string> = {
-  "joan-baez": "1960 年的首张个人专辑。十九岁的琼抱着吉他，唱的几乎全是流传已久的传统民谣：银匕首、东弗吉尼亚、升起的太阳之屋……这些歌大多已进入公有领域，本站为它们提供完整的中文翻译，让你边听边看懂每一句。",
-  "joan-baez-vol-2": "1961 年的第二张专辑，依然以传统民谣为主：芭芭拉·艾伦、樱桃树颂歌、铁路男孩，还有一首法语的《爱情的喜悦》。公有领域的歌在这里有完整中文翻译；两首版权状态待核实的歌，先用逐段大意加原文链接。",
-  "joan-baez-5": "1964 年的《Joan Baez/5》是转折点：她开始唱同时代人的歌——Phil Ochs、Bob Dylan、Johnny Cash，也唱纪念伯明翰教堂爆炸案的《Birmingham Sunday》。受保护的歌本站提供逐段中文大意和原文链接；三首传统民谣则有完整中文翻译。",
-  "farewell-angelina": "《Farewell, Angelina》是琼·贝兹1965年10月由 Vanguard 发行的录音室专辑，原版共11首。它是她从纯传统民谣走向当代创作的重要转折：首次加入布鲁斯·兰霍恩的电吉他，全碟收录四首鲍勃·迪伦的歌，其中两首当时迪伦自己的版本尚未正式发行；同时还有伍迪·格思里、皮特·西格、多诺万的作品，法语香颂与德语反战歌，以及两首传统歌曲。封面照片由理查德·阿韦登拍摄。专辑在美国 Billboard 榜单最高达第10位。本站处理方式：A类公有领域歌曲提供完整中文翻译；B/C/D类提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
-  "noel": "《Noël》（1966）是琼·贝兹的第六张录音室专辑、第一张圣诞专辑，由Peter Schickele编曲指挥，首次离开吉他民谣的编制，以羽管键琴、鲁特琴、竖笛与弦乐营造巴洛克式的肃穆氛围。原版LP共17首，其中5首是短小的器乐间奏（《Good King Wenceslas》《Bring a Torch, Jeanette, Isabella》《Angels We Have Heard on High》《Deck the Halls》《Adeste Fidelis》），贝兹并未演唱，本站仍附上这些颂歌的公有领域文本中文译文供对照。她避开轻快商业的圣诞歌，选的多是传统颂歌：从将临期的呼唤、伯利恒婴孩的屠杀，到玛利亚寻找受难的儿子，降生与十字架始终同框。《Ave Maria》与《Cantique de Noël》以德语演唱，《Mary's Wandering》亦为德语，《The Carol of the Birds》献给大提琴家Pablo Casals。版权处理：14首A类（公有领域）给完整中文翻译并注明所据文本与版本差异——其中《The Carol of the Birds》与《Cantique de Noël》她所唱的译词译者未核实，故改据加泰罗尼亚语、法语原词译；2首C类与1首D类只给逐节大意、关键句与外链，不刊载完整原文。",
+  "joan-baez": "1960 年的首张个人专辑。十九岁的琼抱着吉他，唱的几乎全是流传已久的传统民谣：银匕首、东弗吉尼亚、升起的太阳之屋……这些歌大多已进入公有领域，这里为它们提供完整的中文翻译，让你边听边看懂每一句。",
+  "joan-baez-vol-2": "1961 年的第二张专辑，依然以传统民谣为主：芭芭拉·艾伦、樱桃树颂歌、铁路男孩，还有一首法语的《爱情的喜悦》。公有领域的歌在这里有完整中文翻译；两首版权状态还不明确的歌，先用逐段大意加原文链接。",
+  "joan-baez-5": "1964 年的《Joan Baez/5》是转折点：她开始唱同时代人的歌——Phil Ochs、Bob Dylan、Johnny Cash，也唱纪念伯明翰教堂爆炸案的《Birmingham Sunday》。受保护的歌这里提供逐段中文大意和原文链接；三首传统民谣则有完整中文翻译。",
+  "farewell-angelina": "《Farewell, Angelina》是琼·贝兹1965年10月由 Vanguard 发行的录音室专辑，原版共11首。它是她从纯传统民谣走向当代创作的重要转折：首次加入布鲁斯·兰霍恩的电吉他，全碟收录四首鲍勃·迪伦的歌，其中两首当时迪伦自己的版本尚未正式发行；同时还有伍迪·格思里、皮特·西格、多诺万的作品，法语香颂与德语反战歌，以及两首传统歌曲。封面照片由理查德·阿韦登拍摄。专辑在美国 Billboard 榜单最高达第10位。这里处理方式：A类公有领域歌曲提供完整中文翻译；B/C/D类提供中文解读、逐段大意、关键句与经验证的原文原文链接，不刊载完整受保护歌词。",
+  "noel": "《Noël》（1966）是琼·贝兹的第六张录音室专辑、第一张圣诞专辑，由Peter Schickele编曲指挥，首次离开吉他民谣的编制，以羽管键琴、鲁特琴、竖笛与弦乐营造巴洛克式的肃穆氛围。原版LP共17首，其中5首是短小的器乐间奏（《Good King Wenceslas》《Bring a Torch, Jeanette, Isabella》《Angels We Have Heard on High》《Deck the Halls》《Adeste Fidelis》），贝兹并未演唱，这里仍附上这些颂歌的公有领域文本中文译文供对照。她避开轻快商业的圣诞歌，选的多是传统颂歌：从将临期的呼唤、伯利恒婴孩的屠杀，到玛利亚寻找受难的儿子，降生与十字架始终同框。《Ave Maria》与《Cantique de Noël》以德语演唱，《Mary's Wandering》亦为德语，《The Carol of the Birds》献给大提琴家Pablo Casals。版权处理：14首A类（公有领域）给完整中文翻译并注明所据文本与版本差异——其中《The Carol of the Birds》与《Cantique de Noël》她所唱的译词译者未核实，故改据加泰罗尼亚语、法语原词译；2首C类与1首D类只给逐节大意、关键句与原文链接，不刊载完整原文。",
   "joan": "《Joan》是琼·贝兹1967年8月发行的第七张录音室专辑，由Peter Schickele编曲指挥。她走出早期一人一吉他的民谣格式，以管弦乐重新诠释当时的流行与摇滚歌曲：Donovan、披头士、Paul Simon、Tim Hardin、Jacques Brel与坡的诗并置，另有她与Nina Dusheck合作的两首歌，以及向亡故妹夫Richard Fariña致意的《Children of Darkness》。反战是全碟的暗线，从《La Colombe》到收尾的《Saigon Bride》；传统民谣《The Greenwood Side》则提醒听众，她的根仍在古老的叙事歌里。"
 ,
   "any-day-now": "《Any Day Now》是琼·贝兹1968年12月由Vanguard发行的双张LP，16首歌全部出自鲍勃·迪伦，1968年9月在纳什维尔Columbia录音室与当地一流乐手录制，次年获金唱片并登上《Billboard》流行专辑榜第30位。贝兹曾是迪伦的恋人与最早的引路人之一，此时两人已分开，她却以整张专辑向他致意。发行时有六首尚未出现在迪伦自己的正式唱片上，其中包括“地下室录音带”时期的作品；与Richard Manuel合写的《Tears of Rage》也在其中。《Love Is Just a Four-Letter Word》更是迪伦从未正式发行、也未公开演唱过，几乎只靠贝兹流传下来。",
   "david-s-album": "《David's Album》是琼·贝兹第十张录音室专辑，1968年9月在纳什维尔哥伦比亚录音室与迪伦歌曲集《Any Day Now》同批录制，1969年5月发行，美国公告牌专辑榜最高第36位、加拿大第33位。专辑是送给丈夫大卫·哈里斯的礼物：这位喜爱乡村音乐的反战活动者因拒绝入伍被判三年联邦监禁，1969年7月入狱，实际服刑约二十个月，封面素描正是贝兹亲手画的他。Pete Drake的踏板钢吉他、Johnny Gimble等纳什维尔乐手把圣歌、乡村经典与新作织在一起；表面是情歌与归乡歌，底下全是离别、囚禁与重聚的盼望。",
   "one-day-at-a-time": "《One Day at a Time》（一次过一天）是琼·贝兹1970年1月由 Vanguard 发行的第十一张录音室专辑，1969年10月在田纳西州芒特朱丽叶的 Bradley's Barn 录制，延续前一年《David's Album》的纳什维尔乡村探索。此时丈夫大卫·哈里斯因拒绝征兵入狱，专辑的选曲与气氛都笼罩在等待与坚持之中；它也是贝兹首次在专辑中收录自己创作的歌——写给妹妹米米的《Sweet Sir Galahad》与写给哈里斯的《A Song for David》。滚石乐队、威利·纳尔逊、史蒂夫·扬与老左翼歌曲并置，杰弗里·舒特勒夫在三首歌中与她合唱。专辑在美国 Billboard 200 最高第80位、加拿大第35位。",
-  "blessed-are": "《Blessed Are...》是琼·贝兹1971年由Vanguard发行的双张专辑，也是她与这家合作了十一年的唱片公司的最后一张录音室专辑，次年她转投A&M。专辑在纳什维尔Quadrafonic录音室录制，制作人Norbert Putnam，乡村气息浓厚；原版另附一张7英寸赠片，收西语歌《Maria Dolores》与伍迪·格思里的《Plane Wreck at Los Gatos (Deportee)》。她自己的创作占了近半，其余是The Band、滚石、披头士、克里斯·克里斯托弗森与米基·纽伯里等人的歌。翻唱The Band的《The Night They Drove Old Dixie Down》打到美国流行榜第3位，是她最大的单曲成功；专辑登上Billboard 200第11位并获金唱片。本站对这22首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
-  "come-from-the-shadows": "《Come from the Shadows》（走出阴影）是琼·贝兹1972年在A&M发行的首张专辑，离开合作十余年的Vanguard后，她尝试稍偏商业的方向，政治色彩却依旧鲜明。专辑由贝兹本人制作、Norbert Putnam联合制作，在纳什维尔Quadrafonic录音室与当地一流乐手录制；封面是一对老年夫妇在反战抗议中被捕、手牵手比出和平手势。标题取自《The Partisan》英文版结尾“我们将走出阴影”。她自己的歌写囚徒、写陌生人、写给迪伦的《To Bobby》，也唱妹妹米米为贾尼斯·乔普林写的《In the Quiet Morning》、列侬的《Imagine》与孟加拉国的苦难。专辑在美国Billboard最高第48位、加拿大第41位。本站对这12首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
+  "blessed-are": "《Blessed Are...》是琼·贝兹1971年由Vanguard发行的双张专辑，也是她与这家合作了十一年的唱片公司的最后一张录音室专辑，次年她转投A&M。专辑在纳什维尔Quadrafonic录音室录制，制作人Norbert Putnam，乡村气息浓厚；原版另附一张7英寸赠片，收西语歌《Maria Dolores》与伍迪·格思里的《Plane Wreck at Los Gatos (Deportee)》。她自己的创作占了近半，其余是The Band、滚石、披头士、克里斯·克里斯托弗森与米基·纽伯里等人的歌。翻唱The Band的《The Night They Drove Old Dixie Down》打到美国流行榜第3位，是她最大的单曲成功；专辑登上Billboard 200第11位并获金唱片。这里对这22首歌提供中文解读、逐段大意、关键句与经验证的原文原文链接，不刊载完整受保护歌词。",
+  "come-from-the-shadows": "《Come from the Shadows》（走出阴影）是琼·贝兹1972年在A&M发行的首张专辑，离开合作十余年的Vanguard后，她尝试稍偏商业的方向，政治色彩却依旧鲜明。专辑由贝兹本人制作、Norbert Putnam联合制作，在纳什维尔Quadrafonic录音室与当地一流乐手录制；封面是一对老年夫妇在反战抗议中被捕、手牵手比出和平手势。标题取自《The Partisan》英文版结尾“我们将走出阴影”。她自己的歌写囚徒、写陌生人、写给迪伦的《To Bobby》，也唱妹妹米米为贾尼斯·乔普林写的《In the Quiet Morning》、列侬的《Imagine》与孟加拉国的苦难。专辑在美国Billboard最高第48位、加拿大第41位。这里对这12首歌提供中文解读、逐段大意、关键句与经验证的原文原文链接，不刊载完整受保护歌词。",
   "where-are-you-now-my-son": "《Where Are You Now, My Son?》是琼·贝兹1973年由A&M发行的专辑，制作人署名为贝兹、Norbert Putnam与Henry Lewy，Billboard 200最高第138位。1972年12月她随和平代表团赴河内给美国战俘送圣诞邮件与礼物，恰逢美军对河内、海防的“圣诞轰炸”，她在酒店防空洞里用便携录音机录下警报、爆炸与人声。回国后她于1973年1月在纳什维尔录制第一面的七首歌：多首自创曲、妹妹米米·法里尼亚的两首，以及霍伊特·埃克斯顿的《Less Than the Song》；第二面整面是约21分42秒的标题曲，把演唱、朗诵与河内实地录音剪接成一份见证。她在封套上写道，印度支那的战争尚未结束，反对暴力的战争才刚刚开始。",
   "gracias-a-la-vida": "《Gracias a la Vida》（副题“琼·贝兹用西班牙语歌唱”）是贝兹1974年由A&M发行的专辑，几乎全以西班牙语演唱，只有一首加泰罗尼亚语的《El Rossinyol》和一首无词的《Dida》。1973年9月智利政变推翻阿连德、歌手维克托·哈拉遇害之后，她说这张唱片是“给在皮诺切特统治下受苦的智利人的一则希望讯息”；唱片同时献给生于墨西哥普埃布拉的父亲，感谢他给了她拉丁姓氏与对生活的乐观。曲目横跨智利、墨西哥、古巴与西班牙：帕拉与哈拉的歌、墨西哥传统与ranchera、古巴的《Guantanamera》、埃尔南德斯的诗。它在美国反响平平、未见重要榜单名次，在拉丁美洲却广受欢迎；西班牙佛朗哥末期的首版中，两首抗议歌曲曾被审查删去。",
   "gulf-winds": "《Gulf Winds》是琼·贝兹1976年11月由A&M发行的专辑，制作人David Kershenbaum，Billboard 200最高第62位。它是她为A&M录制的最后一张新歌专辑，也是她全部作品中唯一一张没有翻唱、九首歌全由自己创作的专辑。她在自传中说，多数歌曲写于随鲍勃·迪伦的Rolling Thunder Revue巡演期间；封套内页里她把创作比作夜里醒来写歌、散步时哼出旋律、在旧金山酒吧记下“无意识的溪流”。因此这张碟既有迪伦的影子——《O Brother!》直接回应他的《Oh, Sister》——也有很私人的部分：为萨拉·迪伦写的《Still Waters at Night》、近八分钟的《Kingdom of Childhood》，以及收尾十分半钟、只用一把木吉他自弹自唱的标题曲，回忆童年、父母与墨西哥血脉。其余曲目是1970年代中期的流行摇滚乐队伴奏。商业上它远不及前一年金唱片《Diamonds & Rust》（第11位），乐评也多认为歌曲不如前作整齐；但作为贝兹唯一的全原创专辑，它是理解她作为词曲作者最完整的一张唱片。",
@@ -1647,24 +1645,24 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "honest-lullaby": "《Honest Lullaby》是琼·贝兹1979年7月由CBS旗下Portrait发行的专辑，制作人是马斯尔肖尔斯键盘手巴里·贝克特，Billboard 200最高第113位。它是她在Portrait的最后一张专辑，此后她在美国多年没有新专辑，直到1987年的《Recently》；她在自传中猜测被CBS放弃与同总裁的政治分歧有关。继《Blowin' Away》之后，这张碟延续主流流行制作，却装着她最私人的自创歌：写给儿子加布里埃尔的标题曲、回望初恋与民谣生涯的《Michael》、在德国想起大屠杀的《For Sasha》。翻唱横跨贝拉米兄弟、马利、珍妮丝·伊恩、杰克逊·布朗与1934年爵士标准曲，收尾是悼念马丁·路德·金的福音短歌。专辑献给前一年去世的乐评人沃瑟曼，封面出自卡什。未发现格莱美提名记录。",
   "recently": "《Recently》是琼·贝兹1987年7月由Gold Castle发行的专辑，制作人Alan Abrahams，在好莱坞Capitol录制。它是她自1979年《Honest Lullaby》以来、八年间第一张在美国发行的新歌专辑；其间她有只在美国以外发行的作品。九首歌里两首为贝兹原创，其余翻唱Dire Straits、Johnny Clegg、Jimmy Webb、U2、Peter Gabriel等后辈——这些人的政治意识不少受她早期唱片影响。专辑核心是反种族隔离：为狱中曼德拉而唱的《Asimbonanga》获格莱美最佳当代民谣录音提名，收尾《Biko》悼念史蒂夫·比科，中间还有给马丁·路德·金的摇篮曲《MLK》与福音灵歌串联。专辑未登上主要排行榜，但乐评称赞她嗓音更深沉、带摇滚粗粝感。"
 ,
-  "speaking-of-dreams": "《Speaking of Dreams》是 Joan Baez 1989 年 11 月由 Gold Castle 发行、Alan Abrahams 制作的录音室专辑，是 Gold Castle 时期的收官之作。全碟在政治与个人之间摆荡：开场《China》为天安门广场学生而写，专辑亦题献给他们；《El Salvador》与 Jackson Browne 合唱声援中美洲，《Rambler Gambler/Whispering Bells》由 Paul Simon 制作合唱，收尾与 Gipsy Kings 以西班牙语欢唱《A Mi Manera》。标题曲写巴黎的年轻恋人，显示她开始把音乐置于多年行动主义之前。九首歌均按受保护处理，本站只给中文大意与外链。",
+  "speaking-of-dreams": "《Speaking of Dreams》是 Joan Baez 1989 年 11 月由 Gold Castle 发行、Alan Abrahams 制作的录音室专辑，是 Gold Castle 时期的收官之作。全碟在政治与个人之间摆荡：开场《China》为天安门广场学生而写，专辑亦题献给他们；《El Salvador》与 Jackson Browne 合唱声援中美洲，《Rambler Gambler/Whispering Bells》由 Paul Simon 制作合唱，收尾与 Gipsy Kings 以西班牙语欢唱《A Mi Manera》。标题曲写巴黎的年轻恋人，显示她开始把音乐置于多年行动主义之前。九首歌均不在这里刊载完整歌词，这里只给中文大意与原文链接。",
   "play-me-backwards": "1992年10月，琼·贝兹在Virgin唱片推出《Play Me Backwards》，这是她时隔二十年重返纳什维尔录音的作品，由Wally Wilson与Kenny Greenberg共同制作，并获格莱美最佳当代民谣录音提名。八十年代她更多投身人道工作，这张专辑因此被视为一次温暖的回归：声音比年轻时更深沉，编曲带民谣流行与乡村色彩。她一面与制作人合写直面童年创伤、信仰与父女之情的歌，一面挑选Janis Ian、Mary Chapin Carpenter、John Hiatt等新一代词作者的作品，唱给儿子，也唱给走过半生的人。整张专辑不喊口号，而是在回望中寻找和解与继续前行的力气。",
   "gone-from-danger": "《Gone from Danger》是琼·贝兹1997年9月23日由Guardian唱片发行的录音室专辑，在纳什维尔录制，Wally Wilson与Kenny Greenberg制作。五十六岁的琼坦言已写不出歌，索性回归诠释者本行，选唱年轻一代作者的作品：Richard Shindell三首、Dar Williams与Sinéad Lohan各两首，另有Betty Elders与Mark Addison各一首，唯一有她署名的是《Lily》。她还带Shindell与Williams巡演提携后辈。专辑未登上主要排行榜，却被BBC乐评称为她九十年代最好的录音室专辑；2009年再版附赠1997年现场碟，原作者同台助阵。十首歌证明她的选歌眼光与歌声一样未老。",
   "dark-chords-on-a-big-guitar": "《Dark Chords on a Big Guitar》是琼·贝兹相隔六年的录音室专辑，2003年9月9日由Koch唱片发行，Mark Spector制作。六十二岁的贝兹没有回望黄金年代，而是整张翻唱比她年轻一代的另类乡村与Americana作者，如布朗、亚当斯、韦尔奇、默钱特、里特、亨利与厄尔。专辑名取自布朗《Rexroth's Daughter》中的一句歌词，整张唱片也献给纪录片导演迈克尔·摩尔。电吉他的阴郁氛围与她沉稳的嗓音相遇，歌曲多写失去与对国家的失望——在“9·11”之后、伊拉克战争爆发之年听来，别有重量。专辑曾登美国独立专辑榜第39位、英国独立专辑榜第29位，乐评普遍肯定她选歌的眼光与日渐深沉的诠释。",
   "day-after-tomorrow": "《Day After Tomorrow》是琼·贝兹2008年9月9日发行的录音室专辑，欧洲由Proper、北美由Razor & Tie发行，2007年12月至2008年3月在纳什维尔录制，Steve Earle制作并贡献三首歌，其中两首专为她而写。这是她五年来的首张录音室专辑，六十七岁的她选唱Tom Waits、Elvis Costello、Patty Griffin、Eliza Gilkyson、Diana Jones与Thea Gilmore等当代作者，主题围绕信仰、战争、死亡与归家。专辑登上Billboard 200第128名，是她二十九年来首张上榜专辑，并获格莱美最佳当代民谣专辑提名。AllMusic称Earle的目标是按六十年代经典的传统做一张现代的琼·贝兹专辑。",
   "whistle-down-the-wind": "《Whistle Down the Wind》是琼·贝兹2018年3月2日发行的最后一张录音室专辑，美国由Bobolink/Razor & Tie发行，英国等地由Proper发行；距上一张《Day After Tomorrow》近十年。Joe Henry在洛杉矶用十天录制并制作，十首全是翻唱：Waits与Brennan、Josh Ritter、Anohni、Mary Chapin Carpenter、Zoe Mulford、Eliza Gilkyson与Tim Eriksen。Fare Thee Well告别巡演2018至2019年，此后她退出巡演；她说嗓音越来越难控制，猜想这也是最后一张专辑，希望它与首专构成书挡。专辑登Billboard相关榜第18与第4，为1975年以来最佳，并获第61届格莱美最佳民谣专辑提名。告别而不煽情，是这张唱片的底色。",
-  "joan-baez-in-concert": "《Joan Baez in Concert》录于1962年美国巡演途中，同年9月由 Vanguard 发行，后来再版时称作《Joan Baez in Concert, Part 1》，曾登上 Billboard 专辑榜第10名并获金唱片。彼时贝兹刚过二十岁，一人一吉他站在舞台中央：英格兰古老叙事歌、非裔灵歌、福音歌、巴西情歌与同代作者的新作并置一堂。她唱安妮·布雷登的离别歌，后来经她传到吉米·佩奇与罗伯特·普兰特耳中；她唱马尔维娜·雷诺兹反核试验的《What Have They Done to the Rain》，温柔得像摇篮曲，控诉却入骨。现场版的魅力在于克制——没有乐队，只有清亮的高音与指弹吉他，长篇叙事歌因此像围炉讲述。中文读者可借本站的译文与大意，听懂她在唱什么，也听懂1962年的美国青年为何为这把声音屏息。",
-  "joan-baez-in-concert-part-2": "《Joan Baez in Concert, Part 2》是琼·贝兹1963年11月由 Vanguard 发行的现场专辑，录于1963年4至5月的美国巡演，登上 Billboard 专辑榜第7位。这是她第一张收录鲍勃·迪伦歌曲的专辑——《Don't Think Twice It's Alright》与《With God on Our Side》，后者据她说还是她学会的第一首迪伦歌；封套内页还印了迪伦的一首无题诗。其中《We Shall Overcome》1963年5月录于亚拉巴马州伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天。本站采用立体声版曲目：单声道版删去了《With God on Our Side》，改收《Railroad Bill》与《Rambler Gambler》；《Manhã de Carnaval》与《Te Ador》在本站按原专辑计作一轨。全碟只有贝兹一人一琴，从英美传统叙事歌、民权颂歌、反战歌唱到巴西巴萨诺瓦与那不勒斯情歌，正是一个二十二岁歌手把传统民谣推向当代现场的记录。",
-  "joan-baez-in-san-francisco": "先说清楚：这不是现场专辑，也不是琼·贝兹正式发行的作品。1958年6月，十七岁、刚高中毕业的贝兹在旧金山的Coast Recorders录音室录了一盘小样（demo），只有她一人弹唱，目的是争取唱片合约，但当时无人问津。几年后她已成名，Fantasy唱片公司未经许可把这盘小样发行成《Joan Baez in San Francisco》；贝兹起诉要求禁制发行，唱片随后被撤回。发行年份各来源不一：维基百科条目正文称1963年发行、曾登上Billboard专辑榜第45位，其信息框却写1964年5月，本站按1964年归档；加州上诉法院1972年的判决书则记载，相关方在1964年4至5月间租下这盘1958年的录音带并生产销售了四万多张，明知无权如此。AllMusic的传记又把未经授权的发行放在1963年之内，年份之争至今未有定论。后来这些录音以“最早录音”的面貌重见天日：Apple Music上有《Joan Baez in San Francisco, 1958 (Her Earliest Recordings)》，Bear Family的商店也售卖收录这十二首歌的《The First Lady of Folk 1958-61》套装。听这张专辑，听的不是舞台上的贝兹，而是成名前的少女在录音室里把自己会唱的歌一首首唱给不存在的听众：贝拉方特的卡利普索、黑人灵歌与劳工歌、节奏布鲁斯、矿工歌、墨西哥民歌与古老的谜语歌——她日后六十年的曲目版图，雏形已在这里。",
-  "joan-baez-in-italy": "《Joan Baez in Italy》录于1967年5月29日米兰利里科剧院，收尾的意大利语歌则录于同年6月2日的维也纳；唱片先于1967年在意大利发行，后来又有1969、1972年的版本，本站按1969年归档。一人一琴的舞台上，她唱迪伦、唱披头士的《Yesterday》、唱民权颂歌与灵歌，最后用意大利语唱一个爱披头士与滚石、却被征召去越南的男孩——1967年的欧洲听众，听到的正是民谣与反战浪潮相遇的声音。封面有几处误印：《Farewel Angelina》《Saigon Bridge》《God's On Our Side》《Dona Dona》，本站保留原题并在各曲注明正名。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链，意大利语歌链接意大利语原文。",
-  "from-every-stage": "《From Every Stage》是琼·贝兹1976年1月由A&M发行的双张现场专辑，录于1975年7月25日至8月10日的美国巡演，登上Billboard 200第34位。上半部是她一人一琴的独唱，下半部加入电声乐队，Larry Carlton、James Jamerson、Jim Gordon等乐手在列。曲目像一次生涯回顾：民权自由歌开场，科恩、迪伦五首、她自己的《Blessed Are...》与刚发行的《Diamonds & Rust》并置，收尾是灵歌与《Amazing Grace》；其中《Blowin' in the Wind》现场版后来被收入电影《阿甘正传》原声，《Natalya》献给俄国诗人、异见者纳塔利娅·戈尔巴涅夫斯卡娅。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文外链。",
-  "folksingers-round-harvard-square": "《Folksingers 'Round Harvard Square》是琼·贝兹的唱片首秀，却不是她的个人专辑：1959年5月，十八岁的贝兹与哈佛广场的两位民谣朋友——比尔·伍德与泰德·阿列维佐斯——在波士顿一间朋友的地下室录音室里录下这十八首歌，由小厂牌Veritas发行。发行年份各来源不一，有作1959年，也有作1960年初（本站按1959年归档）。全碟分工清楚：贝兹独唱六首，与伍德二重唱三首，伍德与阿列维佐斯各独唱四首，最后三人合唱一首。曲目从谋杀叙事歌、灵歌、船歌唱到法语幽默歌与希腊摇篮曲，正是1950年代末剑桥民谣圈的日常。1963年它曾被未经授权以《The Best of Joan Baez》之名再版，贝兹诉诸法律后撤回。本站处理方式：A类公有领域歌曲给完整中文翻译并注明版本差异；D类待核实歌曲只给中文大意、关键句与经验证的外链，不刊完整原文。",
-  "baptism-a-journey-through-our-time": "《Baptism: A Journey Through Our Time》（洗礼：穿越我们时代的旅程）是琼·贝兹1968年6月由 Vanguard 发行的第八张录音室专辑，也是她最特别的一张：没有一首常规的民谣，而是把诗唱出来、念出来。构想来自 Vanguard 创始人之一梅纳德·所罗门，贝兹亲自选诗、编辑，彼得·希克勒（Peter Schickele）作曲并指挥——这是他继《Noël》（1966）、《Joan》（1967）之后第三次与贝兹合作。内页说，这张专辑筹备了近两年，想用诗歌与音乐的结合说出“单靠歌曲已不容易说出的话”：战争的恐怖、痛苦与悲伤，以及回到童年或展望未来以超越当下的梦想。第一面几乎全是战争：惠特曼的战场、《诗经·祈父》士兵的控诉、普列维尔的血、格尔尼卡的孩子、布莱克的伦敦，最后以邓恩“没有人是一座孤岛”收束；第二面从乔伊斯的童年、摇篮曲、日本短歌、叶夫图申科的情诗，走到欧文的祭坛与卡伦的墓志铭，开场特里斯的《威尔士古歌》在结尾重现。诗人横跨两千多年与多个大陆：布莱克、邓恩、惠特曼、乔伊斯、洛尔迦、兰波、卡明斯、欧文、卡伦，还有《诗经》与日本古典短歌。专辑在 Billboard 榜最高第84位。处理方式：公有领域诗作（布莱克、邓恩、惠特曼、欧文、卡明斯、卡伦、乔伊斯小说选段与传统摇篮曲）给完整中文翻译；其余因原诗或英译仍受保护，只给中文大意、关键句与外链。希克勒的配乐另有权利，本站译文只针对诗文本。",
+  "joan-baez-in-concert": "《Joan Baez in Concert》录于1962年美国巡演途中，同年9月由 Vanguard 发行，后来再版时称作《Joan Baez in Concert, Part 1》，曾登上 Billboard 专辑榜第10名并获金唱片。彼时贝兹刚过二十岁，一人一吉他站在舞台中央：英格兰古老叙事歌、非裔灵歌、福音歌、巴西情歌与同代作者的新作并置一堂。她唱安妮·布雷登的离别歌，后来经她传到吉米·佩奇与罗伯特·普兰特耳中；她唱马尔维娜·雷诺兹反核试验的《What Have They Done to the Rain》，温柔得像摇篮曲，控诉却入骨。现场版的魅力在于克制——没有乐队，只有清亮的高音与指弹吉他，长篇叙事歌因此像围炉讲述。中文读者可借这里的译文与大意，听懂她在唱什么，也听懂1962年的美国青年为何为这把声音屏息。",
+  "joan-baez-in-concert-part-2": "《Joan Baez in Concert, Part 2》是琼·贝兹1963年11月由 Vanguard 发行的现场专辑，录于1963年4至5月的美国巡演，登上 Billboard 专辑榜第7位。这是她第一张收录鲍勃·迪伦歌曲的专辑——《Don't Think Twice It's Alright》与《With God on Our Side》，后者据她说还是她学会的第一首迪伦歌；封套内页还印了迪伦的一首无题诗。其中《We Shall Overcome》1963年5月录于亚拉巴马州伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天。这里采用立体声版曲目：单声道版删去了《With God on Our Side》，改收《Railroad Bill》与《Rambler Gambler》；《Manhã de Carnaval》与《Te Ador》在这里按原专辑计作一轨。全碟只有贝兹一人一琴，从英美传统叙事歌、民权颂歌、反战歌唱到巴西巴萨诺瓦与那不勒斯情歌，正是一个二十二岁歌手把传统民谣推向当代现场的记录。",
+  "joan-baez-in-san-francisco": "先说清楚：这不是现场专辑，也不是琼·贝兹正式发行的作品。1958年6月，十七岁、刚高中毕业的贝兹在旧金山的Coast Recorders录音室录了一盘小样（demo），只有她一人弹唱，目的是争取唱片合约，但当时无人问津。几年后她已成名，Fantasy唱片公司未经许可把这盘小样发行成《Joan Baez in San Francisco》；贝兹起诉要求禁制发行，唱片随后被撤回。发行年份各来源不一：维基百科内容正文称1963年发行、曾登上Billboard专辑榜第45位，其信息框却写1964年5月，这里按1964年归档；加州上诉法院1972年的判决书则记载，相关方在1964年4至5月间租下这盘1958年的录音带并生产销售了四万多张，明知无权如此。AllMusic的传记又把未经授权的发行放在1963年之内，年份之争至今未有定论。后来这些录音以“最早录音”的面貌重见天日：Apple Music上有《Joan Baez in San Francisco, 1958 (Her Earliest Recordings)》，Bear Family的商店也售卖收录这十二首歌的《The First Lady of Folk 1958-61》套装。听这张专辑，听的不是舞台上的贝兹，而是成名前的少女在录音室里把自己会唱的歌一首首唱给不存在的听众：贝拉方特的卡利普索、黑人灵歌与劳工歌、节奏布鲁斯、矿工歌、墨西哥民歌与古老的谜语歌——她日后六十年的曲目版图，雏形已在这里。",
+  "joan-baez-in-italy": "《Joan Baez in Italy》录于1967年5月29日米兰利里科剧院，收尾的意大利语歌则录于同年6月2日的维也纳；唱片先于1967年在意大利发行，后来又有1969、1972年的版本，这里按1969年归档。一人一琴的舞台上，她唱迪伦、唱披头士的《Yesterday》、唱民权颂歌与灵歌，最后用意大利语唱一个爱披头士与滚石、却被征召去越南的男孩——1967年的欧洲听众，听到的正是民谣与反战浪潮相遇的声音。封面有几处误印：《Farewel Angelina》《Saigon Bridge》《God's On Our Side》《Dona Dona》，这里保留原题并在各曲注明正名。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文原文链接，意大利语歌链接意大利语原文。",
+  "from-every-stage": "《From Every Stage》是琼·贝兹1976年1月由A&M发行的双张现场专辑，录于1975年7月25日至8月10日的美国巡演，登上Billboard 200第34位。上半部是她一人一琴的独唱，下半部加入电声乐队，Larry Carlton、James Jamerson、Jim Gordon等乐手在列。曲目像一次生涯回顾：民权自由歌开场，科恩、迪伦五首、她自己的《Blessed Are...》与刚发行的《Diamonds & Rust》并置，收尾是灵歌与《Amazing Grace》；其中《Blowin' in the Wind》现场版后来被收入电影《阿甘正传》原声，《Natalya》献给俄国诗人、异见者纳塔利娅·戈尔巴涅夫斯卡娅。处理方式：公有领域歌曲给完整中文翻译，受保护歌曲给逐段中文大意、关键句与经验证的原文原文链接。",
+  "folksingers-round-harvard-square": "《Folksingers 'Round Harvard Square》是琼·贝兹的唱片首秀，却不是她的个人专辑：1959年5月，十八岁的贝兹与哈佛广场的两位民谣朋友——比尔·伍德与泰德·阿列维佐斯——在波士顿一间朋友的地下室录音室里录下这十八首歌，由小厂牌Veritas发行。发行年份各来源不一，有作1959年，也有作1960年初（这里按1959年归档）。全碟分工清楚：贝兹独唱六首，与伍德二重唱三首，伍德与阿列维佐斯各独唱四首，最后三人合唱一首。曲目从谋杀叙事歌、灵歌、船歌唱到法语幽默歌与希腊摇篮曲，正是1950年代末剑桥民谣圈的日常。1963年它曾被未经授权以《The Best of Joan Baez》之名再版，贝兹诉诸法律后撤回。这里处理方式：A类公有领域歌曲给完整中文翻译并注明版本差异；版权情况还不明确的歌曲只给中文大意、关键句与经验证的原文链接，不刊完整原文。",
+  "baptism-a-journey-through-our-time": "《Baptism: A Journey Through Our Time》（洗礼：穿越我们时代的旅程）是琼·贝兹1968年6月由 Vanguard 发行的第八张录音室专辑，也是她最特别的一张：没有一首常规的民谣，而是把诗唱出来、念出来。构想来自 Vanguard 创始人之一梅纳德·所罗门，贝兹亲自选诗、编辑，彼得·希克勒（Peter Schickele）作曲并指挥——这是他继《Noël》（1966）、《Joan》（1967）之后第三次与贝兹合作。内页说，这张专辑筹备了近两年，想用诗歌与音乐的结合说出“单靠歌曲已不容易说出的话”：战争的恐怖、痛苦与悲伤，以及回到童年或展望未来以超越当下的梦想。第一面几乎全是战争：惠特曼的战场、《诗经·祈父》士兵的控诉、普列维尔的血、格尔尼卡的孩子、布莱克的伦敦，最后以邓恩“没有人是一座孤岛”收束；第二面从乔伊斯的童年、摇篮曲、日本短歌、叶夫图申科的情诗，走到欧文的祭坛与卡伦的墓志铭，开场特里斯的《威尔士古歌》在结尾重现。诗人横跨两千多年与多个大陆：布莱克、邓恩、惠特曼、乔伊斯、洛尔迦、兰波、卡明斯、欧文、卡伦，还有《诗经》与日本古典短歌。专辑在 Billboard 榜最高第84位。处理方式：公有领域诗作（布莱克、邓恩、惠特曼、欧文、卡明斯、卡伦、乔伊斯小说选段与传统摇篮曲）给完整中文翻译；其余因原诗或英译仍受保护，只给中文大意、关键句与原文链接。希克勒的配乐另有权利，这里译文只针对诗文本。",
   "carry-it-on": "《Carry It On》（继续下去）是琼·贝兹1971年由Vanguard唱片（VSD-79313）发行的原声专辑，也是她第一张电影原声专辑，制作人为Christopher Knight。同名纪录片1970年8月26日在纽约上映，记录1969年她与当时的丈夫、反征兵运动领袖大卫·哈里斯（David Harris）在他入狱前几个月的生活：哈里斯因拒绝入伍被判三年（实际服刑约20个月），怀着身孕的琼仍继续夏季巡演。专辑共13轨，把现场演唱与夫妻二人的口述、对话交织在一起——既有《Oh Happy Day》《Hickory Wind》《Joe Hill》《Suzanne》《We Shall Overcome》等歌曲，也有《In Forty Days》《Life Is Sacred》《Idols and Heroes》这样的口述段落。它不像一张整齐的录音室专辑，更像一封从那个动荡年代寄出的家书：歌声之外，你能听见两个人如何在分离临近时，仍然选择把信念继续下去。",
-  "european-tour": "《European Tour》（亦作 Live in Concert: European Tour）是琼·贝兹1980年的现场专辑，由 CBS/Portrait 发行，最初只在欧洲与拉丁美洲发行、未在美国上市；AllMusic 标注其时长约37分49秒。本站采用英国版曲目：共11首，依次为 The Boxer、Don't Cry For Me Argentina、Gracias A La Vida (Here's To Life)、The Rose、Donna Donna、Diamonds & Rust、Jari Ya Hamouda、Cambodia、Soyuz Druzyei (Circle Of Friends)、Here's To You 与 Blowin' In The Wind。不同地区与后来的再版曲目并不一致——例如1997年的 CD 版《Live》以 For Sasha 与 Kinder (Sind So Kleine Haende) 替代了 Donna Donna 与 Jari Ya Hamouda，个别资料还把发行年份记作1981年。这张唱片像一幅1980年欧洲巡演的速写：英语名曲、西班牙语、突尼斯阿拉伯语与俄语歌曲并置，抗议与抒情交替，正是贝兹当时作为“世界公民”歌手的写照。本批只处理其中7首新曲，其余4首已在其他专辑批次中完成。",
-  "live-europe-83": "《Live Europe '83》（副题常作 Children of the Eighties）是琼·贝兹1984年1月发行的现场专辑，素材取自她1983年欧洲巡演的多个场次，由 Gerard Tempesti 制作、Ariola 发行，全长约50分42秒。当时她没有美国唱片合约，专辑未在美国正式发行，加拿大 Gamma 版成为许多美国歌迷买到的进口版；它在法国获白金认证。曲目把迪伦旧作等歌迷熟悉的歌，与她为六十年代之后出生的孩子而写的自创曲《(For the) Children of the Eighties》等新歌并置，显示她开始更新形象。地区版本有别：法国、加拿大、荷兰、葡萄牙、阿根廷、澳大利亚、意大利等版收法语歌《A Tous Les Enfants》与《Prendre Un Enfant》；德国版则以 Udo Lindenberg 的《Wozu sind Kriege da》和 Konstantin Wecker 的《Wenn unsere Brüder kommen》替换这两首。本批只处理其中8首新曲。",
-  "diamonds-rust-in-the-bullring": "《Diamonds & Rust in the Bullring》是琼·贝兹1988年在西班牙毕尔巴鄂维斯塔阿莱格雷斗牛场的现场录音，Gold Castle 发行；她把唱片献给冒着雷雨间隙来看演出的毕尔巴鄂市民。十二首歌分成两半：前六首英语，从自创名曲、民权自由歌、马利与科恩唱到灵歌与披头士；后五首西班牙语，从她1960年首专就唱过的墨西哥叙事歌、埃尔南德斯的诗、斯汀为智利失踪者家属写的歌，到与梅赛德斯·索萨二重唱的《Gracias a la Vida》；中间用巴斯克语唱当地人人会唱的《Txoria Txori》，全场合唱。发行年份有争议：维基百科作1988年12月，许多再版资料作1989年4月，本站按1988年归档。公有领域歌曲给完整中文翻译，受保护歌曲给逐段大意、关键句与原文外链。",
-  "ring-them-bells": "《Ring Them Bells》是琼·贝兹1995年9月发行的现场专辑，录于同年4月纽约格林威治村四百座的The Bottom Line小剧场，经理人Mark Spector制作。五十四岁的贝兹请来一屋子女性歌手同台：妹妹米米·法里尼亚、麦加里格尔姐妹、珍妮丝·伊恩、玛丽·布莱克、达尔·威廉姆斯、蒂什·伊诺霍萨、Indigo Girls与玛丽·查平·卡彭特，许多人是第一次与她合作。曲目像一次生涯回顾：传统叙事歌、迪伦与科恩、她自己的《Sweet Sir Galahad》与《Diamonds & Rust》，也唱后辈艾米·雷与威廉姆斯的新作，末曲清唱收尾。本站采用1995年原版15首；2007年Proper双碟收藏版另加六首，不在此列。",
+  "european-tour": "《European Tour》（亦作 Live in Concert: European Tour）是琼·贝兹1980年的现场专辑，由 CBS/Portrait 发行，最初只在欧洲与拉丁美洲发行、未在美国上市；AllMusic 标注其时长约37分49秒。这里采用英国版曲目：共11首，依次为 The Boxer、Don't Cry For Me Argentina、Gracias A La Vida (Here's To Life)、The Rose、Donna Donna、Diamonds & Rust、Jari Ya Hamouda、Cambodia、Soyuz Druzyei (Circle Of Friends)、Here's To You 与 Blowin' In The Wind。不同地区与后来的再版曲目并不一致——例如1997年的 CD 版《Live》以 For Sasha 与 Kinder (Sind So Kleine Haende) 替代了 Donna Donna 与 Jari Ya Hamouda，个别资料还把发行年份记作1981年。这张唱片像一幅1980年欧洲巡演的速写：英语名曲、西班牙语、突尼斯阿拉伯语与俄语歌曲并置，抗议与抒情交替，正是贝兹当时作为“世界公民”歌手的写照。",
+  "live-europe-83": "《Live Europe '83》（副题常作 Children of the Eighties）是琼·贝兹1984年1月发行的现场专辑，素材取自她1983年欧洲巡演的多个场次，由 Gerard Tempesti 制作、Ariola 发行，全长约50分42秒。当时她没有美国唱片合约，专辑未在美国正式发行，加拿大 Gamma 版成为许多美国歌迷买到的进口版；它在法国获白金认证。曲目把迪伦旧作等歌迷熟悉的歌，与她为六十年代之后出生的孩子而写的自创曲《(For the) Children of the Eighties》等新歌并置，显示她开始更新形象。地区版本有别：法国、加拿大、荷兰、葡萄牙、阿根廷、澳大利亚、意大利等版收法语歌《A Tous Les Enfants》与《Prendre Un Enfant》；德国版则以 Udo Lindenberg 的《Wozu sind Kriege da》和 Konstantin Wecker 的《Wenn unsere Brüder kommen》替换这两首。",
+  "diamonds-rust-in-the-bullring": "《Diamonds & Rust in the Bullring》是琼·贝兹1988年在西班牙毕尔巴鄂维斯塔阿莱格雷斗牛场的现场录音，Gold Castle 发行；她把唱片献给冒着雷雨间隙来看演出的毕尔巴鄂市民。十二首歌分成两半：前六首英语，从自创名曲、民权自由歌、马利与科恩唱到灵歌与披头士；后五首西班牙语，从她1960年首专就唱过的墨西哥叙事歌、埃尔南德斯的诗、斯汀为智利失踪者家属写的歌，到与梅赛德斯·索萨二重唱的《Gracias a la Vida》；中间用巴斯克语唱当地人人会唱的《Txoria Txori》，全场合唱。发行年份有争议：维基百科作1988年12月，许多再版资料作1989年4月，这里按1988年归档。公有领域歌曲给完整中文翻译，受保护歌曲给逐段大意、关键句与原文原文链接。",
+  "ring-them-bells": "《Ring Them Bells》是琼·贝兹1995年9月发行的现场专辑，录于同年4月纽约格林威治村四百座的The Bottom Line小剧场，经理人Mark Spector制作。五十四岁的贝兹请来一屋子女性歌手同台：妹妹米米·法里尼亚、麦加里格尔姐妹、珍妮丝·伊恩、玛丽·布莱克、达尔·威廉姆斯、蒂什·伊诺霍萨、Indigo Girls与玛丽·查平·卡彭特，许多人是第一次与她合作。曲目像一次生涯回顾：传统叙事歌、迪伦与科恩、她自己的《Sweet Sir Galahad》与《Diamonds & Rust》，也唱后辈艾米·雷与威廉姆斯的新作，末曲清唱收尾。这里采用1995年原版15首；2007年Proper双碟收藏版另加六首，不在此列。",
   "live-at-newport": "《Live at Newport》是琼·贝兹1996年9月由Vanguard发行的存档现场专辑，素材并非新录，而是1963至1965年她在罗得岛纽波特民谣节的演出录音，多数此前未发行。那三年正是民谣复兴的顶点：二十二岁的贝兹已是音乐节头牌，她把刚崭露头角的鲍勃·迪伦带上舞台，两人合唱《It Ain't Me Babe》与《With God on Our Side》；她也与彼得·亚罗、玛丽·特拉弗斯合唱，唱传统叙事歌、灵歌、葡萄牙语小曲与迪伦的新作。1965年迪伦在此插电引发轩然大波，贝兹却仍以一人一琴唱他的《Farewell, Angelina》。这张唱片像一封迟到三十年的信，让人听见年轻的琼与那个时代。",
   "bowery-songs": "《Bowery Songs》是琼·贝兹2005年9月6日发行的现场专辑，录于2004年11月6日纽约曼哈顿的Bowery Ballroom，共14首、约64分钟。那是美国大选刚结束的秋天，六十三岁的她带着小乐队回到纽约小场馆：开场清唱西贝柳斯旋律的《Finlandia》如祝祷，中间有伍迪·格思里、迪伦、传统叙事歌与《Joe Hill》，也唱格雷格·布朗、娜塔莉·麦钱特、史蒂夫·厄尔等后辈作者，末曲以厄尔的《Jerusalem》收束。它像一份晚年歌单宣言——老歌不怀旧，新歌不赶时髦，始终站在和平与弱者一边；嗓音多了岁月的沙哑与中音区的温暖，现场的呼吸与掌声也让这些歌重新有了当下的重量。",
   "diamantes": "《Diamantes》（钻石）是琼·贝兹2015年3月9日由Proper Records发行的15首现场／混合专辑，最初为2014年南美巡演而制作，并非一场完整演唱会的实录。它把1988年在西班牙毕尔巴鄂斗牛场录制的《Diamonds and Rust in the Bullring》中的西班牙语歌曲，与近年未发表的现场名曲拼在一起，又新录了两首葡萄牙语歌《O'Cangaceiro》与《Ate Amanha/Te Ador》。因此专辑在英语、西班牙语与葡萄牙语之间穿行：迪伦、列侬、西蒙与加芬克尔、史蒂夫·厄尔，与比奥莱塔·帕拉、西班牙语抗议歌并置，正是她一生跨越语言与国界的缩影，也向拉丁美洲听众致意。",
@@ -2624,7 +2622,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：页面标题为 Donna Donna by Joan Baez，标注 Song with Lyrics，1960年，时长3:12；歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/（已验证标题、演唱者与完整歌词）。"
+      "notes": "歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/。"
     }
   },
   "joan-baez::John Riley": {
@@ -3519,7 +3517,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez",
       "language": "es",
-      "notes": "已打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词。未找到可信的Shazam/Apple琼版歌词页，故采用Letras琼版页。"
+      "notes": "链接为 Letras 的琼·贝兹版歌词页。"
     }
   },
   "joan-baez-vol-2::Wagoner's Lad": {
@@ -4209,7 +4207,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "火车事故叙事歌：年轻司机与他所爱的机车同死",
-    "interpretation_zh": "歌曲源于1890年切萨皮克与俄亥俄铁路“Fast Flying Virginian”列车在西弗吉尼亚州欣顿附近撞上落石的真实事故，司机乔治·阿利为停车救乘客而死。民谣大幅改写了事实：母亲的警告、为赶时间冒险、临终对143号机车的告白，多属传说加工。版权上它属D类：底层是传统火车歌，1913年已有刊本，但卡特家族1929年以此题录制时署名A.P. Carter，贝兹版本多半承袭卡特一系，故本站按受保护处理，只作逐段大意。",
+    "interpretation_zh": "歌曲源于1890年切萨皮克与俄亥俄铁路“Fast Flying Virginian”列车在西弗吉尼亚州欣顿附近撞上落石的真实事故，司机乔治·阿利为停车救乘客而死。民谣大幅改写了事实：母亲的警告、为赶时间冒险、临终对143号机车的告白，多属传说加工。版权上它版权情况还不明确，底层是传统火车歌，1913年已有刊本，但卡特家族1929年以此题录制时署名A.P. Carter，贝兹版本多半承袭卡特一系，故这里不在这里刊载完整歌词，只作逐段大意。",
     "key_line_original": "I want to die for the engine I love",
     "key_line_zh": "我想为我所爱的机车而死",
     "listening_note_zh": "听叙事如何从赶路、警告、事故一路加速到临终告白；母亲一段在史实中并不存在，是民谣的情感装置。",
@@ -4242,12 +4240,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整英文歌词（Shazam专辑页兜底）",
+      "label": "在 Shazam 查看整张专辑",
       "url": "https://www.shazam.com/album/712142981/joan-baez-vol-2",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez专辑页（未找到可验证的单曲歌词直达页）",
       "language": "en",
-      "notes": "已实际打开验证为Joan Baez, Vol. 2专辑页；单曲歌词请在Shazam/Apple Music应用内查看。上站时标注为专辑页兜底，不要标成歌词直达页。"
+      "notes": "单曲歌词请在Shazam/Apple Music应用内查看。"
     }
   },
   "joan-baez-vol-2::Once I Knew a Pretty Girl": {
@@ -4391,7 +4389,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "孤寂之路：朋友散尽，只能与谎言同行",
-    "interpretation_zh": "这首歌1927年由吉恩·奥斯汀作词、纳撒尼尔·希尔克雷特作曲，以非裔美国民歌的风格写成，并有更早的口传来源记载；专辑却标注为传统歌曲，署名冲突使它列入D类，本站按受保护处理。歌中人望着孤寂的长路，朋友都已离去，只剩自己与一个满口谎言的人同桌吃冷面包、咸肉汁，甚至宁愿从未出生。贝兹把这种苦涩唱得平静克制，反而更显绝望：路还得走下去，陪伴却已变成惩罚。",
+    "interpretation_zh": "这首歌1927年由吉恩·奥斯汀作词、纳撒尼尔·希尔克雷特作曲，以非裔美国民歌的风格写成，并有更早的口传来源记载；专辑却标注为传统歌曲，署名冲突使它版权情况还不明确，这里不在这里刊载完整歌词。歌中人望着孤寂的长路，朋友都已离去，只剩自己与一个满口谎言的人同桌吃冷面包、咸肉汁，甚至宁愿从未出生。贝兹把这种苦涩唱得平静克制，反而更显绝望：路还得走下去，陪伴却已变成惩罚。",
     "key_line_original": "Look up and down that lonesome road",
     "key_line_zh": "望一望那条孤寂的长路",
     "listening_note_zh": "留意副歌式呼告与主歌的苦涩日常之间的对照；这不是远行歌，而是无路可走的歌。",
@@ -4416,12 +4414,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整英文歌词（Shazam专辑页兜底）",
+      "label": "在 Shazam 查看整张专辑",
       "url": "https://www.shazam.com/album/712142981/joan-baez-vol-2",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez专辑页（未找到可验证的单曲歌词直达页）",
       "language": "en",
-      "notes": "已实际打开验证为Joan Baez, Vol. 2专辑页；单曲歌词请在Shazam/Apple Music应用内查看。上站时标注为专辑页兜底，不要标成歌词直达页。注意不要误链同名其他歌曲。"
+      "notes": "单曲歌词请在Shazam/Apple Music应用内查看。"
     }
   },
   "joan-baez-vol-2::Banks of the Ohio": {
@@ -4598,7 +4596,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统歌词配灵歌曲调，卡特家族1928年以Little Darlin', Pal of Mine录制；A.P. Carter的作者主张与传统来源并存，本站按任务分类作公版处理并注明不确定。",
+      "background_zh": "传统歌词配灵歌曲调，卡特家族1928年以Little Darlin', Pal of Mine录制；A.P. Carter的作者主张与传统来源并存",
       "verse_selection_note_zh": "译文依据1928年前后流传的传统文本，副歌在每节后重复；贝兹版本重复次数或有不同。",
       "source_url": "https://mudcat.org/thread.cfm?threadid=116137&messages=395&page=4&desc=yes",
       "sections": [
@@ -5753,7 +5751,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Joan Baez版（页面标注收录于The First 10 Years）",
       "language": "en",
-      "notes": "已实际打开验证标题、演唱者、作者与完整歌词。"
+      "notes": ""
     }
   },
   "joan-baez-5::Stewball": {
@@ -5769,7 +5767,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "赛马叙事歌：不被看好的马赢下比赛，赌徒追悔莫及",
-    "interpretation_zh": "Stewball源于18世纪英国赛马Skewball的叙事歌传统，美国版本经Woody Guthrie、Greenbriar Boys等流传，专辑署名Greenbriar Boys成员，现代编配权利未清，故按受保护处理。贝兹版视角与Peter, Paul and Mary版不同：叙述者更像亲自骑过这匹马、劝赌徒下注的人。歌曲表面写赛马与赌博，内里是对忠诚、眼光与错失机会的民间式感叹。",
+    "interpretation_zh": "Stewball源于18世纪英国赛马Skewball的叙事歌传统，美国版本经Woody Guthrie、Greenbriar Boys等流传，专辑署名Greenbriar Boys成员，现代编配权利未清，故不在这里刊载完整歌词。贝兹版视角与Peter, Paul and Mary版不同：叙述者更像亲自骑过这匹马、劝赌徒下注的人。歌曲表面写赛马与赌博，内里是对忠诚、眼光与错失机会的民间式感叹。",
     "key_line_original": "But you never will lose, boys, on my noble Stewball",
     "key_line_zh": "但小伙子们，押在我高贵的Stewball身上，你们绝不会输",
     "listening_note_zh": "听她如何用明快的节奏讲故事；后段转调时，比赛结果与灰母马的命运同时揭晓，情绪由兴奋转为惋惜。",
@@ -5845,7 +5843,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan原作者版",
       "language": "en",
-      "notes": "已实际打开验证标题与完整歌词；贝兹版词句与原版基本一致。"
+      "notes": "贝兹版词句与原版基本一致。"
     }
   },
   "joan-baez-5::The Death of Queen Jane": {
@@ -6106,7 +6104,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Joan Baez版",
       "language": "pt",
-      "notes": "已实际打开验证标题、演唱者与葡萄牙语歌词；首尾无词哼唱段本无歌词，页面未呈现，属正常。"
+      "notes": ""
     }
   },
   "joan-baez-5::Go 'Way from My Window": {
@@ -6119,7 +6117,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "诀别歌：请你离开我的窗前，别再打扰我",
-    "interpretation_zh": "John Jacob Niles十六岁时写下这首歌，据他自述灵感来自1908年听一位掘沟工人哼唱的片段，后来整理成四段；首刊年份未完全核实，故按受保护处理。歌中人一面决绝地请旧情人离开，一面承认自己忘不了真爱，这种口是心非正是它动人的地方。Dylan的《It Ain't Me Babe》开篇借用了它的第一句，两首在本专辑中遥相呼应。",
+    "interpretation_zh": "John Jacob Niles十六岁时写下这首歌，据他自述灵感来自1908年听一位掘沟工人哼唱的片段，后来整理成四段；首刊年份未完全核实，故不在这里刊载完整歌词。歌中人一面决绝地请旧情人离开，一面承认自己忘不了真爱，这种口是心非正是它动人的地方。Dylan的《It Ain't Me Babe》开篇借用了它的第一句，两首在本专辑中遥相呼应。",
     "key_line_original": "Go 'way from my window, go 'way from my door",
     "key_line_zh": "离开我的窗前，离开我的门前",
     "listening_note_zh": "只有两分多钟，听她如何把重复的驱赶唱得既坚决又心碎。",
@@ -6188,7 +6186,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Johnny Cash现场版（原作者）",
       "language": "en",
-      "notes": "已实际打开验证标题、演唱者、作者与完整歌词；未找到可信的贝兹版歌词页，故链原作者版，词句基本一致。"
+      "notes": ""
     }
   },
   "joan-baez-5::When You Hear Them Cuckoos Hollerin'": {
@@ -6406,7 +6404,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Joan Baez版",
       "language": "en",
-      "notes": "已实际打开验证标题、演唱者与八段完整歌词。"
+      "notes": ""
     }
   },
   "joan-baez-5::So We'll Go No More A-Roving": {
@@ -6420,7 +6418,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "拜伦诗篇：心仍年轻，身体却需要休息",
-    "interpretation_zh": "歌词来自拜伦1817年写给Thomas Moore的信中诗篇，拜伦时年二十九岁，自嘲放纵的生活已使自己疲惫。诗本身早已进入公有领域，但贝兹唱的是Richard Dyer-Bennet 1955年的谱曲版本（词句略有改动），该谱曲仍受保护，故本站按受保护处理，只作逐段大意。短短一分多钟里，贝兹把“不再夜游”的决定唱得既洒脱又惆怅，是专辑中最轻盈的一首告别。",
+    "interpretation_zh": "歌词来自拜伦1817年写给Thomas Moore的信中诗篇，拜伦时年二十九岁，自嘲放纵的生活已使自己疲惫。诗本身早已进入公有领域，但贝兹唱的是Richard Dyer-Bennet 1955年的谱曲版本（词句略有改动），该谱曲仍受保护，故这里不在这里刊载完整歌词，只作逐段大意。短短一分多钟里，贝兹把“不再夜游”的决定唱得既洒脱又惆怅，是专辑中最轻盈的一首告别。",
     "key_line_original": "And love itself must rest",
     "key_line_zh": "而爱本身也需要休息",
     "listening_note_zh": "全歌只有三小节，听她如何在月光意象中把疲惫唱成一种体面的收场。",
@@ -6449,7 +6447,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Wikipedia",
       "version": "拜伦原诗文本（非Dyer-Bennet谱曲版歌词页）",
       "language": "en",
-      "notes": "已实际打开验证：页面给出拜伦原诗三节全文并说明Dyer-Bennet谱曲词句略有改动。链接为公版诗文本，不冒充受保护谱曲版的歌词页。"
+      "notes": "链接为公版诗文本，不冒充受保护谱曲版的歌词页。"
     }
   },
   "joan-baez-5::O'Cangaceiro": {
@@ -6738,7 +6736,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+      "notes": "琼版另有 Shazam 页，见 sources。"
     }
   }
 ,
@@ -6790,7 +6788,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站以原题 Mama, You Been On My Mind 载完整歌词；琼版把 Mama 改为 Daddy，末节人称亦相应调整，其余内容基本一致。"
+      "notes": "琼版把 Mama 改为 Daddy，末节人称亦相应调整，其余内容基本一致。"
     }
   }
 ,
@@ -6838,7 +6836,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+      "notes": "琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
     }
   }
 ,
@@ -6854,7 +6852,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "夏日里邀请姑娘同去采野山百里香，在石楠花丛中许下朴素而长久的相伴。",
-    "interpretation_zh": "这首歌的源头是苏格兰诗人坦纳希尔19世纪初的《The Braes of Balquhither》，贝尔法斯特音乐家弗朗西斯·麦克皮克在20世纪50年代将其改编成如今广为流传的版本，并主张过版权；因此本站按受保护作品处理，只给大意与外链。歌里没有城堡与财富，只有夏日、清泉、花与反复的邀请。贝兹唱得轻盈舒展，低音提琴衬托下，副歌像一群人边走边唱。最后一节谈到真爱离去便再寻他人，听来洒脱，细想却藏着民歌特有的生命韧性。",
+    "interpretation_zh": "这首歌的源头是苏格兰诗人坦纳希尔19世纪初的《The Braes of Balquhither》，贝尔法斯特音乐家弗朗西斯·麦克皮克在20世纪50年代将其改编成如今广为流传的版本，并主张过版权；因此这里不在这里刊载完整歌词，只给大意与原文链接。歌里没有城堡与财富，只有夏日、清泉、花与反复的邀请。贝兹唱得轻盈舒展，低音提琴衬托下，副歌像一群人边走边唱。最后一节谈到真爱离去便再寻他人，听来洒脱，细想却藏着民歌特有的生命韧性。",
     "key_line_original": "Will ye go, lassie, go?",
     "key_line_zh": "姑娘，你愿意跟我去吗？",
     "listening_note_zh": "听副歌的集体感：它不像独唱情歌，更像邀人一起走进山野。",
@@ -6888,7 +6886,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：页面为 The Wild Mountain Thyme by Joan Baez，标注1965年、时长4:37，属本专辑；歌词正文在 Apple Music 应用内显示。D类按受保护处理。"
+      "notes": "歌词正文在 Apple Music 应用内显示。D类不在这里刊载完整歌词。"
     }
   }
 ,
@@ -6936,7 +6934,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Woody Guthrie official site",
       "version": "Woody Guthrie (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 Ranger's Command by Woody Guthrie，载完整歌词与版权行；琼版个别措辞略有不同。"
+      "notes": ""
     }
   }
 ,
@@ -6988,7 +6986,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Lucky Voice Karaoke",
       "version": "Donovan (original artist)",
       "language": "en",
-      "notes": "已打开验证：页面标题为 Colours lyrics - Donovan，载完整英文歌词（卡拉OK分音节排版）。未找到可信的琼版歌词直达页，故用原唱版；琼版节序与原唱基本一致，绿与蓝两节顺序可能互换。"
+      "notes": "链接为原唱版歌词页；琼版节序与原唱基本一致，绿与蓝两节顺序可能互换。"
     }
   }
 ,
@@ -7037,7 +7035,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Hamilton Camp (other version)",
       "language": "en",
-      "notes": "已打开验证：页面为 A Satisfied Mind - Hamilton Camp，标注词曲作者 Jack Rhodes、Joe Hayes，载完整歌词。未找到可信的琼版歌词直达页，故用此正规平台的其他版本，歌词与琼版基本一致。"
+      "notes": "链接为正规平台的其他版本本，歌词与琼版基本一致。"
     }
   }
 ,
@@ -7230,7 +7228,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "fr",
     "theme_zh": "中世纪诗人哀叹朋友被风吹散、爱情已死、贫困与冬天步步紧逼，只剩对明天的微弱希望。",
-    "interpretation_zh": "13世纪诗人吕特伯夫的原诗早已进入公有领域，但贝兹唱的是法国香颂大师莱奥·费雷1955年的谱曲改编：费雷从《吕特伯夫的哀歌》与《冬天的赌局》等诗中选取段落，改写成现代法语并谱曲。因此本站不全文翻译费雷版，只给逐段大意与法语歌词外链。歌中反复出现的风，既是冬天的寒风，也是时间本身——朋友、爱情、叶子都被它带走。贝兹用法语演唱，咬字清晰而克制，让七百年前的贫困与孤独听来毫无隔阂，结尾那点希望也因此格外珍贵。",
+    "interpretation_zh": "13世纪诗人吕特伯夫的原诗早已进入公有领域，但贝兹唱的是法国香颂大师莱奥·费雷1955年的谱曲改编：费雷从《吕特伯夫的哀歌》与《冬天的赌局》等诗中选取段落，改写成现代法语并谱曲。因此这里不全文翻译费雷版，只给逐段大意与法语歌词链接。歌中反复出现的风，既是冬天的寒风，也是时间本身——朋友、爱情、叶子都被它带走。贝兹用法语演唱，咬字清晰而克制，让七百年前的贫困与孤独听来毫无隔阂，结尾那点希望也因此格外珍贵。",
     "key_line_original": "Que sont mes amis devenus",
     "key_line_zh": "我的朋友们都到哪里去了？",
     "listening_note_zh": "留意风的意象每次回来时，贝兹的语气如何从追问变成认命。",
@@ -7267,12 +7265,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整法语歌词（维基百科法语条目，Léo Ferré 版）",
+      "label": "完整法语歌词（维基百科法语页面，Léo Ferré 版）",
       "url": "https://fr.wikipedia.org/wiki/Pauvre_Rutebeuf",
       "provider": "Wikipedia (fr)",
       "version": "Léo Ferré (original artist)",
       "language": "fr",
-      "notes": "已打开验证：法语条目 Pauvre Rutebeuf 载费雷版完整法语歌词，并说明其取材于吕特伯夫两首诗、经费雷改写。专辑拼作 Ruteboeuf，条目拼作 Rutebeuf。未找到 Shazam/Apple 琼版歌词直达页。"
+      "notes": "专辑拼作 Ruteboeuf，内容拼作 Rutebeuf。未找到 Shazam/Apple 琼版歌词直达页。"
     }
   }
 ,
@@ -7287,7 +7285,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "de",
     "theme_zh": "花、姑娘、男人、士兵、坟墓层层追问，战争的循环在德语演唱中更显沉重：人们何时才能明白？",
-    "interpretation_zh": "这是皮特·西格《Where Have All the Flowers Gone?》的德语版。原曲1955年写成，后经乔·希克森补写成如今的循环结构；德语歌词一般归于马克斯·科尔佩特，玛莲娜·迪特里希1962年的演唱使其广为人知——本站版权普查时德语译者未署名，Shazam 等来源则标注科尔佩特，专辑本身只署西格，故此处并列并注明存疑。贝兹用德语唱这首反战歌，在1965年本身就是一种姿态：用曾经发动战争的语言，唱战争如何吞噬一代代人。她的演唱庄重缓慢，每句追问都像敲钟。",
+    "interpretation_zh": "这是皮特·西格《Where Have All the Flowers Gone?》的德语版。原曲1955年写成，后经乔·希克森补写成如今的循环结构；德语歌词一般归于马克斯·科尔佩特，玛莲娜·迪特里希1962年的演唱使其广为人知——这里版权普查时德语译者未署名，Shazam 等来源则标注科尔佩特，专辑本身只署西格，故此处并列并注明存疑。贝兹用德语唱这首反战歌，在1965年本身就是一种姿态：用曾经发动战争的语言，唱战争如何吞噬一代代人。她的演唱庄重缓慢，每句追问都像敲钟。",
     "key_line_original": "Wann wird man je verstehen?",
     "key_line_zh": "人们究竟何时才能明白？",
     "listening_note_zh": "听五轮追问如何首尾相接成环，最后一轮回到花时语气有何不同。",
@@ -7325,7 +7323,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
       "language": "de",
-      "notes": "已打开验证：页面为 Sagt Mir Wo Die Blumen Sind - Joan Baez，载完整德语歌词；搜索结果标注词作者含 Max Colpet。页面现显示2025年重制版标题，歌词与1965年版一致。"
+      "notes": "页面现显示2025年重制版标题，歌词与1965年版一致。"
     }
   }
 ,
@@ -7377,7 +7375,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 A Hard Rain's A-Gonna Fall，载完整英文歌词及版权行。"
+      "notes": ""
     }
   }
 ,
@@ -7401,7 +7399,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "拉丁圣诗源于中世纪将临期大对经，Neale英译（卒1866）为公有领域文本，本站据此译成中文。",
+      "background_zh": "拉丁圣诗源于中世纪将临期大对经，Neale英译（卒1866）为公有领域文本，这里据此译成中文。",
       "verse_selection_note_zh": "以下译 commonly sung 的五节（以马内利、智慧、晨星、大卫之钥、列国所慕）；另有版本节数与次序不同，不声称与录音逐节完全一致。",
       "source_url": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)",
       "sections": [
@@ -7829,12 +7827,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规歌词页（Apple Music专辑页兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/no%C3%ABl-bonus-track-version/712149800",
       "provider": "Apple Music",
-      "version": "Joan Baez（专辑页兜底）",
+      "version": "Joan Baez（专辑页）",
       "language": "en",
-      "notes": "未找到可信的Shazam/Apple琼版歌词直达页；已打开验证Apple Music《Noël》专辑页（1966，23首）。上站请标注为专辑页而非歌词页，勿链来历不明的歌词站。"
+      "notes": ""
     }
   }
 ,
@@ -7871,12 +7869,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规歌词页（Apple Music专辑页兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/no%C3%ABl-bonus-track-version/712149800",
       "provider": "Apple Music",
-      "version": "Joan Baez（专辑页兜底）",
+      "version": "Joan Baez（专辑页）",
       "language": "en",
-      "notes": "未找到可信的Shazam/Apple琼版歌词直达页；已打开验证Apple Music《Noël》专辑页。上站标注为专辑页兜底。"
+      "notes": ""
     }
   }
 ,
@@ -8189,7 +8187,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "东方星升起，群鸟从远方飞来，以歌声宣告圣婴降生、死亡已被战胜。",
-    "interpretation_zh": "加泰罗尼亚传统颂歌《El cant dels ocells》（群鸟之歌）原词长达十余节，鹰、麻雀、夜莺、鹪鹩等几十种鸟轮番歌唱；大提琴家Pablo Casals以器乐版使它闻名世界，称它为加泰罗尼亚的灵魂，贝兹在专辑中将此曲献给Casals。她唱的是英文缩译本，译者未能核实、不能确认已入公有领域，故本站不刊载该英文译词，改据加泰罗尼亚语原词（传统文本，公有领域）译成中文，内容与她所唱大意对应而节数更全。",
+    "interpretation_zh": "加泰罗尼亚传统颂歌《El cant dels ocells》（群鸟之歌）原词长达十余节，鹰、麻雀、夜莺、鹪鹩等几十种鸟轮番歌唱；大提琴家Pablo Casals以器乐版使它闻名世界，称它为加泰罗尼亚的灵魂，贝兹在专辑中将此曲献给Casals。她唱的是英文缩译本，译者未能核实、不能确认已入公有领域，故这里不刊载该英文译词，改据加泰罗尼亚语原词（传统文本，公有领域）译成中文，内容与她所唱大意对应而节数更全。",
     "key_line_original": "Jesús és nat, per treure'ns de pecat",
     "key_line_zh": "耶稣诞生了，为要救我们脱离罪。",
     "listening_note_zh": "听旋律如何像鸟群盘旋，哀婉而不悲伤。",
@@ -8600,7 +8598,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "de",
     "theme_zh": "玛利亚走遍大地寻找儿子，遇见圣彼得，得知他头戴荆棘冠、背负十字架。",
-    "interpretation_zh": "专辑标注为德国传统歌曲，贝兹以德语演唱；它不是常被混淆的《Maria durch ein Dornwald ging》（玛利亚穿过荆棘林，那是怀着圣婴的将临期歌），而是《Maria ging aus wandern》一系、讲述受难的歌，英文本见于1928年《牛津颂歌集》作《Mary's Wandering》。其德语原词的年代与英文译者未能确切核实，故按待核实（D类）从严处理：本站只给逐节大意，不刊载完整原文，也未找到可信的正规歌词页。圣诞专辑里收一首受难歌，是贝兹的深意：摇篮通向十字架。",
+    "interpretation_zh": "专辑标注为德国传统歌曲，贝兹以德语演唱；它不是常被混淆的《Maria durch ein Dornwald ging》（玛利亚穿过荆棘林，那是怀着圣婴的将临期歌），而是《Maria ging aus wandern》一系、讲述受难的歌，英文本见于1928年《牛津颂歌集》作《Mary's Wandering》。其德语原词的年代与英文译者未能确切核实，故版权情况还不明确：这里只给逐节大意，不刊载完整原文，也未找到可信的正规歌词页。圣诞专辑里收一首受难歌，是贝兹的深意：摇篮通向十字架。",
     "key_line_original": "A crown of thorns He wore; a cross He also bore.",
     "key_line_zh": "他头戴荆棘冠，也背负着十字架。（英文本关键句）",
     "listening_note_zh": "听问答式的推进：母亲的每一问，都离真相更近一步。",
@@ -8632,12 +8630,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规歌词页（Apple Music专辑页兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/no%C3%ABl-bonus-track-version/712149800",
       "provider": "Apple Music",
-      "version": "Joan Baez（专辑页兜底）",
+      "version": "Joan Baez（专辑页）",
       "language": "de",
-      "notes": "未找到可信的德语原文正规歌词页（Shazam/Apple/Musixmatch/Genius均无琼版直达页）；已打开验证Apple Music《Noël》专辑页。上站标注为专辑页兜底，勿链来历不明的歌词站。"
+      "notes": ""
     }
   }
 ,
@@ -9013,7 +9011,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "de",
     "theme_zh": "午夜时分，救主降临，奴隶的锁链被打破，众人站起来歌唱得救。",
-    "interpretation_zh": "贝兹以德语演唱此曲（Apple Music专辑说明与曲目标注均为德语版），但德语译者未能核实、不能确认已入公有领域，故本站不刊载德语译词，改据法语原词译成中文：Placide Cappeau（卒1877）1847年作词、Adolphe Adam（卒1856）作曲，皆为公有领域。法语原词比英文版（Dwight译，卒1893）更激进：救主打破一切锁链、奴隶成为弟兄。贝兹的德语演唱庄严克制，高潮处不炫技。",
+    "interpretation_zh": "贝兹以德语演唱此曲（Apple Music专辑说明与曲目标注均为德语版），但德语译者未能核实、不能确认已入公有领域，故这里不刊载德语译词，改据法语原词译成中文：Placide Cappeau（卒1877）1847年作词、Adolphe Adam（卒1856）作曲，皆为公有领域。法语原词比英文版（Dwight译，卒1893）更激进：救主打破一切锁链、奴隶成为弟兄。贝兹的德语演唱庄严克制，高潮处不炫技。",
     "key_line_original": "Le Rédempteur a brisé toute entrave",
     "key_line_zh": "救主已打破一切锁链。（法语原词关键句）",
     "listening_note_zh": "听副歌“救主在此”的呼喊如何层层推进。",
@@ -9449,12 +9447,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "label": "在 Apple Music《Joan》 查看整张专辑",
       "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+      "notes": ""
     }
   }
 ,
@@ -9502,7 +9500,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "The Beatles (original)",
       "language": "en",
-      "notes": "已打开验证：Eleanor Rigby by The Beatles，1966，时长2:08，页面标题标注 Song with Lyrics。未找到可信的琼版单曲歌词页，故链原唱版并须标注。"
+      "notes": ""
     }
   }
 ,
@@ -9546,7 +9544,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Donovan (original)",
       "language": "en",
-      "notes": "已打开验证：Turquoise - Donovan，页面含完整英文歌词，作者Donovan。未找到可信的琼版单曲歌词页，故链原唱版并须标注；琼版个别词句与原唱略有出入。"
+      "notes": "琼版个别词句与原唱略有出入。"
     }
   }
 ,
@@ -9561,7 +9559,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "年轻士兵被号声与列车送往战场，和平之鸽折断翅膀；人们不再歌唱爱情，而是来杀死鸽子。",
-    "interpretation_zh": "Jacques Brel 1959年的法语原作常被联系到阿尔及利亚战争中被征召的法国青年；贝兹在《Joan》中唱的是Alasdair Clayre的英译版（Judy Collins此前也录过这一英译），因此本站按英文演唱理解，法语原作只作背景。歌以一连串“为什么”发问：号声、操练、命令、列车、欢送的人群，最后都指向同一件事——童年必须死去。副歌里鸽子折翼，是和平与纯真一并被战争没收的意象。",
+    "interpretation_zh": "Jacques Brel 1959年的法语原作常被联系到阿尔及利亚战争中被征召的法国青年；贝兹在《Joan》中唱的是Alasdair Clayre的英译版（Judy Collins此前也录过这一英译），因此这里按英文演唱理解，法语原作只作背景。歌以一连串“为什么”发问：号声、操练、命令、列车、欢送的人群，最后都指向同一件事——童年必须死去。副歌里鸽子折翼，是和平与纯真一并被战争没收的意象。",
     "key_line_original": "We're here to kill the dove",
     "key_line_zh": "我们来这里，是为了杀死鸽子。",
     "listening_note_zh": "五分多钟里听编配如何像葬礼行进，副歌每次回来都更沉重。",
@@ -9591,12 +9589,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "label": "在 Apple Music《Joan》 查看整张专辑",
       "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "已确认贝兹唱的是Alasdair Clayre英译版（英文演唱），法语为Brel原作。未找到可信的琼版英文歌词单曲页，暂链 Apple Music《Joan》专辑页兜底（已打开验证）；不要链法语歌词页冒充她所唱的版本。"
+      "notes": "已确认贝兹唱的是Alasdair Clayre英译版（英文演唱），法语为Brel原作。不要链法语歌词页冒充她所唱的版本。"
     }
   }
 ,
@@ -9634,12 +9632,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "label": "在 Apple Music《Joan》 查看整张专辑",
       "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+      "notes": ""
     }
   }
 ,
@@ -9683,7 +9681,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Billy Forest (cover)",
       "language": "en",
-      "notes": "已打开验证：页面含完整英文歌词，标注Written by Tim Hardin，但演唱者为Billy Forest（1997），非琼版亦非Hardin原唱；上站须如实标注版本。个别词句与琼版略有出入。"
+      "notes": "个别词句与琼版略有出入。"
     }
   }
 ,
@@ -9722,12 +9720,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "label": "在 Apple Music《Joan》 查看整张专辑",
       "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+      "notes": ""
     }
   }
 ,
@@ -9769,12 +9767,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "label": "在 Apple Music《Joan》 查看整张专辑",
       "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "分类B：中国著作权期限可能已过、美国仍受保护，按受保护歌曲处理。未找到可信的琼版单曲歌词页，暂链 Apple Music《Joan》专辑页兜底（已打开验证）。"
+      "notes": "中国著作权期限可能已过、美国仍受保护，不在这里刊载完整歌词。"
     }
   }
 ,
@@ -10075,12 +10073,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《Joan》专辑页兜底）",
+      "label": "在 Apple Music《Joan》 查看整张专辑",
       "url": "https://music.apple.com/us/album/joan-bonus-track-version/712134418",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页，暂链 Apple Music《Joan》专辑页（已打开验证：Joan Baez，1967，14首含加值曲目）；上站时应标注为专辑页兜底，不要标成完整歌词页。"
+      "notes": ""
     }
   }
 ,
@@ -10095,7 +10093,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "海边王国里少年少女相爱，少女被嫉妒的天使夺走，叙述者夜夜躺在她海边的墓旁。",
-    "interpretation_zh": "诗是Edgar Allan Poe 1849年的遗作，本身已入公有领域；但贝兹唱的是Don Dilworth的现代谱曲，谱曲与编配另有权利，因此本站按受保护歌曲处理，只写逐段大意，不把贝兹版呈现为完整译文。读者可经外链阅读坡诗原文。诗中叙述者把爱人的死归咎于天使的嫉妒，并宣称天堂与海底都拆不散两人的灵魂。贝兹五分钟的演唱把哥特式的执念唱成了摇篮曲般的守夜。",
+    "interpretation_zh": "诗是Edgar Allan Poe 1849年的遗作，本身已入公有领域；但贝兹唱的是Don Dilworth的现代谱曲，谱曲与编配另有权利，因此这里不在这里刊载完整歌词，只写逐段大意，不把贝兹版呈现为完整译文。读者可经原文链接阅读坡诗原文。诗中叙述者把爱人的死归咎于天使的嫉妒，并宣称天堂与海底都拆不散两人的灵魂。贝兹五分钟的演唱把哥特式的执念唱成了摇篮曲般的守夜。",
     "key_line_original": "a love that was more than love",
     "key_line_zh": "一种超越爱情的爱。",
     "listening_note_zh": "听海浪般的重复句式如何一节节把人推向墓旁的守夜。",
@@ -10137,7 +10135,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "VIVA Pressbooks",
       "version": "Edgar Allan Poe poem (1849), public domain",
       "language": "en",
-      "notes": "已打开验证：页面为Annabel Lee全文，标注(1849)，来源为公有领域选本。此链接是诗作原文，不是贝兹版歌词页；贝兹所唱为Don Dilworth现代谱曲，未找到可信的琼版歌词单曲页，专辑页兜底：https://music.apple.com/us/album/joan-bonus-track-version/712134418"
+      "notes": "此链接是诗作原文，不是贝兹版歌词页；贝兹所唱为Don Dilworth现代谱曲，未找到可信的琼版歌词单曲页，专辑页：https://music.apple.com/us/album/joan-bonus-track-version/712134418"
     }
   }
 ,
@@ -10185,7 +10183,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：Saigon Bride by Joan Baez，1967，时长3:15，页面标题标注 Song with Lyrics；歌词正文在Apple Music应用内显示。"
+      "notes": "歌词正文在Apple Music应用内显示。"
     }
   },
   "any-day-now::Love Minus Zero/No Limit": {
@@ -10232,7 +10230,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::North Country Blues": {
@@ -10287,7 +10285,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::You Ain't Goin' Nowhere": {
@@ -10334,7 +10332,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Drifter's Escape": {
@@ -10381,7 +10379,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::I Pity the Poor Immigrant": {
@@ -10424,7 +10422,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Tears of Rage": {
@@ -10468,7 +10466,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Sad Eyed Lady of the Lowlands": {
@@ -10519,7 +10517,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Love Is Just a Four-Letter Word": {
@@ -10570,7 +10568,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已打开验证；官方文本只有四段，贝兹演唱版本另有末段（见逐段大意），上站时应注明此差异，勿标为贝兹版完整歌词。"
+      "notes": ""
     }
   },
   "any-day-now::I Dreamed I Saw St. Augustine": {
@@ -10613,7 +10611,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Walls of Red Wing": {
@@ -10664,7 +10662,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Dear Landlord": {
@@ -10707,7 +10705,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::One Too Many Mornings": {
@@ -10750,7 +10748,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::I Shall Be Released": {
@@ -10793,7 +10791,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Boots of Spanish Leather": {
@@ -10844,7 +10842,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Walkin' Down the Line": {
@@ -10891,7 +10889,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "any-day-now::Restless Farewell": {
@@ -10942,7 +10940,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "david-s-album::If I Knew": {
@@ -11032,7 +11030,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Tyler Childers (live)",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页；此为Tyler Childers版，词曲署名Bruce Duncan \"Utah\" Phillips，段落与贝兹版大体相同，须标注版本。"
+      "notes": ""
     }
   },
   "david-s-album::Glad Bluebird of Happiness": {
@@ -11073,12 +11071,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《David's Album》专辑页兜底）",
+      "label": "在 Apple Music《David's Album》 查看整张专辑",
       "url": "https://music.apple.com/ca/album/davids-album-bonus-track/711943518",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的Shazam/Musixmatch/Genius单曲歌词页，暂链Apple Music专辑页（已核：Joan Baez，1969，含此曲）；上站须标注为专辑页兜底，不要标成完整歌词页。"
+      "notes": ""
     }
   },
   "david-s-album::Green, Green Grass of Home": {
@@ -11125,7 +11123,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Tom Jones",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页；此为Tom Jones版，结尾与贝兹版不同（贝兹版作重逢），须标注版本。"
+      "notes": ""
     }
   },
   "david-s-album::Will the Circle Be Unbroken": {
@@ -11324,12 +11322,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《David's Album》专辑页兜底）",
+      "label": "在 Apple Music《David's Album》 查看整张专辑",
       "url": "https://music.apple.com/ca/album/davids-album-bonus-track/711943518",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的Shazam/Musixmatch/Genius单曲歌词页，暂链Apple Music专辑页（已核：Joan Baez，1969，含此曲）；贝兹版末节与Hank Williams等版本不同，上站须标注为专辑页兜底。"
+      "notes": ""
     }
   },
   "david-s-album::Poor Wayfaring Stranger": {
@@ -11598,7 +11596,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Gram Parsons official site",
       "version": "Gram Parsons (songwriter)",
       "language": "en",
-      "notes": "已核：Gram Parsons官方网站歌词页含Hickory Wind全文；为词曲作者版，贝兹版段落大体相同，须标注版本。"
+      "notes": ""
     }
   },
   "david-s-album::My Home's Across the Blue Ridge Mountains": {
@@ -11642,12 +11640,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "暂无正规单曲歌词页（Apple Music《David's Album》专辑页兜底）",
+      "label": "在 Apple Music《David's Album》 查看整张专辑",
       "url": "https://music.apple.com/ca/album/davids-album-bonus-track/711943518",
       "provider": "Apple Music",
       "version": "Joan Baez album",
       "language": "en",
-      "notes": "未找到可信的Shazam/Musixmatch/Genius单曲歌词页，暂链Apple Music专辑页（已核：Joan Baez，1969，含此曲）；上站须标注为专辑页兜底。"
+      "notes": ""
     }
   },
   "one-day-at-a-time::Sweet Sir Galahad": {
@@ -11689,12 +11687,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "one-day-at-a-time::No Expectations": {
@@ -11788,12 +11786,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "one-day-at-a-time::Ghetto": {
@@ -11851,7 +11849,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一首民权运动的坚持之歌：身边有人同行、心里有声音催促、有些话必须说出口——把火炬传下去。",
-    "interpretation_zh": "作者吉尔·特纳（1933—1974）是格林尼治村的民谣歌手、《Broadside》杂志共同编辑，也是第一个演唱迪伦《Blowin' in the Wind》的人。《Carry It On》是他最知名的歌，被视为民权颂歌，朱迪·柯林斯与贝兹都唱过；1970年关于贝兹与哈里斯的纪录片也以此为名。需注意署名出入：本专辑曲目表列“Pete Seeger, Gil Turner”，但纪录片原声专辑、AFI 目录与特纳传记资料均只署特纳一人，西格更可能是演唱者而非作者。本站按特纳一人署名，并在此注明。",
+    "interpretation_zh": "作者吉尔·特纳（1933—1974）是格林尼治村的民谣歌手、《Broadside》杂志共同编辑，也是第一个演唱迪伦《Blowin' in the Wind》的人。《Carry It On》是他最知名的歌，被视为民权颂歌，朱迪·柯林斯与贝兹都唱过；1970年关于贝兹与哈里斯的纪录片也以此为名。需注意署名出入：本专辑曲目表列“Pete Seeger, Gil Turner”，但纪录片原声专辑、AFI 目录与特纳传记资料均只署特纳一人，西格更可能是演唱者而非作者。这里按特纳一人署名，并在此注明。",
     "key_line_original": "carry it on",
     "key_line_zh": "把它传下去，坚持下去。",
     "listening_note_zh": "听小提琴与踏板钢吉他如何把一首街头合唱的歌带进纳什维尔录音室，副歌的重复本身就是口号。",
@@ -11876,12 +11874,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "one-day-at-a-time::Take Me Back to the Sweet Sunny South": {
@@ -11894,7 +11892,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "离乡者对南方故土的怀念：想回到出生地，看看还剩下什么，哪怕亲人多已长眠地下。",
-    "interpretation_zh": "与此歌相关的早期版本见于1853年，署名布鲁姆菲尔德（同名老歌的源流有争议），后在民间流传中成为传统歌曲，蓝草与民谣歌手世代传唱。贝兹1969年在伍德斯托克唱过它，专辑中与杰弗里·舒特勒夫合唱。歌的表面是思乡：橘子树、模仿鸟、河边花香；底里却是死亡——小路长草、老屋无存、童年好友所剩无几，归乡更像赴一场与亡者的约。歌中“主人”一词留下奴隶制时代的痕迹，提醒听者：这份乡愁来自一个并不甜美的南方。本站提供完整中文翻译。",
+    "interpretation_zh": "与此歌相关的早期版本见于1853年，署名布鲁姆菲尔德（同名老歌的源流有争议），后在民间流传中成为传统歌曲，蓝草与民谣歌手世代传唱。贝兹1969年在伍德斯托克唱过它，专辑中与杰弗里·舒特勒夫合唱。歌的表面是思乡：橘子树、模仿鸟、河边花香；底里却是死亡——小路长草、老屋无存、童年好友所剩无几，归乡更像赴一场与亡者的约。歌中“主人”一词留下奴隶制时代的痕迹，提醒听者：这份乡愁来自一个并不甜美的南方。这里提供完整中文翻译。",
     "key_line_original": "take me back to the sweet sunny south",
     "key_line_zh": "带我回到那甜美的阳光南方。",
     "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像老式乡村二重唱一样交叠，轻快的节奏与歌词的哀伤形成反差。",
@@ -11905,7 +11903,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "与此歌相关的早期版本可追溯到1853年，署名威廉·利奇·布鲁姆菲尔德（William Leach Bloomfield）；民谣索引提醒，同名的两首老歌在流传中常被混淆，确切源流仍有争议，后成为流传甚广的传统歌曲，贝兹在专辑中署为 Traditional，并与杰弗里·舒特勒夫合唱。歌词以离乡者的口吻怀念南方故土：橘子树、模仿鸟、已故的亲人。需注意，歌中提及“主人”（massa）的段落带有奴隶制时代的印记，是理解这首老歌历史语境时不应回避的部分。本站译文依据下方公开流传的传统文本，与贝兹演唱版本在个别词句与段落顺序上可能略有出入。",
+      "background_zh": "与此歌相关的早期版本可追溯到1853年，署名威廉·利奇·布鲁姆菲尔德（William Leach Bloomfield）；民谣索引提醒，同名的两首老歌在流传中常被混淆，确切源流仍有争议，后成为流传甚广的传统歌曲，贝兹在专辑中署为 Traditional，并与杰弗里·舒特勒夫合唱。歌词以离乡者的口吻怀念南方故土：橘子树、模仿鸟、已故的亲人。需注意，歌中提及“主人”（massa）的段落带有奴隶制时代的印记，是理解这首老歌历史语境时不应回避的部分。这里译文依据下方公开流传的传统文本，与贝兹演唱版本在个别词句与段落顺序上可能略有出入。",
       "verse_selection_note_zh": "译文按公开传统文本的段落顺序完整译出，包括提及“主人”的末段，以保留原歌的历史面貌；贝兹版演唱时段落取舍与个别用词可能不同（如 wife and children / dear ones 等异文）。",
       "source_url": "https://www.deaddisc.com/songs/Sweet_Sunny_South.htm",
       "sections": [
@@ -12084,12 +12082,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "one-day-at-a-time::Jolie Blonde": {
@@ -12102,7 +12100,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "fr",
     "theme_zh": "卡真法语传统华尔兹“漂亮的金发姑娘”：她离开了他、回到家人身边、投入另一个人的怀抱；贝兹版为器乐演奏。",
-    "interpretation_zh": "《Jolie Blonde》（又作 Jole Blon）被誉为“卡真国歌”，旋律源于1900年之前。1929年布鲁兄弟以《Ma blonde est partié》录下最早版本；阿梅代·布鲁通常被署为作者，但妹妹克莱奥玛据说写了歌词，丹尼斯·麦吉则称安热拉斯·勒热纳在一战时已有更早的《寡妇的女儿》。1946年哈里·肖特的法语版使它风靡全美。重要更正：贝兹在本专辑中的版本是器乐曲——她并不演唱，纳什维尔乐手以小提琴等乐器欢快地演奏这首华尔兹，这在她的专辑里颇为罕见。因此本站按法语原歌介绍其大意，并链接法语原文。",
+    "interpretation_zh": "《Jolie Blonde》（又作 Jole Blon）被誉为“卡真国歌”，旋律源于1900年之前。1929年布鲁兄弟以《Ma blonde est partié》录下最早版本；阿梅代·布鲁通常被署为作者，但妹妹克莱奥玛据说写了歌词，丹尼斯·麦吉则称安热拉斯·勒热纳在一战时已有更早的《寡妇的女儿》。1946年哈里·肖特的法语版使它风靡全美。重要更正：贝兹在本专辑中的版本是器乐曲——她并不演唱，纳什维尔乐手以小提琴等乐器欢快地演奏这首华尔兹，这在她的专辑里颇为罕见。因此这里按法语原歌介绍其大意，并链接法语原文。",
     "key_line_original": "jolie blonde, jolie fille",
     "key_line_zh": "漂亮的金发姑娘，漂亮的女孩。",
     "listening_note_zh": "这首没有贝兹的歌声：听小提琴如何领奏这首三拍子华尔兹，它是全碟最轻快的一次喘息。",
@@ -12225,12 +12223,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "one-day-at-a-time::(I Live) One Day at a Time": {
@@ -12267,12 +12265,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Blessed Are...": {
@@ -12314,12 +12312,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::The Night They Drove Old Dixie Down": {
@@ -12366,7 +12364,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+      "notes": "此为贝兹版单曲页（出自精选集页面）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
     }
   },
   "blessed-are::Salt of the Earth": {
@@ -12430,7 +12428,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一首七分钟的寓言长歌：白马讲过去、红母马代表现在、无舌的黑马预示未来。",
-    "interpretation_zh": "这是贝兹自创曲中常被称道的一首，长达七分钟，结构如梦。孩子们给山丘上的白马送苹果与三叶草，白马是逝去岁月的马，向他们讲述往事；正午红母马到来，她映照当下，孩子们感到害怕；夜里黑公马出现，却没有舌头说话——未来无法被讲述，只能被等待。三段分别对应过去、现在与未来，意象层层叠加，解释并不唯一。网上一些“歌曲含义”网站给出的说法互相矛盾且年份有误，本站只按歌词本身的寓言结构介绍，不采信那些附会。",
+    "interpretation_zh": "这是贝兹自创曲中常被称道的一首，长达七分钟，结构如梦。孩子们给山丘上的白马送苹果与三叶草，白马是逝去岁月的马，向他们讲述往事；正午红母马到来，她映照当下，孩子们感到害怕；夜里黑公马出现，却没有舌头说话——未来无法被讲述，只能被等待。三段分别对应过去、现在与未来，意象层层叠加，解释并不唯一。网上一些“歌曲含义”网站给出的说法互相矛盾且年份有误，这里只按歌词本身的寓言结构介绍，不采信那些附会。",
     "key_line_original": "the horse of ages past",
     "key_line_zh": "那匹属于逝去岁月的马。",
     "listening_note_zh": "听七分钟里编曲如何保持克制，让三匹马依次登场如三个梦境，贝兹的长音是唯一的线索。",
@@ -12563,7 +12561,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "Apple 单曲页标题与演唱者已核对；页面未在抓取文本中显示歌词全文，请在 Apple Music 内查看。"
+      "notes": "Apple 单曲页标题与演唱者已核对请在 Apple Music 内查看。"
     }
   },
   "blessed-are::Lincoln Freed Me Today (The Slave)": {
@@ -12576,7 +12574,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "以年老前奴隶的口吻唱解放的幻灭：林肯今天解放了我，可自由来得太晚、太薄。",
-    "interpretation_zh": "专辑曲目表将作者署为 David Patton，个别网站写作 David Paton；后者是苏格兰乐手、Pilot 乐队成员，1971年前后并无此歌的可靠记录，本站按专辑署名 Patton，并标注拼写出入、作者生平待核实，故列为 D 类。歌曲借一位老前奴隶之口，写解放宣言之后的失落：名义上的自由没有带来土地、尊严与安稳晚年，所谓解放更像一句迟到的通知。贝兹在纳什维尔录下这首歌，与《迪克西》一南一北对照——同是内战记忆，一个是南方白人的败亡，一个是被奴役者的幻灭。",
+    "interpretation_zh": "专辑曲目表将作者署为 David Patton，个别网站写作 David Paton；后者是苏格兰乐手、Pilot 乐队成员，1971年前后并无此歌的可靠记录，这里按专辑署名 Patton，并标注拼写出入、作者生平还不明确。歌曲借一位老前奴隶之口，写解放宣言之后的失落：名义上的自由没有带来土地、尊严与安稳晚年，所谓解放更像一句迟到的通知。贝兹在纳什维尔录下这首歌，与《迪克西》一南一北对照——同是内战记忆，一个是南方白人的败亡，一个是被奴役者的幻灭。",
     "key_line_original": "Lincoln freed me today",
     "key_line_zh": "林肯今天解放了我。",
     "listening_note_zh": "听贝兹如何压低叙事的火气，让讽刺藏在平静里，乡村伴奏越稳，话越冷。",
@@ -12605,12 +12603,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Outside the Nashville City Limits": {
@@ -12623,7 +12621,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "贝兹与朋友驱车去纳什维尔郊外农场，农夫带她看溪流与土地，她数次热泪盈眶。",
-    "interpretation_zh": "这是贝兹自创的纪实小品：据乐评转述，她与克里斯·克里斯托弗森去拜访农场朋友，农夫起初把她当作“共产党”，听了这首歌后被打动，还寄来溪流的录音致谢（此细节出自二手乐评，本站标注为转述）。歌里是初冬十二月的一天：六十英亩新割的土地、谷仓里八头牛，农夫用最慢的南方腔邀请她看田纳西最美的地方，倒酒、散步、坐在泉边石上，讲他与玛丽·约翰如何找到家。副歌反复说她的眼睛盈满泪水，最后连天空都像要溢出来。",
+    "interpretation_zh": "这是贝兹自创的纪实小品：据乐评转述，她与克里斯·克里斯托弗森去拜访农场朋友，农夫起初把她当作“共产党”，听了这首歌后被打动，还寄来溪流的录音致谢（此细节出自二手乐评，这里标注为转述）。歌里是初冬十二月的一天：六十英亩新割的土地、谷仓里八头牛，农夫用最慢的南方腔邀请她看田纳西最美的地方，倒酒、散步、坐在泉边石上，讲他与玛丽·约翰如何找到家。副歌反复说她的眼睛盈满泪水，最后连天空都像要溢出来。",
     "key_line_original": "my eyes they did brim over",
     "key_line_zh": "我的眼睛盈满了泪水。",
     "listening_note_zh": "听马蹄般轻快的乡村节奏如何托起一次散步，副歌的泪意被唱得明亮而非伤感。",
@@ -12655,12 +12653,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::San Francisco Mabel Joy": {
@@ -12706,12 +12704,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::When Time Is Stolen": {
@@ -12724,7 +12722,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一首关于时间被偷走的短歌：欢笑里含着泪，相聚的时刻未及珍惜便已溜走。",
-    "interpretation_zh": "这是贝兹的自创曲，也是《迪克西》单曲的B面，时长不足三分钟，吉他带着西班牙式的重复音型。有乐评形容它是一连串哀叹，写那些主要关乎爱情的时刻在被真正体会之前就已滑走，笑声里掺着泪水。关于这首歌的可靠二手资料很少，网上个别文章甚至写错专辑名，本站因此只按主题与听感介绍，逐段大意作概括性处理，不编造具体情节。放在专辑第二面末尾，它像一次短暂的屏息：前面是农场、梅布尔·乔的故事，后面将进入福音式的祈祷。",
+    "interpretation_zh": "这是贝兹的自创曲，也是《迪克西》单曲的B面，时长不足三分钟，吉他带着西班牙式的重复音型。有乐评形容它是一连串哀叹，写那些主要关乎爱情的时刻在被真正体会之前就已滑走，笑声里掺着泪水。关于这首歌的可靠二手资料很少，网上个别文章甚至写错专辑名，这里因此只按主题与听感介绍，逐段大意作概括性处理，不编造具体情节。放在专辑第二面末尾，它像一次短暂的屏息：前面是农场、梅布尔·乔的故事，后面将进入福音式的祈祷。",
     "key_line_original": "when time is stolen",
     "key_line_zh": "当时间被偷走的时候。",
     "listening_note_zh": "听重复的吉他音型如何像时钟一样推进，短短三分钟里情绪却层层叠加。",
@@ -12748,12 +12746,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Heaven Help Us All": {
@@ -12798,12 +12796,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Angeline": {
@@ -12845,12 +12843,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Help Me Make It Through the Night": {
@@ -12893,7 +12891,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "已打开验证，页面为本专辑单曲页。"
+      "notes": ""
     }
   },
   "blessed-are::Let It Be": {
@@ -12941,7 +12939,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "已打开验证，含完整歌词与作者署名。"
+      "notes": ""
     }
   },
   "blessed-are::Put Your Hand in the Hand": {
@@ -13032,12 +13030,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music，Joan Baez 单曲页）",
+      "label": "完整歌词（Apple Music，Joan Baez 单曲页）",
       "url": "https://music.apple.com/us/song/gabriel-and-me/712163290",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "已打开验证为本曲单曲页；歌词请在页面/App 内查看。"
+      "notes": "歌词请在页面/App 内查看。"
     }
   },
   "blessed-are::Milanese Waltz / Marie Flore": {
@@ -13082,12 +13080,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::The Hitchhikers' Song": {
@@ -13131,12 +13129,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::The 33rd of August": {
@@ -13178,12 +13176,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Fifteen Months": {
@@ -13224,12 +13222,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "blessed-are::Maria Dolores": {
@@ -13509,12 +13507,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "label": "完整歌词（Apple Music 专辑合集页）",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "provider": "Apple Music",
       "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页，请在合集内点开本曲查看歌词。"
     }
   },
   "come-from-the-shadows::In the Quiet Morning": {
@@ -13602,12 +13600,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "label": "完整歌词（Apple Music 专辑合集页）",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "provider": "Apple Music",
       "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页，请在合集内点开本曲查看歌词。"
     }
   },
   "come-from-the-shadows::To Bobby": {
@@ -13695,12 +13693,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "label": "完整歌词（Apple Music 专辑合集页）",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "provider": "Apple Music",
       "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页，请在合集内点开本曲查看歌词。"
     }
   },
   "come-from-the-shadows::A Stranger in My Place": {
@@ -13788,12 +13786,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "label": "完整歌词（Apple Music 专辑合集页）",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "provider": "Apple Music",
       "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页，请在合集内点开本曲查看歌词。"
     }
   },
   "come-from-the-shadows::The Partisan": {
@@ -13807,7 +13805,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "法国抵抗运动的游击队员之歌：风穿过坟墓吹着，自由很快会来，我们将走出阴影——专辑标题即出于此。",
-    "interpretation_zh": "原歌《La Complainte du partisan》1943年由俄裔作曲家安娜·马利作曲、法国抵抗运动领袖埃马纽埃尔·达斯捷作词，经 BBC 法语广播激励抵抗者；海·扎雷特的英文改编改变了结尾的意味——法语原版说“我们将被遗忘、回到阴影”，英文版却说“自由很快会来，我们将走出阴影”，专辑标题正取自此句。贝兹在本专辑中只唱英文版（不同于伦纳德·科恩英法交替的版本），署名列马利与扎雷特，未列达斯捷，本站据此说明。",
+    "interpretation_zh": "原歌《La Complainte du partisan》1943年由俄裔作曲家安娜·马利作曲、法国抵抗运动领袖埃马纽埃尔·达斯捷作词，经 BBC 法语广播激励抵抗者；海·扎雷特的英文改编改变了结尾的意味——法语原版说“我们将被遗忘、回到阴影”，英文版却说“自由很快会来，我们将走出阴影”，专辑标题正取自此句。贝兹在本专辑中只唱英文版（不同于伦纳德·科恩英法交替的版本），署名列马利与扎雷特，未列达斯捷，这里据此说明。",
     "key_line_original": "then we'll come from the shadows",
     "key_line_zh": "那时我们将走出阴影。",
     "listening_note_zh": "听贝兹如何以行军般的稳定节奏唱逃亡，最后一节风穿过坟墓时，声音反而最明亮。",
@@ -13835,12 +13833,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑合集页，兜底）",
+      "label": "完整歌词（Apple Music 专辑合集页）",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "provider": "Apple Music",
       "version": "Joan Baez《The Complete A&M Recordings》合集版（含本专辑）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页兜底，请在合集内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑合集页，请在合集内点开本曲查看歌词。"
     }
   },
   "come-from-the-shadows::Imagine": {
@@ -13854,7 +13852,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "想象没有天堂、没有国家、没有财产：列侬与小野洋子的和平宣言，成为专辑的收尾祈祷。",
-    "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，本站按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。",
+    "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，这里按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。",
     "key_line_original": "you may say I'm a dreamer",
     "key_line_zh": "你可以说我是个梦想家。",
     "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。",
@@ -13901,9 +13899,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "listening_note_zh": "听“悲伤的风”一句如何像副歌的叹息反复回来，短短两分半把迷路感收束在标题句上。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -13979,15 +13977,15 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1973,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "AllMusic称这是贝兹最好的自创曲之一，旋律是传统的民谣叙事腔。歌里的小流浪者四处漂泊，寻找善意与栖身之所，喝酒、跳舞，遇见让她感到安全的人；听者很容易把她想成一位少女或成年女子，直到最后一句才揭晓：她独自一人，年仅两岁。这个反转既俏皮又心酸——有乐评认为灵感来自贝兹年幼的儿子，也有人把它读作对流浪儿童与无家者的普遍关怀。可靠的二手解读不多，本站只按已核实的故事梗概介绍，不编造细节。",
+    "interpretation_zh": "AllMusic称这是贝兹最好的自创曲之一，旋律是传统的民谣叙事腔。歌里的小流浪者四处漂泊，寻找善意与栖身之所，喝酒、跳舞，遇见让她感到安全的人；听者很容易把她想成一位少女或成年女子，直到最后一句才揭晓：她独自一人，年仅两岁。这个反转既俏皮又心酸——有乐评认为灵感来自贝兹年幼的儿子，也有人把它读作对流浪儿童与无家者的普遍关怀。可靠的二手解读不多，这里只按已核实的故事梗概介绍，不编造细节。",
     "key_line_original": "a young gypsy",
     "key_line_zh": "一个年轻的吉普赛人。",
     "language": "en",
     "listening_note_zh": "听叙事如何一路轻快推进，直到最后一句揭晓年龄，整首歌的意味在结尾被重新照亮。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -14030,7 +14028,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "lyrics_link": {
       "label": "完整英文歌词（Apple Music，Joan Baez 版）",
       "language": "en",
-      "notes": "已打开验证，页面标题为 Song with Lyrics by Joan Baez；抓取文本未显示歌词全文，请在 Apple Music 内查看。",
+      "notes": "",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/song/mary-call/1442853187",
       "version": "Joan Baez 版"
@@ -14068,7 +14066,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1973,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "这首自创曲在专辑发行前的1972年12月已进入她的现场歌单。关于它的可靠二手资料很少：一位乐评人称它是一首“过于隐晦的、为同性恋权利辩护”的歌，并把它与《Love Song to a Stranger》并列为贝兹写爱情与男女角色的作品；这一读法只有单一来源，本站标注为一家之言。仅从标题与主题看，歌的核心姿态是请骑手路过——不挽留、不占有，让来者继续前行。逐段结构无可靠来源可核，本站用较宽泛的分段概括，不编造具体情节。",
+    "interpretation_zh": "这首自创曲在专辑发行前的1972年12月已进入她的现场歌单。关于它的可靠二手资料很少：一位乐评人称它是一首“过于隐晦的、为同性恋权利辩护”的歌，并把它与《Love Song to a Stranger》并列为贝兹写爱情与男女角色的作品；这一读法只有单一来源，这里标注为一家之言。仅从标题与主题看，歌的核心姿态是请骑手路过——不挽留、不占有，让来者继续前行。逐段结构无可靠来源可核，这里用较宽泛的分段概括，不编造具体情节。",
     "key_line_original": "rider, pass by",
     "key_line_zh": "骑手，请路过吧。",
     "language": "en",
@@ -14097,7 +14095,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       },
       {
         "label_zh": "一种读法（单一乐评来源）",
-        "meaning_zh": "有乐评人把这首歌读作隐晦地为同性恋权利辩护，认为它的隐晦正是1973年语境下的自我保护。此说未见其他来源印证，本站只作为参考读法呈现，不作定论。"
+        "meaning_zh": "有乐评人把这首歌读作隐晦地为同性恋权利辩护，认为它的隐晦正是1973年语境下的自我保护。此说未见其他来源印证，这里只作为参考读法呈现，不作定论。"
       },
       {
         "label_zh": "结尾意味（概括）",
@@ -14118,7 +14116,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "lyrics_link": {
       "label": "完整英文歌词（Shazam，Mimi Farina 原作者版）",
       "language": "en",
-      "notes": "已打开验证，为词曲作者本人1985年版本；歌词与贝兹版大体相同。",
+      "notes": "",
       "provider": "Shazam",
       "url": "https://www.shazam.com/song/1444053727/best-of-friends",
       "version": "Mimi Farina 版（Solo, 1985）"
@@ -14156,15 +14154,15 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1973,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "《Windrose》是贝兹的钢琴小品，没有歌词——多份资料明确标注它为器乐曲，1980年Pickwick的黑胶再版甚至删去了它。标题“风玫瑰”是地图与罗盘上指示方位的星形图，放在一面关于流浪、告别与友谊的歌之后，像一次停顿与定向：听者从纳什维尔的歌声里抬起头，准备翻面进入河内的轰炸声。没有词句可译，本站按器乐曲介绍，只谈它的位置与意象，不虚构歌词内容。",
+    "interpretation_zh": "《Windrose》是贝兹的钢琴小品，没有歌词——多份资料明确标注它为器乐曲，1980年Pickwick的黑胶再版甚至删去了它。标题“风玫瑰”是地图与罗盘上指示方位的星形图，放在一面关于流浪、告别与友谊的歌之后，像一次停顿与定向：听者从纳什维尔的歌声里抬起头，准备翻面进入河内的轰炸声。没有词句可译，这里按器乐曲介绍，只谈它的位置与意象，不虚构歌词内容。",
     "key_line_original": "Windrose (instrumental)",
     "key_line_zh": "《风玫瑰》（器乐曲，无歌词）。",
     "language": "en",
     "listening_note_zh": "把它当作翻面前的呼吸：钢琴的宁静与第二面开头的轰炸录音形成全碟最强烈的对照。",
     "lyrics_link": {
-      "label": "试听外链（Apple Music 合辑页，器乐曲无歌词）",
+      "label": "试听原文链接（Apple Music 合辑页，器乐曲无歌词）",
       "language": "en",
-      "notes": "本曲为无歌词钢琴器乐，此链接仅供试听定位，诚实标注为合辑页兜底。",
+      "notes": "本曲为无歌词钢琴器乐，此链接仅供试听定位，诚实标注为合辑页。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -14204,9 +14202,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "listening_note_zh": "请整段听完：演唱段落与实地声音的交替本身就是结构，警报与爆炸声不是效果，而是证据。",
     "lyrics_link": {
-      "label": "试听/歌词外链（Apple Music 合辑页，兜底）",
+      "label": "试听/歌词链接（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页；本曲含大量朗诵与实地录音，歌词页通常只收演唱部分。故诚实标注为合辑页兜底，请在合辑内点开本曲查看。",
+      "notes": "未找到可信的单曲歌词页；本曲含大量朗诵与实地录音，歌词页通常只收演唱部分。故诚实标注为合辑页，请在合辑内点开本曲查看。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -14300,7 +14298,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+      "notes": "搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
     }
   },
   "gracias-a-la-vida::Llegó Con Tres Heridas": {
@@ -14344,7 +14342,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "LaCuerda",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。Letras贝兹页抓取时正文为空，故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
+      "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
     }
   },
   "gracias-a-la-vida::La Llorona": {
@@ -14391,7 +14389,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版歌词，共四节；此歌版本极多，外链只对应贝兹所选段落，并非所谓完整定本。"
+      "notes": "此歌版本极多，原文链接只对应贝兹所选段落，并非所谓完整定本。"
     }
   },
   "gracias-a-la-vida::El Preso Número Nueve": {
@@ -14442,7 +14440,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez",
       "language": "es",
-      "notes": "已重新打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词，与1974年重录版段落一致。沿用1960年批次已验证链接。"
+      "notes": "沿用1960年批次已验证链接。"
     }
   },
   "gracias-a-la-vida::Guantanamera": {
@@ -14491,7 +14489,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词（三节加副歌）；个别拼写有小误，不影响理解。"
+      "notes": ""
     }
   },
   "gracias-a-la-vida::Te Recuerdo Amanda": {
@@ -14538,7 +14536,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词；贝兹版段落顺序与哈拉原版略有出入，以录音为准。"
+      "notes": ""
     }
   },
   "gracias-a-la-vida::Dida": {
@@ -14551,7 +14549,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "es",
     "theme_zh": "一首几乎无词的歌：贝兹与琼妮·米切尔用哼唱音节即兴交织，没有故事，只有声音本身。",
-    "interpretation_zh": "《Dida》是贝兹自己的作品，1974年版先出现在这张西语专辑里，琼妮·米切尔已加入人声即兴；次年《Diamonds & Rust》中更明快的版本更为人熟知。全曲没有可翻译的歌词，只有“dida”一类音节与哼唱，因此本站不提供歌词外链，只给聆听入口。在一张满载哀伤与抗议的专辑中段，这首无词歌像一次呼吸：语言暂时退场，两个以嗓音著称的歌手彼此应答，提醒听者贝兹最根本的乐器就是她的声音。它也预告了次年她更流行化的方向：声音本身就是编曲的中心。",
+    "interpretation_zh": "《Dida》是贝兹自己的作品，1974年版先出现在这张西语专辑里，琼妮·米切尔已加入人声即兴；次年《Diamonds & Rust》中更明快的版本更为人熟知。全曲没有可翻译的歌词，只有“dida”一类音节与哼唱，因此这里只附聆听链接。在一张满载哀伤与抗议的专辑中段，这首无词歌像一次呼吸：语言暂时退场，两个以嗓音著称的歌手彼此应答，提醒听者贝兹最根本的乐器就是她的声音。它也预告了次年她更流行化的方向：声音本身就是编曲的中心。",
     "key_line_original": "Dida",
     "key_line_zh": "嘀嗒（无词的吟唱音节）",
     "listening_note_zh": "分清两个声音如何交替领唱，米切尔的即兴像水纹一样绕着主旋律。",
@@ -14576,12 +14574,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "聆听入口（Apple Music 合辑页，兜底；本曲无词）",
+      "label": "聆听入口（Apple Music 合辑页；本曲无词）",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "provider": "Apple Music",
       "version": "Joan Baez 1974年版（收于合辑）",
       "language": "es",
-      "notes": "本曲为无词哼唱，不存在有意义的完整歌词页；此链接为含1974年版《Dida》的Apple Music合辑页兜底，请在合辑内找到本曲聆听，勿当作歌词链接。"
+      "notes": "本曲为无词哼唱，不存在有意义的完整歌词页；此链接为含1974年版《Dida》的Apple Music合辑页，请在合辑内找到本曲聆听，勿当作歌词链接。"
     }
   },
   "gracias-a-la-vida::Cucurrucucú Paloma": {
@@ -14628,7 +14626,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词；页面重音符号多有省略。"
+      "notes": ""
     }
   },
   "gracias-a-la-vida::Paso Río": {
@@ -14671,7 +14669,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版西班牙语歌词（全曲仅数句）；传统来源不详，页面转录可能与演唱有细微出入。"
+      "notes": ""
     }
   },
   "gracias-a-la-vida::El Rossinyol": {
@@ -14684,7 +14682,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "ca",
     "theme_zh": "被父亲嫁给牧人的女子托飞往法国的夜莺向母亲问好，却对父亲心怀怨意，愿以吻与拥抱酬谢信使。",
-    "interpretation_zh": "这是全专辑唯一一首加泰罗尼亚语歌，传统民谣，讲述一个被父亲许配给牧人的女子：她要看守羊群、弄丢了铃铛，只能托能飞越边境的夜莺带话给母亲。夜莺象征自由与故乡，女子对母亲的思念与对父亲的怨意形成对照，结尾以吻和拥抱作报酬，又添了民间歌谣的俏皮。此歌版本众多，节次与措辞不一；贝兹选唱的段落与加泰罗尼亚歌本中流传的文本基本一致。佛朗哥时期加泰罗尼亚语曾受压制，1974年唱它本身也有分量。本站为它提供完整中文翻译，读者可逐行对照加泰罗尼亚原文。",
+    "interpretation_zh": "这是全专辑唯一一首加泰罗尼亚语歌，传统民谣，讲述一个被父亲许配给牧人的女子：她要看守羊群、弄丢了铃铛，只能托能飞越边境的夜莺带话给母亲。夜莺象征自由与故乡，女子对母亲的思念与对父亲的怨意形成对照，结尾以吻和拥抱作报酬，又添了民间歌谣的俏皮。此歌版本众多，节次与措辞不一；贝兹选唱的段落与加泰罗尼亚歌本中流传的文本基本一致。佛朗哥时期加泰罗尼亚语曾受压制，1974年唱它本身也有分量。这里为它提供完整中文翻译，读者可逐行对照加泰罗尼亚原文。",
     "key_line_original": "encomana'm a la mare, rossinyol",
     "key_line_zh": "请替我向母亲问好，夜莺。",
     "listening_note_zh": "听每节末尾“d'un vol”（一飞而去）的收束，夜莺的飞行感就在那里。",
@@ -14849,7 +14847,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版西班牙语歌词（两节）；其他版本段落更多，外链对应贝兹所选文本。"
+      "notes": "其他版本段落更多，原文链接对应贝兹所选文本。"
     }
   },
   "gracias-a-la-vida::Las Madres Cansadas": {
@@ -14896,7 +14894,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词。"
+      "notes": ""
     }
   },
   "gracias-a-la-vida::No Nos Moverán": {
@@ -14944,7 +14942,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语文本，含聂鲁达朗诵段与合唱段。"
+      "notes": ""
     }
   },
   "gracias-a-la-vida::Esquinazo Del Guerrillero": {
@@ -14988,7 +14986,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词；个别重音与标点与通行文本略有出入。"
+      "notes": ""
     }
   },
   "gulf-winds::Sweeter for Me": {
@@ -14996,15 +14994,15 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1976,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "开场曲是贝兹自己弹钢琴的抒情歌，后来被收入A&M时期的精选集，是本碟流传最广的一首。歌中人深夜守着床边的红色电话，若不是楼上睡着孩子，她早已搭午夜航班去洛杉矶找他。她反复说对方为她受的苦比任何人都甜——这句副歌把感激与愧疚拧在一起。对方有妻子，她甚至想过怀上他的孩子、问儿子介不介意多一个弟妹。歌曲对象的身份没有可靠来源证实，本站不指认具体人物；可以确定的是，它写的是1970年代中期贝兹作为单亲母亲、与一个无法真正属于她的人之间的感情。结尾她请对方在她死后骑白马把骨灰撒向风沙与大海，回到她歌声开始的地方。",
+    "interpretation_zh": "开场曲是贝兹自己弹钢琴的抒情歌，后来被收入A&M时期的精选集，是本碟流传最广的一首。歌中人深夜守着床边的红色电话，若不是楼上睡着孩子，她早已搭午夜航班去洛杉矶找他。她反复说对方为她受的苦比任何人都甜——这句副歌把感激与愧疚拧在一起。对方有妻子，她甚至想过怀上他的孩子、问儿子介不介意多一个弟妹。歌曲对象的身份没有可靠来源证实，这里不指认具体人物；可以确定的是，它写的是1970年代中期贝兹作为单亲母亲、与一个无法真正属于她的人之间的感情。结尾她请对方在她死后骑白马把骨灰撒向风沙与大海，回到她歌声开始的地方。",
     "key_line_original": "You suffered sweeter for me",
     "key_line_zh": "你为我受的苦，是最甜的。",
     "language": "en",
     "listening_note_zh": "听贝兹自己的钢琴琶音如何托着副歌，最后一节的骨灰意象让情歌突然变成遗嘱。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15049,9 +15047,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "listening_note_zh": "听切分节奏与副歌短句如何制造倾斜感，鹈鹕一节的异想天开是全歌的转折。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15097,7 +15095,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "lyrics_link": {
       "label": "完整英文歌词（Shazam，Joan Baez 版）",
       "language": "en",
-      "notes": "已打开验证，页面标题、演唱者与歌词对应无误。",
+      "notes": "",
       "provider": "Shazam",
       "url": "https://www.shazam.com/song/1425152719/caruso",
       "version": "Joan Baez 版"
@@ -15143,7 +15141,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "lyrics_link": {
       "label": "完整英文歌词（SoundHound，Joan Baez 版）",
       "language": "en",
-      "notes": "已打开验证，页面标题、演唱者、词曲作者与版权标注对应无误；未找到Shazam/Apple单曲/Musixmatch/Genius页，故用此授权歌词页。",
+      "notes": "",
       "provider": "SoundHound",
       "url": "https://music.soundhound.com/?t=100467595753259957",
       "version": "Joan Baez 版"
@@ -15182,15 +15180,15 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1976,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "这是第一面的收尾长歌，与标题曲一起构成专辑的童年主题，但角度不同：标题曲是具体的家庭回忆，这首更像寓言与哲思。她从航行七海的船唱起——那船终于让她跪下；岩石上的人天真无知，不知潮水将至、死亡如维京人般骑潮而来。金色王子、白马、哈姆雷特的“命运的矢石”、沉默的大天使、黎明林中的自己，意象层层叠加，每节都回到同一副歌：幸福是暂时的，像闪亮的水晶到来、像融雪离去，少年少女们啊，童年的王国正在消逝。结尾她说近旁还有另一个王国，要趁它消失前赶快行动——哀悼之后仍有催促。没有可靠来源说它写给某个具体人物，本站按歌词本身解读。",
+    "interpretation_zh": "这是第一面的收尾长歌，与标题曲一起构成专辑的童年主题，但角度不同：标题曲是具体的家庭回忆，这首更像寓言与哲思。她从航行七海的船唱起——那船终于让她跪下；岩石上的人天真无知，不知潮水将至、死亡如维京人般骑潮而来。金色王子、白马、哈姆雷特的“命运的矢石”、沉默的大天使、黎明林中的自己，意象层层叠加，每节都回到同一副歌：幸福是暂时的，像闪亮的水晶到来、像融雪离去，少年少女们啊，童年的王国正在消逝。结尾她说近旁还有另一个王国，要趁它消失前赶快行动——哀悼之后仍有催促。没有可靠来源说它写给某个具体人物，这里按歌词本身解读。",
     "key_line_original": "Happiness is temporary",
     "key_line_zh": "幸福是暂时的。",
     "language": "en",
     "listening_note_zh": "听副歌四次回来时情绪的微妙变化，长歌的耐心本身就是主题的一部分。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15239,9 +15237,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "listening_note_zh": "与迪伦的《Oh, Sister》连着听，听她如何把他的宗教式恳求改写成带笑的责备。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15284,15 +15282,15 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1976,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "这首歌常被放在迪伦的影子下听：歌里说最初几年“扮演我们时代的传奇”很好玩，有人议论他们在盛年渐行渐远；两人没有太多共同点，除了彼此太相像。但歌词本身没有点名，本站只把它读作写给一位共同成名、如今疏远的旧人。她说他偶尔召唤她，她总是赶去，可她的火车进站时他似乎并不在乎；从他游移的眼角，她读出两人是最先知道时间正在流走的人。结尾的画面很克制：她坐银椅、他坐金椅，他说有承诺在身，她说自己在变老；船已归港、夜色涌入。最后三行却留了余地：若把两人放逐漂流、错开几颗星，她还愿意再试一次。",
+    "interpretation_zh": "这首歌常被放在迪伦的影子下听：歌里说最初几年“扮演我们时代的传奇”很好玩，有人议论他们在盛年渐行渐远；两人没有太多共同点，除了彼此太相像。但歌词本身没有点名，这里只把它读作写给一位共同成名、如今疏远的旧人。她说他偶尔召唤她，她总是赶去，可她的火车进站时他似乎并不在乎；从他游移的眼角，她读出两人是最先知道时间正在流走的人。结尾的画面很克制：她坐银椅、他坐金椅，他说有承诺在身，她说自己在变老；船已归港、夜色涌入。最后三行却留了余地：若把两人放逐漂流、错开几颗星，她还愿意再试一次。",
     "key_line_original": "our time is passing us by",
     "key_line_zh": "我们的时间正从身边流走。",
     "language": "en",
     "listening_note_zh": "听每节末尾同一句判词的语气变化，最后一节的“再试一次”是全歌唯一的转机。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15331,15 +15329,15 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1976,
     "category": "C",
     "full_translation": null,
-    "interpretation_zh": "歌曲以一段对话开场：对方说她爱得精致、问能否做最好的朋友、能否永远爱他，她笑着答应又反问“但你会吗”。满月倾泻在斯蒂芬妮的房间里，对方说会永远记得山丘的影子，她仍问：你会吗？她看清对方是眼里有魔鬼的海盗，唯一偷走的是她的笑声与她为充盈他而造的爱；清晨的白雪令她害怕，他却照样出航。她说不会改变他的习惯，也知道船沉会要他的命；他身边的女士们来来去去，她只想像斯蒂芬妮一样被特别地、常常地记住。结尾五只红尾鹰盘旋，他说会带来好运、说很快再见，她最后一次问：你会吗？有乐评称此歌隐晦回忆她与大卫·克罗斯比在坦格尔伍德附近Wheatleigh庄园的时光，但仅有单一来源，斯蒂芬妮的身份也未核实，本站标注为不确定。",
+    "interpretation_zh": "歌曲以一段对话开场：对方说她爱得精致、问能否做最好的朋友、能否永远爱他，她笑着答应又反问“但你会吗”。满月倾泻在斯蒂芬妮的房间里，对方说会永远记得山丘的影子，她仍问：你会吗？她看清对方是眼里有魔鬼的海盗，唯一偷走的是她的笑声与她为充盈他而造的爱；清晨的白雪令她害怕，他却照样出航。她说不会改变他的习惯，也知道船沉会要他的命；他身边的女士们来来去去，她只想像斯蒂芬妮一样被特别地、常常地记住。结尾五只红尾鹰盘旋，他说会带来好运、说很快再见，她最后一次问：你会吗？有乐评称此歌隐晦回忆她与大卫·克罗斯比在坦格尔伍德附近Wheatleigh庄园的时光，但仅有单一来源，斯蒂芬妮的身份也未核实，这里标注为不确定。",
     "key_line_original": "just want to be remembered",
     "key_line_zh": "只想被记住。",
     "language": "en",
     "listening_note_zh": "听反复出现的“你会吗”如何从俏皮变成不安，钢琴与弦乐托着这场告别。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15384,9 +15382,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "listening_note_zh": "请整首听完：只有人声与木吉他，副歌五次回来像潮汐，把家庭史一节节送回岸边。",
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius）。注意：Shazam有一页标题误标为Autumn Leaves、正文实为本曲歌词，因标题与曲目不符不采用。故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius）。注意：Shazam有一页标题误标为Autumn Leaves、正文实为本曲歌词，因标题与曲目不符不采用。故诚实标注为合辑页，请在合辑内点开本曲查看歌词。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
       "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
@@ -15466,7 +15464,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://music.apple.com/us/song/sailing-2008-remaster/295535279",
       "provider": "Apple Music",
       "version": "Rod Stewart 版（1975年热门翻唱版，非琼版）",
-      "notes": "未找到可信的琼版单曲歌词页；此为使本歌走红的斯图尔特版，词曲作者标注为 Gavin Sutherland，歌词与琼版大体相同。已打开验证标题与演唱者。",
+      "notes": "未找到可信的琼版单曲歌词页；此为使本歌走红的斯图尔特版，词曲作者标注为 Gavin Sutherland，歌词与琼版大体相同。",
       "language": "en"
     }
   },
@@ -15505,11 +15503,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music，Traffic 原版专辑页，兜底）",
+      "label": "完整歌词（Apple Music，Traffic 原版专辑页）",
       "url": "https://music.apple.com/us/album/the-low-spark-of-high-heeled-boys-bonus-track/1440911725",
       "provider": "Apple Music",
       "version": "Traffic 原版（收于 The Low Spark of High Heeled Boys 专辑页）",
-      "notes": "未找到可信的琼版或 Traffic 版单曲歌词页，故诚实标注为原版专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页且介绍文字提及本曲。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15551,11 +15549,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "label": "在 Shazam 查看整张专辑",
       "url": "https://www.shazam.com/album/385804027/blowin-away",
       "provider": "Shazam",
       "version": "Joan Baez 版（Blowin' Away 专辑页）",
-      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15601,7 +15599,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://music.apple.com/xk/song/yellow-coat/254474828",
       "provider": "Apple Music",
       "version": "Steve Goodman 版（词曲作者本人）",
-      "notes": "未找到可信的琼版单曲歌词页；此为作者本人版本，页面标题为 Song with Lyrics，歌词与琼版大体相同。已打开验证标题与演唱者。",
+      "notes": "未找到可信的琼版单曲歌词页；此为作者本人版本，页面标题为 Song with Lyrics，歌词与琼版大体相同。",
       "language": "en"
     }
   },
@@ -15642,16 +15640,16 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       },
       {
         "label_zh": "结尾",
-        "meaning_zh": "她把话说透：打心底里，她根本不在乎自己在排行榜上站在哪里。名气游戏被她用一首歌拆穿，讽刺的锋芒最后落在坦然上，排行榜的数字再也绑不住她。"
+        "meaning_zh": "她把话说透：打心底里名气游戏被她用一首歌拆穿，讽刺的锋芒最后落在坦然上，排行榜的数字再也绑不住她。"
       }
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "label": "在 Shazam 查看整张专辑",
       "url": "https://www.shazam.com/album/385804027/blowin-away",
       "provider": "Shazam",
       "version": "Joan Baez 版（Blowin' Away 专辑页）",
-      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15697,7 +15695,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/385804315/a-heartfelt-line-or-two",
       "provider": "Shazam",
       "version": "Joan Baez 版",
-      "notes": "已打开验证：标题、演唱者 Joan Baez、1977年6月1日发行、收于 Blowin' Away；抓取文本未显示歌词全文，请在页面 LYRICS 页签查看。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15743,7 +15741,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/880534881/blowing-away",
       "provider": "Shazam",
       "version": "Linda Ronstadt 版（题作 Blowing Away，非琼版）",
-      "notes": "未找到可信的琼版单曲歌词页；此为同一 Eric Kaz 作品的另一著名版本，页面标注词曲作者 Eric Kaz，歌词与琼版大体相同。已打开验证标题与作者，抓取文本未显示歌词全文，请在 LYRICS 页签查看。",
+      "notes": "未找到可信的琼版单曲歌词页；此为同一 Eric Kaz 作品的另一著名版本，页面标注词曲作者 Eric Kaz，歌词与琼版大体相同。",
       "language": "en"
     }
   },
@@ -15789,11 +15787,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "label": "在 Shazam 查看整张专辑",
       "url": "https://www.shazam.com/album/385804027/blowin-away",
       "provider": "Shazam",
       "version": "Joan Baez 版（Blowin' Away 专辑页）",
-      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15835,11 +15833,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "label": "在 Shazam 查看整张专辑",
       "url": "https://www.shazam.com/album/385804027/blowin-away",
       "provider": "Shazam",
       "version": "Joan Baez 版（Blowin' Away 专辑页）",
-      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15885,7 +15883,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/716358233/cry-me-a-river",
       "provider": "Shazam",
       "version": "Julie London 版（1955年成名版，非琼版）",
-      "notes": "未找到可信的琼版单曲歌词页；此为使本歌成为标准曲的伦敦版，已打开验证页面含完整歌词且作者标注为 Arthur Hamilton，歌词与琼版大体相同（琼版个别词句略有出入）。",
+      "notes": "",
       "language": "en"
     }
   },
@@ -15932,7 +15930,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "已打开验证，页面标题、演唱者、词曲作者与歌词对应无误。"
+      "notes": ""
     }
   },
   "honest-lullaby::No Woman No Cry": {
@@ -15980,7 +15978,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Bob Marley & The Wailers 版（原版，非琼版）",
       "language": "en",
-      "notes": "未找到可信的琼版单曲歌词页；此为原版页，已打开验证标题、演唱者与歌词，歌词与琼版大体相同。"
+      "notes": ""
     }
   },
   "honest-lullaby::Light a Light": {
@@ -16027,7 +16025,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Janis Ian 官方网站",
       "version": "Janis Ian 版（词曲作者本人，非琼版）",
       "language": "en",
-      "notes": "未找到可信的琼版单曲歌词页；此为作者官方歌词页，已打开验证标题、歌词与版权标注，歌词与琼版大体相同。"
+      "notes": ""
     }
   },
   "honest-lullaby::Song at the End of the Movie": {
@@ -16040,7 +16038,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "像电影散场时响起的那首歌：故事已经结束，音乐还在替人把情绪送出场外。",
-    "interpretation_zh": "皮尔斯·佩蒂斯是阿拉巴马州词曲作者，当时在马斯尔肖尔斯录音室做无薪驻场作者，这首歌被贝兹选中成为他职业生涯的起点；他后来为加斯·布鲁克斯、达尔·威廉姆斯等人写歌。佩蒂斯回忆说，《Diamonds & Rust》大卖之后人人都想挤进贝兹的下一张专辑，他能与杰克逊·布朗等作者并列已是大事。这首歌以电影片尾曲作喻：正片讲完之后，仍有一首歌陪观众坐着，把没说完的话唱完。贝兹版有查理·麦考伊的口琴与弦乐，是全碟最具画面感的小品之一；本站未能找到可信的完整歌词页，逐段大意据歌名意象与聆听印象概括，细节待核。",
+    "interpretation_zh": "皮尔斯·佩蒂斯是阿拉巴马州词曲作者，当时在马斯尔肖尔斯录音室做无薪驻场作者，这首歌被贝兹选中成为他职业生涯的起点；他后来为加斯·布鲁克斯、达尔·威廉姆斯等人写歌。佩蒂斯回忆说，《Diamonds & Rust》大卖之后人人都想挤进贝兹的下一张专辑，他能与杰克逊·布朗等作者并列已是大事。这首歌以电影片尾曲作喻：正片讲完之后，仍有一首歌陪观众坐着，把没说完的话唱完。贝兹版有查理·麦考伊的口琴与弦乐，是全碟最具画面感的小品之一；这里未能找到可信的完整歌词页，逐段大意据歌名意象与聆听印象概括，细节待核。",
     "key_line_original": "song at the end of the movie",
     "key_line_zh": "电影结束时的那首歌。",
     "listening_note_zh": "听口琴与小提琴、大提琴如何营造散场氛围，像影院灯光亮起前最后的几分钟。",
@@ -16069,12 +16067,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "label": "完整歌词（Shazam 艺人页）",
       "url": "https://www.shazam.com/id-id/artist/-/53225",
       "provider": "Shazam",
-      "version": "Joan Baez 版（艺人页兜底）",
+      "version": "Joan Baez 版（艺人页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+      "notes": ""
     }
   },
   "honest-lullaby::Before the Deluge": {
@@ -16121,7 +16119,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "已打开验证，页面标题、演唱者与歌词对应无误。"
+      "notes": ""
     }
   },
   "honest-lullaby::Honest Lullaby": {
@@ -16162,12 +16160,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "label": "完整歌词（Shazam 艺人页）",
       "url": "https://www.shazam.com/id-id/artist/-/53225",
       "provider": "Shazam",
-      "version": "Joan Baez 版（艺人页兜底）",
+      "version": "Joan Baez 版（艺人页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+      "notes": ""
     }
   },
   "honest-lullaby::Michael": {
@@ -16209,12 +16207,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "label": "完整歌词（Shazam 艺人页）",
       "url": "https://www.shazam.com/id-id/artist/-/53225",
       "provider": "Shazam",
-      "version": "Joan Baez 版（艺人页兜底）",
+      "version": "Joan Baez 版（艺人页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+      "notes": ""
     }
   },
   "honest-lullaby::For Sasha": {
@@ -16227,7 +16225,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "在德国的清晨窗边，她想起大屠杀：为萨莎而唱，也为所有被撕裂的家庭与失去的孩子而唱。",
-    "interpretation_zh": "这是贝兹自创曲中最沉重的一首，写于她在德国巡演的见闻：清晨的鸟翼上仿佛有黄色星标，工厂亮着灯，椴树挂着霜，她忽然意识到自己身在何处。歌中有一幕想象的场景——重伤的年轻德国士兵躺在床上，向集中营囚犯求宽恕，坦白自己曾下令焚烧一栋楼，眼看着一位父亲抱着儿子从火中跃下。最后她望向海德堡的落日与大学城的往昔，年轻人的记忆在烛光中闪亮。萨莎的具体身份没有可靠来源说明，本站不作指认；可以确定的是，她把这首歌献给一个名字所代表的全部逝者。她自传中有一章即以此歌为题。",
+    "interpretation_zh": "这是贝兹自创曲中最沉重的一首，写于她在德国巡演的见闻：清晨的鸟翼上仿佛有黄色星标，工厂亮着灯，椴树挂着霜，她忽然意识到自己身在何处。歌中有一幕想象的场景——重伤的年轻德国士兵躺在床上，向集中营囚犯求宽恕，坦白自己曾下令焚烧一栋楼，眼看着一位父亲抱着儿子从火中跃下。最后她望向海德堡的落日与大学城的往昔，年轻人的记忆在烛光中闪亮。萨莎的具体身份没有可靠来源说明，这里不作指认；可以确定的是，她把这首歌献给一个名字所代表的全部逝者。她自传中有一章即以此歌为题。",
     "key_line_original": "I sing of it now for Sasha",
     "key_line_zh": "我如今为萨莎唱起它。",
     "listening_note_zh": "听副歌三次回来时主语的变化：从我记得，到我们一起唱，记忆变成了共同的责任。",
@@ -16261,7 +16259,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "已打开验证，页面标题、演唱者、词曲作者与歌词对应无误。"
+      "notes": ""
     }
   },
   "honest-lullaby::For All We Know": {
@@ -16305,7 +16303,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Rosemary Clooney 官方网站",
       "version": "Rosemary Clooney 版歌词页（非琼版）",
       "language": "en",
-      "notes": "未找到可信的琼版单曲歌词页；此页已打开验证标题、词曲作者与歌词，歌词与琼版大体相同。"
+      "notes": ""
     }
   },
   "honest-lullaby::Free at Last": {
@@ -16319,7 +16317,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "终于自由：她唱一位登上山顶、为众人而死的人，仇恨的捆绑被解开，灵魂得自由。",
-    "interpretation_zh": "收尾曲署名贝兹与乔治·杰克逊。需要澄清：这位杰克逊不是1971年死于圣昆廷监狱的黑豹党人乔治·杰克逊——专辑演职员表里他同时担任和声歌手，应是马斯尔肖尔斯的词曲作者乔治·亨利·杰克逊（1945–2013），写过《Old Time Rock and Roll》等热门歌，1977年后回到马斯尔肖尔斯录音室工作，正与制作人巴里·贝克特同处一地；本站据此推断，尚无直接文献证实，标注为不确定。歌词本身指向马丁·路德·金：登上山顶、声音呼唤、夜幕降临、他为众人活过爱过唱过布道过并死去，标题正是金《我有一个梦想》结尾的呼喊。贝兹与金在1960年代多次同行，这首福音式的短歌是她迟到的悼念。",
+    "interpretation_zh": "收尾曲署名贝兹与乔治·杰克逊。需要澄清：这位杰克逊不是1971年死于圣昆廷监狱的黑豹党人乔治·杰克逊——专辑演职员表里他同时担任和声歌手，应是马斯尔肖尔斯的词曲作者乔治·亨利·杰克逊（1945–2013），写过《Old Time Rock and Roll》等热门歌，1977年后回到马斯尔肖尔斯录音室工作，正与制作人巴里·贝克特同处一地；这里据此推断，尚无直接文献证实，标注为不确定。歌词本身指向马丁·路德·金：登上山顶、声音呼唤、夜幕降临、他为众人活过爱过唱过布道过并死去，标题正是金《我有一个梦想》结尾的呼喊。贝兹与金在1960年代多次同行，这首福音式的短歌是她迟到的悼念。",
     "key_line_original": "free at last",
     "key_line_zh": "终于自由了。",
     "listening_note_zh": "听和声如何层层叠起，把两分多钟的短歌唱成教堂里的合唱，专辑在自由的呼喊中落幕。",
@@ -16348,12 +16346,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam 艺人页，兜底）",
+      "label": "完整歌词（Shazam 艺人页）",
       "url": "https://www.shazam.com/id-id/artist/-/53225",
       "provider": "Shazam",
-      "version": "Joan Baez 版（艺人页兜底）",
+      "version": "Joan Baez 版（艺人页）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius）及可验证的本专辑页，故诚实标注为 Shazam 艺人页兜底，请在艺人页内搜索本曲查看歌词；已打开验证艺人页标题无误。"
+      "notes": ""
     }
   },
   "recently::Brothers in Arms": {
@@ -16399,7 +16397,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Dire Straits 原唱版",
       "language": "en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页，改链原唱版；歌词与琼版基本一致。已打开核实标题、演唱者与完整歌词。"
+      "notes": "歌词与琼版基本一致。已打开核实标题、演唱者与完整歌词。"
     }
   },
   "recently::Recently": {
@@ -16437,12 +16435,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版（收于 The Complete Gold Castle Masters）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。"
     }
   },
   "recently::Asimbonanga": {
@@ -16484,12 +16482,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music，原唱版）",
+      "label": "完整歌词（Apple Music，原唱版）",
       "url": "https://music.apple.com/cv/song/asimbonanga-mandela/1616159172",
       "provider": "Apple Music",
       "version": "Johnny Clegg & Savuka 原唱版",
       "language": "zu/en",
-      "notes": "未找到可信的琼·贝兹版单曲歌词页，改链原唱版（祖鲁语/英文）。已打开核实标题与演唱者。"
+      "notes": ""
     }
   },
   "recently::The Moon Is a Harsh Mistress": {
@@ -16530,12 +16528,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版（收于 The Complete Gold Castle Masters）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。"
     }
   },
   "recently::James & the Gang": {
@@ -16576,12 +16574,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "label": "完整歌词（Apple Music 合辑页）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版（收于 The Complete Gold Castle Masters）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页，请在合辑内点开本曲查看歌词。"
     }
   },
   "recently::Let Us Break Bread Together/Freedom": {
@@ -16985,12 +16983,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《China》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《China》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::Warriors of the Sun": {
@@ -17003,7 +17001,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "非暴力行动者以太阳战士自况，在核威胁与生态危机中仍选择照护世界。",
-    "interpretation_zh": "此歌早先出现在现场专辑《Live Europe '83》，到本碟歌词有所改写，日后与该现场版重复时可复用本条但须注意版本差异。Baez 受马丁·路德·金演讲启发，把抗争写成喂饱饥者、照料病人、扶持疲弱者的日常行动；雷鬼节奏让沉重主题带上行进的暖意。歌中孟菲斯的黑天使指金，鲸与绿色和平一段则把和平扩展到生态。它与开场曲构成一对：一个哀悼死者，一个召唤生者继续行动。",
+    "interpretation_zh": "此歌早先出现在现场专辑《Live Europe '83》，到本碟歌词有所改写Baez 受马丁·路德·金演讲启发，把抗争写成喂饱饥者、照料病人、扶持疲弱者的日常行动；雷鬼节奏让沉重主题带上行进的暖意。歌中孟菲斯的黑天使指金，鲸与绿色和平一段则把和平扩展到生态。它与开场曲构成一对：一个哀悼死者，一个召唤生者继续行动。",
     "key_line_original": "We are the Warriors of the Sun",
     "key_line_zh": "我们是太阳的战士",
     "listening_note_zh": "雷鬼律动与和声把宣言唱成集体合唱；与《China》连听，是从哀悼转向行动。",
@@ -17036,12 +17034,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Warriors of the Sun》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Warriors of the Sun》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::Carrickfergus": {
@@ -17081,12 +17079,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Carrickfergus》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Carrickfergus》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::Hand to Mouth": {
@@ -17128,12 +17126,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Hand to Mouth》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Hand to Mouth》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::Speaking of Dreams": {
@@ -17175,12 +17173,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Speaking of Dreams》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Speaking of Dreams》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::El Salvador": {
@@ -17222,12 +17220,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《El Salvador》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《El Salvador》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::Rambler Gambler/Whispering Bells": {
@@ -17268,12 +17266,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Rambler Gambler/Whispering Bells》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Rambler Gambler/Whispering Bells》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::Fairfax County": {
@@ -17319,12 +17317,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Fairfax County》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Fairfax County》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "speaking-of-dreams::A Mi Manera (My Way)": {
@@ -17418,7 +17416,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music，Joan Baez 版）",
+      "label": "完整歌词（Apple Music，Joan Baez 版）",
       "url": "https://music.apple.com/us/song/play-me-backwards/1443110526",
       "provider": "Apple Music",
       "version": "Joan Baez 版",
@@ -17465,12 +17463,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Janis Ian 官网）",
+      "label": "完整歌词（Janis Ian 官网）",
       "url": "https://janisian.com/songs/amsterdam-2/",
       "provider": "Janis Ian 官网",
       "version": "词作者官网页，注明 Joan Baez 录制版",
       "language": "en",
-      "notes": "已打开核对标题与完整歌词。"
+      "notes": ""
     }
   },
   "play-me-backwards::Isaac and Abraham": {
@@ -17514,7 +17512,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "label": "完整歌词（Lyrics On Demand，Joan Baez 版）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/isaacabrahamlyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -17564,7 +17562,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music，Mary Chapin Carpenter 版）",
+      "label": "完整歌词（Apple Music，Mary Chapin Carpenter 版）",
       "url": "https://music.apple.com/cv/song/stones-in-the-road/313292949",
       "provider": "Apple Music",
       "version": "词作者 Mary Chapin Carpenter 1994 年版（Joan Baez 版更早）",
@@ -17611,7 +17609,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "label": "完整歌词（Lyrics On Demand，Joan Baez 版）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/stealacrosstheborderlyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -17658,7 +17656,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "label": "完整歌词（Lyrics On Demand，Joan Baez 版）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/imwithyoulyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -17676,7 +17674,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "前曲的短暂重现，像祝福的回声",
-    "interpretation_zh": "这是上一首《I'm with You》的重现版，时长不足一分钟，内容与情感都承接前曲：母亲放手让儿子远行，并承诺无论他走到哪里、经历胜负或跌倒，自己始终与他同在。它不展开新的故事，而像祝福说完后在房间里留下的回声，也为专辑前半段收束。把两首连着听，能感到那句承诺被再次确认——不是挽留，而是目送。歌词与前曲相同，故外链沿用前曲页面。短暂的重现也让听众在进入后半张专辑前稍作停留。",
+    "interpretation_zh": "这是上一首《I'm with You》的重现版，时长不足一分钟，内容与情感都承接前曲：母亲放手让儿子远行，并承诺无论他走到哪里、经历胜负或跌倒，自己始终与他同在。它不展开新的故事，而像祝福说完后在房间里留下的回声，也为专辑前半段收束。把两首连着听，能感到那句承诺被再次确认——不是挽留，而是目送。歌词与前曲相同，故原文链接沿用前曲页面。短暂的重现也让听众在进入后半张专辑前稍作停留。",
     "key_line_original": "I'm with you",
     "key_line_zh": "我与你同在",
     "listening_note_zh": "重现版（Reprise），与前曲同词同情；建议与前曲连听。",
@@ -17692,7 +17690,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（同前曲 I'm with You）",
+      "label": "完整歌词（同前曲 I'm with You）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/imwithyoulyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -17739,7 +17737,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "label": "完整歌词（Lyrics On Demand，Joan Baez 版）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/strangeriverslyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -17760,7 +17758,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "John Hiatt写了一个在公园长椅上做梦的人：钟琴声把他的心抛向远方，穿过黑暗与萤火，来到天使怀中。他追问自己还缺什么，天使回答，声音无法命令世界，移山的力量终将经由他的双手实现。琼·贝兹在内页说这首歌也唱给儿子Gabe，于是它既是人生箴言，也是母亲的期许：别空想未来、沉溺过去，简单的伸手相助就能搭起长久的桥；无论双手找到什么事，都要全心去做。编曲层层推进，副歌如圣歌般开阔而有力量。",
     "key_line_original": "Through your hands",
     "key_line_zh": "经由你的双手",
-    "listening_note_zh": "John Hiatt原唱收于1990年《Stolen Moments》；外链为其Shazam歌词页。",
+    "listening_note_zh": "John Hiatt原唱收于1990年《Stolen Moments》；原文链接为其Shazam歌词页。",
     "sources": [
       "https://en.wikipedia.org/wiki/Play_Me_Backwards",
       "https://www.shazam.com/song/1443458060/through-your-hands"
@@ -17785,7 +17783,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam，John Hiatt 版）",
+      "label": "完整歌词（Shazam，John Hiatt 版）",
       "url": "https://www.shazam.com/song/1443458060/through-your-hands",
       "provider": "Shazam",
       "version": "词作者 John Hiatt 版",
@@ -17834,7 +17832,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "label": "完整歌词（Lyrics On Demand，Joan Baez 版）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/thedreamsonglyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -17883,7 +17881,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Lyrics On Demand，Joan Baez 版）",
+      "label": "完整歌词（Lyrics On Demand，Joan Baez 版）",
       "url": "https://www.lyricsondemand.com/j/joanbaezlyrics/edgeofglorylyrics.html",
       "provider": "Lyrics On Demand",
       "version": "Joan Baez 版",
@@ -18195,7 +18193,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       ],
       "language": "en",
       "theme_zh": "童年友谊与女性的人生轨迹",
-      "interpretation_zh": "全专辑唯一有琼署名的作品，源自她写童年朋友的诗。Lily住在镇边农舍，长辫像锚链一样沉重，父亲严厉；她是琼二年级时最好的朋友，十六岁离家结婚，只为逃离。一生之后琼在布法罗找到她，她仍是那个甜美的Lily，送上一朵用丝绸与回忆做成的玫瑰。副歌问她为何剪掉头发，称她为田野的公主、月亮的女儿——既怀念少女时代的彼此，也惋惜命运对她的磨损。署名各版本不一，见外链说明。",
+      "interpretation_zh": "全专辑唯一有琼署名的作品，源自她写童年朋友的诗。Lily住在镇边农舍，长辫像锚链一样沉重，父亲严厉；她是琼二年级时最好的朋友，十六岁离家结婚，只为逃离。一生之后琼在布法罗找到她，她仍是那个甜美的Lily，送上一朵用丝绸与回忆做成的玫瑰。副歌问她为何剪掉头发，称她为田野的公主、月亮的女儿——既怀念少女时代的彼此，也惋惜命运对她的磨损。署名各版本不一，见原文链接说明。",
       "key_line_original": "Princess of the field and daughter of the moon",
       "key_line_zh": "田野的公主，月亮的女儿",
       "listening_note_zh": "这是琼写给童年朋友的歌；听副歌里既亲昵又惋惜的呼唤。",
@@ -18423,7 +18421,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "Greg Brown official site (gregbrown.org)",
           "version": "original songwriter version",
           "language": "en",
-          "notes": "词曲作者本人网站的整张专辑歌词页，Sleeper 为第2首；已打开验证。"
+          "notes": ""
       }
   },
   "dark-chords-on-a-big-guitar::In My Time of Need": {
@@ -18473,7 +18471,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "SonicHits (LyricFind licensed)",
           "version": "original artist version",
           "language": "en",
-          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权；已打开验证标题与作者。"
+          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权。"
       }
   },
   "dark-chords-on-a-big-guitar::Rosemary Moore": {
@@ -18519,7 +18517,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "SonicHits",
           "version": "Joan Baez version",
           "language": "en",
-          "notes": "琼·贝兹演唱版歌词页，标注词曲作者 Caitlin Cary；已打开验证。页面为用户贡献文本，个别词句请与录音对照。"
+          "notes": "页面为用户贡献文本，个别词句请与录音对照。"
       }
   },
   "dark-chords-on-a-big-guitar::Caleb Meyer": {
@@ -18570,7 +18568,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "Shazam",
           "version": "original artist version",
           "language": "en",
-          "notes": "原唱者版本 Shazam 歌词页；已打开验证。链接为印尼语界面，歌词本身为英文。"
+          "notes": "原唱者版本 Shazam 歌词页。链接为印尼语界面，歌词本身为英文。"
       }
   },
   "dark-chords-on-a-big-guitar::Motherland": {
@@ -18621,7 +18619,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "Apple Music",
           "version": "original artist album page",
           "language": "en",
-          "notes": "未找到可靠的单曲歌词页，此为原唱者同名专辑的 Apple Music 页面；在 Apple Music 中打开同名曲目可查看歌词。已打开验证专辑与艺人，网页版未直接显示完整歌词。"
+          "notes": "未找到可靠的单曲歌词页，此为原唱者同名专辑的 Apple Music 页面；在 Apple Music 中打开同名曲目可查看歌词。"
       }
   },
   "dark-chords-on-a-big-guitar::Wings": {
@@ -18671,7 +18669,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "SonicHits (LyricFind licensed)",
           "version": "original artist version",
           "language": "en",
-          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权；已打开验证标题与作者。"
+          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权。"
       }
   },
   "dark-chords-on-a-big-guitar::Rexroth's Daughter": {
@@ -18722,7 +18720,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "Greg Brown official site (gregbrown.org)",
           "version": "original songwriter version",
           "language": "en",
-          "notes": "词曲作者本人网站的整张专辑歌词页，Rexroth's Daughter 为第2首；已打开验证。"
+          "notes": ""
       }
   },
   "dark-chords-on-a-big-guitar::Elvis Presley Blues": {
@@ -18769,7 +18767,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "SonicHits (LyricFind licensed)",
           "version": "original artist version",
           "language": "en",
-          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权与两位作者；已打开验证。"
+          "notes": "原唱者版本歌词页，页面标注 LyricFind 授权与两位作者。"
       }
   },
   "dark-chords-on-a-big-guitar::King's Highway": {
@@ -18815,7 +18813,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "Lyrics On Demand",
           "version": "Joan Baez version (unofficial transcription)",
           "language": "en",
-          "notes": "未找到官方或授权歌词页，此为非官方转录，标注作者 Joe Henry；已打开验证标题与艺人，个别词句请与录音对照。"
+          "notes": ""
       }
   },
   "dark-chords-on-a-big-guitar::Christmas in Washington": {
@@ -18866,7 +18864,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
           "provider": "SonicHits",
           "version": "original artist version",
           "language": "en",
-          "notes": "原唱者版本歌词页；已打开验证标题与艺人。"
+          "notes": "原唱者版本歌词页。"
       }
   },
   "day-after-tomorrow::God Is God": {
@@ -18914,7 +18912,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Lyrics On Demand",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版，内容可复用。"
+      "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版"
     }
   },
   "day-after-tomorrow::Rose of Sharon": {
@@ -19810,7 +19808,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "波莉、比利与愿战争结束",
-    "interpretation_zh": "署名Tim Eriksen，但根源古老：同类歌可追溯到18世纪，美国革命时期被囚于英国普利茅斯的Timothy Connor手稿中已有相关文本，Roud编号2036；Eriksen自述作了曲、把歌词由碎片拼成，最大一块来自Connor。琼版内页称新词与改编，评论指出歌词与Eriksen版基本相同。因此不能当纯公版处理：传统素材虽旧，Eriksen的曲调与编排、拼贴仍受保护，本站按C类只给大意。深水边波莉哭唱比利为国王出征，她愿女扮男装去寻他，只盼战争全都结束。",
+    "interpretation_zh": "署名Tim Eriksen，但根源古老：同类歌可追溯到18世纪，美国革命时期被囚于英国普利茅斯的Timothy Connor手稿中已有相关文本，Roud编号2036；Eriksen自述作了曲、把歌词由碎片拼成，最大一块来自Connor。琼版内页称新词与改编，评论指出歌词与Eriksen版基本相同。因此不能当纯公版处理：传统素材虽旧，Eriksen的曲调与编排、拼贴仍受保护，这里按C类只给大意。深水边波莉哭唱比利为国王出征，她愿女扮男装去寻他，只盼战争全都结束。",
     "key_line_original": "I wish the wars were all over",
     "key_line_zh": "我愿战争全都结束",
     "listening_note_zh": "肠弦吉他如鲁特琴般古老；作为全专辑与录音生涯的收尾，听副歌如何一句比一句轻、却更重。",
@@ -21042,7 +21040,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是1962年现场版，贝兹一人一吉他，全程用葡萄牙语唱这首巴西情歌，歌名意为“直到明天”。在满是英格兰叙事歌与美国民歌的专辑里，它像一阵南半球的风：旋律轻盈，咬字带着她特有的认真，异国情调并不猎奇，反而显出年轻贝兹对世界各地民歌的好奇与尊重。告别不是终结，而是把相见推迟到明天——这份轻盈的盼望，正是它在沉重叙事歌之间存在的原因。听不懂葡语也没关系，语气本身已经在说再见与期待。",
     "key_line_original": "Até amanhã",
     "key_line_zh": "直到明天。",
-    "listening_note_zh": "留意她葡萄牙语的咬字与吉他的轻快律动；未找到可信的同曲完整葡语歌词页，故本站不设歌词外链，以免误链同名歌曲。",
+    "listening_note_zh": "留意她葡萄牙语的咬字与吉他的轻快律动；未找到可信的同曲完整葡语歌词页，故这里暂未附歌词链接，以免误链同名歌曲。",
     "sources": [
       "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert",
       "https://www.allmusic.com/album/joan-baez-in-concert-pt-1-mw0000309384",
@@ -21468,7 +21466,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统民歌，英美两地都有流传，异文众多：有的版本写爱人被劝去参战而死，贝兹所唱的是更凝练的哀歌片段，只保留失去、梦见、醒来与远行四节，末尾再回到第一节。歌中爱人的性别随演唱者而变，贝兹唱的是“他已离我而去”。本站按贝兹演唱的传统文本翻译。",
+      "background_zh": "传统民歌，英美两地都有流传，异文众多：有的版本写爱人被劝去参战而死，贝兹所唱的是更凝练的哀歌片段，只保留失去、梦见、醒来与远行四节，末尾再回到第一节。歌中爱人的性别随演唱者而变，贝兹唱的是“他已离我而去”。这里按贝兹演唱的传统文本翻译。",
       "verse_selection_note_zh": "按贝兹版四节译出，结尾重唱第一节只在说明中交代、不重复排版；个别词句（如 sorrow and moan / mourn）在不同传统文本中有异文。",
       "source_url": "https://archive.thesession.org/tunes/23310/",
       "sections": [
@@ -21581,8 +21579,8 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统叙事民谣，又名 Jack Monroe、Jackie Monroe、Jack Went A-Sailing 等，Roud 编号268；美国歌片约1830年已有，塞西尔·夏普在美国南方阿巴拉契亚采集到多个版本。有些版本还有父亲威胁把女儿关进地牢的段落，贝兹版省略了，故事更紧凑。本站按贝兹演唱的传统文本翻译。",
-      "verse_selection_note_zh": "按贝兹版十个短节合并为五节排版，每节两小节；人名拼写 Jackaroe/Jack-a-Roe 各本不一，本站用专辑曲名拼法。",
+      "background_zh": "传统叙事民谣，又名 Jack Monroe、Jackie Monroe、Jack Went A-Sailing 等，Roud 编号268；美国歌片约1830年已有，塞西尔·夏普在美国南方阿巴拉契亚采集到多个版本。有些版本还有父亲威胁把女儿关进地牢的段落，贝兹版省略了，故事更紧凑。这里按贝兹演唱的传统文本翻译。",
+      "verse_selection_note_zh": "按贝兹版十个短节合并为五节排版，每节两小节；人名拼写 Jackaroe/Jack-a-Roe 各本不一，这里用专辑曲名拼法。",
       "source_url": "https://www.contemplator.com/england/jackroe.html",
       "sections": [
         {
@@ -21794,7 +21792,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
-    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。",
+    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，这里不在这里刊载完整歌词，只给大意与原文链接，不刊全文。",
     "key_line_original": "We shall overcome some day",
     "key_line_zh": "我们终有一天会克服一切。",
     "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。",
@@ -21828,11 +21826,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
       "provider": "Apple Music",
       "version": "Joan Baez 1963 现场专辑版",
-      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，这里仍以原文链接方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
     }
   },
   "joan-baez-in-concert-part-2::Portland Town": {
@@ -21878,11 +21876,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
       "provider": "Apple Music",
       "version": "Joan Baez 1963 现场专辑版",
-      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《Portland Town》查看歌词。"
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《Portland Town》查看歌词。"
     }
   },
   "joan-baez-in-concert-part-2::Queen of Hearts": {
@@ -21906,7 +21904,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统民歌，Roud 3195。巴林-古尔德1894年采集并收入《Songs of the West》，认为曲调可能源于17世纪复辟时期；1820年前后的伦敦歌片已有相近文本，有些版本还有父亲把爱人送上船、爱人死于炮弹的结尾。贝兹版只唱爱的宣言部分并重唱首节。本站按贝兹演唱的传统文本翻译。",
+      "background_zh": "传统民歌，Roud 3195。巴林-古尔德1894年采集并收入《Songs of the West》，认为曲调可能源于17世纪复辟时期；1820年前后的伦敦歌片已有相近文本，有些版本还有父亲把爱人送上船、爱人死于炮弹的结尾。贝兹版只唱爱的宣言部分并重唱首节。这里按贝兹演唱的传统文本翻译。",
       "verse_selection_note_zh": "按贝兹版四节译出，结尾重唱第一节只在说明中交代；不同传统文本在节次与个别词句上有异文。",
       "source_url": "https://mainlynorfolk.info/martin.carthy/songs/thequeenofhearts.html",
       "sections": [
@@ -22010,7 +22008,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "pt",
     "theme_zh": "狂欢节的清晨：阳光照亮每一颗心，爱情回来了；紧接着是传统小曲《我崇拜你》，爱在身上留下印记。",
-    "interpretation_zh": "本站把这两首按专辑原样计作一轨。前半是路易斯·邦法作曲、安东尼奥·玛丽亚作词的《狂欢节清晨》，因1959年电影《黑人奥菲欧》传遍世界，是最早走出巴西的巴萨诺瓦之一；英文版《A Day in the Life of a Fool》是另填的词，与葡语原词无关。贝兹先哼唱再唱葡语原词，后半接上传统小曲《Te Ador》（我崇拜你），反复咏叹爱在身上留下的印记。1963年现场版里，一把吉他、一副嗓子，把里约的清晨搬进了美国音乐厅，也显示她 repertoire 早已不止英美民谣。",
+    "interpretation_zh": "这里把这两首按专辑原样计作一轨。前半是路易斯·邦法作曲、安东尼奥·玛丽亚作词的《狂欢节清晨》，因1959年电影《黑人奥菲欧》传遍世界，是最早走出巴西的巴萨诺瓦之一；英文版《A Day in the Life of a Fool》是另填的词，与葡语原词无关。贝兹先哼唱再唱葡语原词，后半接上传统小曲《Te Ador》（我崇拜你），反复咏叹爱在身上留下的印记。1963年现场版里，一把吉他、一副嗓子，把里约的清晨搬进了美国音乐厅，也显示她 repertoire 早已不止英美民谣。",
     "key_line_original": "Manhã de carnaval",
     "key_line_zh": "狂欢节的清晨。",
     "listening_note_zh": "听前半的哼唱如何像晨光一点点亮起来，再听《Te Ador》重复句的催眠感。",
@@ -22040,11 +22038,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
       "provider": "Apple Music",
       "version": "Joan Baez 1963 现场专辑版",
-      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《Manhã de Carnaval / Te Ador》查看歌词。歌词为葡萄牙语；《Manhã de Carnaval》仍受版权保护，《Te Ador》为传统小曲，本站按受保护歌曲方式处理。"
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《Manhã de Carnaval / Te Ador》查看歌词。歌词为葡萄牙语；《Manhã de Carnaval》仍受版权保护，《Te Ador》为传统小曲，这里不在这里刊载完整歌词。"
     }
   },
   "joan-baez-in-concert-part-2::Long Black Veil": {
@@ -22087,11 +22085,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
       "provider": "Apple Music",
       "version": "Joan Baez 1963 现场专辑版",
-      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《Long Black Veil》查看歌词。本条内容复用本站《One Day at a Time》（1970）条目，仅改专辑/年份、加现场说明，并把外链换成本专辑页。"
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《Long Black Veil》查看歌词。仅改专辑/年份、加现场说明，并把原文链接换成本专辑页。"
     }
   },
   "joan-baez-in-concert-part-2::Fennario": {
@@ -22115,7 +22113,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统叙事民谣，源于苏格兰的《The Bonnie Lass o' Fyvie》（Roud 545），在美国演变为《Peggy-O》/《Fennario》一族，版本极多：有的写佩吉拒绝嫁给外国人或士兵，有的写上尉葬在路易斯安那。贝兹版情节更凝练，没有明确写出拒绝的理由，结尾是上尉的死亡与烧城威胁。本站按贝兹演唱的传统文本翻译。",
+      "background_zh": "传统叙事民谣，源于苏格兰的《The Bonnie Lass o' Fyvie》（Roud 545），在美国演变为《Peggy-O》/《Fennario》一族，版本极多：有的写佩吉拒绝嫁给外国人或士兵，有的写上尉葬在路易斯安那。贝兹版情节更凝练，没有明确写出拒绝的理由，结尾是上尉的死亡与烧城威胁。这里按贝兹演唱的传统文本翻译。",
       "verse_selection_note_zh": "按贝兹版六节译出；地名与人名后的“-o”是口传中形成的韵脚，译文不强行对应。其他版本节次与措辞差异很大。",
       "source_url": "https://www.whitegum.com/songfile/PEGGYO.HTM",
       "sections": [
@@ -22259,7 +22257,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "nap",
     "theme_zh": "养一只美丽的金翅雀，教它替自己传话给心爱的姑娘：若她睡着别吵醒她，若她在阳台别把她当玫瑰，若她另有所爱——就刺她的心。",
-    "interpretation_zh": "这是一首那不勒斯语传统歌，歌名意为“一只美丽的金翅雀”。叙述者养鸟传情，叮嘱细致入微：姑娘睡着时别扇翅膀吵醒她，站在阳台时别把她误认作玫瑰、别沉醉于她的芬芳；可若她正与别人相爱，就用藏好的刀刺进她的心、把血带回来；若她在沉思，就轻轻靠近，被她抓住就跳进她怀里。温柔与嫉妒的暴力只隔一线，这正是那不勒斯情歌的浓烈。贝兹1963年现场用那不勒斯语演唱，显示她对世界民谣的胃口；本站因文本转写与改编层不确定，按受保护歌曲方式只给大意与外链。",
+    "interpretation_zh": "这是一首那不勒斯语传统歌，歌名意为“一只美丽的金翅雀”。叙述者养鸟传情，叮嘱细致入微：姑娘睡着时别扇翅膀吵醒她，站在阳台时别把她误认作玫瑰、别沉醉于她的芬芳；可若她正与别人相爱，就用藏好的刀刺进她的心、把血带回来；若她在沉思，就轻轻靠近，被她抓住就跳进她怀里。温柔与嫉妒的暴力只隔一线，这正是那不勒斯情歌的浓烈。贝兹1963年现场用那不勒斯语演唱，显示她对世界民谣的胃口；这里因文本转写与改编层不确定，不在这里刊载完整歌词，只给大意与原文链接。",
     "key_line_original": "Stò criscenno ’nu bello cardillo",
     "key_line_zh": "我正在养一只美丽的金翅雀。",
     "listening_note_zh": "听贝兹咬那不勒斯语辅音的弹跳感：听不懂词也能听出叮嘱的急切与嫉妒的阴影。",
@@ -22292,7 +22290,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/712154828/nu-bello-cardillo",
       "provider": "Shazam",
       "version": "Joan Baez 1963 现场版（In Concert, Pt. 2）",
-      "notes": "已打开核实：该页标注1963年11月1日 Vanguard 发行、属本专辑，附那不勒斯语歌词（转写有个别讹误）。本曲为传统歌，但转写/改编层不确定，本站按受保护歌曲方式处理。"
+      "notes": "已打开核实：该页标注1963年11月1日 Vanguard 发行、属本专辑，附那不勒斯语歌词（转写有个别讹误）。本曲为传统歌，但转写/改编层不确定，这里不在这里刊载完整歌词。"
     }
   },
   "joan-baez-in-concert-part-2::With God on Our Side": {
@@ -22372,7 +22370,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "诗作者查尔斯·金斯利（1819—1875），1851年写成；约翰·赫拉为其谱曲，流传标注为1857年。贝兹1963年现场版采用赫拉的曲调。本站按金斯利原诗三节翻译，个别词句（如 harbour bar 的 moaning）在不同刊本中有小异。",
+      "background_zh": "诗作者查尔斯·金斯利（1819—1875），1851年写成；约翰·赫拉为其谱曲，流传标注为1857年。贝兹1963年现场版采用赫拉的曲调。这里按金斯利原诗三节翻译，个别词句（如 harbour bar 的 moaning）在不同刊本中有小异。",
       "verse_selection_note_zh": "原诗三节完整译出；“港湾沙洲在呻吟”指潮汐拍打港湾入口沙洲的声响，是渔民熟悉的危险信号。",
       "source_url": "https://rpo.library.utoronto.ca/content/three-fishers",
       "sections": [
@@ -22500,7 +22498,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统摇篮曲，源于美国南方，Roud 470。1918年夏普在弗吉尼亚与北卡罗来纳采集到早期版本，礼物清单与称呼（Mama/Papa/Daddy）各本不一，结构允许即兴续编。本站按贝兹所唱的通行文本翻译。",
+      "background_zh": "传统摇篮曲，源于美国南方，Roud 470。1918年夏普在弗吉尼亚与北卡罗来纳采集到早期版本，礼物清单与称呼（Mama/Papa/Daddy）各本不一，结构允许即兴续编。这里按贝兹所唱的通行文本翻译。",
       "verse_selection_note_zh": "通行文本八组对句合并为四节排版；不同版本礼物顺序与个别词句有异文。",
       "source_url": "https://en.wikipedia.org/wiki/Hush_Little_Baby",
       "sections": [
@@ -22614,7 +22612,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "词作者朱莉娅·沃德·豪（1819—1910），1861年11月写成，1862年2月首刊；曲调为传统营地布道歌调，经《John Brown's Body》流传。豪的手稿原有六节，首刊五节，未刊的第六节后来被收入许多歌本。贝兹版节次取舍以录音为准，本站按1863年歌片的五节文本翻译，副歌每节后重复，只完整排版一次。",
+      "background_zh": "词作者朱莉娅·沃德·豪（1819—1910），1861年11月写成，1862年2月首刊；曲调为传统营地布道歌调，经《John Brown's Body》流传。豪的手稿原有六节，首刊五节，未刊的第六节后来被收入许多歌本。贝兹版节次取舍以录音为准，这里按1863年歌片的五节文本翻译，副歌每节后重复，只完整排版一次。",
       "verse_selection_note_zh": "按1863年歌片五节译出，副歌只排一次并注明每节后重复；末节保留原词 die（死），现代歌本常改作 live（活）。",
       "source_url": "https://en.wikisource.org/wiki/Battle_Hymn_of_the_Republic_(1863_lyric_sheet)",
       "sections": [
@@ -23134,7 +23132,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一首卡利普索式的性别擂台歌：把男人女人放在一起比，结论是女人样样更聪明。",
-    "interpretation_zh": "这首卡利普索歌的作者署名历来混乱，常见说法包括诺曼·斯潘（艺名King Radio）、D. L. Miller、F. Kuhn与查尔斯·哈里斯，贝拉方特1956年的版本使它广为人知。1958年小样里，十七岁的贝兹在录音室独自弹唱，没有卡利普索乐队的狂欢，也没有现场观众的笑声，她把笑话唱得一本正经，反而更显锋利。歌词的“证据”多是市井段子：女人把男人当木偶、哭泣的小男孩引得大男人也哭。她日后在《布偶秀》里还与林地动物们戏仿过这首歌，可见它陪了她很久。署名不确定，故本站按D类处理，只给大意与外链。",
+    "interpretation_zh": "这首卡利普索歌的作者署名历来混乱，常见说法包括诺曼·斯潘（艺名King Radio）、D. L. Miller、F. Kuhn与查尔斯·哈里斯，贝拉方特1956年的版本使它广为人知。1958年小样里，十七岁的贝兹在录音室独自弹唱，没有卡利普索乐队的狂欢，也没有现场观众的笑声，她把笑话唱得一本正经，反而更显锋利。歌词的“证据”多是市井段子：女人把男人当木偶、哭泣的小男孩引得大男人也哭。她日后在《布偶秀》里还与林地动物们戏仿过这首歌，可见它陪了她很久。署名不确定，故这里按D类处理，只给大意与原文链接。",
     "key_line_original": "The women are smarter, that's right",
     "key_line_zh": "女人更聪明，没错。",
     "listening_note_zh": "听她副歌里“that's right”的笃定语气，像少女在录音室里对着不存在的对手下结论。",
@@ -23787,7 +23785,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。",
     "key_line_original": "the sky is on fire and I must go",
     "key_line_zh": "天空燃着火，我必须走了。",
-    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。 1967年米兰现场一人一琴，迪伦的告别歌在意大利观众面前唱来更像远行前的回望；本站复用《Farewell, Angelina》录音室版的中文解读。",
+    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。1967年米兰现场一人一琴，迪伦的告别歌在意大利观众面前唱来更像远行前的回望 Angelina》录音室版的中文解读。",
     "sources": [
       "https://www.bobdylan.com/songs/farewell-angelina/",
       "https://en.wikipedia.org/wiki/Farewell,_Angelina",
@@ -23826,7 +23824,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+      "notes": "琼版另有 Shazam 页，见 sources。"
     }
   },
   "joan-baez-in-italy::Oh! Freedom": {
@@ -23842,7 +23840,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "《Oh Freedom》由黑人灵歌《Before I'd Be a Slave》改编而来，内战后成为自由之歌，1906年亚特兰大种族屠杀的抗议中已被使用，后来成为民权运动的象征；奥黛塔与贝兹都与它紧密相连，贝兹1963年在华盛顿大游行上唱过它。值得注意的是，1958年小样里十七岁的她已在录音室独自唱这首歌——没有观众、没有游行队伍，只有少女与吉他。那时她还不是公众人物，却已把“宁死不做奴隶”的誓言唱得斩钉截铁。五年后这首歌随她站上林肯纪念堂的台阶，回头看这盘小样，像一份提前写好的宣言。",
     "key_line_original": "Before I'd be a slave, I'd be buried in my grave",
     "key_line_zh": "我宁愿葬身坟墓，也不愿做奴隶。",
-    "listening_note_zh": "听她每段末尾“and be free”的落点，克制而坚定，与1963年大游行版本对照更见成长。 这是1967年米兰现场版，灵歌的自由呼喊在欧洲舞台上同样有力；完整译文复用本站已译的传统文本。",
+    "listening_note_zh": "听她每段末尾“and be free”的落点，克制而坚定，与1963年大游行版本对照更见成长。这是1967年米兰现场版，灵歌的自由呼喊在欧洲舞台上同样有力",
     "sources": [
       "https://en.wikipedia.org/wiki/Oh_Freedom",
       "https://www.deepriver.site/spirituals/oh-freedom",
@@ -24090,7 +24088,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "Phil Ochs写于1963年前后的这首歌，是贝兹早期最著名的当代作品之一，单曲曾进入美国与英国榜单。它不用说教口吻，而是逐一请听者看监狱、流浪者、醉汉与战火废墟，再把判断收回到一句谦卑的自省：人与人的差别常常只隔着一层运气。贝兹清亮而克制的演唱，让同情不流于怜悯，而成为对自身位置的清醒认识，也为整张专辑定下基调。",
     "key_line_original": "There, but for fortune, go you or I",
     "key_line_zh": "若不是命运眷顾，落到那地步的便是你或我",
-    "listening_note_zh": "注意每段结尾同一句的回落，最后一段由“你或我”变成“你和我”，视野从个人扩大到整个国家。 1967年米兰现场版，菲尔·奥克斯的歌唱给异国听众，命运无常的叹息不需翻译也能抵达；中文内容复用1964年版条目。",
+    "listening_note_zh": "注意每段结尾同一句的回落，最后一段由“你或我”变成“你和我”，视野从个人扩大到整个国家。1967年米兰现场版，菲尔·奥克斯的歌唱给异国听众，命运无常的叹息不需翻译也能抵达",
     "sources": [
       "https://en.wikipedia.org/wiki/Joan_Baez/5",
       "https://www.shazam.com/song/713902219/there-but-for-fortune"
@@ -24120,7 +24118,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Joan Baez版（页面标注收录于The First 10 Years）",
       "language": "en",
-      "notes": "已实际打开验证标题、演唱者、作者与完整歌词。"
+      "notes": ""
     }
   },
   "joan-baez-in-italy::Kumbaya": {
@@ -24136,7 +24134,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是1962年现场版，贝兹独唱配吉他，唱一首源自美国东南沿海非裔社群的灵歌。“Kumbaya”意为“请来到这里”，最初是困苦中的人向神发出的呼求：有人哭泣、有人祈祷、有人歌唱，请主临近。后来它成了营火歌，甚至被误解为天真的口号，但贝兹的演唱提醒我们它的根是苦难与盼望。她唱得朴素克制，重复的呼唤像一圈人围坐着彼此扶持，现场的安静正是这首歌的力量。",
     "key_line_original": "Kum ba yah, my Lord, kum ba yah",
     "key_line_zh": "主啊，请来到这里，请来到这里。",
-    "listening_note_zh": "不要只当营火歌听；留意她每遍重复时语气的细微变化，现场版的克制让祈求更真切。 1967年米兰现场版，观众席的安静让这首祈求临近的灵歌更像共同祈祷；完整译文复用本站传统文本。",
+    "listening_note_zh": "不要只当营火歌听；留意她每遍重复时语气的细微变化，现场版的克制让祈求更真切。1967年米兰现场版，观众席的安静让这首祈求临近的灵歌更像共同祈祷",
     "sources": [
       "https://en.wikipedia.org/wiki/Joan_Baez_in_Concert",
       "https://www.classical-music.com/articles/kumbaya-my-lord-lyrics",
@@ -24362,7 +24360,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "贝兹与Nina Dusheck合作的反越战歌，是《Joan》的收尾曲，Apple Music评介称之为政治意味浓厚的作品。潮汐是全歌的核心隐喻：它穿过丛林、绕过树木，有人说它黄、有人说它红，死后便都不重要——冷战的意识形态标签在尸体面前失效。歌还讽刺征兵话术：把年轻人带离街头、教他们有用的手艺、幸运的还有薪水。告别因此不是私人抒情，而是对战争机器的质问。",
     "key_line_original": "How many children must we kill",
     "key_line_zh": "我们必须杀死多少孩子？",
-    "listening_note_zh": "听铜管编配的阴森感与告别句的重复，像潮水一次次涌回。 唱片封面误印为“Saigon Bridge”，实为《Saigon Bride》；1967年米兰唱起西贡新娘，反战之意正浓。中文内容复用《Joan》专辑条目。",
+    "listening_note_zh": "听铜管编配的阴森感与告别句的重复，像潮水一次次涌回。唱片封面误印为“Saigon Bridge”，实为《Saigon Bride》；1967年米兰唱起西贡新娘，反战之意正浓。",
     "sources": [
       "http://en.wikipedia.org/wiki/Joan_(album)",
       "https://music.apple.com/us/song/saigon-bride/712134523"
@@ -24392,7 +24390,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：Saigon Bride by Joan Baez，1967，时长3:15，页面标题标注 Song with Lyrics；歌词正文在Apple Music应用内显示。"
+      "notes": "歌词正文在Apple Music应用内显示。"
     }
   },
   "joan-baez-in-italy::It's All Over Now, Baby Blue": {
@@ -24408,7 +24406,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。",
     "key_line_original": "it's all over now, Baby Blue",
     "key_line_zh": "一切都结束了，宝贝蓝。",
-    "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。 1967年米兰现场版，迪伦的告别歌唱得干脆利落；中文内容复用1965年录音室版条目。",
+    "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。1967年米兰现场版，迪伦的告别歌唱得干脆利落",
     "sources": [
       "https://www.bobdylan.com/songs/its-all-over-now-baby-blue",
       "https://en.wikipedia.org/wiki/It's_All_Over_Now,_Baby_Blue",
@@ -24439,7 +24437,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+      "notes": "琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
     }
   },
   "joan-baez-in-italy::Where Have All the Flowers Gone": {
@@ -24505,7 +24503,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "据贝兹说，这是她学会的第一首迪伦歌；1963年她与迪伦在蒙特雷、纽波特合唱过，现场版收进本专辑时，迪伦自己的录音室版还没发行。歌词九节，从中西部少年的爱国教育写起，逐一点名对原住民的屠杀、美西战争、内战、两次世界大战、大屠杀后的德国、冷战与核武器，最后问：犹大出卖耶稣时，上帝站在他那边吗？旋律借自多米尼克·比汉的《The Patriot Game》，引发过争议。贝兹1963年现场唱得庄严克制，反讽因此更锋利：她像唱圣歌一样唱质疑。",
     "key_line_original": "If God's on our side, he'll stop the next war",
     "key_line_zh": "如果上帝站在我们这边，他会阻止下一场战争。",
-    "listening_note_zh": "听每节末尾“上帝站在……这边”的主语变化：从我们、他们到我，最后变成一个条件句。 封面题作“God's On Our Side”，即迪伦的《With God on Our Side》；1967年米兰现场，一堂反讽的美国史课。中文内容复用1963年现场版条目。",
+    "listening_note_zh": "听每节末尾“上帝站在……这边”的主语变化：从我们、他们到我，最后变成一个条件句。封面题作“God's On Our Side”，即迪伦的《With God on Our Side》；1967年米兰现场，一堂反讽的美国史课。",
     "sources": [
       "https://www.bobdylan.com/songs/god-our-side/",
       "https://en.wikipedia.org/wiki/With_God_on_Our_Side_(song)",
@@ -24601,10 +24599,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
-    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。",
+    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，这里不在这里刊载完整歌词，只给大意与原文链接，不刊全文。",
     "key_line_original": "We shall overcome some day",
     "key_line_zh": "我们终有一天会克服一切。",
-    "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。 1967年米兰现场版，民权颂歌唱到欧洲；中文内容复用1963年伯明翰现场版条目，可对照两种场合的重量。",
+    "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。1967年米兰现场版，民权颂歌唱到欧洲",
     "sources": [
       "https://www.smithsonianmag.com/smart-news/copyright-struck-down-we-shall-overcome-180964865/",
       "https://cspd.law.duke.edu/publicdomainday/shrinking/",
@@ -24635,11 +24633,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
       "provider": "Apple Music",
       "version": "Joan Baez 1963 现场专辑版",
-      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，这里仍以原文链接方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
     }
   },
   "joan-baez-in-italy::Dona Dona": {
@@ -24658,7 +24656,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "此歌源于1940至1941年纽约意第绪语音乐剧，原题与小牛有关，曲作者Sholom Secunda、原词Aaron Zeitlin，1950年代由Arthur Kevess与Teddi Schwartz译成英文，贝兹1960年的演唱使它广为人知。小牛与燕子的对照常被读作受迫害者与自由者的寓言，也有人联系到大屠杀背景，但这种解读的程度学界并无一致结论，宜作为听众的联想而非定论。农夫的责备最残酷：他把受害者的无力说成它自己的过错。副歌里风笑个不停，自然的漠然与人的残忍叠在一起。",
     "key_line_original": "whoever treasures freedom",
     "key_line_zh": "凡是珍视自由的人。",
-    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。 封面拼作“Dona Dona”，即《Donna Donna》；1967年米兰现场，牛犊与燕子的寓言依旧刺痛。中文内容复用1960年首专条目。",
+    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。封面拼作“Dona Dona”，即《Donna Donna》；1967年米兰现场，牛犊与燕子的寓言依旧刺痛。",
     "sources": [
       "https://music.apple.com/za/song/donna-donna/712143035",
       "https://www.letras.com/baez-joan/357979/"
@@ -24688,7 +24686,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：页面标题为 Donna Donna by Joan Baez，标注 Song with Lyrics，1960年，时长3:12；歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/（已验证标题、演唱者与完整歌词）。"
+      "notes": "歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/。"
     }
   },
   "joan-baez-in-italy::C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones": {
@@ -24813,7 +24811,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是贝兹为专辑写的标题曲，也是她作为词曲作者日渐成熟的标志。歌名呼应登山宝训的“有福了”，被祝福的却不是成功者，而是拿着单程票走在单行道上的人、在上帝影子下睡去的午夜骑手、望着雨水想起痛苦的徒步者，以及早逝年轻人的血亲。雨、风、雪山野鹿与撞向天堂之墙的鸟提醒听者：降临到一人身上的，终将降临到所有人。结尾她请人收留哭泣的父母，让眼泪得到安抚。祝福在这里不是奖赏，而是陪伴受苦者的姿态。",
     "key_line_original": "what comes to one must come to us all",
     "key_line_zh": "降临到一人身上的，终将降临到我们所有人身上。",
-    "listening_note_zh": "听她如何把一串“有福了”唱得平静而不布道，乡村乐队的托举让祝福像行进中的队伍。 1975年夏巡演现场版，专辑上半部一人一琴；中文内容复用1971年录音室版条目。",
+    "listening_note_zh": "听她如何把一串“有福了”唱得平静而不布道，乡村乐队的托举让祝福像行进中的队伍。1975年夏巡演现场版，专辑上半部一人一琴",
     "sources": [
       "https://en.wikipedia.org/wiki/Blessed_Are...",
       "https://en.debaser.it/joan-baez/blessed-are/review",
@@ -24839,12 +24837,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/ca/album/blessed-are-bonus-track-version/712163211",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "from-every-stage::Suzanne": {
@@ -24970,7 +24968,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。",
     "key_line_original": "any day now, I shall be released",
     "key_line_zh": "就在这一两天，我将被释放。",
-    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。 1975年现场版，迪伦的释放之歌唱得轻盈；中文内容复用1968年《Any Day Now》条目。",
+    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。1975年现场版，迪伦的释放之歌唱得轻盈",
     "sources": [
       "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
       "https://www.bobdylan.com/songs/i-shall-be-released/",
@@ -24997,7 +24995,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "from-every-stage::Blowin' in the Wind": {
@@ -25013,7 +25011,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "迪伦1962年写下这首歌时年仅二十一岁。它不给结论，只把问题一个个抛向听众：一个人要走多少路才算成人，炮弹要飞多少次才会被永远禁止，人们要装作看不见多久。所谓答案在风中，既可以理解为答案无处不在、显而易见，也可以理解为它飘忽难握、至今未被抓住。正是这种开放性，让它成为1960年代民权与反战运动的共同语言，也让每一代听众都觉得这些问题是在问自己。",
     "key_line_original": "The answer is blowin' in the wind",
     "key_line_zh": "答案就在风中飘荡。",
-    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。 1975年现场版后来被收入电影《阿甘正传》原声；与1967年米兰版同歌，中文内容复用本批新写的条目，可对照两个年代的唱法。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。",
     "sources": [
       "https://www.bobdylan.com/songs/blowin-wind/"
     ],
@@ -25057,10 +25055,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "赛马叙事歌：不被看好的马赢下比赛，赌徒追悔莫及",
-    "interpretation_zh": "Stewball源于18世纪英国赛马Skewball的叙事歌传统，美国版本经Woody Guthrie、Greenbriar Boys等流传，专辑署名Greenbriar Boys成员，现代编配权利未清，故按受保护处理。贝兹版视角与Peter, Paul and Mary版不同：叙述者更像亲自骑过这匹马、劝赌徒下注的人。歌曲表面写赛马与赌博，内里是对忠诚、眼光与错失机会的民间式感叹。",
+    "interpretation_zh": "Stewball源于18世纪英国赛马Skewball的叙事歌传统，美国版本经Woody Guthrie、Greenbriar Boys等流传，专辑署名Greenbriar Boys成员，现代编配权利未清，故不在这里刊载完整歌词。贝兹版视角与Peter, Paul and Mary版不同：叙述者更像亲自骑过这匹马、劝赌徒下注的人。歌曲表面写赛马与赌博，内里是对忠诚、眼光与错失机会的民间式感叹。",
     "key_line_original": "But you never will lose, boys, on my noble Stewball",
     "key_line_zh": "但小伙子们，押在我高贵的Stewball身上，你们绝不会输",
-    "listening_note_zh": "听她如何用明快的节奏讲故事；后段转调时，比赛结果与灰母马的命运同时揭晓，情绪由兴奋转为惋惜。 1975年现场版把赛马叙事歌唱得更具戏剧性；中文内容复用1964年版条目，该条目因版权层不确定未设歌词外链。",
+    "listening_note_zh": "听她如何用明快的节奏讲故事；后段转调时，比赛结果与灰母马的命运同时揭晓，情绪由兴奋转为惋惜。1975年现场版把赛马叙事歌唱得更具戏剧性",
     "sources": [
       "https://en.wikipedia.org/wiki/Joan_Baez/5",
       "https://en.wikipedia.org/wiki/Stewball"
@@ -25216,7 +25214,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。",
     "key_line_original": "I never died, says he",
     "key_line_zh": "他说：我从未死去。",
-    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。 1975年现场版，劳工歌手的幽灵再次走上舞台；中文内容复用1970年版条目。",
+    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。1975年现场版，劳工歌手的幽灵再次走上舞台",
     "sources": [
       "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
       "https://www.songofamerica.net/song/joe-hill",
@@ -25267,7 +25265,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "迪伦约在1965年写下此歌，自己从未正式发行、也未公开演唱；1965年纪录片《Dont Look Back》里，贝兹在酒店房间哼唱未完成的片段，说他写完她就录。三年后她真的录了，还发行单曲登上Hot 100第86位。这首歌几乎只靠贝兹活在世上，因此听来格外像两人的私语：她唱的既是迪伦的词，也是她守了多年的约定。",
     "key_line_original": "traps are only set by me",
     "key_line_zh": "陷阱原来都是我自己设下的。",
-    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。 1975年现场版有乐队伴奏，迪伦未曾正式发行的歌经她继续流传；中文内容复用1968年版条目。",
+    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。1975年现场版有乐队伴奏，迪伦未曾正式发行的歌经她继续流传",
     "sources": [
       "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
       "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
@@ -25302,7 +25300,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已打开验证；官方文本只有四段，贝兹演唱版本另有末段（见逐段大意），上站时应注明此差异，勿标为贝兹版完整歌词。"
+      "notes": ""
     }
   },
   "from-every-stage::Forever Young": {
@@ -25365,10 +25363,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
-    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这首歌本站已在《钻石与铁锈》专辑页完整解读，这里复用同一份中文内容，并补上1975年现场版的听法。",
+    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。这首歌这里已在《钻石与铁锈》专辑页完整解读",
     "key_line_original": "we both know what memories can bring",
     "key_line_zh": "我们都知道，回忆会带来什么",
-    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。 1975年夏巡演的现场版有电声乐队伴奏，离录音室版发行不过数月，唱给台下观众时，旧情故事多了一层当众坦白的意味。",
+    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。1975年夏巡演的现场版有电声乐队伴奏，离录音室版发行不过数月，唱给台下观众时，旧情故事多了一层当众坦白的意味。",
     "sources": [
       "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
       "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
@@ -25403,7 +25401,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
-      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+      "notes": ""
     }
   },
   "from-every-stage::Boulder to Birmingham": {
@@ -25597,14 +25595,14 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1976,
     "category": "D",
     "full_translation": null,
-    "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以本站只作大意并外链歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。",
+    "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以这里只作大意并原文链接歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。",
     "key_line_original": "Oh happy day, when Jesus washed my sins away",
     "key_line_zh": "哦，快乐的日子，耶稣洗去了我的罪",
     "language": "en",
     "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。",
     "lyrics_link": {
       "label": "在 Apple Music 查看歌词（The Edwin Hawkins Singers）",
-      "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故外链其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
+      "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故原文链接其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/gb/song/oh-happy-day/1492500492",
       "version": "The Edwin Hawkins Singers 现代福音版（1969年热门录音）"
@@ -25760,7 +25758,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "罗比·罗伯逊为乐队The Band写的这首歌1969年发表，利文·赫尔姆主唱；贝兹1971年的翻唱成为她最大的单曲成功，美国流行榜第3位、英国第6位。她当年是听唱片学歌、没看过印刷歌词，唱错了几处：把斯通曼骑兵听成“许多骑兵”，把罗伯特·E·李唱得像一艘船，后来演出时改回原词。歌中主人公维吉尔·凯恩是虚构的丹维尔铁路工人，弟弟十八岁死于北方士兵之手。贝兹明亮的大合唱让挽歌带上庆典感，这正是它走红也惹争议的原因。",
     "key_line_original": "the night they drove old Dixie down",
     "key_line_zh": "他们攻陷旧南方迪克西的那一夜。",
-    "listening_note_zh": "听副歌里她从录音室里召集的大合唱如何涌起，与主歌的个人叙述形成人群与个体的对照。 1975年现场版有电声乐队，南方挽歌的重量更足；中文内容复用1971年版条目。",
+    "listening_note_zh": "听副歌里她从录音室里召集的大合唱如何涌起，与主歌的个人叙述形成人群与个体的对照。1975年现场版有电声乐队，南方挽歌的重量更足",
     "sources": [
       "https://americansongwriter.com/remembering-when-joan-baez-messed-up-the-lyrics-to-a-classic-by-the-band-and-walked-away-with-her-biggest-hit-in-1971/",
       "https://theband.hiof.no/albums/blessed_are.html",
@@ -25791,7 +25789,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+      "notes": "此为贝兹版单曲页（出自精选集页面）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
     }
   },
   "from-every-stage::Amazing Grace": {
@@ -25992,7 +25990,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "19世纪谋杀叙事歌，作者不详，1927年已有录音；与1961年专辑的《Banks of the Ohio》为同一首歌，本站复用该曲已备的传统文本译文，并按本专辑的独唱版改写说明。",
+      "background_zh": "19世纪谋杀叙事歌，作者不详，1927年已有录音；与1961年专辑的《Banks of the Ohio》为同一首歌",
       "verse_selection_note_zh": "译文依据北卡罗来纳民谣集所收传统文本A（男性叙述者）；贝兹演唱时性别多有对调、节次或有删减，不声称与1959年录音逐节相同。",
       "source_url": "http://bluegrassmessengers.com/66-on-the-banks-of-the-ohio-.aspx",
       "sections": [
@@ -26125,7 +26123,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       ]
     },
     "lyrics_link": null,
-    "uncertainty_zh": "本曲与1961年版同源，译文复用站内已有传统文本；1959年独唱版的逐节取舍未逐字核对录音。"
+    "uncertainty_zh": "本曲与1961年版同源1959年独唱版的逐节取舍未逐字核对录音。"
   },
   "folksingers-round-harvard-square::O What a Beautiful City": {
     "album": "Folksingers 'Round Harvard Square",
@@ -26427,7 +26425,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "琼·贝兹独唱",
     "theme_zh": "痴情的肖像：黑发、玫瑰般的唇，以及爱人站过的土地。",
-    "interpretation_zh": "这是贝兹最早录下的歌之一，1962年现场专辑里她又唱了一遍，本站那一版已有解读，这里只补这张合作专辑的语境：十八岁的她独唱，声音比后来更柔。歌词出自阿巴拉契亚传统，流行的旋律与约翰·雅各布·奈尔斯的改编有关，因此本站按待核实类处理，只给大意与外链。歌中人不讲故事，只一遍遍描摹爱人：黑发、玫瑰般的唇、最美的脸，连她站过的草地都值得爱。没有她，夜里叹息难眠。",
+    "interpretation_zh": "这是贝兹最早录下的歌之一，1962年现场专辑里她又唱了一遍，这里那一版已有解读，这里只补这张合作专辑的语境：十八岁的她独唱，声音比后来更柔。歌词出自阿巴拉契亚传统，流行的旋律与约翰·雅各布·奈尔斯的改编有关，因此这里按还不明确类处理，只给大意与原文链接。歌中人不讲故事，只一遍遍描摹爱人：黑发、玫瑰般的唇、最美的脸，连她站过的草地都值得爱。没有她，夜里叹息难眠。",
     "key_line_original": "I love the ground whereon she stands",
     "key_line_zh": "我爱她站立的那片土地。",
     "listening_note_zh": "听“三遍 black”的起句；与1962年现场版对照，这版更像少女的私语而非舞台独白。",
@@ -26462,7 +26460,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "language": "en",
       "notes": "已打开核实为琼·贝兹版本完整歌词；词为传统文本，旋律与 John Jacob Niles 的改编有关。"
     },
-    "uncertainty_zh": "传统歌词与Niles旋律/改编的权利分离，本站沿用版权普查的D类（待核实），不刊载完整原文；大意复用1962年现场版条目并按本专辑改写。"
+    "uncertainty_zh": "传统歌词与Niles旋律/改编的权利分离，这里沿用版权普查的D类（还不明确），不刊载完整原文"
   },
   "folksingers-round-harvard-square::Lowlands": {
     "album": "Folksingers 'Round Harvard Square",
@@ -26750,10 +26748,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "琼·贝兹与比尔·伍德二重唱",
     "theme_zh": "标注为南非民歌的二重唱，出处至今不明。",
-    "interpretation_zh": "这首歌是全碟最神秘的一首：专辑只标注“南非民歌”，后来的乐评也坦言不知道他们从哪里找来它，网上找不到可靠的歌词转写，本站因此不编造逐节大意，只诚实说明。它是贝兹与伍德三首二重唱的第一首，两把声音的交织本身就是听点。1950年代美国民谣圈流行从各国民歌里选曲，南非歌曲经Marais & Miranda等人的唱片广为流传；这首《Kitty》是否出自那条脉络，尚无证据，只能存疑。听它时，把未知也当作历史的一部分。",
+    "interpretation_zh": "这首歌是全碟最神秘的一首：专辑只标注“南非民歌”，后来的乐评也坦言不知道他们从哪里找来它，网上找不到可靠的歌词转写，这里因此不编造逐节大意，只诚实说明。它是贝兹与伍德三首二重唱的第一首，两把声音的交织本身就是听点。1950年代美国民谣圈流行从各国民歌里选曲，南非歌曲经Marais & Miranda等人的唱片广为流传；这首《Kitty》是否出自那条脉络，尚无证据，只能存疑。听它时，把未知也当作历史的一部分。",
     "key_line_original": "Kitty",
     "key_line_zh": "凯蒂（歌名即人名，未找到可靠歌词文本）。",
-    "listening_note_zh": "听两把声音如何分工：贝兹的高音在上，伍德的男高音在下托住。暂未找到可信的单首原文页，故本站不设外链。",
+    "listening_note_zh": "听两把声音如何分工：贝兹的高音在上，伍德的男高音在下托住。暂未找到可信的单首原文页，故这里暂未附原文链接。",
     "sources": [
       "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
       "https://onlysolitaire.substack.com/p/review-joan-baez-bill-wood-ted-alevizos"
@@ -26765,12 +26763,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       },
       {
         "label_zh": "歌词大意",
-        "meaning_zh": "未找到可信的歌词转写或原文链接，本站不凭歌名猜测内容；待有可靠文本后再补逐节大意。"
+        "meaning_zh": "未找到可信的歌词转写或原文链接，这里不凭歌名猜测内容；待有可靠文本后再补逐节大意。"
       }
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "未找到可信歌词文本与外链（已查Shazam/Musixmatch/Genius方向与民谣资料，均无此版），故lyrics_link为null；主题与逐节大意待核实，不作猜测。"
+    "uncertainty_zh": "未找到可信歌词文本与原文链接（已查Shazam/Musixmatch/Genius方向与民谣资料，均无此版），故lyrics_link为null；主题与逐节大意还不明确，不作猜测。"
   },
   "folksingers-round-harvard-square::So Soon in the Morning": {
     "album": "Folksingers 'Round Harvard Square",
@@ -26857,7 +26855,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       ]
     },
     "lyrics_link": null,
-    "uncertainty_zh": "完整录音文本未核实，译文仅含可核实的公有领域圣诗句段；拼贴来源据英文维基百科该曲条目。"
+    "uncertainty_zh": "完整录音文本未核实，译文仅含可核实的公有领域圣诗句段；拼贴来源据英文维基百科该曲页面。"
   },
   "folksingers-round-harvard-square::Careless Love": {
     "album": "Folksingers 'Round Harvard Square",
@@ -26984,10 +26982,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "fr",
     "performer_zh": "比尔·伍德独唱（贝兹未演唱）",
     "theme_zh": "浴缸里的马：法语幽默香颂，伍德的独唱秀。",
-    "interpretation_zh": "第二面由伍德开场，唱一首法语歌，标题就是笑点：一匹马在浴缸里。英文资料把作者写成Stephen Coleman，但法语歌坛有一位Stéphane Golmann（1921–1987），1952年就录过同名的《Le cheval dans la baignoire》，意大利语维基也写作Stephan Goldman——三者很可能是同一人名的转写讹变。若果真如此，这是一首1950年代左岸香颂式的幽默歌，仍受版权保护，本站只给大意说明、不刊原文。贝兹在这首歌里没有开口，听的是伍德的法语与幽默感。",
+    "interpretation_zh": "第二面由伍德开场，唱一首法语歌，标题就是笑点：一匹马在浴缸里。英文资料把作者写成Stephen Coleman，但法语歌坛有一位Stéphane Golmann（1921–1987），1952年就录过同名的《Le cheval dans la baignoire》，意大利语维基也写作Stephan Goldman——三者很可能是同一人名的转写讹变。若果真如此，这是一首1950年代左岸香颂式的幽默歌，仍受版权保护，这里只给大意说明、不刊原文。贝兹在这首歌里没有开口，听的是伍德的法语与幽默感。",
     "key_line_original": "Le cheval dans la baignoire",
     "key_line_zh": "浴缸里的马。",
-    "listening_note_zh": "听伍德如何用一本正经的民谣腔调唱荒诞标题；这是全碟最轻松的一刻。暂未找到可信的单首原文页，故本站不设外链。",
+    "listening_note_zh": "听伍德如何用一本正经的民谣腔调唱荒诞标题；这是全碟最轻松的一刻。暂未找到可信的单首原文页，故这里暂未附原文链接。",
     "sources": [
       "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
       "https://fr.wikipedia.org/wiki/St%C3%A9phane_Golmann",
@@ -27005,7 +27003,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "未找到可信法语歌词外链，故lyrics_link为null；作者身份（Coleman/Golmann/Goldman）未确证，若为Golmann（卒于1987年）则仍受保护。"
+    "uncertainty_zh": "未找到可信法语歌词链接，故lyrics_link为null；作者身份（Coleman/Golmann/Goldman）未确证，若为Golmann（卒于1987年）则仍受保护。"
   },
   "folksingers-round-harvard-square::John Henry": {
     "album": "Folksingers 'Round Harvard Square",
@@ -27812,7 +27810,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "el",
     "performer_zh": "泰德·阿列维佐斯独唱（贝兹未演唱）",
     "theme_zh": "希腊摇篮曲：东方闪光，西边打雷，别吵醒孩子。",
-    "interpretation_zh": "阿列维佐斯是希腊裔，这首希腊语歌是他的主场。歌词大意是：东方闪了光（天亮了），奶妈摇着孩子；西边响了雷，摇着孩子，别让孩子醒来。反复的摇晃句式正是摇篮曲的节奏——天亮了、打雷了，大人忙着哄睡。专辑英文副题“The Sun Is Risen”（太阳升起了）只译出了第一句的意思。因传统标注无年代佐证，本站按待核实类处理，只给大意与转写外链，不刊完整原文。",
+    "interpretation_zh": "阿列维佐斯是希腊裔，这首希腊语歌是他的主场。歌词大意是：东方闪了光（天亮了），奶妈摇着孩子；西边响了雷，摇着孩子，别让孩子醒来。反复的摇晃句式正是摇篮曲的节奏——天亮了、打雷了，大人忙着哄睡。专辑英文副题“The Sun Is Risen”（太阳升起了）只译出了第一句的意思。因传统标注无年代佐证，这里按还不明确类处理，只给大意与转写原文链接，不刊完整原文。",
     "key_line_original": "Astrapsen i anatoli",
     "key_line_zh": "东方闪了光（天亮了）。",
     "listening_note_zh": "听重复句式如何像摇篮一样摆动；这是全碟唯一希腊语曲目。",
@@ -27857,10 +27855,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "泰德·阿列维佐斯独唱（贝兹未演唱）",
     "theme_zh": "低地姑娘与高位老爷：阶级之隔的暗恋悲歌。",
-    "interpretation_zh": "专辑标注为北卡罗来纳民歌，但流传的版本与约翰·雅各布·奈尔斯的改编密不可分：他说歌来自北卡罗来纳一位老人，学界却多认为其中有他的创作，因此本站按待核实类处理。故事极简而残忍：低地姑娘爱上高位的老爷，清晨他骑白马经过她门前，她微笑开口，他却不屑一顾；如今她睡在野花点头的山谷里，除了自己和上帝，没人知道她爱过他。阿列维佐斯唱得克制，悲伤全在“她微笑，他走过”那一瞬。",
+    "interpretation_zh": "专辑标注为北卡罗来纳民歌，但流传的版本与约翰·雅各布·奈尔斯的改编密不可分：他说歌来自北卡罗来纳一位老人，学界却多认为其中有他的创作，因此这里按还不明确类处理。故事极简而残忍：低地姑娘爱上高位的老爷，清晨他骑白马经过她门前，她微笑开口，他却不屑一顾；如今她睡在野花点头的山谷里，除了自己和上帝，没人知道她爱过他。阿列维佐斯唱得克制，悲伤全在“她微笑，他走过”那一瞬。",
     "key_line_original": "No one knows she loved him but herself and God",
     "key_line_zh": "没人知道她爱他，除了她自己和上帝。",
-    "listening_note_zh": "听每节末尾“sorrow, sing sorrow”的叠句；警告的最后一节是唱给所有低地姑娘的。暂未找到可信的单首原文页，故本站不设外链。",
+    "listening_note_zh": "听每节末尾“sorrow, sing sorrow”的叠句；警告的最后一节是唱给所有低地姑娘的。暂未找到可信的单首原文页，故这里暂未附原文链接。",
     "sources": [
       "https://en.wikipedia.org/wiki/Folksingers_'Round_Harvard_Square",
       "https://www.theballadeers.com/cbtm/trad_1023_jjn_01.htm"
@@ -27881,7 +27879,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "未找到可信完整歌词外链（DamnLyrics相关页打开后无歌词正文），故lyrics_link为null；Niles改编与传统来源的权利待核实。"
+    "uncertainty_zh": "未找到可信完整歌词（DamnLyrics相关页打开后无歌词正文），故lyrics_link为null；Niles改编与传统来源的权利还不明确。"
   },
   "folksingers-round-harvard-square::Don't Weep After Me": {
     "album": "Folksingers 'Round Harvard Square",
@@ -27925,7 +27923,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "language": "en",
       "notes": "已打开核实：页面收录1895年巴哈马文本节选与Pete Seeger版歌词，并注明本专辑三重唱版本出处；非本版逐字文本。"
     },
-    "uncertainty_zh": "沿用版权普查D类（西印度标注无年代佐证）；但1895年巴哈马民歌集已有近似文本，底层或可重新评估为公有领域，建议上站前复核分类。"
+    "uncertainty_zh": "沿用版权普查D类（西印度标注无年代佐证）；但1895年巴哈马民歌集已有近似文本，底层或可重新评估为公有领域"
   },
   "baptism-a-journey-through-our-time::Old Welsh Song": {
     "album": "Baptism: A Journey Through Our Time",
@@ -27939,10 +27937,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "演唱（有旋律的短歌）",
     "theme_zh": "诗人带着笔与金碗远行，归来时带回鸟鸣与一句悲伤的话，像全碟的题词。",
-    "interpretation_zh": "亨利·特里斯是英国战争一代诗人，这首小诗出自他1942年的诗集《邀请与警告》。它借威尔士歌谣的口吻写诗人的行囊：一支笔、一只金碗，诗人、乞丐或王子都可以穿他的鞋；回到父亲双手建起的房子时，带回的却是水晶枝上的鸟和一句悲伤的话。贝兹把它放在专辑最前面，又在结尾重现，像一扇门：我们带着诗出发，穿过战争与童年，最后仍回到这句悲伤的话。特里斯1966年去世，中国的保护期已过，但美国仍在保护期内，本站只给大意。",
+    "interpretation_zh": "亨利·特里斯是英国战争一代诗人，这首小诗出自他1942年的诗集《邀请与警告》。它借威尔士歌谣的口吻写诗人的行囊：一支笔、一只金碗，诗人、乞丐或王子都可以穿他的鞋；回到父亲双手建起的房子时，带回的却是水晶枝上的鸟和一句悲伤的话。贝兹把它放在专辑最前面，又在结尾重现，像一扇门：我们带着诗出发，穿过战争与童年，最后仍回到这句悲伤的话。特里斯1966年去世，中国的保护期已过，但美国仍在保护期内，这里只给大意。",
     "key_line_original": "the house that my father's hands made",
     "key_line_zh": "父亲双手建起的房子",
-    "listening_note_zh": "只有八行、不到两分钟，留意她清亮的颤音如何把短歌唱成题词。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。此曲在专辑结尾以重现（Reprise）形式再次出现，首尾呼应。",
+    "listening_note_zh": "只有八行、不到两分钟，留意她清亮的颤音如何把短歌唱成题词。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。此曲在专辑结尾以重现（Reprise）形式再次出现，首尾呼应。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://www.beautifulsongoftheweek.com/old-welsh-song-by-joan-baez/"
@@ -27959,7 +27957,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "B类：中国 life+50 已过（特里斯卒于1966年），美国95年期限未满，按受保护处理，只给大意与外链。"
+    "uncertainty_zh": "B类：中国 life+50 已过（特里斯卒于1966年），美国95年期限未满，不在这里刊载完整歌词，只给大意与原文链接。"
   },
   "baptism-a-journey-through-our-time::I Saw the Vision of Armies": {
     "album": "Baptism: A Journey Through Our Time",
@@ -27983,7 +27981,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "惠特曼（1819–1892）悼念林肯遇刺的长诗《当紫丁香最近在庭院中开放时》（1865）中的一节；专辑内页注明所用为《草叶集》异文。诗文本为公有领域；Peter Schickele 的配乐另有权利，本站译文只译诗文本。",
+      "background_zh": "惠特曼（1819–1892）悼念林肯遇刺的长诗《当紫丁香最近在庭院中开放时》（1865）中的一节；专辑内页注明所用为《草叶集》异文。诗文本为公有领域；Peter Schickele 的配乐另有权利，这里译文只译诗文本。",
       "verse_selection_note_zh": "按专辑内页所印异文全译；1891–92年《草叶集》定本此节开头作“And I saw askant the armies”，措辞略有不同。",
       "source_url": "https://whitmanarchive.org/about/archive/wwa-2000-to-2007/published/LG/1891/poems/193.html",
       "sections": [
@@ -28066,10 +28064,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "两千多年前的士兵向“司马”控诉：我们是王的爪牙，为何被驱赶得无处安息、母亲无粮。",
-    "interpretation_zh": "这首诗中国听众最亲切：它就是《诗经·小雅·祈父》——“祈父，予王之爪牙。胡转予于恤，靡所止居？”英国汉学家亚瑟·韦利在1937年的《诗经》英译本里把“祈父”（掌管军政的司马）译作“Minister of War”（战争部长），贝兹唱的正是韦利的译文。三章重章叠唱，士兵一遍遍质问：我们是王的爪牙，为什么把我们从苦难驱赶到苦难，不给一处停留？最后一句落到家里：我们的母亲没有吃的。韦利1966年去世，中国保护期已过，美国译文期限未满，本站只给大意；想看原文，翻开《诗经》即可。",
+    "interpretation_zh": "这首诗中国听众最亲切：它就是《诗经·小雅·祈父》——“祈父，予王之爪牙。胡转予于恤，靡所止居？”英国汉学家亚瑟·韦利在1937年的《诗经》英译本里把“祈父”（掌管军政的司马）译作“Minister of War”（战争部长），贝兹唱的正是韦利的译文。三章重章叠唱，士兵一遍遍质问：我们是王的爪牙，为什么把我们从苦难驱赶到苦难，不给一处停留？最后一句落到家里：我们的母亲没有吃的。韦利1966年去世，中国保护期已过，美国译文期限未满，这里只给大意；想看原文，翻开《诗经》即可。",
     "key_line_original": "We are the king's claws and fangs",
     "key_line_zh": "我们是王的爪牙",
-    "listening_note_zh": "留意三章几乎相同的句式层层加压，像士兵列队质问。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "留意三章几乎相同的句式层层加压，像士兵列队质问。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://books.google.com/books/about/The_Book_of_Songs.html?id=7l8HyaybFWYC"
@@ -28090,7 +28088,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "B类：原诗《诗经》为公有领域，韦利英译（1937年首刊，译者卒于1966年）中国 life+50 已过、美国期限未满，按受保护处理。"
+    "uncertainty_zh": "B类：原诗《诗经》为公有领域，韦利英译（1937年首刊，译者卒于1966年）中国 life+50 已过、美国期限未满，不在这里刊载完整歌词。"
   },
   "baptism-a-journey-through-our-time::Song in the Blood": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28108,7 +28106,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "法国诗人雅克·普列维尔的《血中之歌》出自诗集《话语》（1946），贝兹用的是美国诗人、城市之光书店创办人劳伦斯·费林盖蒂的英译。诗一开场就问：世界上这么多血泊，流掉的血都到哪里去了？是大地喝醉了吗？不，大地不醉，它照常推着四季的小车转动，带着树木、房屋和大片血泊一起转。接着是一长串血的清单：谋杀的血、战争的血、监狱里受刑者的血、新生儿的血……最后血凝固成锈、成凝乳，大地仍带着生者与死者转动。这是全碟最长、最激烈的一首朗诵。",
     "key_line_original": "the earth turns and the blood doesn't stop running",
     "key_line_zh": "大地转动，血不停地流",
-    "listening_note_zh": "全碟最长的一轨，听她如何用近乎平静的语调念完那串血的清单。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "全碟最长的一轨，听她如何用近乎平静的语调念完那串血的清单。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://piermarton.info/two-key-poems-by-prevert/"
@@ -28133,7 +28131,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "C类：普列维尔（卒于1977年）与译者费林盖蒂（卒于2021年）作品仍受保护，只给大意与外链。"
+    "uncertainty_zh": "C类：普列维尔（卒于1977年）与译者费林盖蒂（卒于2021年）作品仍受保护，只给大意与原文链接。"
   },
   "baptism-a-journey-through-our-time::Casida of the Lament": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28152,7 +28150,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "西班牙诗人费德里科·加西亚·洛尔迦晚年写下《塔马里特诗集》，借用阿拉伯诗歌的两种形式：加泽拉（gacela）与卡西达（casida）。这首《哀泣的卡西达》1936年他遇害后才出版，贝兹用的是斯蒂芬·斯彭德与 J. L. Gili 的英译（1955年新方向出版社《洛尔迦诗选》）。诗很短：我关上阳台，因为不想听见哭泣；可灰墙之后，听见的只有哭泣。唱歌的天使很少，吠叫的狗很少，一千把小提琴装得进我的掌心——而哭泣是一只巨大的狗、一个巨大的天使、一把巨大的小提琴。短短十几行，哀伤无处可躲。",
     "key_line_original": "nothing else is heard but the weeping",
     "key_line_zh": "听见的只有哭泣",
-    "listening_note_zh": "不到一分半钟，听她把“哭泣”一词念得越来越重。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "不到一分半钟，听她把“哭泣”一词念得越来越重。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://search.library.wisc.edu/catalog/9910084819702121"
@@ -28173,7 +28171,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "C类：洛尔迦卒于1936年，但斯彭德（卒于1995年）等人的英译仍受保护，只给大意与外链。"
+    "uncertainty_zh": "C类：洛尔迦卒于1936年，但斯彭德（卒于1995年）等人的英译仍受保护，只给大意与原文链接。"
   },
   "baptism-a-journey-through-our-time::Of the Dark Past (Ecce Puer)": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28187,10 +28185,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "演唱（摇篮曲式短歌）",
     "theme_zh": "孙子出生、父亲去世同在1932年前后，乔伊斯写下这首喜乐与悲伤交织的摇篮歌。",
-    "interpretation_zh": "《Ecce Puer》是拉丁文“看哪，这个孩子”。1932年2月，乔伊斯的孙子斯蒂芬出生；两个月前，他的父亲约翰·斯坦尼斯劳斯·乔伊斯在都柏林去世，他没有回去奔丧。喜乐与愧疚撞在一起，写成了这首十六行的小诗：从黑暗的过去，一个孩子降生；摇篮里安睡的是活人，愿爱与怜悯睁开他的眼睛；最后孩子睡着、老人离去，他向被自己辜负的父亲求宽恕。贝兹把它唱成摇篮曲，正合诗的呼吸。乔伊斯1941年去世，中国保护期已过，但这首诗1932年发表，美国期限要到2027年底才满，本站先给大意。",
+    "interpretation_zh": "《Ecce Puer》是拉丁文“看哪，这个孩子”。1932年2月，乔伊斯的孙子斯蒂芬出生；两个月前，他的父亲约翰·斯坦尼斯劳斯·乔伊斯在都柏林去世，他没有回去奔丧。喜乐与愧疚撞在一起，写成了这首十六行的小诗：从黑暗的过去，一个孩子降生；摇篮里安睡的是活人，愿爱与怜悯睁开他的眼睛；最后孩子睡着、老人离去，他向被自己辜负的父亲求宽恕。贝兹把它唱成摇篮曲，正合诗的呼吸。乔伊斯1941年去世，中国保护期已过，但这首诗1932年发表，美国期限要到2027年底才满，这里先给大意。",
     "key_line_original": "May love and mercy unclose his eyes",
     "key_line_zh": "愿爱与怜悯睁开他的眼睛",
-    "listening_note_zh": "听她唱得像摇篮曲一样轻，最后一节的求宽恕尤其动人。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "听她唱得像摇篮曲一样轻，最后一节的求宽恕尤其动人。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://irishtimes-irishtimes.cdn.zephr.com/culture/books/stephen-joyce-the-boy-who-became-guardian-of-his-grandfather-s-legacy-1.4162806"
@@ -28215,7 +28213,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "B类：乔伊斯卒于1941年，中国 life+50 已过；诗1932年发表，美国95年期限至2027年底未满，按受保护处理。"
+    "uncertainty_zh": "B类：乔伊斯卒于1941年，中国 life+50 已过；诗1932年发表，美国95年期限至2027年底未满，不在这里刊载完整歌词。"
   },
   "baptism-a-journey-through-our-time::London": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28229,7 +28227,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "布莱克走过伦敦的街道，每张脸上都是软弱与悲伤的印记。",
-    "interpretation_zh": "威廉·布莱克1794年的《伦敦》出自《经验之歌》，是英语诗里最著名的城市控诉之一。他走过每条“特许的”街道——连泰晤士河都被特许、被占有——在每张脸上看见软弱与悲伤的印记，在每个人的哭喊里听见“心灵锻造的镣铐”。扫烟囱孩子的哭声让教堂蒙羞，士兵的叹息化作血流下宫墙；午夜街头，年轻妓女的咒骂玷污了新生儿的眼泪，也玷污了婚姻的灵车。十六行，四节，句句是锤子。贝兹的朗诵克制而沉重，让布莱克的愤怒自己说话。诗文本为公有领域，本站全译。",
+    "interpretation_zh": "威廉·布莱克1794年的《伦敦》出自《经验之歌》，是英语诗里最著名的城市控诉之一。他走过每条“特许的”街道——连泰晤士河都被特许、被占有——在每张脸上看见软弱与悲伤的印记，在每个人的哭喊里听见“心灵锻造的镣铐”。扫烟囱孩子的哭声让教堂蒙羞，士兵的叹息化作血流下宫墙；午夜街头，年轻妓女的咒骂玷污了新生儿的眼泪，也玷污了婚姻的灵车。十六行，四节，句句是锤子。贝兹的朗诵克制而沉重，让布莱克的愤怒自己说话。诗文本为公有领域，这里全译。",
     "key_line_original": "The mind-forg'd manacles I hear",
     "key_line_zh": "我听见心灵锻造的镣铐",
     "listening_note_zh": "留意每节最后一行的落点，第四节尤其冰冷。",
@@ -28239,7 +28237,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "威廉·布莱克（1757–1827）《经验之歌》（1794）中的诗，公有领域；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "background_zh": "威廉·布莱克（1757–1827）《经验之歌》（1794）中的诗，公有领域；Peter Schickele 的配乐另有权利，这里只译诗文本。",
       "verse_selection_note_zh": "按多伦多大学 Representative Poetry Online 所据1794年文本全译，保留 charter'd、thro' 等原拼写。",
       "source_url": "https://rpo.library.utoronto.ca/content/london-79",
       "sections": [
@@ -28344,10 +28342,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "格尔尼卡轰炸之后，死去的孩子穿着浆白的裙子整齐躺在人行道上。",
-    "interpretation_zh": "1937年4月，纳粹德国的秃鹰军团轰炸了西班牙小镇格尔尼卡，毕加索为此画下名作。美国诗人诺曼·罗斯滕在1943年的诗集《第四个十年》中写下这首短诗：死去的孩子被整齐摆在人行道上，穿着浆得雪白的裙子，可怜的白裙子；额头和胸口有小小的洞，死亡像雷声一样从那里进来，当时他们正在玩重要的夏日游戏。诗的结尾对母亲说：不要为他们哭，妈妈，他们永远走了，径直去了天堂，上帝会用糖果填满弹孔——这句安慰越甜，越让人心碎。罗斯滕1995年去世，作品仍受保护，本站只给大意。",
+    "interpretation_zh": "1937年4月，纳粹德国的秃鹰军团轰炸了西班牙小镇格尔尼卡，毕加索为此画下名作。美国诗人诺曼·罗斯滕在1943年的诗集《第四个十年》中写下这首短诗：死去的孩子被整齐摆在人行道上，穿着浆得雪白的裙子，可怜的白裙子；额头和胸口有小小的洞，死亡像雷声一样从那里进来，当时他们正在玩重要的夏日游戏。诗的结尾对母亲说：不要为他们哭，妈妈，他们永远走了，径直去了天堂，上帝会用糖果填满弹孔——这句安慰越甜，越让人心碎。罗斯滕1995年去世，作品仍受保护，这里只给大意。",
     "key_line_original": "Do not weep for them, madre",
     "key_line_zh": "不要为他们哭，妈妈",
-    "listening_note_zh": "只有十来行，听她念“白裙子”时的停顿。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "只有十来行，听她念“白裙子”时的停顿。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://albavolunteer.org/2012/09/guernica-and-guernica-in-british-and-american-poetry/"
@@ -28368,7 +28366,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "C类：罗斯滕卒于1995年，仍受保护，只给大意与外链。"
+    "uncertainty_zh": "C类：罗斯滕卒于1995年，仍受保护，只给大意与原文链接。"
   },
   "baptism-a-journey-through-our-time::Who Murdered the Minutes": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28385,7 +28383,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "特里斯这首诗出自1947年的《闹鬼的花园》，形式像儿童歌谣《谁杀了知更鸟》，内容却一层层揭开权力的面孔。谁谋杀了分钟、青春金色的分钟？士兵说是我，我用号角、剑与旗帜，看黑人如何跪下。谁杀了时辰、信仰紫色的时辰？牧师说是我，我用书、钟与笔，这是我的神圣权利，看人们如何在夜里跪下。谁杀了岁月、真理甜美的岁月？情人说是我，我用嘴唇与眼睛，看你如何跪在我面前求爱。战争、宗教与爱情，三种让人下跪的力量，被贝兹唱得轻快而阴森。",
     "key_line_original": "Who murdered the minutes, the bright golden minutes",
     "key_line_zh": "谁谋杀了分钟，那明亮金色的分钟",
-    "listening_note_zh": "听她唱问答句式时的轻快，与内容形成反差。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "听她唱问答句式时的轻快，与内容形成反差。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time"
     ],
@@ -28405,7 +28403,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，按受保护处理。"
+    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，不在这里刊载完整歌词。"
   },
   "baptism-a-journey-through-our-time::Oh, Little Child": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28422,7 +28420,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "特里斯这首短诗出自1945年的《黑色季节》，内页致谢里题作“Oh Child”。它只有八行，却把全碟的反战主题说得最温柔：哦，小孩子，看你摘下的花如何在铁地上流血，俯下身，耳朵也许能听见它低低的、无怨的呜咽。然后话锋转向大人：哦，人，放下你的剑，看看被你置于死地的兄弟——他的眼里没有仇恨，呼吸里没有咒骂。孩子摘花与士兵杀人被并置，暴力原来从小处开始，怜悯也可以。贝兹唱得像摇篮曲，让责备听起来像劝告。",
     "key_line_original": "put up your sword and see the brother",
     "key_line_zh": "放下你的剑，看看那位兄弟",
-    "listening_note_zh": "两节对照着听：前半对孩子，后半对大人。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "两节对照着听：前半对孩子，后半对大人。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time"
     ],
@@ -28438,7 +28436,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，按受保护处理。"
+    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，不在这里刊载完整歌词。"
   },
   "baptism-a-journey-through-our-time::No Man Is an Iland": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28452,7 +28450,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "没有人是一座孤岛；丧钟为谁而鸣？它为你而鸣。",
-    "interpretation_zh": "这是英国诗人、圣保罗大教堂教长约翰·邓恩1623年重病时写的《紧急场合的沉思》第十七篇中的一段，1624年出版。专辑保留了古拼写“Iland”。他说：没有人是一座自成一体的孤岛，每个人都是大陆的一片；一块土被海冲走，欧洲就变小；任何人的死亡都使我受损，因为我与整个人类息息相关；所以不要派人去打听丧钟为谁而鸣——它为你而鸣。海明威的小说题名正出自这里。放在第一面的结尾，它像为前面所有战争之诗作注脚：别人的死，从来与我们有关。文本为公有领域，本站全译。",
+    "interpretation_zh": "这是英国诗人、圣保罗大教堂教长约翰·邓恩1623年重病时写的《紧急场合的沉思》第十七篇中的一段，1624年出版。专辑保留了古拼写“Iland”。他说：没有人是一座自成一体的孤岛，每个人都是大陆的一片；一块土被海冲走，欧洲就变小；任何人的死亡都使我受损，因为我与整个人类息息相关；所以不要派人去打听丧钟为谁而鸣——它为你而鸣。海明威的小说题名正出自这里。放在第一面的结尾，它像为前面所有战争之诗作注脚：别人的死，从来与我们有关。文本为公有领域，这里全译。",
     "key_line_original": "never send to know for whom the bell tolls",
     "key_line_zh": "不要派人去打听丧钟为谁而鸣",
     "listening_note_zh": "不到一分钟，听她念最后一句时的平静。",
@@ -28462,7 +28460,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "约翰·邓恩（1572–1631）《紧急场合的沉思》（Devotions upon Emergent Occasions, 1624）第十七篇中的著名段落，公有领域；Peter Schickele 的配乐另有权利，本站只译文本。专辑题名保留1624年古拼写 Iland。",
+      "background_zh": "约翰·邓恩（1572–1631）《紧急场合的沉思》（Devotions upon Emergent Occasions, 1624）第十七篇中的著名段落，公有领域；Peter Schickele 的配乐另有权利，这里只译文本。专辑题名保留1624年古拼写 Iland。",
       "verse_selection_note_zh": "原文为散文，以下按专辑内页的分行全译，保留古拼写。",
       "source_url": "https://en.wikisource.org/w/index.php?title=Devotions/Meditation_17&oldid=13309804",
       "sections": [
@@ -28520,7 +28518,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵与演唱交织（叙述）",
     "theme_zh": "乔伊斯小说的开头：小斯蒂芬听父亲讲哞哞牛的故事，唱野玫瑰，躲到桌下。",
-    "interpretation_zh": "第二面以童年开场。乔伊斯1916年的小说《一个青年艺术家的画像》开头，是文学史上最著名的童年叙述之一：从前有一个很好的时候，一头哞哞牛沿路走来，遇见一个名叫小塔库的乖乖小男孩——那是父亲讲的故事，父亲透过玻璃看他，脸上有毛。他唱野玫瑰的歌，把歌词唱成幼儿的口齿；尿了床先暖后凉；母亲铺油布，父亲跳水手角笛舞，查尔斯叔叔和丹特鼓掌。最后他躲到桌子底下，大人们说斯蒂芬要道歉，否则老鹰会来啄他的眼睛。艺术家的诞生就藏在这几分钟里。小说1916年出版，文本为公有领域，本站全译所选段落。",
+    "interpretation_zh": "第二面以童年开场。乔伊斯1916年的小说《一个青年艺术家的画像》开头，是文学史上最著名的童年叙述之一：从前有一个很好的时候，一头哞哞牛沿路走来，遇见一个名叫小塔库的乖乖小男孩——那是父亲讲的故事，父亲透过玻璃看他，脸上有毛。他唱野玫瑰的歌，把歌词唱成幼儿的口齿；尿了床先暖后凉；母亲铺油布，父亲跳水手角笛舞，查尔斯叔叔和丹特鼓掌。最后他躲到桌子底下，大人们说斯蒂芬要道歉，否则老鹰会来啄他的眼睛。艺术家的诞生就藏在这几分钟里。小说1916年出版，文本为公有领域，这里全译所选段落。",
     "key_line_original": "Once upon a time and a very good time it was",
     "key_line_zh": "从前有一个很好的时候",
     "listening_note_zh": "听她模仿幼儿口齿唱野玫瑰的那一句。",
@@ -28530,7 +28528,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "詹姆斯·乔伊斯（1882–1941）小说《一个青年艺术家的画像》（1916）第一章开头选段。小说1916年出版，美国95年期限已过，中国 life+50 已过，文本为公有领域；Peter Schickele 的配乐另有权利，本站只译文本。",
+      "background_zh": "詹姆斯·乔伊斯（1882–1941）小说《一个青年艺术家的画像》（1916）第一章开头选段。小说1916年出版，美国95年期限已过，中国 life+50 已过，文本为公有领域；Peter Schickele 的配乐另有权利，这里只译文本。",
       "verse_selection_note_zh": "按专辑内页所选段落全译（小说开头至“啄出他的眼睛”），幼儿口齿的唱词保留原样并在译文中说明。",
       "source_url": "https://www.gutenberg.org/cache/epub/4217/pg4217.txt",
       "sections": [
@@ -28636,7 +28634,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "演唱（摇篮曲）",
     "theme_zh": "睡吧小宝贝，醒来你将拥有所有漂亮的小马——而草地上躺着一只哭着找妈妈的小羊。",
-    "interpretation_zh": "这首美国传统摇篮曲又名《Hush-a-bye》，常被认为源于非裔美国人的传统：被奴役的黑人保姆哄着主人的孩子入睡，自己的孩子却无人照看。专辑内页把它标作“黑人摇篮曲”。歌的前半是许诺：别哭，睡吧，醒来你将拥有所有漂亮的小马。后半却陡然转暗：远处草地上躺着一只可怜的小羊，蜜蜂和蝴蝶在啄它的眼睛，小东西哭着喊妈妈——那正是被忽略的孩子。摇篮曲的温柔与残酷同在一首歌里，贝兹唱得极轻，让第二段自己刺痛听众。传统歌曲为公有领域，本站全译专辑所唱版本。",
+    "interpretation_zh": "这首美国传统摇篮曲又名《Hush-a-bye》，常被认为源于非裔美国人的传统：被奴役的黑人保姆哄着主人的孩子入睡，自己的孩子却无人照看。专辑内页把它标作“黑人摇篮曲”。歌的前半是许诺：别哭，睡吧，醒来你将拥有所有漂亮的小马。后半却陡然转暗：远处草地上躺着一只可怜的小羊，蜜蜂和蝴蝶在啄它的眼睛，小东西哭着喊妈妈——那正是被忽略的孩子。摇篮曲的温柔与残酷同在一首歌里，贝兹唱得极轻，让第二段自己刺痛听众。传统歌曲为公有领域，这里全译专辑所唱版本。",
     "key_line_original": "Go to sleepy little baby",
     "key_line_zh": "睡吧，小宝贝",
     "listening_note_zh": "听第二段“小羊”出现时，她的声音几乎没有变化，刺痛感正来自平静。",
@@ -28646,7 +28644,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "美国传统摇篮曲，常被认为源于非裔美国人传统，专辑内页标作“Negro Lullaby [Anon]”（黑人摇篮曲，佚名）。底层歌曲为公有领域；Peter Schickele 的编配另有权利，本站只译歌词文本。",
+      "background_zh": "美国传统摇篮曲，常被认为源于非裔美国人传统，专辑内页标作“Negro Lullaby [Anon]”（黑人摇篮曲，佚名）。底层歌曲为公有领域；Peter Schickele 的编配另有权利，这里只译歌词文本。",
       "verse_selection_note_zh": "按专辑内页所印版本全译；流传版本众多，有的还有“黑的、枣红的、花斑的、灰的”一段，本碟未唱。",
       "source_url": "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses",
       "sections": [
@@ -28735,10 +28733,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "林中有一只鸟，它的歌让你停步脸红；还有一座从不敲响的钟。",
-    "interpretation_zh": "法国诗人阿尔蒂尔·兰波少年时写下散文诗集《彩画集》，《童年》是其中一组。这首第三首用一连串“有……”的句子搭起童年的梦境：林中有一只鸟，歌声让你停步、让你脸红；有一座从不敲响的钟；有一片沼泽，巢里有白色的野兽；有一座沉下去的大教堂和一面升起来的湖；有一辆被遗弃在小树林里的马车，或沿路奔跑、系着缎带；有一队穿戏装的流浪演员在林边一闪而过。最后，当你又饿又渴，有人把你赶走。贝兹用的是路易丝·瓦雷兹的英译。兰波原诗为公有领域，译文仍受保护，本站只给大意。",
+    "interpretation_zh": "法国诗人阿尔蒂尔·兰波少年时写下散文诗集《彩画集》，《童年》是其中一组。这首第三首用一连串“有……”的句子搭起童年的梦境：林中有一只鸟，歌声让你停步、让你脸红；有一座从不敲响的钟；有一片沼泽，巢里有白色的野兽；有一座沉下去的大教堂和一面升起来的湖；有一辆被遗弃在小树林里的马车，或沿路奔跑、系着缎带；有一队穿戏装的流浪演员在林边一闪而过。最后，当你又饿又渴，有人把你赶走。贝兹用的是路易丝·瓦雷兹的英译。兰波原诗为公有领域，译文仍受保护，这里只给大意。",
     "key_line_original": "There is a clock that never strikes",
     "key_line_zh": "有一座从不敲响的钟",
-    "listening_note_zh": "听她念一连串“有……”时的梦境感，最后一句突然变冷。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "听她念一连串“有……”时的梦境感，最后一句突然变冷。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://en.wikipedia.org/wiki/Illuminations_(poetry_collection)"
@@ -28763,7 +28761,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "C类：兰波（卒于1891年）原诗为公有领域，瓦雷兹（卒于1989年）英译仍受保护，只给大意与外链。"
+    "uncertainty_zh": "C类：兰波（卒于1891年）原诗为公有领域，瓦雷兹（卒于1989年）英译仍受保护，只给大意与原文链接。"
   },
   "baptism-a-journey-through-our-time::The Magic Wood": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28780,7 +28778,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "特里斯这首诗出自1945年的《黑色季节》，后来还被做成儿童绘本。副歌每节后重复：树林里满是发亮的眼睛，满是爬行的脚步，满是细小的哭声——夜里不要去树林！叙述者遇见一个玻璃眼睛的男人，手指弯得像蠕动的虫，头发沾满腐烂的红叶，手杖嘶嘶作响像夏天的蛇。他用倒着的话唱歌，在空中画龙，用石头变出一便士，还邀孩子去林中与山下诸王跳舞。孩子的眼睛看见他的眼睛变成火、指甲在手上生长，于是急急念完祷告，回到父亲的土地上。贝兹唱得像一首真正的童谣，恐怖与好玩并存。",
     "key_line_original": "You must not go to the wood at night",
     "key_line_zh": "夜里不要去树林",
-    "listening_note_zh": "副歌每次回来都更阴森，听她如何处理那句警告。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "副歌每次回来都更阴森，听她如何处理那句警告。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://pwbeat.publishersweekly.com:443/9780060208028"
@@ -28813,7 +28811,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，按受保护处理。"
+    "uncertainty_zh": "B类：特里斯卒于1966年，中国保护期已过，美国期限未满，不在这里刊载完整歌词。"
   },
   "baptism-a-journey-through-our-time::Poems from the Japanese": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28831,10 +28829,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "五首日本古典短歌：飞鸟的雾、春野的紫罗兰、月夜的杜鹃、天河的船桨、秋草上的露。",
-    "interpretation_zh": "这一轨选了五首日本古典短歌，译者是美国诗人肯尼思·雷克斯罗斯，出自他1955年的《日本诗百首》；专辑内页致谢注明选的是该书第II、V、VII、XI、XIX首。诗人有山部赤人（两首）、佚名诗人、传为柿本人麻吕的一首与文屋朝康。内容都是短歌最动人的瞬间：飞鸟静池上升起雾，记忆不易消散；春天去野外采紫罗兰，玩得忘了归、留宿一夜；月光的纯净让夜莺与蟋蟀沉默，只有杜鹃整夜歌唱；等恋人等到听见天河上船桨的声音；秋草上的白露被风吹散，像断了的项链。原诗为公有领域，雷克斯罗斯的英译仍受保护，本站只给大意。",
+    "interpretation_zh": "这一轨选了五首日本古典短歌，译者是美国诗人肯尼思·雷克斯罗斯，出自他1955年的《日本诗百首》；专辑内页致谢注明选的是该书第II、V、VII、XI、XIX首。诗人有山部赤人（两首）、佚名诗人、传为柿本人麻吕的一首与文屋朝康。内容都是短歌最动人的瞬间：飞鸟静池上升起雾，记忆不易消散；春天去野外采紫罗兰，玩得忘了归、留宿一夜；月光的纯净让夜莺与蟋蟀沉默，只有杜鹃整夜歌唱；等恋人等到听见天河上船桨的声音；秋草上的白露被风吹散，像断了的项链。原诗为公有领域，雷克斯罗斯的英译仍受保护，这里只给大意。",
     "key_line_original": "Memory does not pass away so easily",
     "key_line_zh": "记忆不会那么容易消散",
-    "listening_note_zh": "五首之间停顿很长，听她念得像俳句一样留白。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "五首之间停顿很长，听她念得像俳句一样留白。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://www.bopsecrets.org/rexroth/translations/japanese.htm"
@@ -28882,7 +28880,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "先说清楚：这首《Colours》不是多诺万的歌，而是苏联诗人叶夫根尼·叶夫图申科的情诗，译者是罗宾·米尔纳-古兰德与彼得·莱维，出自企鹅版《叶夫图申科诗选》。诗里说：当你的脸出现在我皱巴巴的人生之上，我先只懂得自己拥有的贫乏；然后那张脸的光落在树林、河流与大海上，成为我在彩色世界里的开端——在此之前，我还没有真正开始。他害怕日出结束、害怕启示与眼泪结束，却说我的爱就是这恐惧，我滋养它，像一个邋遢的守夜人。最后：我眼中的颜色，将在你的脸落下时消失。贝兹的朗诵温柔而克制。",
     "key_line_original": "the colours in my eyes will vanish",
     "key_line_zh": "我眼中的颜色将会消失",
-    "listening_note_zh": "与1965年她唱的多诺万《Colours》完全不同，听这首的朗诵如何处理恐惧与爱。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "与1965年她唱的多诺万《Colours》完全不同，听这首的朗诵如何处理恐惧与爱。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://folkways.si.edu/milt-commons/the-poetry-of-yevtushenko-vol-2/album/smithsonian"
@@ -28907,7 +28905,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "C类：叶夫图申科（卒于2017年）与译者作品仍受保护，只给大意与外链。注意与 Donovan 的 Colours 不是同一作品。"
+    "uncertainty_zh": "C类：叶夫图申科（卒于2017年）与译者作品仍受保护，只给大意与原文链接。注意与 Donovan 的 Colours 不是同一作品。"
   },
   "baptism-a-journey-through-our-time::All in Green Went My Love Riding": {
     "album": "Baptism: A Journey Through Our Time",
@@ -28921,7 +28919,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "演唱",
     "theme_zh": "我的爱人一身绿衣骑马猎鹿，最后倒下的是我的心。",
-    "interpretation_zh": "e.e.卡明斯1923年第一本诗集《郁金香与烟囱》中的《歌》之四，美国诗人学会网站明确标注此诗为公有领域。它像一首中世纪猎歌：我的爱人一身绿衣，骑着金色大马进入银色的黎明，四只瘦猎犬伏低微笑，欢快的鹿跑在前面。每一轮猎的场面都在升级——白水边的红狍、号角、金谷中的母鹿、箭、绿山上的雄鹿、猎人——形容词也越来越不祥：比梦更轻、比睡眠更柔、比死亡更苍白。最后一节回到开头，猎犬依然微笑，而“我的心倒在前面死了”：原来被猎的从来是说话人的心。贝兹唱得明亮，最后一下才露出刀锋。本站全译。",
+    "interpretation_zh": "e.e.卡明斯1923年第一本诗集《郁金香与烟囱》中的《歌》之四，美国诗人学会网站明确标注此诗为公有领域。它像一首中世纪猎歌：我的爱人一身绿衣，骑着金色大马进入银色的黎明，四只瘦猎犬伏低微笑，欢快的鹿跑在前面。每一轮猎的场面都在升级——白水边的红狍、号角、金谷中的母鹿、箭、绿山上的雄鹿、猎人——形容词也越来越不祥：比梦更轻、比睡眠更柔、比死亡更苍白。最后一节回到开头，猎犬依然微笑，而“我的心倒在前面死了”：原来被猎的从来是说话人的心。贝兹唱得明亮，最后一下才露出刀锋。这里全译。",
     "key_line_original": "my heart fell dead before",
     "key_line_zh": "我的心倒在前面，死了",
     "listening_note_zh": "听最后一节与第一节几乎相同、只换了最后一行的效果。",
@@ -28931,7 +28929,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "e.e.卡明斯（1894–1962）《郁金香与烟囱》（Tulips and Chimneys, 1923）中《歌》之四。1923年出版，美国95年期限已过，中国 life+50 已过，公有领域（美国诗人学会亦标注为公有领域）；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "background_zh": "e.e.卡明斯（1894–1962）《郁金香与烟囱》（Tulips and Chimneys, 1923）中《歌》之四。1923年出版，美国95年期限已过，中国 life+50 已过，公有领域（美国诗人学会亦标注为公有领域）；Peter Schickele 的配乐另有权利，这里只译诗文本。",
       "verse_selection_note_zh": "按美国诗人学会（poets.org）所载1923年文本全译。",
       "source_url": "https://poets.org/poem/songs-iv-1",
       "sections": [
@@ -29132,7 +29130,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是洛尔迦《塔马里特诗集》中的《幽暗之死的加泽拉》，与前面的卡西达同出斯彭德与 Gili 的英译。加泽拉本是写爱的阿拉伯诗体，洛尔迦却用它写死：我想睡苹果的梦，远离墓地的喧嚣，睡那个想在公海上剖开自己心脏的孩子的梦。我不想再听人说死者不失去血液、腐烂的嘴还讨水喝。他想睡一会儿——一分钟、一个世纪——但所有人必须知道他没有死：他的唇间有金色的马槽，他是西风的小朋友，是自己眼泪的巨大影子。黎明时请用面纱盖住我，因为黎明会向我扔蚂蚁。1936年洛尔迦遇害，这首诗像预言。",
     "key_line_original": "I want to sleep the dream of the apples",
     "key_line_zh": "我想睡苹果的梦",
-    "listening_note_zh": "听她念“睡一会儿”一段时，声音像真的要睡去。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "听她念“睡一会儿”一段时，声音像真的要睡去。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://www.encyclopedia.com/arts/educational-magazines/gacela-dark-death"
@@ -29157,7 +29155,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "C类：洛尔迦原诗与斯彭德等人的英译按受保护处理，只给大意与外链。"
+    "uncertainty_zh": "C类：洛尔迦原诗与斯彭德等人的英译不在这里刊载完整歌词，只给大意与原文链接。"
   },
   "baptism-a-journey-through-our-time::The Parable of the Old Man and the Young": {
     "album": "Baptism: A Journey Through Our Time",
@@ -29171,7 +29169,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "亚伯拉罕拒绝天使的替代祭品，杀了儿子，也杀了欧洲一半的种子。",
-    "interpretation_zh": "威尔弗雷德·欧文是一战诗人，1918年停战前一周阵亡，诗集1920年身后出版。这首诗重写《创世记》亚伯拉罕献以撒的故事，只改结局：老人捆好少年、筑起胸墙与战壕——祭坛变成了战场——举刀要杀儿子时，天使喊停，指着灌木丛中的公羊说，献上这只“骄傲之羊”代替他吧。圣经里亚伯拉罕停了手，欧文的老人却不肯，杀了儿子，“也杀了欧洲一半的种子，一个一个地”。最后一行是全诗唯一的押韵，像刀落下。1968年的听众听到的，是送年轻人去越南的老一代。诗文本为公有领域，本站全译。",
+    "interpretation_zh": "威尔弗雷德·欧文是一战诗人，1918年停战前一周阵亡，诗集1920年身后出版。这首诗重写《创世记》亚伯拉罕献以撒的故事，只改结局：老人捆好少年、筑起胸墙与战壕——祭坛变成了战场——举刀要杀儿子时，天使喊停，指着灌木丛中的公羊说，献上这只“骄傲之羊”代替他吧。圣经里亚伯拉罕停了手，欧文的老人却不肯，杀了儿子，“也杀了欧洲一半的种子，一个一个地”。最后一行是全诗唯一的押韵，像刀落下。1968年的听众听到的，是送年轻人去越南的老一代。诗文本为公有领域，这里全译。",
     "key_line_original": "Offer the Ram of Pride instead of him",
     "key_line_zh": "献上骄傲之羊，代替他",
     "listening_note_zh": "听最后两行，她念得几乎没有起伏，反而最冷。",
@@ -29181,7 +29179,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "威尔弗雷德·欧文（1893–1918）诗，1920年身后出版，公有领域；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "background_zh": "威尔弗雷德·欧文（1893–1918）诗，1920年身后出版，公有领域；Peter Schickele 的配乐另有权利，这里只译诗文本。",
       "verse_selection_note_zh": "按专辑内页所印文本全译（含末行“And half the seed of Europe, one by one”；1920年萨松版曾删去此行，后来的版本恢复）。",
       "source_url": "https://standardebooks.org/ebooks/wilfred-owen/poetry/text/single-page",
       "sections": [
@@ -29272,10 +29270,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵（配乐）",
     "theme_zh": "炮火把十万人在夏草中捣成烟雾，上帝却在祭坛的锦缎间打盹。",
-    "interpretation_zh": "兰波1870年写的十四行诗《恶》（Le Mal），写普法战争：葡萄弹的红色唾沫整天在无边天空中歌唱，绿色或猩红的营队在国王召集下、在炮火中溃成皱巴巴的一团；一种可憎的疯狂把十万人在夏日的草地上、丰饶的大地上捣成冒烟的糊状物——而自然本是在神圣中造就这些人的。上帝看见这一切，在锦缎祭坛布、香炉与圣杯旁大笑，在崇拜的礼仪中睡去；当某个母亲弯着腰哭泣、旧黑帽子因悲伤颤抖，献上一枚用手帕包着的大硬币时，他才醒来。贝兹用的是诺曼·卡梅伦的英译。译文首刊年份未完全核实，本站按受保护处理，只给大意。",
+    "interpretation_zh": "兰波1870年写的十四行诗《恶》（Le Mal），写普法战争：葡萄弹的红色唾沫整天在无边天空中歌唱，绿色或猩红的营队在国王召集下、在炮火中溃成皱巴巴的一团；一种可憎的疯狂把十万人在夏日的草地上、丰饶的大地上捣成冒烟的糊状物——而自然本是在神圣中造就这些人的。上帝看见这一切，在锦缎祭坛布、香炉与圣杯旁大笑，在崇拜的礼仪中睡去；当某个母亲弯着腰哭泣、旧黑帽子因悲伤颤抖，献上一枚用手帕包着的大硬币时，他才醒来。贝兹用的是诺曼·卡梅伦的英译。译文首刊年份未完全核实，这里不在这里刊载完整歌词，只给大意。",
     "key_line_original": "a hundred thousand men into a smoking mess",
     "key_line_zh": "十万人成了一团冒烟的糊状物",
-    "listening_note_zh": "十四行一气呵成，听她念到母亲献硬币的结尾。暂未找到可信的单首原文诗页，故本站不设外链；中文大意已按段讲清，可对照专辑内页诗文阅读。",
+    "listening_note_zh": "十四行一气呵成，听她念到母亲献硬币的结尾。暂未找到可信的单首原文诗页，故这里暂未附原文链接；中文大意已按段讲清，可对照专辑内页诗文阅读。",
     "sources": [
       "https://en.wikipedia.org/wiki/Baptism:_A_Journey_Through_Our_Time",
       "https://en.wikipedia.org/wiki/Illuminations_(poetry_collection)"
@@ -29300,7 +29298,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "D类：兰波原诗（1870）为公有领域，卡梅伦（1905–1953）英译中国 life+50 已过，美国取决于译文首刊年（其兰波译诗集1942年出版，未逐项核实本诗），按受保护处理。"
+    "uncertainty_zh": "D类：兰波原诗（1870）为公有领域，卡梅伦（1905–1953）英译中国 life+50 已过，美国取决于译文首刊年（其兰波译诗集1942年出版，未逐项核实本诗），不在这里刊载完整歌词。"
   },
   "baptism-a-journey-through-our-time::Epitaph for a Poet": {
     "album": "Baptism: A Journey Through Our Time",
@@ -29314,7 +29312,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "language": "en",
     "performer_zh": "朗诵/演唱（配乐，未逐曲核实）",
     "theme_zh": "我把梦想裹在丝绸里，放进金盒子——康蒂·卡伦的诗人墓志铭。",
-    "interpretation_zh": "康蒂·卡伦是哈莱姆文艺复兴的代表诗人，这首八行诗原题《为一位诗人》，出自1925年第一本诗集《颜色》的“墓志铭”组诗，专辑改题《诗人的墓志铭》。形式是三叠句：我把梦想裹在丝绸里，放进金盒子；蛾子的唇会长久停留在那里。我不藏仇恨，也不愤怒——我发现大地的气息如此凛冽寒冷。梦想被珍藏，也被封存，像诗人对自己未来的预感：卡伦1946年去世，年仅42岁。放在专辑倒数第二首，像为前面所有诗人——从布莱克到洛尔迦——写下的墓志铭。1925年出版，文本为公有领域，本站全译。",
+    "interpretation_zh": "康蒂·卡伦是哈莱姆文艺复兴的代表诗人，这首八行诗原题《为一位诗人》，出自1925年第一本诗集《颜色》的“墓志铭”组诗，专辑改题《诗人的墓志铭》。形式是三叠句：我把梦想裹在丝绸里，放进金盒子；蛾子的唇会长久停留在那里。我不藏仇恨，也不愤怒——我发现大地的气息如此凛冽寒冷。梦想被珍藏，也被封存，像诗人对自己未来的预感：卡伦1946年去世，年仅42岁。放在专辑倒数第二首，像为前面所有诗人——从布莱克到洛尔迦——写下的墓志铭。1925年出版，文本为公有领域，这里全译。",
     "key_line_original": "I have wrapped my dreams in a silken cloth",
     "key_line_zh": "我把梦想裹在丝绸里",
     "listening_note_zh": "听重复句每次回来时的分量，像把盒子一层层盖上。",
@@ -29324,7 +29322,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "康蒂·卡伦（1903–1946）《颜色》（Color, 1925）“墓志铭”组诗中的《为一位诗人》（For a Poet），专辑题作 Epitaph for a Poet。1925年出版，美国95年期限已过，中国 life+50 已过，公有领域；Peter Schickele 的配乐另有权利，本站只译诗文本。",
+      "background_zh": "康蒂·卡伦（1903–1946）《颜色》（Color, 1925）“墓志铭”组诗中的《为一位诗人》（For a Poet），专辑题作 Epitaph for a Poet。1925年出版，美国95年期限已过，中国 life+50 已过，公有领域；Peter Schickele 的配乐另有权利，这里只译诗文本。",
       "verse_selection_note_zh": "按 Project Gutenberg 所载1925年《Color》文本全译。",
       "source_url": "https://www.gutenberg.org/files/70543/70543-0.txt",
       "sections": [
@@ -29375,14 +29373,14 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "album_year": 1971,
     "category": "D",
     "full_translation": null,
-    "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以本站只作大意并外链歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。",
+    "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以这里只作大意并原文链接歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。",
     "key_line_original": "Oh happy day, when Jesus washed my sins away",
     "key_line_zh": "哦，快乐的日子，耶稣洗去了我的罪",
     "language": "en",
-    "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "lyrics_link": {
       "label": "在 Apple Music 查看歌词（The Edwin Hawkins Singers）",
-      "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故外链其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
+      "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故原文链接其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
       "provider": "Apple Music",
       "url": "https://music.apple.com/gb/song/oh-happy-day/1492500492",
       "version": "The Edwin Hawkins Singers 现代福音版（1969年热门录音）"
@@ -29427,10 +29425,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一首民权运动的坚持之歌：身边有人同行、心里有声音催促、有些话必须说出口——把火炬传下去。",
-    "interpretation_zh": "作者吉尔·特纳（1933—1974）是格林尼治村的民谣歌手、《Broadside》杂志共同编辑，也是第一个演唱迪伦《Blowin' in the Wind》的人。《Carry It On》是他最知名的歌，被视为民权颂歌，朱迪·柯林斯与贝兹都唱过；1970年关于贝兹与哈里斯的纪录片也以此为名。需注意署名出入：本专辑曲目表列“Pete Seeger, Gil Turner”，但纪录片原声专辑、AFI 目录与特纳传记资料均只署特纳一人，西格更可能是演唱者而非作者。本站按特纳一人署名，并在此注明。",
+    "interpretation_zh": "作者吉尔·特纳（1933—1974）是格林尼治村的民谣歌手、《Broadside》杂志共同编辑，也是第一个演唱迪伦《Blowin' in the Wind》的人。《Carry It On》是他最知名的歌，被视为民权颂歌，朱迪·柯林斯与贝兹都唱过；1970年关于贝兹与哈里斯的纪录片也以此为名。需注意署名出入：本专辑曲目表列“Pete Seeger, Gil Turner”，但纪录片原声专辑、AFI 目录与特纳传记资料均只署特纳一人，西格更可能是演唱者而非作者。这里按特纳一人署名，并在此注明。",
     "key_line_original": "carry it on",
     "key_line_zh": "把它传下去，坚持下去。",
-    "listening_note_zh": "听小提琴与踏板钢吉他如何把一首街头合唱的歌带进纳什维尔录音室，副歌的重复本身就是口号。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "听小提琴与踏板钢吉他如何把一首街头合唱的歌带进纳什维尔录音室，副歌的重复本身就是口号。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://en.wikipedia.org/wiki/Gil_Turner",
       "https://catalog.afi.com/Film/20694-CARRY-IT-ON",
@@ -29452,12 +29450,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     }
   },
   "carry-it-on::In Forty Days": {
@@ -29483,7 +29481,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "口述段落：入狱倒计时下的夫妻对话与分离",
     "title": "In Forty Days",
-    "uncertainty_zh": "未找到可信的完整逐字转录页（Shazam、Apple Music、Genius、Musixmatch均未检得本段文本），故不提供外链；以上分段为结合纪录片背景的聆听导读，并非逐句对应，关键句取自标题短语，待日后核对原声转录后再修订。作者琼·贝兹在世、大卫·哈里斯2023年去世，按保守原则列为C类受保护。",
+    "uncertainty_zh": "未找到可信的完整逐字转录页（Shazam、Apple Music、Genius、Musixmatch均未检得本段文本），故不提供原文链接；以上分段为结合纪录片背景的聆听导读，并非逐句对应，关键句取自标题短语，待日后核对原声转录后再修订。作者琼·贝兹在世、大卫·哈里斯2023年去世，按保守原则版权情况还不明确，受保护。",
     "verse_sections": [
       {
         "label_zh": "口述开场",
@@ -29517,7 +29515,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "Gram Parsons与Bob Buchanan 1968年初在从佛罗里达开往洛杉矶的火车上写成此曲，同年由飞鸟乐队收入《Sweetheart of the Rodeo》，成为Parsons的标志作；贝兹次年翻唱，是极早的致敬。歌里南卡罗来纳的高松、童年攀爬的橡树，与远方城市的陌生感对照：年少时什么都有，富贵享乐却填不满，唯有想象山核桃风吹来、唤他回家，才稍感好受。在这张写给即将入狱丈夫的专辑里，“风唤我回家”听来格外切肤。",
     "key_line_original": "callin' me home, hickory wind",
     "key_line_zh": "山核桃风啊，唤我回家",
-    "listening_note_zh": "听踏板钢吉他如何模拟风声，贝兹的长音像风穿过松林。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "听踏板钢吉他如何模拟风声，贝兹的长音像风穿过松林。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://www.gramparsons.com/index.php?page=lyrics",
       "https://en.wikipedia.org/wiki/Hickory_Wind",
@@ -29544,7 +29542,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Gram Parsons official site",
       "version": "Gram Parsons (songwriter)",
       "language": "en",
-      "notes": "已核：Gram Parsons官方网站歌词页含Hickory Wind全文；为词曲作者版，贝兹版段落大体相同，须标注版本。"
+      "notes": ""
     }
   },
   "carry-it-on::The Last Thing on My Mind": {
@@ -29576,7 +29574,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "离别在即的悔意：我本可以爱得更好",
     "title": "The Last Thing on My Mind",
-    "uncertainty_zh": "词曲作者汤姆·帕克斯顿1964年首录此歌，作品仍在保护期内，列为C类。外链为琼·贝兹演唱版歌词页，未标注是否为《Carry It On》同一次现场录音，段落顺序以该页为准。",
+    "uncertainty_zh": "词曲作者汤姆·帕克斯顿1964年首录此歌，作品仍在保护期内，版权情况还不明确。原文链接为琼·贝兹演唱版歌词页，未标注是否为《Carry It On》同一次现场录音，段落顺序以该页为准。",
     "verse_sections": [
       {
         "label_zh": "第一段",
@@ -29629,7 +29627,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "口述演讲：因为生命是神圣的",
     "title": "Life Is Sacred",
-    "uncertainty_zh": "作者大卫·哈里斯2023年去世，作品在中国（作者终身加50年）与美国均仍在保护期内，列为C类。分段大意依据外链转录文本，转录准确性未经官方文本核对。",
+    "uncertainty_zh": "作者大卫·哈里斯2023年去世，作品在中国（作者终身加50年）与美国均仍在保护期内，版权情况还不明确。分段大意依据原文链接转录文本，转录准确性未经官方文本核对。",
     "verse_sections": [
       {
         "label_zh": "开头：三年刑期",
@@ -29667,7 +29665,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。",
     "key_line_original": "I never died, says he",
     "key_line_zh": "他说：我从未死去。",
-    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://en.wikipedia.org/wiki/Joe_Hill_(song)",
       "https://www.songofamerica.net/song/joe-hill",
@@ -29718,7 +29716,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。",
     "key_line_original": "any day now, I shall be released",
     "key_line_zh": "就在这一两天，我将被释放。",
-    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
       "https://www.bobdylan.com/songs/i-shall-be-released/",
@@ -29745,7 +29743,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+      "notes": ""
     }
   },
   "carry-it-on::Do Right Woman, Do Right Man": {
@@ -29762,7 +29760,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "Dan Penn与Chips Moman在孟菲斯写成的灵魂乐经典，Aretha Franklin1967年在Muscle Shoals录制、作为单曲B面发行，后来也成乡村热门。歌词把两性关系写成对等契约：女人也是血肉之躯，不是玩物；被理所当然地对待会让意志变弱、诱惑成群。制作人回忆，贝兹是洗澡时哼唱被他听见，才临时决定录下并以清唱开场。她早在1971年就唱过这首歌，1987年重唱，嗓音更沉，理直气壮。",
     "key_line_original": "A woman's only human",
     "key_line_zh": "女人也只是凡人。",
-    "listening_note_zh": "听开头的清唱如何一句句立起规矩，再让乐队进来。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "听开头的清唱如何一句句立起规矩，再让乐队进来。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://nashvillesongwritersfoundation.com/Site/inductee?entry_id=7759",
       "https://www.alanabrahams.com/joanbaez",
@@ -29805,7 +29803,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "迪伦约在1965年写下此歌，自己从未正式发行、也未公开演唱；1965年纪录片《Dont Look Back》里，贝兹在酒店房间哼唱未完成的片段，说他写完她就录。三年后她真的录了，还发行单曲登上Hot 100第86位。这首歌几乎只靠贝兹活在世上，因此听来格外像两人的私语：她唱的既是迪伦的词，也是她守了多年的约定。",
     "key_line_original": "traps are only set by me",
     "key_line_zh": "陷阱原来都是我自己设下的。",
-    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "电西塔琴再现，编配在乡村与流行之间；听她如何用宽广音域撑起每节末尾的长句。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://en.wikipedia.org/wiki/Any_Day_Now_(Joan_Baez_album)",
       "https://www.bobdylan.com/songs/love-is-just-a-four-letter-word/",
@@ -29840,7 +29838,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan official song page",
       "language": "en",
-      "notes": "迪伦官方站歌曲页（作者版歌词），已打开验证；官方文本只有四段，贝兹演唱版本另有末段（见逐段大意），上站时应注明此差异，勿标为贝兹版完整歌词。"
+      "notes": ""
     }
   },
   "carry-it-on::Suzanne": {
@@ -29852,7 +29850,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "key_line_original": "she's touched your perfect body with her mind",
     "key_line_zh": "她已用她的心灵，触碰了你完美的身体",
     "language": "en",
-    "listening_note_zh": "1975年现场版收在专辑上半部，贝兹一人一吉他演唱。科恩原唱的低沉呢喃到了她这里变成清亮而绵长的高音，诗的意象因此更像圣歌。留意她唱到耶稣一段时放慢的速度，以及每段结尾“与她同行、盲目地同行”时声音的收束。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "1975年现场版收在专辑上半部，贝兹一人一吉他演唱。科恩原唱的低沉呢喃到了她这里变成清亮而绵长的高音，诗的意象因此更像圣歌。留意她唱到耶稣一段时放慢的速度，以及每段结尾“与她同行、盲目地同行”时声音的收束。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "lyrics_link": {
       "label": "Joan Baez 版完整英文歌词（外部链接）",
       "notes": "Shazam 此页为贝兹较早的录音室版本（页面标注1971年），歌词与1975年现场版基本相同，个别措辞略有出入。",
@@ -29926,7 +29924,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "口述段落：偶像让人自卑，英雄让人相信自己也能做到",
     "title": "Idols and Heroes",
-    "uncertainty_zh": "专辑署名仅作“David”，结合Shazam转录与纪录片背景，口述者为大卫·哈里斯、琼有插话；哈里斯2023年去世，作品仍在保护期内，列为C类。",
+    "uncertainty_zh": "专辑署名仅作“David”，结合Shazam转录与纪录片背景，口述者为大卫·哈里斯、琼有插话；哈里斯2023年去世，作品仍在保护期内，版权情况还不明确。",
     "verse_sections": [
       {
         "label_zh": "开头：两种公众人物",
@@ -29964,10 +29962,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
-    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。",
+    "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，这里不在这里刊载完整歌词，只给大意与原文链接，不刊全文。",
     "key_line_original": "We shall overcome some day",
     "key_line_zh": "我们终有一天会克服一切。",
-    "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+    "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
     "sources": [
       "https://www.smithsonianmag.com/smart-news/copyright-struck-down-we-shall-overcome-180964865/",
       "https://cspd.law.duke.edu/publicdomainday/shrinking/",
@@ -29998,11 +29996,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
       "provider": "Apple Music",
       "version": "Joan Baez 1963 现场专辑版",
-      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+      "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，这里仍以原文链接方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
     }
   },
   "european-tour::The Boxer": {
@@ -30042,12 +30040,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       },
       {
         "label_zh": "结尾",
-        "meaning_zh": "空地上站着一位以打拳为生的拳手，身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
+        "meaning_zh": "身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
       }
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam）",
+      "label": "完整歌词（Shazam）",
       "url": "https://www.shazam.com/song/1440945462/the-boxer-live",
       "provider": "Shazam",
       "version": "Joan Baez 与 Paul Simon 现场合唱版（非1980年独唱版）",
@@ -30094,7 +30092,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam）",
+      "label": "完整歌词（Shazam）",
       "url": "https://www.shazam.com/song/1426627664/dont-cry-for-me-argentina",
       "provider": "Shazam",
       "version": "Collabro 演唱版（非贝兹版）",
@@ -30115,7 +30113,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。",
     "key_line_original": "Gracias a la vida que me ha dado tanto",
     "key_line_zh": "感谢生活，它给了我这么多。",
-    "listening_note_zh": "听每节开头同一句感恩如何层层推进，到结尾由“我”扩大为“我们所有人”。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "listening_note_zh": "听每节开头同一句感恩如何层层推进，到结尾由“我”扩大为“我们所有人”。这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
     "sources": [
       "https://en.wikipedia.org/wiki/Gracias_a_la_Vida_(album)",
       "https://faroutmagazine.co.uk/joan-baez-theme-song/",
@@ -30154,7 +30152,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+      "notes": "搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
     }
   },
   "european-tour::The Rose": {
@@ -30190,7 +30188,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam）",
+      "label": "完整歌词（Shazam）",
       "url": "https://www.shazam.com/song/1830514603/the-rose",
       "provider": "Shazam",
       "version": "Bette Midler 演唱版（非贝兹版）",
@@ -30214,7 +30212,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "此歌源于1940至1941年纽约意第绪语音乐剧，原题与小牛有关，曲作者Sholom Secunda、原词Aaron Zeitlin，1950年代由Arthur Kevess与Teddi Schwartz译成英文，贝兹1960年的演唱使它广为人知。小牛与燕子的对照常被读作受迫害者与自由者的寓言，也有人联系到大屠杀背景，但这种解读的程度学界并无一致结论，宜作为听众的联想而非定论。农夫的责备最残酷：他把受害者的无力说成它自己的过错。副歌里风笑个不停，自然的漠然与人的残忍叠在一起。",
     "key_line_original": "whoever treasures freedom",
     "key_line_zh": "凡是珍视自由的人。",
-    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "listening_note_zh": "听副歌的“Donna”重复，像风声，也像无法回答的叹息。这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
     "sources": [
       "https://music.apple.com/za/song/donna-donna/712143035",
       "https://www.letras.com/baez-joan/357979/"
@@ -30244,7 +30242,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：页面标题为 Donna Donna by Joan Baez，标注 Song with Lyrics，1960年，时长3:12；歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/（已验证标题、演唱者与完整歌词）。"
+      "notes": "歌词正文在Apple Music应用内显示。另有Letras琼版歌词页可作对照：https://www.letras.com/baez-joan/357979/。"
     }
   },
   "european-tour::Diamonds & Rust": {
@@ -30257,10 +30255,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
-    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这首歌本站已在《钻石与铁锈》专辑页完整解读，这里复用同一份中文内容，并补上1975年现场版的听法。",
+    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。这首歌这里已在《钻石与铁锈》专辑页完整解读",
     "key_line_original": "we both know what memories can bring",
     "key_line_zh": "我们都知道，回忆会带来什么",
-    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。 1975年夏巡演的现场版有电声乐队伴奏，离录音室版发行不过数月，唱给台下观众时，旧情故事多了一层当众坦白的意味。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。1975年夏巡演的现场版有电声乐队伴奏，离录音室版发行不过数月，唱给台下观众时，旧情故事多了一层当众坦白的意味。这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
     "sources": [
       "https://en.wikipedia.org/wiki/Diamonds_%26_Rust_(song)",
       "https://americansongwriter.com/the-meaning-behind-diamonds-and-rust-by-joan-baez-and-a-phone-call-she-received-from-bob-dylan/",
@@ -30295,7 +30293,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
-      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+      "notes": ""
     }
   },
   "european-tour::Jari Ya Hamouda": {
@@ -30334,7 +30332,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "作者与年代未能确证：多处资料将此歌归于突尼斯歌手艾哈迈德·哈姆扎（其专辑亦以此歌为名），也有“突尼斯流行/民间歌曲”的说法；词曲的原始作者与创作年份缺乏可靠来源，故按不确定（D）保守处理，不提供全文翻译。未找到可信的阿拉伯语原文歌词页（Shazam 等页面无歌词文本，用户转写拼写不一），故歌词外链留空；上列分段为依据转写文本的大意概括，方言细节可能有出入。"
+    "uncertainty_zh": "作者与年代未能确证：多处资料将此歌归于突尼斯歌手艾哈迈德·哈姆扎（其专辑亦以此歌为名），也有“突尼斯流行/民间歌曲”的说法；词曲的原始作者与创作年份缺乏可靠来源，故按不确定（D）保守处理，不提供全文翻译。未找到可信的阿拉伯语原文歌词页（Shazam 等页面无歌词文本，用户转写拼写不一），故歌词链接留空；上列分段为依据转写文本的大意概括，方言细节可能有出入。"
   },
   "european-tour::Cambodia": {
     "album": "European Tour",
@@ -30383,7 +30381,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "未找到可信的完整歌词页（官方/Shazam/Apple/Genius/Musixmatch 均无此曲歌词页；仅有非官方转写站，且其自述转写不具权威性），故歌词外链留空，不以不可靠转写冒充原文。"
+    "uncertainty_zh": "未找到可信的完整歌词页（官方/Shazam/Apple/Genius/Musixmatch 均无此曲歌词页；仅有非官方转写站，且其自述转写不具权威性），故歌词链接留空，不以不可靠转写冒充原文。"
   },
   "european-tour::Soyuz Druzyei (Circle Of Friends)": {
     "album": "European Tour",
@@ -30420,7 +30418,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（LyricsTranslate）",
+      "label": "完整歌词（LyricsTranslate）",
       "url": "https://lyricstranslate.com/ru/bulat-okudzhava-soyuz-druzey-lyrics",
       "provider": "LyricsTranslate",
       "version": "布拉特·奥库贾瓦原唱俄语版（非贝兹版）",
@@ -30455,7 +30453,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam）",
+      "label": "完整歌词（Shazam）",
       "url": "https://www.shazam.com/song/714387687/heres-to-you",
       "provider": "Shazam",
       "version": "Joan Baez 版（收录于 Rare, Live & Classic）",
@@ -30476,7 +30474,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "迪伦1962年写下这首歌时年仅二十一岁。它不给结论，只把问题一个个抛向听众：一个人要走多少路才算成人，炮弹要飞多少次才会被永远禁止，人们要装作看不见多久。所谓答案在风中，既可以理解为答案无处不在、显而易见，也可以理解为它飘忽难握、至今未被抓住。正是这种开放性，让它成为1960年代民权与反战运动的共同语言，也让每一代听众都觉得这些问题是在问自己。",
     "key_line_original": "The answer is blowin' in the wind",
     "key_line_zh": "答案就在风中飘荡。",
-    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。 本站复用此前版本的中文解读；这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
+    "listening_note_zh": "1967年米兰Teatro Lirico现场、独唱加一把吉他：贝兹不煽情、不喊口号，以平稳清澈的歌声逐句发问，意大利听众面前的这首美国抗议歌，因而更像一场跨越国界的良心诘问。这是1980年欧洲巡演现场版，编排与录音室版可能略有不同。",
     "sources": [
       "https://www.bobdylan.com/songs/blowin-wind/"
     ],
@@ -30520,7 +30518,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。",
     "key_line_original": "the sky is on fire and I must go",
     "key_line_zh": "天空燃着火，我必须走了。",
-    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
     "sources": [
       "https://www.bobdylan.com/songs/farewell-angelina/",
       "https://en.wikipedia.org/wiki/Farewell,_Angelina",
@@ -30559,7 +30557,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+      "notes": "琼版另有 Shazam 页，见 sources。"
     }
   },
   "live-europe-83::Warriors of the Sun": {
@@ -30572,10 +30570,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "非暴力行动者以太阳战士自况，在核威胁与生态危机中仍选择照护世界。",
-    "interpretation_zh": "此歌早先出现在现场专辑《Live Europe '83》，到本碟歌词有所改写，日后与该现场版重复时可复用本条但须注意版本差异。Baez 受马丁·路德·金演讲启发，把抗争写成喂饱饥者、照料病人、扶持疲弱者的日常行动；雷鬼节奏让沉重主题带上行进的暖意。歌中孟菲斯的黑天使指金，鲸与绿色和平一段则把和平扩展到生态。它与开场曲构成一对：一个哀悼死者，一个召唤生者继续行动。",
+    "interpretation_zh": "此歌早先出现在现场专辑《Live Europe '83》，到本碟歌词有所改写Baez 受马丁·路德·金演讲启发，把抗争写成喂饱饥者、照料病人、扶持疲弱者的日常行动；雷鬼节奏让沉重主题带上行进的暖意。歌中孟菲斯的黑天使指金，鲸与绿色和平一段则把和平扩展到生态。它与开场曲构成一对：一个哀悼死者，一个召唤生者继续行动。",
     "key_line_original": "We are the Warriors of the Sun",
     "key_line_zh": "我们是太阳的战士",
-    "listening_note_zh": "雷鬼律动与和声把宣言唱成集体合唱；与《China》连听，是从哀悼转向行动。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "listening_note_zh": "雷鬼律动与和声把宣言唱成集体合唱；与《China》连听，是从哀悼转向行动。这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
     "sources": [
       "https://en.wikipedia.org/wiki/Speaking_of_Dreams",
       "https://en.wikipedia.org/wiki/Live_Europe_'83",
@@ -30605,12 +30603,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Warriors of the Sun》（兜底链接）",
+      "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Warriors of the Sun》（链接）",
       "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
       "provider": "Apple Music",
       "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
       "language": "en",
-      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+      "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
     }
   },
   "live-europe-83::A Hard Rain's A-Gonna Fall": {
@@ -30626,7 +30624,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "迪伦1962年写下这首歌，常被与古巴导弹危机及核战阴影联系起来，但歌词的野心远不止于时事：它借用传统民谣《Lord Randall》的问答形式，把整个时代的苦难装进五轮追问。贝兹1965年的版本长达七分半钟，是全碟的压轴与高峰；电吉他与低音提琴衬托下，她以近乎圣歌的平稳唱出末日图景，不煽情、不退缩。最后一节从见证转为行动——回去、讲述、歌唱——也正是贝兹本人一生的写照。",
     "key_line_original": "it's a hard rain's a-gonna fall",
     "key_line_zh": "一场暴雨即将落下。",
-    "listening_note_zh": "听五轮问答的累积感：每轮副歌回来时，分量都比上一轮更重。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "listening_note_zh": "听五轮问答的累积感：每轮副歌回来时，分量都比上一轮更重。这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
     "sources": [
       "https://www.bobdylan.com/songs/hard-rains-gonna-fall",
       "https://en.wikipedia.org/wiki/Farewell,_Angelina",
@@ -30661,7 +30659,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 A Hard Rain's A-Gonna Fall，载完整英文歌词及版权行。"
+      "notes": ""
     }
   },
   "live-europe-83::Lady Di and I": {
@@ -30877,7 +30875,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "告别之际，仍要把内心的爱分给对方一点",
     "title": "The Love Inside",
-    "uncertainty_zh": "专辑曲目表与《Guilty》均只署 Barry Gibb；个别 demo 资料把 Gibb 兄弟一并列名，本批从专辑署名。",
+    "uncertainty_zh": "",
     "verse_sections": [
       {
         "label_zh": "第一段·说出再见",
@@ -30974,7 +30972,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "在贫民区的记忆里安慰哭泣的女人：一切都会好起来",
     "title": "No Woman, No Cry",
-    "uncertainty_zh": "本专辑曲目表只署 Bob Marley；正式署名含 Vincent Ford，实际创作归属长期有争议，本批并列两人并注明。",
+    "uncertainty_zh": "",
     "verse_sections": [
       {
         "label_zh": "副歌·别哭",
@@ -31005,10 +31003,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "想象没有天堂、没有国家、没有财产：列侬与小野洋子的和平宣言，成为专辑的收尾祈祷。",
-    "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，本站按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。",
+    "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，这里按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。",
     "key_line_original": "you may say I'm a dreamer",
     "key_line_zh": "你可以说我是个梦想家。",
-    "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
+    "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。",
     "sources": [
       "https://en.wikipedia.org/wiki/Imagine_(song)",
       "http://en.wikipedia.org/wiki/Come_from_the_Shadows"
@@ -31054,7 +31052,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是一首突尼斯歌曲，与突尼斯歌手兼作曲者艾哈迈德·哈姆扎的名字紧密相连，贝兹后来在现场也常唱它，并曾在阿拉伯之春期间把它献给突尼斯人。标题大意是“我的邻居啊，哈穆达”：歌者向母亲诉说，众人都已睡去，自己却因哈穆达点燃的心火而被剥夺睡眠；她第一次见到他，心便藏进了他的名字里。贝兹用阿拉伯语（突尼斯方言）演唱，咬字带着外来者的认真，旋律的回环与呼唤感比字面意思更先抵达听者。把它放在欧洲巡演的现场里，本身就是一种跨越地中海的致意。",
     "key_line_original": "jari ya hamouda",
     "key_line_zh": "我的邻居啊，哈穆达。",
-    "listening_note_zh": "不必先懂阿拉伯语：先听呼唤式的重复与尾音的拖长，那是整首歌的情感骨架。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。 本曲与上一张专辑中的同名歌曲为同一作品，拼写略有差异。",
+    "listening_note_zh": "不必先懂阿拉伯语：先听呼唤式的重复与尾音的拖长，那是整首歌的情感骨架。这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。本曲与上一张专辑中的同名歌曲为同一作品，拼写略有差异。",
     "sources": [
       "https://www.thenationalnews.com/arts-culture/music/joan-baez-is-still-passionate-about-causes-close-to-her-heart-1.570881",
       "https://www.livinginrome.net/2012/07/an-intimate-evening-with-joan-baez-at.html",
@@ -31077,7 +31075,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": null,
-    "uncertainty_zh": "作者与年代未能确证：多处资料将此歌归于突尼斯歌手艾哈迈德·哈姆扎（其专辑亦以此歌为名），也有“突尼斯流行/民间歌曲”的说法；词曲的原始作者与创作年份缺乏可靠来源，故按不确定（D）保守处理，不提供全文翻译。未找到可信的阿拉伯语原文歌词页（Shazam 等页面无歌词文本，用户转写拼写不一），故歌词外链留空；上列分段为依据转写文本的大意概括，方言细节可能有出入。"
+    "uncertainty_zh": "作者与年代未能确证：多处资料将此歌归于突尼斯歌手艾哈迈德·哈姆扎（其专辑亦以此歌为名），也有“突尼斯流行/民间歌曲”的说法；词曲的原始作者与创作年份缺乏可靠来源，故按不确定（D）保守处理，不提供全文翻译。未找到可信的阿拉伯语原文歌词页（Shazam 等页面无歌词文本，用户转写拼写不一），故歌词链接留空；上列分段为依据转写文本的大意概括，方言细节可能有出入。"
   },
   "live-europe-83::Here's to You": {
     "album": "Live Europe '83",
@@ -31093,7 +31091,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "1971年意大利电影《萨科与万泽蒂》的主题歌，恩尼奥·莫里康内作曲、贝兹作词并演唱。尼古拉·萨科与巴托洛梅奥·万泽蒂是意大利移民、无政府主义者，1927年在美国被判死刑，普遍被认为死于偏见与不公。整首歌只有四行英文歌词，反复吟唱：向你们致敬，尼古拉与巴特；愿你们永远安息在我们心中；最后的时刻属于你们；那痛苦是你们的胜利。最后一句源自万泽蒂临刑前的话。注意：歌词是英文的，意大利的是电影与两位主人公的来历。它后来成为世界各地抗议现场的自由颂歌。",
     "key_line_original": "that agony is your triumph",
     "key_line_zh": "那痛苦，就是你们的胜利。",
-    "listening_note_zh": "听重复如何把四行字唱成仪式：每重复一遍，悼念就更像宣誓。 本站复用此前版本的中文解读；这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。 本曲与上一张专辑中的同名歌曲为同一作品，拼写略有差异。",
+    "listening_note_zh": "听重复如何把四行字唱成仪式：每重复一遍，悼念就更像宣誓。这是1983年欧洲巡演现场版，选节与编排可能与录音室版略有不同。本曲与上一张专辑中的同名歌曲为同一作品，拼写略有差异。",
     "sources": [
       "https://en.wikipedia.org/wiki/Here%27s_to_You_(song)",
       "https://www.shazam.com/song/714387687/heres-to-you"
@@ -31106,7 +31104,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Shazam）",
+      "label": "完整歌词（Shazam）",
       "url": "https://www.shazam.com/song/714387687/heres-to-you",
       "provider": "Shazam",
       "version": "Joan Baez 版（收录于 Rare, Live & Classic）",
@@ -31143,7 +31141,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "一首点名六十年代舞步的狂欢清单歌",
     "title": "Land of a Thousand Dances",
-    "uncertainty_zh": "部分版本只署 Chris Kenner 一人；本专辑署 Kenner 与 Antoine Domino 两人，本批从专辑署名。",
+    "uncertainty_zh": "",
     "verse_sections": [
       {
         "label_zh": "引子·去往千舞之地",
@@ -31169,7 +31167,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
-    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这首歌本站已在《钻石与铁锈》专辑页完整解读，这里复用同一份中文内容，并补上1975年现场版的听法。",
+    "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。这首歌这里已在《钻石与铁锈》专辑页完整解读",
     "key_line_original": "we both know what memories can bring",
     "key_line_zh": "我们都知道，回忆会带来什么",
     "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版以这首自创名曲开场，乐队与大提琴的伴奏比1975年录音室版更开阔；十多年后再唱旧情，语气少了当众坦白的紧张，多了回望的从容。",
@@ -31208,7 +31206,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
-      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+      "notes": ""
     }
   },
   "diamonds-rust-in-the-bullring::Ain't Gonna Let Nobody Turn Me Around": {
@@ -31252,9 +31250,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "SonicHits",
       "version": "Joan Baez 版（含1975年时事段落）",
       "language": "en",
-      "notes": "已打开验证，歌词由 LyricFind 授权提供；该页为贝兹1975年现场版的段落（政府、先发制人政策、英迪拉·甘地、基辛格），1988年毕尔巴鄂版时长仅约1分22秒，具体段落与此不同。未找到可信的 Shazam/Apple 贝兹版歌词页（Freedom Singers 的 Shazam 页无歌词正文）。"
+      "notes": "未找到可信的 Shazam/Apple 贝兹版歌词页（Freedom Singers 的 Shazam 页无歌词正文）。"
     },
-    "uncertainty_zh": "D类：底层灵歌为传统作品，但1962年民权运动改编层（人称转换与“自由之地”副歌）的权利归属不确定，故按待核实处理，只给大意与外链。毕尔巴鄂版具体唱了哪几节阻碍者段落未逐字核实。"
+    "uncertainty_zh": "D类：底层灵歌为传统作品，但1962年民权运动改编层（人称转换与“自由之地”副歌）的权利归属不确定，故按还不明确处理，只给大意与原文链接。毕尔巴鄂版具体唱了哪几节阻碍者段落未逐字核实。"
   },
   "diamonds-rust-in-the-bullring::No Woman, No Cry": {
     "album": "Diamonds & Rust in the Bullring",
@@ -31286,7 +31284,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "theme_zh": "在贫民区的记忆里安慰哭泣的女人：一切都会好起来",
     "title": "No Woman, No Cry",
-    "uncertainty_zh": "本专辑曲目表只署 Bob Marley；正式署名含 Vincent Ford，实际创作归属长期有争议，本批并列两人并注明。",
+    "uncertainty_zh": "",
     "verse_sections": [
       {
         "label_zh": "副歌·别哭",
@@ -31354,7 +31352,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Leonard Cohen 原版",
       "language": "en",
-      "notes": "已打开验证，含完整英文歌词与段落标记；未找到可信的 Shazam 贝兹版歌词页，贝兹现场版个别词句（如结尾落款的唱法）与原版或有出入。"
+      "notes": ""
     }
   },
   "diamonds-rust-in-the-bullring::Swing Low, Sweet Chariot": {
@@ -31538,7 +31536,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "已打开验证，含完整歌词与作者署名。"
+      "notes": ""
     },
     "performer_zh": "琼·贝兹与洛杉矶大众合唱团（L. A. Mass Choir）"
   },
@@ -31590,9 +31588,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez",
       "language": "es",
-      "notes": "已打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词。未找到可信的Shazam/Apple琼版歌词页，故采用Letras琼版页。"
+      "notes": "链接为 Letras 的琼·贝兹版歌词页。"
     },
-    "uncertainty_zh": "本专辑曲目表署 Hermanos Cantoral（坎托拉尔兄弟），复用内容署 Roberto Cantoral 一人；曲名在本专辑未标重音（Numero），正名作 Número。"
+    "uncertainty_zh": "本专辑曲目表署 Hermanos Cantoral（坎托拉尔兄弟）曲名在本专辑未标重音（Numero），正名作 Número。"
   },
   "diamonds-rust-in-the-bullring::Llegó Con Tres Heridas": {
     "album": "Diamonds & Rust in the Bullring",
@@ -31636,9 +31634,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "LaCuerda",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。Letras贝兹页抓取时正文为空，故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
+      "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
     },
-    "uncertainty_zh": "本专辑曲目表只署诗作者 Miguel Hernández；谱曲者 Joan Manuel Serrat 未列入曲目表署名，本批并列两人。"
+    "uncertainty_zh": ""
   },
   "diamonds-rust-in-the-bullring::Txoria Txori": {
     "album": "Diamonds & Rust in the Bullring",
@@ -31681,7 +31679,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Joan Baez 现场版（本专辑录音）",
       "language": "eu",
-      "notes": "已打开验证：页面含巴斯克语歌词及英译对照，署名 J. Artze 与 Mikel Laboa；页面语言标注误作 Spanish，实为巴斯克语，个别拼写（如 neria/nerea）与通行文本略有出入。"
+      "notes": ""
     },
     "uncertainty_zh": "本专辑曲目表将诗作者拼作 J. A. Arze，通行拼写为 Joxean Artze；贝兹在唱片内页误称此歌为加泰罗尼亚语，实为巴斯克语。诗作年份有1957年与1960年代两种说法，未定论。"
   },
@@ -31735,9 +31733,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam",
       "version": "Sting 西班牙语版（Ellas Danzan Solas）",
       "language": "es",
-      "notes": "已打开验证，含完整西班牙语歌词；贝兹唱的即此西语版，个别词句与斯汀版或有出入。"
+      "notes": ""
     },
-    "uncertainty_zh": "西语改编者本专辑只署 R. Livi，一般作 Roberto Livi（本站版权普查曾误记为 Rubén Livi）；英文原版另有 Rubén Blades 的西语念白段，贝兹版为全西语演唱。"
+    "uncertainty_zh": "西语改编者本专辑只署 R. Livi，一般作 Roberto Livi（这里版权普查曾误记为 Rubén Livi）；英文原版另有 Rubén Blades 的西语念白段，贝兹版为全西语演唱。"
   },
   "diamonds-rust-in-the-bullring::Gracias a la Vida": {
     "album": "Diamonds & Rust in the Bullring",
@@ -31792,10 +31790,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+      "notes": "搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
     },
     "performer_zh": "琼·贝兹与梅赛德斯·索萨二重唱",
-    "uncertainty_zh": "B类：帕拉1967年去世，中国法下保护期已届满，美国法下（以1966年发表计）仍在保护期内，故本站仍只给逐段大意与外链，不刊完整原文。"
+    "uncertainty_zh": "B类：帕拉1967年去世，中国法下保护期已届满，美国法下（以1966年发表计）仍在保护期内，故这里仍只给逐段大意与原文链接，不刊完整原文。"
   },
   "diamonds-rust-in-the-bullring::No Nos Moverán": {
     "album": "Diamonds & Rust in the Bullring",
@@ -31834,7 +31832,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Letras.com",
       "version": "Joan Baez 版（含1974年版聂鲁达朗诵段）",
       "language": "es",
-      "notes": "已打开验证为贝兹版完整西班牙语文本；该页含1974年录音室版的聂鲁达朗诵段，1988年毕尔巴鄂现场版时长仅约1分22秒，未唱朗诵段，请对照时注意。"
+      "notes": ""
     },
     "uncertainty_zh": "D类：底层灵歌为传统作品，但通行西语歌词出自1938/1966年前后的运动版本，译配层权利不确定。毕尔巴鄂版具体唱了哪几节未逐字核实；由时长推断无聂鲁达朗诵段。"
   },
@@ -31851,7 +31849,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "叙述者在路易斯维尔爱上来自列克星敦的弗洛拉，称她为“西部的百合”；她却转向地位更高的男子。他在树林里撞见两人，嫉妒之下拔刀刺死情敌，受审后等待绞刑。最刺人的是结尾：明知她背叛、自己将死，他仍说爱她。贝兹以女性声音唱男性叙述者的自白，不改性别，反而让占有欲与痴情的纠缠更显赤裸；这也是传统谋杀叙事歌常见的道德暧昧——忏悔与执迷同时存在。",
     "key_line_original": "I love my faithless Flora",
     "key_line_zh": "我爱我那不忠的弗洛拉",
-    "listening_note_zh": "听每节末尾“西部的百合”如何从赞美逐渐变成控诉与挽歌；旋律与《Lakes of Pontchartrain》同属一族。1995年纽约The Bottom Line现场版：她以五十四岁的嗓音重唱1961年《Joan Baez, Vol. 2》里的谋杀叙事歌开场，传统歌的冷静与现场乐队的托举形成对照；本站全译沿用传统文本，节次可能与现场演唱略有出入。",
+    "listening_note_zh": "听每节末尾“西部的百合”如何从赞美逐渐变成控诉与挽歌；旋律与《Lakes of Pontchartrain》同属一族。1995年纽约The Bottom Line现场版：她以五十四岁的嗓音重唱1961年《Joan Baez, Vol. 2》里的谋杀叙事歌开场，传统歌的冷静与现场乐队的托举形成对照；这里全译沿用传统文本，节次可能与现场演唱略有出入。",
     "sources": [
       "https://en.wikipedia.org/wiki/Lily_of_the_West",
       "https://www.contemplator.com/america/lilywest.html",
@@ -32093,12 +32091,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+      "label": "在 Apple Music 查看整张专辑",
       "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
       "provider": "Apple Music",
       "version": "Joan Baez 专辑版",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
     },
     "performer_zh": "琼·贝兹独唱（曲目表未标注嘉宾）"
   },
@@ -32182,7 +32180,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "美国传统叙事歌，最早已知录音为1927年Burnett & Rutherford版；本站按与贝兹演唱对应的传统文本翻译（含安妮回应父母的一节），不同版本节次与措辞略有出入。",
+      "background_zh": "美国传统叙事歌，最早已知录音为1927年Burnett & Rutherford版；这里按与贝兹演唱对应的传统文本翻译（含安妮回应父母的一节），不同版本节次与措辞略有出入。",
       "verse_selection_note_zh": "以下六节为贝兹/麦加里格尔姐妹演唱的通行文本；早期版本另有“五月十日”“作者J.R.D.”等节，此处不收。",
       "source_url": "https://www.ibiblio.org/jimmy/folkden-wp/?p=6924",
       "sections": [
@@ -32316,7 +32314,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     },
     "lyrics_link": null,
     "performer_zh": "琼·贝兹与Kate & Anna McGarrigle三重唱",
-    "uncertainty_zh": "专辑曲目表署名Joan Baez（编曲），Discogs等署Traditional；本站按传统歌谣A类处理，现代编曲权利另计。"
+    "uncertainty_zh": "专辑曲目表署名Joan Baez（编曲），Discogs等署Traditional；这里按传统歌谣A类处理，现代编曲权利另计。"
   },
   "ring-them-bells::The Swallow Song": {
     "album": "Ring Them Bells",
@@ -32328,7 +32326,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "邀人静听风与海，看燕子飞翔；一连串无答的问题收尾——燕子还会回来吗？",
-    "interpretation_zh": "理查德·法里尼亚的歌，收在1965年他与妻子米米的《Reflections in a Crystal Wind》中；旋律源头与塞法迪犹太古歌《La Rosa Enflorese》的曲调家族有关。理查德1966年死于摩托车事故，年仅29岁。歌词只有四节，全是邀请与疑问：来听风、听天空、看燕子；燕翅的低语是无可比拟的哀伤，它们的歌是无可比拟的合唱；你可听见十万个声音的呼唤、石头的颤抖、夜里愤怒的钟声？最后四问无人回答：微风会吹走你手中的花瓣吗？爱能抚平你的痛吗？沉默能驱散灵魂的迷乱吗？燕子还会回来吗？1995年姐妹俩合唱此曲，是米米最后一次已知的录音——她2001年去世。唱亡夫的歌、由姐姐陪着，歌里的“还会回来吗”因此有了双重回声。版权上理查德逝于1966年，中国著作权期限（逝后五十年）已过，美国发表期限仍在，故列B类，本站只给大意与外链。",
+    "interpretation_zh": "理查德·法里尼亚的歌，收在1965年他与妻子米米的《Reflections in a Crystal Wind》中；旋律源头与塞法迪犹太古歌《La Rosa Enflorese》的曲调家族有关。理查德1966年死于摩托车事故，年仅29岁。歌词只有四节，全是邀请与疑问：来听风、听天空、看燕子；燕翅的低语是无可比拟的哀伤，它们的歌是无可比拟的合唱；你可听见十万个声音的呼唤、石头的颤抖、夜里愤怒的钟声？最后四问无人回答：微风会吹走你手中的花瓣吗？爱能抚平你的痛吗？沉默能驱散灵魂的迷乱吗？燕子还会回来吗？1995年姐妹俩合唱此曲，是米米最后一次已知的录音——她2001年去世。唱亡夫的歌、由姐姐陪着，歌里的“还会回来吗”因此有了双重回声。版权上理查德逝于1966年，中国著作权期限（逝后五十年）已过，美国发表期限仍在，故列B类，这里只给大意与原文链接。",
     "key_line_original": "And will the swallows come again?",
     "key_line_zh": "燕子还会再回来吗？",
     "listening_note_zh": "1995年The Bottom Line现场版为贝兹与妹妹米米·法里尼亚二重唱，这是米米最后一次已知的录音。听两姐妹声线如何像燕翅一样交叠，尤其末节四问逐句升起又落空。",
@@ -32362,7 +32360,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "DamnLyrics",
       "version": "Joan Baez版",
       "language": "en",
-      "notes": "未找到Shazam/Apple/Musixmatch/Genius上的可信单曲页，此链经检索核实为贝兹版歌词页（PDF式页面）；上站前建议再核。"
+      "notes": "未找到Shazam/Apple/Musixmatch/Genius上的可信单曲页，此链经检索核实为贝兹版歌词页（PDF式页面）"
     },
     "performer_zh": "琼·贝兹与Mimi Fariña二重唱"
   },
@@ -32400,12 +32398,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music专辑页，兜底）",
+      "label": "完整歌词（Apple Music专辑页）",
       "url": "https://music.apple.com/ng/album/reason-to-believe-the-best-of/1444107222",
       "provider": "Apple Music",
       "version": "Tim Hardin精选集（含本曲）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页，链Apple Music哈丁精选集专辑页兜底（曲目表含Don't Make Promises），请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页，链Apple Music哈丁精选集专辑页（曲目表含Don't Make Promises），请在专辑内点开本曲查看歌词。"
     },
     "performer_zh": "琼·贝兹独唱（曲目表未标注嘉宾）"
   },
@@ -32555,7 +32553,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "notes": "未找到Shazam/Apple/Musixmatch/Genius可信单曲页，此链经检索核实含完整歌词与和弦；个别词句与贝兹演唱可能略异。"
     },
     "performer_zh": "琼·贝兹独唱（曲目表未标注嘉宾）",
-    "uncertainty_zh": "个别再版曲目表把作者署为Amy Ray/Emily Saliers，本站按原版与多数来源署Amy Ray一人；原收录专辑为1990年《Nomads Indians Saints》，版权普查所记1992年应为误记。"
+    "uncertainty_zh": "个别再版曲目表把作者署为Amy Ray/Emily Saliers，这里按原版与多数来源署Amy Ray一人；原收录专辑为1990年《Nomads Indians Saints》，版权普查所记1992年应为误记。"
   },
   "ring-them-bells::Suzanne": {
     "album": "Ring Them Bells",
@@ -32660,12 +32658,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "完整歌词外链（Apple Music专辑页，兜底）",
+      "label": "完整歌词（Apple Music专辑页）",
       "url": "https://music.apple.com/cv/album/the-honesty-room/1158459401",
       "provider": "Apple Music",
       "version": "Dar Williams《The Honesty Room》（含本曲）",
       "language": "en",
-      "notes": "未找到可信的单曲歌词页，链Apple Music威廉姆斯专辑页兜底（曲目表含You're Aging Well），请在专辑内点开本曲查看歌词。"
+      "notes": "未找到可信的单曲歌词页，链Apple Music威廉姆斯专辑页（曲目表含You're Aging Well），请在专辑内点开本曲查看歌词。"
     },
     "performer_zh": "琼·贝兹与Dar Williams二重唱"
   },
@@ -32679,7 +32677,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "es",
     "theme_zh": "墨西哥兰切拉小曲：对“峡谷边的小鸟”说，你的眼睛多美，可惜已经有主——爱、嫉妒与一点情意都装在金盒子里。",
-    "interpretation_zh": "阿方索·埃斯帕萨·奥特奥（1894–1950）署名的墨西哥歌曲，1927年已有录音，墨西哥小学课本把它标作“民间歌曲”，部分早期唱片把埃斯帕萨·奥特奥署为编曲者，故词作者身份留有不确定性；本站按版权普查列A类（作者逝于1950年、发表于1930年前），并注明此疑。歌词是典型的兰切拉情话：小鸟既是爱人的昵称，也是真鸟——它在柠檬树、无花果树上唱，唱得人心疼，请它别唱，等我死了再唱。歌者递上金钥匙：打开我的胸膛，看我多爱你、你却如何薄待我；递上金盒子：里面装着爱、嫉妒和一点情意。贝兹与墨西哥裔歌手蒂什·伊诺霍萨二重唱，短短两分多钟，是全碟最轻快的一首，也呼应贝兹的墨西哥血脉。",
+    "interpretation_zh": "阿方索·埃斯帕萨·奥特奥（1894–1950）署名的墨西哥歌曲，1927年已有录音，墨西哥小学课本把它标作“民间歌曲”，部分早期唱片把埃斯帕萨·奥特奥署为编曲者，故词作者身份留有不确定性；这里按版权普查列A类（作者逝于1950年、发表于1930年前），并注明此疑。歌词是典型的兰切拉情话：小鸟既是爱人的昵称，也是真鸟——它在柠檬树、无花果树上唱，唱得人心疼，请它别唱，等我死了再唱。歌者递上金钥匙：打开我的胸膛，看我多爱你、你却如何薄待我；递上金盒子：里面装着爱、嫉妒和一点情意。贝兹与墨西哥裔歌手蒂什·伊诺霍萨二重唱，短短两分多钟，是全碟最轻快的一首，也呼应贝兹的墨西哥血脉。",
     "key_line_original": "qué bonitos ojos tienes, lástima que tengan dueño",
     "key_line_zh": "你的眼睛多么美丽，可惜已经有了主人",
     "listening_note_zh": "1995年The Bottom Line现场版为贝兹与Tish Hinojosa二重唱。听两把女声如何像姐妹对唱兰切拉，重复的“小鸟啊小鸟”既是调情也是叹息；这是全碟唯一的西班牙语歌。",
@@ -32690,7 +32688,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "墨西哥歌曲，署名Alfonso Esparza Oteo（1894–1950），1927年已有录音；部分来源署其为编曲、或标作民间歌曲，词作者不确定。本站按通行文本全译，贝兹现场演唱的节次与重复可能略异。",
+      "background_zh": "墨西哥歌曲，署名Alfonso Esparza Oteo（1894–1950），1927年已有录音；部分来源署其为编曲、或标作民间歌曲，词作者不确定。这里按通行文本全译，贝兹现场演唱的节次与重复可能略异。",
       "verse_selection_note_zh": "以下六节为通行文本（见《Cantares Mexicanos》所收版本）；不同录音节次顺序不一。",
       "source_url": "https://chords.lacuerda.net/hermanas_huerta/pajarillo_barranquenio",
       "sections": [
@@ -32828,10 +32826,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "LaCuerda",
       "version": "Hermanas Huerta版（含和弦）",
       "language": "es",
-      "notes": "西班牙语完整歌词页已核；与本站全译所据通行文本一致。"
+      "notes": "西班牙语完整歌词页已核；与这里全译所据通行文本一致。"
     },
     "performer_zh": "琼·贝兹与Tish Hinojosa二重唱",
-    "uncertainty_zh": "埃斯帕萨·奥特奥在部分早期唱片上署为编曲者，墨西哥课本标作民间歌曲，词作者身份不确定；按普查A类处理并保留此注，上站前可再核权利。"
+    "uncertainty_zh": "埃斯帕萨·奥特奥在部分早期唱片上署为编曲者，墨西哥课本标作民间歌曲，词作者身份不确定；按普查A类处理并保留此注"
   },
   "ring-them-bells::Don't Think Twice, It's Alright": {
     "album": "Ring Them Bells",
@@ -32930,7 +32928,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
       "provider": "Shazam (Apple)",
       "version": "Joan Baez",
-      "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+      "notes": ""
     },
     "performer_zh": "琼·贝兹与Mary Chapin Carpenter二重唱"
   },
@@ -32979,7 +32977,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez 版",
       "language": "en",
-      "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+      "notes": "此为贝兹版单曲页（出自精选集页面）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
     },
     "performer_zh": "琼·贝兹清唱（a cappella，曲目表未标注嘉宾）"
   },
@@ -32996,7 +32994,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。",
     "key_line_original": "the sky is on fire and I must go",
     "key_line_zh": "天空燃着火，我必须走了。",
-    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。 这是1965年纽波特民谣节的存档现场版，1996年才随本专辑发行；没有录音室版的低音提琴，只有一人一琴，告别更显孤绝。",
+    "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。这是1965年纽波特民谣节的存档现场版，1996年才随本专辑发行；没有录音室版的低音提琴，只有一人一琴，告别更显孤绝。",
     "sources": [
       "https://www.bobdylan.com/songs/farewell-angelina/",
       "https://en.wikipedia.org/wiki/Farewell,_Angelina",
@@ -33037,7 +33035,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+      "notes": "琼版另有 Shazam 页，见 sources。"
     }
   },
   "live-at-newport::Long Black Veil": {
@@ -33101,10 +33099,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "夏日里邀请姑娘同去采野山百里香，在石楠花丛中许下朴素而长久的相伴。",
-    "interpretation_zh": "这首歌的源头是苏格兰诗人坦纳希尔19世纪初的《The Braes of Balquhither》，贝尔法斯特音乐家弗朗西斯·麦克皮克在20世纪50年代将其改编成如今广为流传的版本，并主张过版权；因此本站按受保护作品处理，只给大意与外链。歌里没有城堡与财富，只有夏日、清泉、花与反复的邀请。贝兹唱得轻盈舒展，副歌像一群人边走边唱。最后一节谈到真爱离去便再寻他人，听来洒脱，细想却藏着民歌特有的生命韧性。",
+    "interpretation_zh": "这首歌的源头是苏格兰诗人坦纳希尔19世纪初的《The Braes of Balquhither》，贝尔法斯特音乐家弗朗西斯·麦克皮克在20世纪50年代将其改编成如今广为流传的版本，并主张过版权；因此这里不在这里刊载完整歌词，只给大意与原文链接。歌里没有城堡与财富，只有夏日、清泉、花与反复的邀请。贝兹唱得轻盈舒展，副歌像一群人边走边唱。最后一节谈到真爱离去便再寻他人，听来洒脱，细想却藏着民歌特有的生命韧性。",
     "key_line_original": "Will ye go, lassie, go?",
     "key_line_zh": "姑娘，你愿意跟我去吗？",
-    "listening_note_zh": "听副歌的集体感：它不像独唱情歌，更像邀人一起走进山野。 这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；现场没有录音室版的低音提琴衬托，邀请更像对台下人群当面发出。",
+    "listening_note_zh": "听副歌的集体感：它不像独唱情歌，更像邀人一起走进山野。这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；现场没有录音室版的低音提琴衬托，邀请更像对台下人群当面发出。",
     "sources": [
       "https://music.apple.com/ca/song/the-wild-mountain-thyme/712077372",
       "https://en.wikipedia.org/wiki/Wild_Mountain_Thyme",
@@ -33136,7 +33134,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Apple Music",
       "version": "Joan Baez",
       "language": "en",
-      "notes": "已打开验证：页面为 The Wild Mountain Thyme by Joan Baez（1965年录音室版）；纽波特现场版歌词与之基本一致。D类按受保护处理。"
+      "notes": "纽波特现场版歌词与之基本一致。D类不在这里刊载完整歌词。"
     }
   },
   "live-at-newport::Come All Ye Fair and Tender Maidens": {
@@ -33284,7 +33282,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "每个人都必须独自走过那条寂寞的山谷——父母、牧师都不能代行，这是面对死亡与审判时无可替代的个人责任。",
-    "interpretation_zh": "这是源于19世纪黑人灵歌、也在白人山区流传的传统福音歌，1925年詹金斯家族已有录音，1929年佐治亚的《Old Songs Hymnal》刊载过；卡特家族1930年录制（据研究可能经非裔吉他手莱斯利·里德尔传来），A.P.卡特虽以把传统歌登记版权著称，本专辑仍标注Traditional，本站按公有领域处理，现代编曲层另有权利。纽波特现场版由贝兹与彼得、保罗与玛丽的玛丽·特拉弗斯合唱（1963至1965年间，具体年份未核实）：两个女声唱“你必须独自走”，孤独的主题反而被和声托住，正是民谣节现场的魅力。",
+    "interpretation_zh": "这是源于19世纪黑人灵歌、也在白人山区流传的传统福音歌，1925年詹金斯家族已有录音，1929年佐治亚的《Old Songs Hymnal》刊载过；卡特家族1930年录制（据研究可能经非裔吉他手莱斯利·里德尔传来），A.P.卡特虽以把传统歌登记版权著称，本专辑仍标注Traditional，这里按公有领域处理，现代编曲层另有权利。纽波特现场版由贝兹与彼得、保罗与玛丽的玛丽·特拉弗斯合唱（1963至1965年间，具体年份未核实）：两个女声唱“你必须独自走”，孤独的主题反而被和声托住，正是民谣节现场的魅力。",
     "key_line_original": "You gotta walk that lonesome valley by yourself",
     "key_line_zh": "你必须独自走过那条寂寞的山谷。",
     "listening_note_zh": "这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行，与玛丽·特拉弗斯合唱；听两人的和声如何把“独自”唱成彼此陪伴。",
@@ -33295,7 +33293,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "https://mudcat.org/thread.cfm?threadid=117018,117018"
     ],
     "performer_zh": "琼·贝兹与玛丽·特拉弗斯（Mary Travers）合唱",
-    "uncertainty_zh": "底层传统灵歌为公有领域；卡特家族等现代版本的编曲/登记层权利未单独核实，本站只译传统文本。",
+    "uncertainty_zh": "底层传统灵歌为公有领域；卡特家族等现代版本的编曲/登记层权利未单独核实，这里只译传统文本。",
     "verse_sections": null,
     "full_translation": {
       "background_zh": "传统福音/灵歌，源于19世纪，黑人与白人传统中都有流传；1929年圣歌集已刊载，卡特家族1930年录制。现代编曲另有权利，此处只译传统文本。",
@@ -33403,7 +33401,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这首美国南方传统摇篮曲作者与年代不详，Roud编号470；塞西尔·夏普1918年在阿巴拉契亚采集到早期版本，后来流行的文本与肯塔基的里奇家族版本关系密切，贝兹的唱法也受这一脉影响。结构是连环押韵的“备用计划”：每件礼物都会出毛病，于是再许诺下一件，直到马车也翻了，只剩无条件的爱。纽波特现场版只有一分多钟，与彼得·亚罗合唱，像在宏大叙事之间喘一口气，也像对整个世界的安抚。",
     "key_line_original": "You'll still be the sweetest baby in town",
     "key_line_zh": "你仍将是镇上最可爱的宝宝。",
-    "listening_note_zh": "听她唱得有多轻：这首歌在专辑里是暴风雨之间的摇篮，不要跳过。 纽波特版只有一分多钟，由贝兹与彼得·亚罗合唱（1963至1965年间，具体年份未核实），1996年才发行；两个声音把摇篮曲唱得像朋友间的低语。",
+    "listening_note_zh": "听她唱得有多轻：这首歌在专辑里是暴风雨之间的摇篮，不要跳过。纽波特版只有一分多钟，由贝兹与彼得·亚罗合唱（1963至1965年间，具体年份未核实），1996年才发行；两个声音把摇篮曲唱得像朋友间的低语。",
     "sources": [
       "https://en.wikipedia.org/wiki/Hush_Little_Baby",
       "https://serinette.app/lullabies/hush-little-baby/",
@@ -33413,7 +33411,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统摇篮曲，源于美国南方，Roud 470。1918年夏普在弗吉尼亚与北卡罗来纳采集到早期版本，礼物清单与称呼（Mama/Papa/Daddy）各本不一，结构允许即兴续编。本站按贝兹所唱的通行文本翻译。",
+      "background_zh": "传统摇篮曲，源于美国南方，Roud 470。1918年夏普在弗吉尼亚与北卡罗来纳采集到早期版本，礼物清单与称呼（Mama/Papa/Daddy）各本不一，结构允许即兴续编。这里按贝兹所唱的通行文本翻译。",
       "verse_selection_note_zh": "通行文本八组对句合并为四节排版；不同版本礼物顺序与个别词句有异文。",
       "source_url": "https://en.wikipedia.org/wiki/Hush_Little_Baby",
       "sections": [
@@ -33517,7 +33515,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "pt",
     "theme_zh": "两首葡萄牙语小曲串烧：《我崇拜你》反复咏叹爱在身上留下印记，《直到明天》把告别说成重逢的盼望。",
-    "interpretation_zh": "注意：这不是1963年现场专辑里的《Manhã de Carnaval / Te Ador》（狂欢节清晨）。1963年纽波特晚间音乐会的曲目表把这首记作《Te Ador Até Amanha》，即传统小曲《Te Ador》（我崇拜你）接巴西情歌《Até Amanhã》（直到明天）——后者贝兹1962年已在现场专辑中单独唱过。本专辑标注Jungnickle与Traditional，署名来源未核实，故按D类处理，只给大意与外链。一把吉他、一副嗓子用葡萄牙语唱爱与告别，显示年轻贝兹的曲目早已不止英美民谣；1963年纽波特的录音曾收入当年的纽波特合辑，1996年在此重现。",
+    "interpretation_zh": "注意：这不是1963年现场专辑里的《Manhã de Carnaval / Te Ador》（狂欢节清晨）。1963年纽波特晚间音乐会的曲目表把这首记作《Te Ador Até Amanha》，即传统小曲《Te Ador》（我崇拜你）接巴西情歌《Até Amanhã》（直到明天）——后者贝兹1962年已在现场专辑中单独唱过。本专辑标注Jungnickle与Traditional，署名来源未核实，故按D类处理，只给大意与原文链接。一把吉他、一副嗓子用葡萄牙语唱爱与告别，显示年轻贝兹的曲目早已不止英美民谣；1963年纽波特的录音曾收入当年的纽波特合辑，1996年在此重现。",
     "key_line_original": "Te ador",
     "key_line_zh": "我崇拜你。",
     "listening_note_zh": "这是1963年纽波特民谣节的存档录音，曾收入当年的纽波特晚间音乐会合辑。听《Te Ador》重复句的催眠感，再听《Até Amanhã》告别里的轻盈盼望；留意她的葡萄牙语咬字。",
@@ -33544,7 +33542,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "full_translation": null,
     "lyrics_link": {
-      "label": "葡语歌词外链（muzikum，仅《Te Ador》部分）",
+      "label": "葡语歌词链接（muzikum，仅《Te Ador》部分）",
       "url": "https://muzikum.eu/en/joan-baez/manha-de-carnavalte-ador-lyrics",
       "provider": "muzikum.eu",
       "version": "Joan Baez",
@@ -33565,7 +33563,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这首歌常被归为灵歌，别名《Bahamian Lullaby》；其起源并不清楚，1956年Bob Gibson的商业录音之前，民间歌谣索引中少有记载。《Joan Baez Songbook》称它源于美国南方福音歌、流传到巴哈马成了摇篮曲又传回美国，但这一说法缺乏确证，只能作为一种流传说法。歌词把死亡写得异常平静：宗教若能用钱买，富人长生、穷人早死；乐园里有生命之树；约旦河水寒冷刺骨却温暖灵魂。贝兹唱得像摇篮曲而非哀歌，正因如此，抗议年代的听众从中听见了“苦难终将结束”的许诺。",
     "key_line_original": "All my trials, Lord, soon be over",
     "key_line_zh": "主啊，我的磨难很快就会结束。",
-    "listening_note_zh": "听副歌每次回来时力量的变化，像安慰孩子也安慰自己。 这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；与1960年首专版对照，可听她如何把同一首歌唱得更沉稳。",
+    "listening_note_zh": "听副歌每次回来时力量的变化，像安慰孩子也安慰自己。这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；与1960年首专版对照，可听她如何把同一首歌唱得更沉稳。",
     "sources": [
       "https://www.ibiblio.org/jimmy/folkden-wp/?p=6997",
       "https://en.wikipedia.org/wiki/All_My_Trials",
@@ -33711,7 +33709,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Bob Dylan official site",
       "version": "Bob Dylan (songwriter)",
       "language": "en",
-      "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+      "notes": "琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
     }
   },
   "live-at-newport::The Unquiet Grave": {
@@ -33727,7 +33725,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "Child叙事歌第78号，又名《Cold Blows the Wind》，是英美传统中最动人的哀歌之一：恋人在墓前守候一年零一天，亡者终于开口，请生者不要再哭泣、让自己安睡；生者只求一吻，亡者警告说自己的嘴唇冰冷如泥土，吻了便命不久长。不同版本中逝者性别互换，结尾也有花朵凋零、等待春回等变体。贝兹唱得哀伤而宁静。",
     "key_line_original": "One only kiss from your lily-white lips",
     "key_line_zh": "只要你百合般洁白嘴唇的一个吻",
-    "listening_note_zh": "听对话的推进：守候、亡者开口、求吻、警告——每一节都把生死之隔写得更清楚。 这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；露天舞台上的哀歌，寂静感别具一格。",
+    "listening_note_zh": "听对话的推进：守候、亡者开口、求吻、警告——每一节都把生死之隔写得更清楚。这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；露天舞台上的哀歌，寂静感别具一格。",
     "sources": [
       "https://en.wikipedia.org/wiki/Joan_Baez/5",
       "https://en.wikisource.org/wiki/Page:Folk_Songs_from_Somerset.djvu/40",
@@ -34084,7 +34082,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这首乡村歌曲由乔·“雷德”·海斯与杰克·罗兹写成，海斯说歌里的话多来自母亲平日的教诲，标题则源于岳父一句“世上最富有的人，是知足的人”。1955年波特·瓦格纳的版本登上乡村榜首位，此后被无数歌手翻唱。贝兹把它唱成近乎福音歌的沉思，高音在最后一节尤其动人。她唱的不是说教，而是一个看透得失的人的自白：失去一切之后，反而更富有。这也是她走向乡村曲目的重要一步。",
     "key_line_original": "money won't buy back your youth",
     "key_line_zh": "金钱买不回你的青春。",
-    "listening_note_zh": "留意最后一节她如何把知足唱成临终的安宁，而非口号。 这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；现场没有曼陀林与电吉他，只有一人一琴，更像当众自白。",
+    "listening_note_zh": "留意最后一节她如何把知足唱成临终的安宁，而非口号。这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；现场没有曼陀林与电吉他，只有一人一琴，更像当众自白。",
     "sources": [
       "https://www.shazam.com/en-gb/song/394729447/a-satisfied-mind",
       "https://en.wikipedia.org/wiki/A_Satisfied_Mind",
@@ -34116,7 +34114,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "Shazam (Apple)",
       "version": "Hamilton Camp (other version)",
       "language": "en",
-      "notes": "已打开验证：页面为 A Satisfied Mind - Hamilton Camp，标注词曲作者 Jack Rhodes、Joe Hayes，载完整歌词。未找到可信的琼版歌词直达页，故用此正规平台的其他版本，歌词与琼版基本一致。"
+      "notes": "链接为正规平台的其他版本本，歌词与琼版基本一致。"
     }
   },
   "live-at-newport::Fennario": {
@@ -34132,7 +34130,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "这首歌是苏格兰民歌《The Bonnie Lass o' Fyvie》的美国后裔，Roud编号545，又名《Peggy-O》；地名Fyvie在口传中变形为Fennario，故事也随移民渡海，染上美国内战等色彩。贝兹版与朱迪·柯林斯版相近：上尉许诺马车与荣华，佩吉始终不为所动，最后他死了，还留下“若我回来就烧掉你们的城”的狠话。纽波特现场版唱得舒缓优美，威胁因此更刺耳——这既是情歌，也是占领军的歌，佩吉的拒绝是对强权的拒绝。",
     "key_line_original": "Our captain fell in love with a lady like a dove",
     "key_line_zh": "我们的上尉爱上了一位鸽子般的女子。",
-    "listening_note_zh": "听每节末尾上扬的“-o”韵脚如何把地名、人名都唱成叹息；最后一节的威胁不要错过。 这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行。",
+    "listening_note_zh": "听每节末尾上扬的“-o”韵脚如何把地名、人名都唱成叹息；最后一节的威胁不要错过。这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行。",
     "sources": [
       "https://en.wikipedia.org/wiki/Fennario",
       "https://www.whitegum.com/songfile/PEGGYO.HTM",
@@ -34141,7 +34139,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "verse_sections": null,
     "full_translation": {
-      "background_zh": "传统叙事民谣，源于苏格兰的《The Bonnie Lass o' Fyvie》（Roud 545），在美国演变为《Peggy-O》/《Fennario》一族，版本极多：有的写佩吉拒绝嫁给外国人或士兵，有的写上尉葬在路易斯安那。贝兹版情节更凝练，没有明确写出拒绝的理由，结尾是上尉的死亡与烧城威胁。本站按贝兹演唱的传统文本翻译。",
+      "background_zh": "传统叙事民谣，源于苏格兰的《The Bonnie Lass o' Fyvie》（Roud 545），在美国演变为《Peggy-O》/《Fennario》一族，版本极多：有的写佩吉拒绝嫁给外国人或士兵，有的写上尉葬在路易斯安那。贝兹版情节更凝练，没有明确写出拒绝的理由，结尾是上尉的死亡与烧城威胁。这里按贝兹演唱的传统文本翻译。",
       "verse_selection_note_zh": "按贝兹版六节译出；地名与人名后的“-o”是口传中形成的韵脚，译文不强行对应。其他版本节次与措辞差异很大。",
       "source_url": "https://www.whitegum.com/songfile/PEGGYO.HTM",
       "sections": [
@@ -34288,7 +34286,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "interpretation_zh": "贝兹是把迪伦的歌带给广大听众的第一人，纽波特现场版里她独唱这首告别歌。歌词四节，每节以“别再想了，没关系”收尾，表面宽慰，实则层层算账：你不懂、你不说话、你要我的灵魂、你浪费了我的时间。旋律开头借自传统歌，个别句子也来自保罗·克莱顿的歌，迪伦把民谣的现成材料拧成了极私人的告别。贝兹唱得比迪伦更清亮克制，责备因此更冷：她不哭诉，只是转身走进黎明。",
     "key_line_original": "Don't think twice, it's all right",
     "key_line_zh": "别再想了，没关系。",
-    "listening_note_zh": "听每节最后一句的语气变化：从安慰到讥讽再到决绝，同一句话四种温度。 这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；注意本专辑中与迪伦的合唱只有最后两首，这首是贝兹独唱。",
+    "listening_note_zh": "听每节最后一句的语气变化：从安慰到讥讽再到决绝，同一句话四种温度。这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行；注意本专辑中与迪伦的合唱只有最后两首，这首是贝兹独唱。",
     "sources": [
       "https://www.bobdylan.com/songs/dont-think-twice-its-all-right/",
       "https://en.wikipedia.org/wiki/Don%27t_Think_Twice,_It%27s_All_Right",
@@ -34333,7 +34331,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ],
     "language": "en",
     "theme_zh": "一首非裔美国儿童游戏歌：领唱与众人一问一答，当群体嘲笑“你看起来又黑又脏”时，独唱者回击“我和你一样好”。",
-    "interpretation_zh": "这是佐治亚海岛（Gullah-Geechee）传统的儿童游戏歌，贝兹从海岛歌手贝西·琼斯那里学来，本专辑也把作者署给琼斯；迪克·法里尼亚与埃里克·冯·施密特1963年的专辑同样以它开场，并注明改编自琼斯的游戏歌。琼斯1959年已由艾伦·洛马克斯录音，1963、1964年她都带着海岛歌手登上纽波特舞台。游戏歌的结构是领唱—应答：孩子们在圈子里轮流进出，嘲弄与回击都是游戏的一部分，而“我和你一样好”的回击，被研究者视为在种族歧视环境中为黑人孩子建立自尊的练习。贝兹在纽波特（1963至1965年间，具体年份未核实）独自唱这首需要群体的歌，靠重复与节奏把台下听众变成应答的人群。因琼斯的来源/改编层权利未明，本站按D类处理，只给大意，不刊完整歌词；本曲不是与迪伦的合唱。",
+    "interpretation_zh": "这是佐治亚海岛（Gullah-Geechee）传统的儿童游戏歌，贝兹从海岛歌手贝西·琼斯那里学来，本专辑也把作者署给琼斯；迪克·法里尼亚与埃里克·冯·施密特1963年的专辑同样以它开场，并注明改编自琼斯的游戏歌。琼斯1959年已由艾伦·洛马克斯录音，1963、1964年她都带着海岛歌手登上纽波特舞台。游戏歌的结构是领唱—应答：孩子们在圈子里轮流进出，嘲弄与回击都是游戏的一部分，而“我和你一样好”的回击，被研究者视为在种族歧视环境中为黑人孩子建立自尊的练习。贝兹在纽波特（1963至1965年间，具体年份未核实）独自唱这首需要群体的歌，靠重复与节奏把台下听众变成应答的人群。因琼斯的来源/改编层权利未明，这里按D类处理，只给大意，不刊完整歌词；本曲不是与迪伦的合唱。",
     "key_line_original": "I'm just as good as you are",
     "key_line_zh": "我和你一样好。",
     "listening_note_zh": "这是1963至1965年纽波特的存档现场版（具体年份未核实），1996年才发行。听她如何用停顿与重复制造领唱—应答的游戏感，仿佛台下就是围圈的孩子们。",
@@ -34343,7 +34341,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "https://mimiandrichardfarina.com/dickanderic.html",
       "https://pancocojams.blogspot.com/2023/04/the-early-20th-century-african-american.html"
     ],
-    "uncertainty_zh": "传统游戏歌底层年代未确证，专辑署名贝西·琼斯（卒1984），其来源/改编层权利不清，故列D类；未找到可信的Shazam/Musixmatch/Genius单曲歌词页，故不设歌词外链，以免误链。",
+    "uncertainty_zh": "传统游戏歌底层年代未确证，专辑署名贝西·琼斯（卒1984），其来源/改编层权利不清，故列D类；未找到可信的Shazam/Musixmatch/Genius单曲歌词页，故暂未附歌词链接，以免误链。",
     "verse_sections": [
       {
         "label_zh": "领唱与应答",
@@ -34411,7 +34409,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "provider": "bobdylan.com",
       "version": "Bob Dylan原作者版",
       "language": "en",
-      "notes": "已实际打开验证标题与完整歌词；贝兹版词句与原版基本一致。"
+      "notes": "贝兹版词句与原版基本一致。"
     },
     "performer_zh": "琼·贝兹与鲍勃·迪伦（Bob Dylan）合唱"
   },
@@ -34506,7 +34504,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "theme_zh": "爱自己的家园，也为所有土地祈求和平",
   "title": "Finlandia",
-  "uncertainty_zh": "版权按C类（仍受保护）处理：西贝柳斯卒于1957年，斯通卒于1993年、哈克尼斯卒于1974年，英文词1934年发表、哈克尼斯节更晚；本站不做全译。贝兹在其他场合曾误称此词译自科斯肯涅米芬兰语词，实际并非。SonicHits页署名与专辑署名不完全一致，以专辑署名为准。",
+  "uncertainty_zh": "版权按C类（仍受保护）处理：西贝柳斯卒于1957年，斯通卒于1993年、哈克尼斯卒于1974年，英文词1934年发表、哈克尼斯节更晚；这里不做全译。贝兹在其他场合曾误称此词译自科斯肯涅米芬兰语词，实际并非。SonicHits页署名与专辑署名不完全一致，以专辑署名为准。",
   "verse_sections": [
     {
       "label_zh": "第一节·我的歌与别人的心",
@@ -34528,7 +34526,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "寻找一位永远擦肩而过的女子",
-  "interpretation_zh": "专辑名正出自此曲。格雷格·布朗的叙述者在冬夜准备告别，云从内布拉斯加涌来，如“大吉他上的暗和弦”；他说自己在寻找“雷克斯罗斯的女儿、朋友的朋友”——一个从未真正得到、也永远找不完的人。她来过又消失，留下“生活是熟透的瓜，又甜又狼藉”之类的话。歌曲后半从私人思念扩展到邻里谋杀、媒体灌输与对孩子的祈祷，寻找因此成为对真诚与慈悲的寻找。贝兹的演唱让这首长歌如夜话般绵延，此曲亦见于《Bowery Songs》现场版。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "专辑名正出自此曲。格雷格·布朗的叙述者在冬夜准备告别，云从内布拉斯加涌来，如“大吉他上的暗和弦”；他说自己在寻找“雷克斯罗斯的女儿、朋友的朋友”——一个从未真正得到、也永远找不完的人。她来过又消失，留下“生活是熟透的瓜，又甜又狼藉”之类的话。歌曲后半从私人思念扩展到邻里谋杀、媒体灌输与对孩子的祈祷，寻找因此成为对真诚与慈悲的寻找。贝兹的演唱让这首长歌如夜话般绵延，此曲亦见于《Bowery Songs》现场版。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "Dark chords on a big guitar",
   "key_line_zh": "大吉他上的暗和弦",
   "listening_note_zh": "这是专辑的题眼；听贝兹如何处理长句的呼吸，以及每段末尾“我在寻找”如何层层推进。",
@@ -34566,7 +34564,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Greg Brown official site (gregbrown.org)",
     "version": "original songwriter version",
     "language": "en",
-    "notes": "词曲作者本人网站的整张专辑歌词页，Rexroth's Daughter 为第2首；已打开验证。"
+    "notes": ""
   }
 },
   "bowery-songs::Deportee (Plane Wreck at Los Gatos)": {
@@ -34580,7 +34578,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "1948年一架载着28名墨西哥农场工人的飞机坠毁，报道只称他们为“被遣返者”；伍迪·格思里写诗为他们找回名字。",
-  "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "all they will call you will be deportees",
   "key_line_zh": "他们只会叫你们“被遣返者”。",
   "listening_note_zh": "听贝兹唱副歌告别名单时的克制——名字一个个念出，正是对无名者的回应。",
@@ -34631,7 +34629,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
-  "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "I never died, says he",
   "key_line_zh": "他说：我从未死去。",
   "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。",
@@ -34682,7 +34680,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "呼唤伍迪·格思里归来的政治哀歌",
-  "interpretation_zh": "史蒂夫·厄尔写于1996年大选之夜：华盛顿的政客们为“再来四年、事情不再变坏”排练，叙述者独自在田纳西盯着屏幕，心里发慌，于是呼唤伍迪·格思里从天堂回头、复活归来，顺便请耶稣帮忙。他自陈曾追随格思里的足迹却迷了路，如今工会被击垮、红旗被撕碎，广播却说一切安好。贝兹以此曲收尾，并收入《Bowery Songs》现场版；厄尔后来更成为她下一张专辑的制作人。这既是抗议歌，也是对英雄缺席时代的招魂。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "史蒂夫·厄尔写于1996年大选之夜：华盛顿的政客们为“再来四年、事情不再变坏”排练，叙述者独自在田纳西盯着屏幕，心里发慌，于是呼唤伍迪·格思里从天堂回头、复活归来，顺便请耶稣帮忙。他自陈曾追随格思里的足迹却迷了路，如今工会被击垮、红旗被撕碎，广播却说一切安好。贝兹以此曲收尾，并收入《Bowery Songs》现场版；厄尔后来更成为她下一张专辑的制作人。这既是抗议歌，也是对英雄缺席时代的招魂。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "Come back Woody Guthrie to us now",
   "key_line_zh": "伍迪·格思里，现在回到我们身边吧",
   "listening_note_zh": "留意副歌从呼唤格思里扩展到艾玛·戈德曼、乔·希尔、马尔科姆·X与马丁·路德·金的名单式推进。",
@@ -34720,7 +34718,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "SonicHits",
     "version": "original artist version",
     "language": "en",
-    "notes": "原唱者版本歌词页；已打开验证标题与艺人。"
+    "notes": "原唱者版本歌词页。"
   }
 },
   "bowery-songs::Farewell, Angelina": {
@@ -34733,7 +34731,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
-  "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "the sky is on fire and I must go",
   "key_line_zh": "天空燃着火，我必须走了。",
   "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。",
@@ -34775,7 +34773,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Bob Dylan official site",
     "version": "Bob Dylan (songwriter)",
     "language": "en",
-    "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+    "notes": "琼版另有 Shazam 页，见 sources。"
   }
 },
   "bowery-songs::Motherland": {
@@ -34788,7 +34786,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "对故土既批判又依恋的摇篮曲",
-  "interpretation_zh": "娜塔莉·默钱特的“母国”既是被混凝土蔓延与贪婪吞噬的荒原，又是她哀求着“摇我入睡、别离开”的怀抱。这种矛盾在2001年“9·11”之后被赋予新的重量：默钱特原专辑将此曲献给遇难者，她说自己写作时更愤世嫉俗，后来它却成了对天真与安全的绝望祈求。贝兹2003年唱它，正值伊拉克战争爆发之年，摇篮曲般的副歌因此既是安慰，也是对国家的质问。此曲后来亦见于现场专辑《Bowery Songs》。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "娜塔莉·默钱特的“母国”既是被混凝土蔓延与贪婪吞噬的荒原，又是她哀求着“摇我入睡、别离开”的怀抱。这种矛盾在2001年“9·11”之后被赋予新的重量：默钱特原专辑将此曲献给遇难者，她说自己写作时更愤世嫉俗，后来它却成了对天真与安全的绝望祈求。贝兹2003年唱它，正值伊拉克战争爆发之年，摇篮曲般的副歌因此既是安慰，也是对国家的质问。此曲后来亦见于现场专辑《Bowery Songs》。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "Motherland, cradle me, close my eyes",
   "key_line_zh": "母国啊，摇着我，合上我的眼睛",
   "listening_note_zh": "留意贝兹在副歌的轻声哀求与主歌批判语气之间的落差；这是全专辑政治意味最含蓄也最深的一首。",
@@ -34826,7 +34824,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Apple Music",
     "version": "original artist album page",
     "language": "en",
-    "notes": "未找到可靠的单曲歌词页，此为原唱者同名专辑的 Apple Music 页面；在 Apple Music 中打开同名曲目可查看歌词。已打开验证专辑与艺人，网页版未直接显示完整歌词。"
+    "notes": "未找到可靠的单曲歌词页，此为原唱者同名专辑的 Apple Music 页面；在 Apple Music 中打开同名曲目可查看歌词。"
   }
 },
   "bowery-songs::Carrickfergus": {
@@ -34840,7 +34838,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "爱尔兰民歌里，漂泊者隔着宽海思念故乡与爱人，终以酒与衰病自嘲收尾。",
-  "interpretation_zh": "此歌根源传统，却不能简单视为公版：现代通行版本与 Dominic Behan 1960 年代的整理有关，他称从演员 Peter O'Toole 学来首尾两段、自己补了中段，源头与词句讹传仍有争议；本碟署名 Traditional 与 Alan Connaught，另有资料作 Paddy Moloney/Van Morrison，故按 D 类以受保护作品同等对待。竖琴式伴奏下，思乡、求渡与酗酒衰颓层层叠加，叙事并不完全连贯，正是民歌流传的痕迹。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "此歌根源传统，却不能简单视为公版：现代通行版本与 Dominic Behan 1960 年代的整理有关，他称从演员 Peter O'Toole 学来首尾两段、自己补了中段，源头与词句讹传仍有争议；本碟署名 Traditional 与 Alan Connaught，另有资料作 Paddy Moloney/Van Morrison，故按 D 类以受保护作品同等对待。竖琴式伴奏下，思乡、求渡与酗酒衰颓层层叠加，叙事并不完全连贯，正是民歌流传的痕迹。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "I wish I was in Carrickfergus",
   "key_line_zh": "我愿身在卡里克弗格斯",
   "listening_note_zh": "慢板如挽歌；地名 Ballygran/Ballygrand 等拼写与含义各版本不一，听意境即可。",
@@ -34866,12 +34864,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "full_translation": null,
   "lyrics_link": {
-    "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Carrickfergus》（兜底链接）",
+    "label": "Apple Music 合辑《The Complete Gold Castle Masters》中的《Carrickfergus》（链接）",
     "url": "https://music.apple.com/us/album/the-complete-gold-castle-masters/1453152845",
     "provider": "Apple Music",
     "version": "Joan Baez 版，收录于 2017 年 Gold Castle 合辑；非单曲歌词页",
     "language": "en",
-    "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页兜底，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
+    "notes": "未找到可信的 Shazam/Apple 单曲歌词页、Musixmatch 或 Genius 页；此为合辑页，请在合辑内选该曲，歌词是否在 App 内显示因地区/订阅而异。已打开核对合辑名与艺人。"
   }
 },
   "bowery-songs::Jackaroe": {
@@ -34884,7 +34882,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "伦敦富商之女女扮男装追随水手爱人出海，在战场上找到重伤的他，救活他并与他成婚。",
-  "interpretation_zh": "这首传统叙事歌又名《Jack Monroe》《Jack Went A-Sailing》，属于“女扮男装的女水手/女兵”歌谣家族，美国歌片可追溯到1830年前后，苏格兰采集记录也很多。它难得有个圆满结局：姑娘不等待、不殉情，而是换上男装亲自去找人，还当面回敬船长的质疑——腰细手指小，照样不怕炮火。贝兹1963年现场唱得轻快明亮，叙事推进像讲故事，听众的反应也让这份机智更鲜活。它提醒人：传统歌里的女性并不总是受害者。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "这首传统叙事歌又名《Jack Monroe》《Jack Went A-Sailing》，属于“女扮男装的女水手/女兵”歌谣家族，美国歌片可追溯到1830年前后，苏格兰采集记录也很多。它难得有个圆满结局：姑娘不等待、不殉情，而是换上男装亲自去找人，还当面回敬船长的质疑——腰细手指小，照样不怕炮火。贝兹1963年现场唱得轻快明亮，叙事推进像讲故事，听众的反应也让这份机智更鲜活。它提醒人：传统歌里的女性并不总是受害者。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "They call me Jack-a-Roe",
   "key_line_zh": "他们叫我杰克-阿-罗。",
   "listening_note_zh": "留意船长盘问与姑娘回敬那两节的对话感，贝兹用语气而不是变声来分角色。",
@@ -34895,8 +34893,8 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "verse_sections": null,
   "full_translation": {
-    "background_zh": "传统叙事民谣，又名 Jack Monroe、Jackie Monroe、Jack Went A-Sailing 等，Roud 编号268；美国歌片约1830年已有，塞西尔·夏普在美国南方阿巴拉契亚采集到多个版本。有些版本还有父亲威胁把女儿关进地牢的段落，贝兹版省略了，故事更紧凑。本站按贝兹演唱的传统文本翻译。",
-    "verse_selection_note_zh": "按贝兹版十个短节合并为五节排版，每节两小节；人名拼写 Jackaroe/Jack-a-Roe 各本不一，本站用专辑曲名拼法。",
+    "background_zh": "传统叙事民谣，又名 Jack Monroe、Jackie Monroe、Jack Went A-Sailing 等，Roud 编号268；美国歌片约1830年已有，塞西尔·夏普在美国南方阿巴拉契亚采集到多个版本。有些版本还有父亲威胁把女儿关进地牢的段落，贝兹版省略了，故事更紧凑。这里按贝兹演唱的传统文本翻译。",
+    "verse_selection_note_zh": "按贝兹版十个短节合并为五节排版，每节两小节；人名拼写 Jackaroe/Jack-a-Roe 各本不一，这里用专辑曲名拼法。",
     "source_url": "https://www.contemplator.com/england/jackroe.html",
     "sections": [
       {
@@ -35077,7 +35075,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "theme_zh": "女儿为救父亲付出代价，法官却背信——七重诅咒控诉腐败的司法",
   "title": "Seven Curses",
-  "uncertainty_zh": "迪伦官方页标注版权1963、1964年并已续期，属C类；传统母题虽古老，迪伦的文本为现代改写，不做全译。",
+  "uncertainty_zh": "迪伦官方页标注版权1963、1964年并已续期，版权情况还不明确，；传统母题虽古老，迪伦的文本为现代改写，不做全译。",
   "verse_sections": [
     {
       "label_zh": "开头·偷马与铁链",
@@ -35281,7 +35279,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "少女拒绝求爱者，因为母亲以自身被辜负的经历警告她男人不可信，她宁愿终身独眠。",
-  "interpretation_zh": "这首美国民谣与《Drowsy Sleeper》《Katy Dear》等夜访求爱歌同源，版本众多；琼·贝兹1960年唱的是其中一个片段，而非父母阻婚、双双殉情的完整长篇。歌中母亲手握银匕首睡在女儿身边，匕首既是威胁，也是上一代伤痛的象征：父亲被写成拴着五英里长链、每环都挂着被他辜负的少女之心的英俊魔鬼。少女的拒绝因此不只是冷淡，而是把母亲的经验内化成自我保护。十九岁的贝兹以清澈高音唱出这份决绝，让警告听来既像摇篮曲，又像判词。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "这首美国民谣与《Drowsy Sleeper》《Katy Dear》等夜访求爱歌同源，版本众多；琼·贝兹1960年唱的是其中一个片段，而非父母阻婚、双双殉情的完整长篇。歌中母亲手握银匕首睡在女儿身边，匕首既是威胁，也是上一代伤痛的象征：父亲被写成拴着五英里长链、每环都挂着被他辜负的少女之心的英俊魔鬼。少女的拒绝因此不只是冷淡，而是把母亲的经验内化成自我保护。十九岁的贝兹以清澈高音唱出这份决绝，让警告听来既像摇篮曲，又像判词。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "All men are false, says my mother",
   "key_line_zh": "母亲说，男人全都不可信。",
   "listening_note_zh": "留意开头的低声警告与最后一节的平静决断，情绪不是爆发，而是关门。",
@@ -35394,7 +35392,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "对 Baby Blue 的决绝告别：带上能带走的，离开旧生活，因为一切已经结束，只能重新开始。",
-  "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。 这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
+  "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。这一版录于2004年11月6日纽约Bowery Ballroom现场，六十三岁的贝兹以更沉稳的嗓音重唱。",
   "key_line_original": "it's all over now, Baby Blue",
   "key_line_zh": "一切都结束了，宝贝蓝。",
   "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。",
@@ -35428,7 +35426,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Bob Dylan official site",
     "version": "Bob Dylan (songwriter)",
     "language": "en",
-    "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+    "notes": "琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
   }
 },
   "bowery-songs::Jerusalem": {
@@ -35460,7 +35458,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "theme_zh": "在坏消息与仇恨中，仍相信亚伯拉罕的子孙终将放下刀剑",
   "title": "Jerusalem",
-  "uncertainty_zh": "史蒂夫·厄尔2002年作品，作者在世，属C类，不做全译。",
+  "uncertainty_zh": "史蒂夫·厄尔2002年作品，作者在世，版权情况还不明确，不做全译。",
   "verse_sections": [
     {
       "label_zh": "第一段·坏消息的清晨",
@@ -35494,7 +35492,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "信仰、谦卑与不把自己当上帝",
-  "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "I believe in God, and God ain't me",
   "key_line_zh": "我信上帝，而上帝不是我",
   "listening_note_zh": "听副歌三次落点的变化：从“不是我”到“不是我们”，最后只剩“上帝就是上帝”，谦卑一层层扩大。",
@@ -35529,7 +35527,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Lyrics On Demand",
     "version": "Joan Baez",
     "language": "en",
-    "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版，内容可复用。"
+    "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版"
   }
 },
   "diamantes::It's All Over Now, Baby Blue": {
@@ -35542,7 +35540,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "对 Baby Blue 的决绝告别：带上能带走的，离开旧生活，因为一切已经结束，只能重新开始。",
-  "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "这首歌1965年先出现在迪伦自己的专辑中，歌词受象征主义诗歌影响，人物与意象层层叠叠：孤儿、圣徒、赌徒、画家、水手、军队与流浪汉。Baby Blue 究竟是谁，历来猜测不断，有人联想到贝兹、民谣听众或迪伦自己，但并无定论，不必坐实。贝兹同年翻唱它，处境本身就耐人寻味——她用近乎圣洁的高音唱出驱逐与告别，使残酷的话听来像祝福。电吉他的加入也让这首歌成为她告别纯民谣阶段的标志之一。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "it's all over now, Baby Blue",
   "key_line_zh": "一切都结束了，宝贝蓝。",
   "listening_note_zh": "留意副歌式收束句每次落下时，语气是冷静宣判还是温柔放手。",
@@ -35576,7 +35574,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Bob Dylan official site",
     "version": "Bob Dylan (songwriter)",
     "language": "en",
-    "notes": "已打开验证：官方站页面标题与完整英文歌词无误。琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
+    "notes": "琼版 Shazam 页见 sources，个别词句与作者版略有出入。"
   }
 },
   "diamantes::Llego Con Tres Heridas": {
@@ -35590,7 +35588,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "es",
   "theme_zh": "一个人带着三处伤口而来：爱情之伤、死亡之伤、生命之伤，三者彼此轮换、无法分开。",
-  "interpretation_zh": "歌词出自西班牙诗人米格尔·埃尔南德斯：他站在共和国一边参加内战，战后被佛朗哥政权囚禁，1942年在狱中病逝，年仅31岁。加泰罗尼亚歌手霍安·曼努埃尔·塞拉特后来为他的诗谱曲，让被压制的诗重新被唱出来。全诗极短，只把爱、死、生三处伤口反复排列，顺序每节不同，像伤口在身体里轮流发作。贝兹唱得克制而缓慢，在专辑里紧接感恩之歌之后，提醒听者：肯定生活的人，身上也带着伤。放在政变后的专辑里，西班牙内战的旧伤与智利的新伤彼此映照，听者很难只把它当情诗。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "歌词出自西班牙诗人米格尔·埃尔南德斯：他站在共和国一边参加内战，战后被佛朗哥政权囚禁，1942年在狱中病逝，年仅31岁。加泰罗尼亚歌手霍安·曼努埃尔·塞拉特后来为他的诗谱曲，让被压制的诗重新被唱出来。全诗极短，只把爱、死、生三处伤口反复排列，顺序每节不同，像伤口在身体里轮流发作。贝兹唱得克制而缓慢，在专辑里紧接感恩之歌之后，提醒听者：肯定生活的人，身上也带着伤。放在政变后的专辑里，西班牙内战的旧伤与智利的新伤彼此映照，听者很难只把它当情诗。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "la del amor, la de la muerte, la de la vida",
   "key_line_zh": "爱情之伤，死亡之伤，生命之伤。",
   "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版排在西语曲目一面，西班牙观众对埃尔南德斯的诗想必格外熟悉；留意三处伤口每节顺序的变化，旋律的重复让它像一句无法摆脱的判词。",
@@ -35621,9 +35619,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "LaCuerda",
     "version": "Joan Baez 版",
     "language": "es",
-    "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。Letras贝兹页抓取时正文为空，故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
+    "notes": "已由搜索结果验证该贝兹版页面含完整西班牙语歌词（附和弦）。故改用此页；未找到可信Shazam/Musixmatch/Genius贝兹版页。"
   },
-  "uncertainty_zh": "本专辑曲目表只署诗作者 Miguel Hernández；谱曲者 Joan Manuel Serrat 未列入曲目表署名，本批并列两人。"
+  "uncertainty_zh": ""
 },
   "diamantes::Diamonds And Rust": {
   "album": "Diamantes",
@@ -35635,7 +35633,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
-  "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "we both know what memories can bring",
   "key_line_zh": "我们都知道，回忆会带来什么",
   "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。1995年The Bottom Line现场版为贝兹与Mary Chapin Carpenter二重唱：卡彭特的女低音沉稳托底，贝兹的高音在上方盘旋，二十年前的旧情故事被两代女歌手共同讲述。",
@@ -35674,7 +35672,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
     "provider": "Shazam (Apple)",
     "version": "Joan Baez",
-    "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+    "notes": ""
   },
   "performer_zh": "琼·贝兹与Mary Chapin Carpenter二重唱"
 },
@@ -35688,7 +35686,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "es",
   "theme_zh": "九号囚犯黎明前将被处决，他向神父坦承杀了妻子与不忠的朋友，却毫无悔意，誓言来世还要追杀他们。",
-  "interpretation_zh": "此歌由墨西哥词曲作者Roberto Cantoral创作（有些资料署名Cantoral兄弟），是ranchera传统中的名曲，贝兹以西班牙语演唱，为专辑收尾。叙事采用倒叙：先写囚室告解，再回溯他本是正派人、回家撞见爱人在情敌怀中、怒火中烧酿成命案，最后号角响起、行刑队列队，他走向刑场仍重复不悔的誓言。歌的张力在于宗教形式与内容的冲突——告解本应带来忏悔，他却把告解当作宣战书，甚至说要到阴间继续追杀。以现代眼光看，它歌颂的是危险的占有欲，听时宜保持距离。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "此歌由墨西哥词曲作者Roberto Cantoral创作（有些资料署名Cantoral兄弟），是ranchera传统中的名曲，贝兹以西班牙语演唱，为专辑收尾。叙事采用倒叙：先写囚室告解，再回溯他本是正派人、回家撞见爱人在情敌怀中、怒火中烧酿成命案，最后号角响起、行刑队列队，他走向刑场仍重复不悔的誓言。歌的张力在于宗教形式与内容的冲突——告解本应带来忏悔，他却把告解当作宣战书，甚至说要到阴间继续追杀。以现代眼光看，它歌颂的是危险的占有欲，听时宜保持距离。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "Padre, no me arrepiento",
   "key_line_zh": "神父，我不后悔。",
   "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版重访她1960年首张专辑就唱过的歌，本专辑曲名未标重音符号；近三十年后在西班牙观众面前唱这首墨西哥叙事歌，听副歌誓言的加重与结尾走向刑场的步伐感。",
@@ -35726,9 +35724,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Letras.com",
     "version": "Joan Baez",
     "language": "es",
-    "notes": "已打开验证：页面标题为 EL PRESO NÚMERO NUEVE - Joan Baez，正文为完整西班牙语歌词。未找到可信的Shazam/Apple琼版歌词页，故采用Letras琼版页。"
+    "notes": "链接为 Letras 的琼·贝兹版歌词页。"
   },
-  "uncertainty_zh": "本专辑曲目表署 Hermanos Cantoral（坎托拉尔兄弟），复用内容署 Roberto Cantoral 一人；曲名在本专辑未标重音（Numero），正名作 Número。"
+  "uncertainty_zh": "本专辑曲目表署 Hermanos Cantoral（坎托拉尔兄弟）曲名在本专辑未标重音（Numero），正名作 Número。"
 },
   "diamantes::Suzanne": {
   "album": "Diamantes",
@@ -35740,7 +35738,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "苏珊带你去河边：一段介于爱情、信仰与顿悟之间的相遇，圣与俗在同一首歌里交汇。",
-  "interpretation_zh": "这是伦纳德·科恩最著名的歌之一，最初是1966年发表的诗，后来才谱成歌。原型是蒙特利尔的舞者苏珊·韦达尔，她住在圣劳伦斯河边，常请科恩喝茶、吃橙子，两人沿着港口散步；科恩说他们之间从未有过肉体关系，亲密只存在于想象。歌里因此有一种奇特的张力：苏珊既是真实的女人，又像引路的圣母；中间一段又转向耶稣，把他写成在水上行走的水手。三段最后都落到同一种领悟——你被对方以心灵触碰，于是愿意闭着眼睛跟她走。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "这是伦纳德·科恩最著名的歌之一，最初是1966年发表的诗，后来才谱成歌。原型是蒙特利尔的舞者苏珊·韦达尔，她住在圣劳伦斯河边，常请科恩喝茶、吃橙子，两人沿着港口散步；科恩说他们之间从未有过肉体关系，亲密只存在于想象。歌里因此有一种奇特的张力：苏珊既是真实的女人，又像引路的圣母；中间一段又转向耶稣，把他写成在水上行走的水手。三段最后都落到同一种领悟——你被对方以心灵触碰，于是愿意闭着眼睛跟她走。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "she's touched your perfect body with her mind",
   "key_line_zh": "她已用她的心灵，触碰了你完美的身体",
   "listening_note_zh": "1995年The Bottom Line现场版为贝兹独唱。科恩原唱的低沉呢喃到了她这里变成清亮而绵长的高音，诗的意象因此更像圣歌；近二十年后再唱，嗓音添了岁月的颗粒，苏珊的河边之约更像回望而非初遇。留意每段结尾“与她同行、盲目地同行”时声音的收束。",
@@ -35798,7 +35796,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "pt",
   "theme_zh": "巴西东北部匪帮之歌：《编织蕾丝的女人》",
-  "interpretation_zh": "这首歌原名《Mulher Rendeira》（编织蕾丝的女人），与巴西东北部传奇匪首Lampião及其cangaceiros匪帮有关，Zé do Norte将其改编用于1953年获戛纳大奖的电影《O Cangaceiro》，成为国际知名的巴西旋律；专辑署名为Alfredo Ricardo do Nascimento，即Zé do Norte本人。贝兹以葡萄牙语演唱，节奏明快，副歌反复呼唤编织蕾丝的女人，歌词带有东北部民间歌谣的质朴与挑逗。署名与来源说法不一，此处按专辑署名并注明原名。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "这首歌原名《Mulher Rendeira》（编织蕾丝的女人），与巴西东北部传奇匪首Lampião及其cangaceiros匪帮有关，Zé do Norte将其改编用于1953年获戛纳大奖的电影《O Cangaceiro》，成为国际知名的巴西旋律；专辑署名为Alfredo Ricardo do Nascimento，即Zé do Norte本人。贝兹以葡萄牙语演唱，节奏明快，副歌反复呼唤编织蕾丝的女人，歌词带有东北部民间歌谣的质朴与挑逗。署名与来源说法不一，此处按专辑署名并注明原名。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "Olê, mulher rendeira",
   "key_line_zh": "哦，编织蕾丝的女人",
   "listening_note_zh": "听副歌呼唤式的重复与吉他节奏——这是全专辑最具舞曲感的一首。",
@@ -35835,7 +35833,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "想象没有天堂、没有国家、没有财产：列侬与小野洋子的和平宣言，成为专辑的收尾祈祷。",
-  "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，本站按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "《Imagine》1971年发行，是列侬个人生涯最畅销的单曲；歌词与概念多来自小野洋子1964年的诗集《葡萄柚》，列侬生前承认应署名列侬/小野，2017年她正式获得共同创作署名——本专辑当年只署列侬一人，这里按现行署名列两人并注明。贝兹在《The Partisan》之后以它收尾，逻辑完整：先走出阴影，再想象一个没有阴影的世界。她的演唱比原版更像圣歌，没有钢琴的亲密，多了集体的祈祷感。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "you may say I'm a dreamer",
   "key_line_zh": "你可以说我是个梦想家。",
   "listening_note_zh": "对比列侬原版的钢琴与贝兹版的乐队编曲，听同一首歌如何从私人呢喃变成公共宣言。",
@@ -35882,7 +35880,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "es",
   "theme_zh": "智利失踪者家属的女人们独自跳着本应双人共舞的库埃卡舞，与看不见的亲人共舞。",
-  "interpretation_zh": "库埃卡（cueca）是智利的国舞，本是男女双人对舞。皮诺切特独裁时期，成千上万的人被秘密逮捕后“失踪”，他们的母亲、妻子与女儿组成失踪者家属协会，在公共场合独自跳起库埃卡：怀里抱着或胸前别着失踪亲人的照片，与空无一人的舞伴位置共舞——这就是“cueca sola”（独舞的库埃卡），是当时少数被容许的抗议形式。斯汀（Sting）1987年在专辑《...Nothing Like the Sun》中发表英文版《They Dance Alone》，次年推出罗伯托·利维（Roberto Livi）改编的西语版《Ellas Danzan Solas》。贝兹唱的是西语版：歌里先发问为何她们独自起舞、眼中为何悲伤，士兵们为何对痛苦无动于衷；随后点明她们是与失踪者、与死者、与看不见的爱共舞。她们的沉默本身就是呐喊——若再多说一句，又一个女人会被带去受刑。结尾转向未来：终有一天我们将在他们的坟墓上自由起舞，并直接向皮诺切特喊话。1988年毕尔巴鄂现场时皮诺切特仍在台上，这首歌不是纪念，而是当下的控诉；它与贝兹1974年为智利而唱的《Gracias a la Vida》一脉相承。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "库埃卡（cueca）是智利的国舞，本是男女双人对舞。皮诺切特独裁时期，成千上万的人被秘密逮捕后“失踪”，他们的母亲、妻子与女儿组成失踪者家属协会，在公共场合独自跳起库埃卡：怀里抱着或胸前别着失踪亲人的照片，与空无一人的舞伴位置共舞——这就是“cueca sola”（独舞的库埃卡），是当时少数被容许的抗议形式。斯汀（Sting）1987年在专辑《...Nothing Like the Sun》中发表英文版《They Dance Alone》，次年推出罗伯托·利维（Roberto Livi）改编的西语版《Ellas Danzan Solas》。贝兹唱的是西语版：歌里先发问为何她们独自起舞、眼中为何悲伤，士兵们为何对痛苦无动于衷；随后点明她们是与失踪者、与死者、与看不见的爱共舞。她们的沉默本身就是呐喊——若再多说一句，又一个女人会被带去受刑。结尾转向未来：终有一天我们将在他们的坟墓上自由起舞，并直接向皮诺切特喊话。1988年毕尔巴鄂现场时皮诺切特仍在台上，这首歌不是纪念，而是当下的控诉；它与贝兹1974年为智利而唱的《Gracias a la Vida》一脉相承。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "ellas danzan con los desaparecidos",
   "key_line_zh": "她们与失踪者共舞",
   "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版长约5分35秒，是西语曲目一面的重心；听贝兹如何压低声音唱发问的段落，再在“终有一天”处把情绪推向誓言，结尾反复的“起舞吧”像舞步本身不肯停下。",
@@ -35921,9 +35919,9 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Shazam",
     "version": "Sting 西班牙语版（Ellas Danzan Solas）",
     "language": "es",
-    "notes": "已打开验证，含完整西班牙语歌词；贝兹唱的即此西语版，个别词句与斯汀版或有出入。"
+    "notes": ""
   },
-  "uncertainty_zh": "西语改编者本专辑只署 R. Livi，一般作 Roberto Livi（本站版权普查曾误记为 Rubén Livi）；英文原版另有 Rubén Blades 的西语念白段，贝兹版为全西语演唱。"
+  "uncertainty_zh": "西语改编者本专辑只署 R. Livi，一般作 Roberto Livi（这里版权普查曾误记为 Rubén Livi）；英文原版另有 Rubén Blades 的西语念白段，贝兹版为全西语演唱。"
 },
   "diamantes::Farewell, Angelina": {
   "album": "Diamantes",
@@ -35935,7 +35933,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "在一连串荒诞、动荡的梦境意象中向安杰丽娜告别，叙述者认定自己必须离开，去寻找安静。",
-  "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "这是迪伦写下却多年未正式发行自己版本的歌，贝兹1965年的演唱反而成了它最早广为人知的面貌。歌里没有清楚的故事线，只有不断变形的画面：被盗的钟、空桌、海岸、纸牌人物、海盗、屋顶上的舞蹈与越来越失控的天空。告别因此不像情人间的争吵，更像一个人看着熟悉世界崩坏，决定抽身。贝兹唱得异常平稳克制，越是平静，意象的疯狂越显得无处安放；每节末尾天空的状态都在恶化，离开也从选择变成不得不然。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "the sky is on fire and I must go",
   "key_line_zh": "天空燃着火，我必须走了。",
   "listening_note_zh": "留意每节结尾对天空的描写如何一步步升级，像警报声越来越近。",
@@ -35977,7 +35975,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Bob Dylan official site",
     "version": "Bob Dylan (songwriter)",
     "language": "en",
-    "notes": "已打开验证：官方站页面标题为 Farewell, Angelina，载完整英文歌词及版权行。琼版另有 Shazam 页，见 sources。"
+    "notes": "琼版另有 Shazam 页，见 sources。"
   }
 },
   "diamantes::Swing Low, Sweet Chariot": {
@@ -36096,7 +36094,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
     "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
   },
-  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
   "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
   "language": "en",
@@ -36126,12 +36124,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "language": "pt",
   "listening_note_zh": "听两首小曲之间的衔接：前半是依依惜别的告别，后半转入重复句的催眠式咏叹与哼唱，情绪由离别沉入眷恋。",
   "lyrics_link": {
-    "label": "TopTesti：Joan Baez歌词索引（Diamantes专辑条目兜底）",
+    "label": "TopTesti：Joan Baez歌词索引（Diamantes专辑页面）",
     "language": "pt",
-    "notes": "已打开核实：索引页列有Diamantes（2015）及Ate amanha/te ador条目，请点入查看；未找到Shazam/Apple/Musixmatch/Genius等更可靠的单曲歌词页，故诚实标注为索引兜底。歌词为葡萄牙语，非官方转录可能有讹误。",
+    "notes": "已打开核实：索引页列有Diamantes（2015）及Ate amanha/te ador内容，请点入查看；未找到Shazam/Apple/Musixmatch/Genius等更可靠的单曲歌词页，故诚实标注为索引。歌词为葡萄牙语，非官方转录可能有讹误。",
     "provider": "TopTesti",
     "url": "https://www.toptesti.it/albums-joan-baez-8812",
-    "version": "Joan Baez《Diamantes》版条目"
+    "version": "Joan Baez《Diamantes》版页面"
   },
   "performer_zh": "琼·贝兹（为2014年南美巡演新录，2015年发行）",
   "songwriters": [
@@ -36167,7 +36165,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "离乡青年在纽约的贫困、孤独与羞辱中挣扎，最后化作擂台上不肯倒下的拳手。",
-  "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "but the fighter still remains",
   "key_line_zh": "但那个拳手依然站着。",
   "listening_note_zh": "注意贝兹如何处理无词的哼唱段落：它不是装饰，而是叙述者说不下去时剩下的呼吸。",
@@ -36194,12 +36192,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     },
     {
       "label_zh": "结尾",
-      "meaning_zh": "空地上站着一位以打拳为生的拳手，身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
+      "meaning_zh": "身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
     }
   ],
   "full_translation": null,
   "lyrics_link": {
-    "label": "完整歌词外链（Shazam）",
+    "label": "完整歌词（Shazam）",
     "url": "https://www.shazam.com/song/1440945462/the-boxer-live",
     "provider": "Shazam",
     "version": "Joan Baez 与 Paul Simon 现场合唱版（非1980年独唱版）",
@@ -36217,7 +36215,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "es",
   "theme_zh": "逐一感谢生活赐予的眼睛、耳朵、语言、双脚、心与笑泪，最后把自己的歌汇入众人的歌。",
-  "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "Gracias a la vida que me ha dado tanto",
   "key_line_zh": "感谢生活，它给了我这么多。",
   "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版是全碟最长的一首（约6分钟），贝兹与阿根廷歌手梅赛德斯·索萨二重唱——这首歌正是索萨的标志曲；听两位歌手如何交替领唱每节开头的感恩，到结尾由“我”扩大为“我们所有人”。",
@@ -36260,10 +36258,10 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Letras.com",
     "version": "Joan Baez 版",
     "language": "es",
-    "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+    "notes": "搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
   },
   "performer_zh": "琼·贝兹与梅赛德斯·索萨二重唱",
-  "uncertainty_zh": "B类：帕拉1967年去世，中国法下保护期已届满，美国法下（以1966年发表计）仍在保护期内，故本站仍只给逐段大意与外链，不刊完整原文。"
+  "uncertainty_zh": "B类：帕拉1967年去世，中国法下保护期已届满，美国法下（以1966年发表计）仍在保护期内，故这里仍只给逐段大意与原文链接，不刊完整原文。"
 },
   "diamantes::No Nos Moveran": {
   "album": "Diamantes",
@@ -36275,7 +36273,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "es",
   "theme_zh": "“他们动摇不了我们”：团结在斗争与罢工中，如河边坚固的树。",
-  "interpretation_zh": "旋律源自美国黑人灵歌《I Shall Not Be Moved》，经劳工与民权运动成为《We Shall Not Be Moved》，1960年代传入西班牙反佛朗哥的学生运动，又流传到智利。贝兹1974年的录音室版在歌前加了聂鲁达《马丘比丘之巅》的长篇朗诵；1988年毕尔巴鄂现场版只有约1分22秒，省去朗诵，只留下合唱式的誓言本身，放在全碟最后，像一句与西班牙观众共同喊出的结语。西班牙佛朗哥末期的首版《Gracias a la Vida》中，此曲曾被审查删去。 本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有条目。",
+  "interpretation_zh": "旋律源自美国黑人灵歌《I Shall Not Be Moved》，经劳工与民权运动成为《We Shall Not Be Moved》，1960年代传入西班牙反佛朗哥的学生运动，又流传到智利。贝兹1974年的录音室版在歌前加了聂鲁达《马丘比丘之巅》的长篇朗诵；1988年毕尔巴鄂现场版只有约1分22秒，省去朗诵，只留下合唱式的誓言本身，放在全碟最后，像一句与西班牙观众共同喊出的结语。西班牙佛朗哥末期的首版《Gracias a la Vida》中，此曲曾被审查删去。本张《Diamantes》为2014年南美巡演而编：西班牙语曲目多取自1988年毕尔巴鄂斗牛场录音，另有未发表现场录音；中文大意与原文链接沿用同一首歌的既有内容。",
   "key_line_original": "como un árbol firme junto al río, no nos moverán",
   "key_line_zh": "如河边坚固的树，他们动摇不了我们。",
   "listening_note_zh": "1988年毕尔巴鄂斗牛场现场版只有约1分22秒，是全碟的收尾短歌：没有1974年版开头的聂鲁达朗诵，直接以合唱式的誓言作结，哀悼转为集体宣言，干净利落。",
@@ -36302,7 +36300,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Letras.com",
     "version": "Joan Baez 版（含1974年版聂鲁达朗诵段）",
     "language": "es",
-    "notes": "已打开验证为贝兹版完整西班牙语文本；该页含1974年录音室版的聂鲁达朗诵段，1988年毕尔巴鄂现场版时长仅约1分22秒，未唱朗诵段，请对照时注意。"
+    "notes": ""
   },
   "uncertainty_zh": "D类：底层灵歌为传统作品，但通行西语歌词出自1938/1966年前后的运动版本，译配层权利不确定。毕尔巴鄂版具体唱了哪几节未逐字核实；由时长推断无聂鲁达朗诵段。"
 },
@@ -36316,7 +36314,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "信仰、谦卑与不把自己当上帝",
-  "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "Steve Earle专为琼·贝兹而写、后来自己也录过的开场歌。歌中人相信预言与奇迹，相信灌木与树木里都有神圣之火，却一再提醒自己：上帝不是我，也不是我们。走遍世界、登上高山之后，他没有找到划分人群的界线，反而越来越不敢确信；连钱币上的话都在提醒他该信靠谁。信仰在这里不是占有真理的傲慢，而是承认有限、珍惜每一天重新做对的机会，并让自己微小的光去抵抗漫长的黑夜。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "I believe in God, and God ain't me",
   "key_line_zh": "我信上帝，而上帝不是我",
   "listening_note_zh": "听副歌三次落点的变化：从“不是我”到“不是我们”，最后只剩“上帝就是上帝”，谦卑一层层扩大。",
@@ -36351,7 +36349,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Lyrics On Demand",
     "version": "Joan Baez",
     "language": "en",
-    "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版，内容可复用。"
+    "notes": "未找到官方/Shazam/Apple/Musixmatch/Genius/SonicHits等更可靠的完整歌词页；此为非官方转录，可能有个别听写误差，请以唱片内页为准。已打开核实歌名与演唱者。此曲后见于Diamantes与75th Birthday现场版"
   },
   "performer_zh": "琼·贝兹独唱、吉他（无嘉宾）。"
 },
@@ -36365,7 +36363,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "命运与同情：若非际遇不同，你我也可能落到同样境地",
-  "interpretation_zh": "Phil Ochs写于1963年前后的这首歌，是贝兹早期最著名的当代作品之一，单曲曾进入美国与英国榜单。它不用说教口吻，而是逐一请听者看监狱、流浪者、醉汉与战火废墟，再把判断收回到一句谦卑的自省：人与人的差别常常只隔着一层运气。贝兹清亮而克制的演唱，让同情不流于怜悯，而成为对自身位置的清醒认识，也为整张专辑定下基调。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "Phil Ochs写于1963年前后的这首歌，是贝兹早期最著名的当代作品之一，单曲曾进入美国与英国榜单。它不用说教口吻，而是逐一请听者看监狱、流浪者、醉汉与战火废墟，再把判断收回到一句谦卑的自省：人与人的差别常常只隔着一层运气。贝兹清亮而克制的演唱，让同情不流于怜悯，而成为对自身位置的清醒认识，也为整张专辑定下基调。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "There, but for fortune, go you or I",
   "key_line_zh": "若不是命运眷顾，落到那地步的便是你或我",
   "listening_note_zh": "注意每段结尾同一句的回落，最后一段由“你或我”变成“你和我”，视野从个人扩大到整个国家。",
@@ -36398,7 +36396,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Shazam (Apple)",
     "version": "Joan Baez版（页面标注收录于The First 10 Years）",
     "language": "en",
-    "notes": "已实际打开验证标题、演唱者、作者与完整歌词。"
+    "notes": ""
   },
   "performer_zh": "琼·贝兹独唱、吉他（无嘉宾）。"
 },
@@ -36412,7 +36410,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "货运列车飞驰而过，歌者请它别泄露自己的行踪；她想象死后葬在栗树街尽头，仍能听见九号列车驶过。",
-  "interpretation_zh": "伊丽莎白·科顿（Elizabeth Cotten）十几岁时在北卡罗来纳家附近听着火车写下这首歌，后来长期做家政，直到六十多岁才被民谣界发现。歌词极简，却同时装着逃离与归宿：活着时要悄悄上车、不让人知道路线，死后又想留在熟悉的街道边，听列车声陪伴长眠。火车既是自由，也是她一生的声音地标。这首歌曾在英国被他人冒名登记版权，经西格一家等人的努力才恢复科顿的署名——一个黑人少女的作品被白人乐坛拿走又讨回，本身就是民谣史的一部分。贝兹年轻时就唱它，七十五岁再唱，轻快的指弹里多了对故乡与身后事的平静安排。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "伊丽莎白·科顿（Elizabeth Cotten）十几岁时在北卡罗来纳家附近听着火车写下这首歌，后来长期做家政，直到六十多岁才被民谣界发现。歌词极简，却同时装着逃离与归宿：活着时要悄悄上车、不让人知道路线，死后又想留在熟悉的街道边，听列车声陪伴长眠。火车既是自由，也是她一生的声音地标。这首歌曾在英国被他人冒名登记版权，经西格一家等人的努力才恢复科顿的署名——一个黑人少女的作品被白人乐坛拿走又讨回，本身就是民谣史的一部分。贝兹年轻时就唱它，七十五岁再唱，轻快的指弹里多了对故乡与身后事的平静安排。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "please don't tell what train I'm on",
   "key_line_zh": "请别告诉别人我在哪列火车上",
   "listening_note_zh": "本场由大卫·布朗伯格（David Bromberg）吉他伴奏，贝兹自弹自唱；听那滚动的低音如何模拟车轮，也听她把谈论死亡的段落唱得像日常心愿一样轻。",
@@ -36448,7 +36446,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "version": "Cranes Skiffle Group",
     "notes": "已核实页面含完整英文歌词并署名 Elizabeth Cotten；非贝兹本场版，个别用词与现场演唱可能略有出入。"
   },
-  "uncertainty_zh": "科顿卒于1987年，中国口径保护期未满、美国口径亦未满，按仍受保护（C类）处理，只做大意与外链。专辑内页将作者拼作 Elizabeth Cotton，通行拼写为 Cotten。"
+  "uncertainty_zh": "科顿卒于1987年，中国口径保护期未满、美国口径亦未满，按仍受保护处理，只做大意与原文链接。专辑内页将作者拼作 Elizabeth Cotton，通行拼写为 Cotten。"
 },
   "75th-birthday-celebration::Blackbird": {
   "album": "75th Birthday Celebration",
@@ -36461,7 +36459,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "深夜歌唱的黑鸟被劝说：带着折断的翅膀学飞，带着沉陷的眼睛学看——你一生都在等待这一刻到来。",
-  "interpretation_zh": "保罗·麦卡特尼多次说，这首歌表面写鸟，心里想的是美国南方民权运动中受压迫的黑人女性，尤其是小石城九人事件；“黑鸟”在俚语中也可指黑人姑娘。他把直白的声援藏进寓言，让任何身处困境的人都能把自己放进去。吉他伴奏源自巴赫《e小调布雷舞曲》的和声练习，古典的骨架托着最朴素的鼓励：不是替你飞，而是说你等的那一刻就是现在。贝兹一生为民权歌唱，与大卫·克罗斯比合唱此曲，像两位老战友把半个世纪前的暗号再对一遍。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "保罗·麦卡特尼多次说，这首歌表面写鸟，心里想的是美国南方民权运动中受压迫的黑人女性，尤其是小石城九人事件；“黑鸟”在俚语中也可指黑人姑娘。他把直白的声援藏进寓言，让任何身处困境的人都能把自己放进去。吉他伴奏源自巴赫《e小调布雷舞曲》的和声练习，古典的骨架托着最朴素的鼓励：不是替你飞，而是说你等的那一刻就是现在。贝兹一生为民权歌唱，与大卫·克罗斯比合唱此曲，像两位老战友把半个世纪前的暗号再对一遍。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "you were only waiting for this moment to arise",
   "key_line_zh": "你一生都在等待这一刻到来",
   "listening_note_zh": "贝兹与克罗斯比双声部交织，德克·鲍威尔（Dirk Powell）吉他伴奏；听两人的和声如何在“飞吧”处收紧又放开，像互相搀扶起飞。",
@@ -36510,7 +36508,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "年轻恋人说父母不会嫌弃他贫穷，婚期将近；她穿过集市离去，再见时已是亡魂夜访，仍说婚期不远了。",
-  "interpretation_zh": "这是爱尔兰传统歌谣，词由诗人帕德里克·科勒姆（Padraic Colum）据多尼戈尔的传统片段整理补写，1909年由赫伯特·休斯刊出。歌里没有明说死亡：集市上的人议论“没有哪对新人不是怀着未说出口的忧伤”，她带着货物走过，那是他最后一次见她活着。末段她在夜里无声而至，手放在他身上，重复婚期的许诺——听者这才明白，婚礼只能在另一个世界举行。贝兹素爱爱尔兰音乐，与爱尔兰歌手达米恩·莱斯以风琴（harmonium）伴奏合唱，空灵的持续音像雾气，把集市的热闹与亡魂的安静连在一起。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "这是爱尔兰传统歌谣，词由诗人帕德里克·科勒姆（Padraic Colum）据多尼戈尔的传统片段整理补写，1909年由赫伯特·休斯刊出。歌里没有明说死亡：集市上的人议论“没有哪对新人不是怀着未说出口的忧伤”，她带着货物走过，那是他最后一次见她活着。末段她在夜里无声而至，手放在他身上，重复婚期的许诺——听者这才明白，婚礼只能在另一个世界举行。贝兹素爱爱尔兰音乐，与爱尔兰歌手达米恩·莱斯以风琴（harmonium）伴奏合唱，空灵的持续音像雾气，把集市的热闹与亡魂的安静连在一起。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "it will not be long, love, 'til our wedding day",
   "key_line_zh": "不会太久了，亲爱的，就到我们的婚礼那天",
   "listening_note_zh": "莱斯边弹风琴边与贝兹轮唱、和声；听持续的风琴声如何让每一节都像悬在半空，末段的许诺因此格外像梦话。",
@@ -36522,7 +36520,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "performer_zh": "琼·贝兹与嘉宾达米恩·莱斯（Damien Rice）合唱；莱斯兼弹风琴（harmonium）。",
   "verse_sections": null,
   "full_translation": {
-    "background_zh": "爱尔兰传统歌谣，曲调源于多尼戈尔，歌词由帕德里克·科勒姆（1881–1972）据传统片段整理补写，1909年首次刊于休斯《爱尔兰乡间歌曲》；美国口径已逾95年、中国口径科勒姆卒后已逾50年，按公有领域（A类）自译。部分实行作者终生加70年保护期的法域（如爱尔兰、欧盟）科勒姆作品可能仍受保护，转载时请留意。",
+    "background_zh": "爱尔兰传统歌谣，曲调源于多尼戈尔，歌词由帕德里克·科勒姆（1881–1972）据传统片段整理补写，1909年首次刊于休斯《爱尔兰乡间歌曲》；美国口径已逾95年、中国口径科勒姆卒后已逾50年，按公有领域自译。部分实行作者终生加70年保护期的法域（如爱尔兰、欧盟）科勒姆作品可能仍受保护，转载时请留意。",
     "verse_selection_note_zh": "译文依据流传最广的四节文本（含科勒姆补写的第三节）；许多演唱版本省略第三节，本场演唱节次可能与译文不完全一致。",
     "source_url": "https://www.contemplator.com/ireland/shemoved.html",
     "sections": [
@@ -36613,7 +36611,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     ]
   },
   "lyrics_link": null,
-  "uncertainty_zh": "科勒姆自述除末节外均为他所写；其卒于1972年，在作者终生加70年的法域保护期未满，本站按中美口径归A类并在此注明。"
+  "uncertainty_zh": "科勒姆自述除末节外均为他所写；其卒于1972年，在作者终生加70年的法域保护期未满，这里按中美口径归A类并在此注明。"
 },
   "75th-birthday-celebration::Catch The Wind": {
   "album": "75th Birthday Celebration",
@@ -36625,7 +36623,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "在寒冷而不确定的时刻，歌者想躲进爱人的心、牵她的手走过沙滩，却自知这愿望如同伸手去抓风。",
-  "interpretation_zh": "多诺万1965年的成名作，写的是求而不得的爱：他后来坦言，歌中人是他当时尚未真正结识的琳达，近乎预言式的单恋。贝兹与妹妹米米·法里尼亚曾合唱此歌；米米早逝后，这首歌在贝兹的演唱会上成了纪念妹妹的曲目——抓不住的风，于是既是爱人，也是逝者。本场她与玛丽·查平·卡彭特合唱，官方介绍特别提到这首二重唱献给已故的米米。两位歌手都以“厨房里的四重唱”著称的亲密关系，把一首情歌唱成了姐妹与朋友之间的守望。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "多诺万1965年的成名作，写的是求而不得的爱：他后来坦言，歌中人是他当时尚未真正结识的琳达，近乎预言式的单恋。贝兹与妹妹米米·法里尼亚曾合唱此歌；米米早逝后，这首歌在贝兹的演唱会上成了纪念妹妹的曲目——抓不住的风，于是既是爱人，也是逝者。本场她与玛丽·查平·卡彭特合唱，官方介绍特别提到这首二重唱献给已故的米米。两位歌手都以“厨房里的四重唱”著称的亲密关系，把一首情歌唱成了姐妹与朋友之间的守望。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "I may as well try and catch the wind",
   "key_line_zh": "我还不如试着去抓住风",
   "listening_note_zh": "贝兹与卡彭特各抱吉他、声部交叠；听副歌句尾两人如何一起放轻，像真的伸手去抓又任它溜走。",
@@ -36669,7 +36667,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "歌者请人们在欢愉中停一停，与穷人分尝忧伤；疲惫者的叹息汇成一句话：苦日子啊，别再来了。",
-  "interpretation_zh": "斯蒂芬·福斯特1854年发表的客厅歌曲（parlor song），是他少数不带滑稽或方言色彩、直面贫困的作品。歌里有在门口晕倒的孱弱身影、终日劳作的苍白少女、掠过波涛与低坟的叹息——苦难不是抽象词，而是一张张具体的脸。副歌把愿望说得极卑微：不求富贵，只求苦日子不要再来。艾米卢·哈里斯1992年现场专辑就唱过它，本场与贝兹双吉他加钢琴合唱，两位以“替弱者发声”为志业的歌手唱这首一百六十年前的歌，毫无怀旧感，倒像当下仍适用的祈祷。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "斯蒂芬·福斯特1854年发表的客厅歌曲（parlor song），是他少数不带滑稽或方言色彩、直面贫困的作品。歌里有在门口晕倒的孱弱身影、终日劳作的苍白少女、掠过波涛与低坟的叹息——苦难不是抽象词，而是一张张具体的脸。副歌把愿望说得极卑微：不求富贵，只求苦日子不要再来。艾米卢·哈里斯1992年现场专辑就唱过它，本场与贝兹双吉他加钢琴合唱，两位以“替弱者发声”为志业的歌手唱这首一百六十年前的歌，毫无怀旧感，倒像当下仍适用的祈祷。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "hard times, come again no more",
   "key_line_zh": "苦日子啊，别再来了",
   "listening_note_zh": "贝兹与哈里斯双声部、双吉他，德克·鲍威尔钢琴伴奏；听副歌里两人的和声如何像叹息一样落下。",
@@ -36681,7 +36679,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "performer_zh": "琼·贝兹与嘉宾艾米卢·哈里斯（Emmylou Harris）合唱，两人均弹吉他；德克·鲍威尔钢琴伴奏。",
   "verse_sections": null,
   "full_translation": {
-    "background_zh": "斯蒂芬·福斯特（1826–1864）作词作曲，1854年在纽约发表，中美口径均已进入公有领域（A类），译文据1854年原版歌词自译。",
+    "background_zh": "斯蒂芬·福斯特（1826–1864）作词作曲，1854年在纽约发表，中美口径均已进入公有领域，译文据1854年原版歌词自译。",
     "verse_selection_note_zh": "译文为原版四节加副歌；现场演唱可能选唱部分段落，个别版本用词（如 drooping/weeping maiden）略有差异。",
     "source_url": "https://en.wikipedia.org/wiki/Hard_Times_Come_Again_No_More",
     "sections": [
@@ -36805,7 +36803,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "1948年一架载着28名墨西哥农场工人的飞机坠毁，报道只称他们为“被遣返者”；伍迪·格思里写诗为他们找回名字。",
-  "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "1948年1月，一架载有28名墨西哥移民工人与4名机组人员的飞机在加州洛斯加托斯峡谷坠毁。新闻报道只提机组姓名，工人们被统称为“deportees（被遣返者）”。伍迪·格思里愤而写下诗作，十年后教师马丁·霍夫曼为之谱曲，皮特·西格率先传唱。贝兹把这首歌与《Maria Dolores》做成附赠小唱片，献给全世界的农民，并写道“愿他们早日不再是受害者”。她唱得像挽歌也像控诉：果园丰收靠的是这些人，他们死后却连名字都没有。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "all they will call you will be deportees",
   "key_line_zh": "他们只会叫你们“被遣返者”。",
   "listening_note_zh": "听贝兹唱副歌告别名单时的克制——名字一个个念出，正是对无名者的回应。",
@@ -36851,7 +36849,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "album_year": 2016,
   "category": "C",
   "full_translation": null,
-  "interpretation_zh": "迪伦1963年前后改写传统叙事歌《The Maid Freed from the Gallows》（又与《Anathea》《Gallows Pole》同源），却把传统里最后获救的结局彻底反转：老赖利偷马被判绞刑，女儿连夜带着金银来赎，法官不要钱，要她本人；父亲宁死劝她逃走，她却留下，以为能换父亲一命。夜里代价付了，清晨父亲仍被吊死。于是歌的结尾不是眼泪，而是一串数字递进的诅咒：愿医生救不了他、墙壁藏不住他、掘墓人埋不了他，连七次死亡都杀不死他——让罪人永不得解脱。贝兹晚年重唱，冷静如宣读判词。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "迪伦1963年前后改写传统叙事歌《The Maid Freed from the Gallows》（又与《Anathea》《Gallows Pole》同源），却把传统里最后获救的结局彻底反转：老赖利偷马被判绞刑，女儿连夜带着金银来赎，法官不要钱，要她本人；父亲宁死劝她逃走，她却留下，以为能换父亲一命。夜里代价付了，清晨父亲仍被吊死。于是歌的结尾不是眼泪，而是一串数字递进的诅咒：愿医生救不了他、墙壁藏不住他、掘墓人埋不了他，连七次死亡都杀不死他——让罪人永不得解脱。贝兹晚年重唱，冷静如宣读判词。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "seven deaths shall never kill him",
   "key_line_zh": "连七次死亡也永远杀不死他",
   "language": "en",
@@ -36875,7 +36873,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "theme_zh": "女儿为救父亲付出代价，法官却背信——七重诅咒控诉腐败的司法",
   "title": "Seven Curses",
-  "uncertainty_zh": "迪伦官方页标注版权1963、1964年并已续期，属C类；传统母题虽古老，迪伦的文本为现代改写，不做全译。",
+  "uncertainty_zh": "迪伦官方页标注版权1963、1964年并已续期，版权情况还不明确，；传统母题虽古老，迪伦的文本为现代改写，不做全译。",
   "verse_sections": [
     {
       "label_zh": "开头·偷马与铁链",
@@ -37019,7 +37017,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
     "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
   },
-  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
   "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
   "language": "en",
@@ -37047,7 +37045,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "两首自由之歌串烧：宁可埋进坟墓也不做奴隶；无论谁阻拦，都不回头，一直走、一直说，向着自由之地行进。",
-  "interpretation_zh": "《Oh, Freedom》源于内战后非裔美国人的自由歌，由灵歌《Before I'd Be a Slave》改编而来，贝兹1963年在华盛顿大游行上唱过它。《Ain't Gonna Let Nobody Turn Me Around》源于更早的灵歌《Don't You Let Nobody Turn You Around》（1927年已有刊本），1962年夏在佐治亚州奥尔巴尼的民权运动中，经拉尔夫·阿伯纳西牧师在群众集会上推广而成为自由之歌，歌词可即兴填入阻拦者的名字——警察局长、监狱、禁令、种族隔离。两首歌一首说“宁死不屈”，一首说“绝不回头”，是民权运动的两种姿态。梅维丝·斯泰普尔斯来自斯泰普尔歌手家族，本身就是这段历史的亲历者；两人无伴奏对唱，是全场的高潮之一。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "《Oh, Freedom》源于内战后非裔美国人的自由歌，由灵歌《Before I'd Be a Slave》改编而来，贝兹1963年在华盛顿大游行上唱过它。《Ain't Gonna Let Nobody Turn Me Around》源于更早的灵歌《Don't You Let Nobody Turn You Around》（1927年已有刊本），1962年夏在佐治亚州奥尔巴尼的民权运动中，经拉尔夫·阿伯纳西牧师在群众集会上推广而成为自由之歌，歌词可即兴填入阻拦者的名字——警察局长、监狱、禁令、种族隔离。两首歌一首说“宁死不屈”，一首说“绝不回头”，是民权运动的两种姿态。梅维丝·斯泰普尔斯来自斯泰普尔歌手家族，本身就是这段历史的亲历者；两人无伴奏对唱，是全场的高潮之一。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "ain't gonna let nobody turn me around",
   "key_line_zh": "我不会让任何人使我回头",
   "listening_note_zh": "全曲无伴奏（a cappella），接在贝兹独唱《Swing Low, Sweet Chariot》之后；听两位七旬歌手的呼应与拍手律动如何把音乐厅变成群众集会。",
@@ -37083,7 +37081,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "version": "传统自由之歌（教育材料版）",
     "notes": "已核实为卡内基音乐厅教育材料，载该曲常见歌词；不含《Oh, Freedom》部分，且现场即兴填词与此版本可能不同。"
   },
-  "uncertainty_zh": "《Oh, Freedom》为传统自由歌，底层属公有领域；但《Ain't Gonna…》的民权改编版形成于1962年，改编者与权利状况不明确（类似《We Shall Overcome》的情形：传统素材与现代改编、登记权利交织），专辑内页仅署 Traditional、贝兹编曲。按不确定（D类）处理：只做大意与外链，不做全文翻译。"
+  "uncertainty_zh": "《Oh, Freedom》为传统自由歌，底层属公有领域；但《Ain't Gonna…》的民权改编版形成于1962年，改编者与权利状况不明确（类似《We Shall Overcome》的情形：传统素材与现代改编、登记权利交织），专辑内页仅署 Traditional、贝兹编曲。按不确定处理：只做大意与原文链接，不做全文翻译。"
 },
   "75th-birthday-celebration::The Water Is Wide": {
   "album": "75th Birthday Celebration",
@@ -37095,7 +37093,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "水太宽，渡不过去，又没有翅膀；请给我一条能载两人的船，让我和爱人一起划。爱如珠宝，新时明亮，老了便冷如晨露消散。",
-  "interpretation_zh": "这首歌的现代形态由民歌采集家塞西尔·夏普1906年在《萨默塞特民歌集》中拼合刊定，部分诗句可追溯到1724年苏格兰的《Waly, Waly》。它用四个意象讲完一段感情：宽水是距离与无力，深载的船是爱的重量，靠着的橡树弯折断裂是信任的崩塌，晨露则是爱冷却后的消散。贝兹早年就唱它，本场与印第戈女孩、玛丽·查平·卡彭特重聚——四人正是1990年代“四重唱”（Four Voices）的阵容，内页称她们为贝兹的“厨房内阁”。四个声音一起划那条小船，歌里的孤单被友情托住了。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "这首歌的现代形态由民歌采集家塞西尔·夏普1906年在《萨默塞特民歌集》中拼合刊定，部分诗句可追溯到1724年苏格兰的《Waly, Waly》。它用四个意象讲完一段感情：宽水是距离与无力，深载的船是爱的重量，靠着的橡树弯折断裂是信任的崩塌，晨露则是爱冷却后的消散。贝兹早年就唱它，本场与印第戈女孩、玛丽·查平·卡彭特重聚——四人正是1990年代“四重唱”（Four Voices）的阵容，内页称她们为贝兹的“厨房内阁”。四个声音一起划那条小船，歌里的孤单被友情托住了。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "give me a boat that can carry two",
   "key_line_zh": "给我一条能载两个人的船",
   "listening_note_zh": "贝兹、印第戈女孩（艾米·雷与艾米丽·萨利尔斯）弹吉他合唱，卡彭特加入和声；听四声部如何在末节“如晨露消散”处一起收轻。",
@@ -37107,7 +37105,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "performer_zh": "琼·贝兹与嘉宾印第戈女孩（Indigo Girls）、玛丽·查平·卡彭特（Mary Chapin Carpenter）合唱；贝兹与印第戈女孩弹吉他。",
   "verse_sections": null,
   "full_translation": {
-    "background_zh": "传统英格兰/苏格兰民歌，现代文本由塞西尔·夏普（1859–1924）采集拼合，1906年刊于《萨默塞特民歌集》第三集，部分诗句见于1724年苏格兰歌集；中美口径均已进入公有领域（A类），译文据传统文本自译。现代编曲与录音权利另计。",
+    "background_zh": "传统英格兰/苏格兰民歌，现代文本由塞西尔·夏普（1859–1924）采集拼合，1906年刊于《萨默塞特民歌集》第三集，部分诗句见于1724年苏格兰歌集；中美口径均已进入公有领域，译文据传统文本自译。现代编曲与录音权利另计。",
     "verse_selection_note_zh": "译文依据流传最广的四节文本；夏普原刊六节，另有“草甸采花”“手指被刺”等节，各演唱版本选节与用词不一，不声称与本场演唱逐节一致。",
     "source_url": "https://efolkMusic.org/songs/the-water-is-wide/",
     "sections": [
@@ -37209,7 +37207,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "分手之歌：别再想了，没关系——温柔的告别里藏着一句句不动声色的责备。",
-  "interpretation_zh": "这是贝兹专辑里第一次出现迪伦的歌，1963年现场版甚至早于许多听众认识迪伦本人。歌词四节，每节以“别再想了，没关系”收尾，表面宽慰，实则层层算账：你不懂、你不说话、你要我的灵魂、你浪费了我的时间。旋律开头借自传统歌，个别句子也来自保罗·克莱顿的歌，迪伦把民谣的现成材料拧成了极私人的告别。贝兹唱得比迪伦更清亮克制，责备因此更冷：她不哭诉，只是转身走进黎明。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "这是贝兹专辑里第一次出现迪伦的歌，1963年现场版甚至早于许多听众认识迪伦本人。歌词四节，每节以“别再想了，没关系”收尾，表面宽慰，实则层层算账：你不懂、你不说话、你要我的灵魂、你浪费了我的时间。旋律开头借自传统歌，个别句子也来自保罗·克莱顿的歌，迪伦把民谣的现成材料拧成了极私人的告别。贝兹唱得比迪伦更清亮克制，责备因此更冷：她不哭诉，只是转身走进黎明。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "Don't think twice, it's all right",
   "key_line_zh": "别再想了，没关系。",
   "listening_note_zh": "听每节最后一句的语气变化：从安慰到讥讽再到决绝，同一句话四种温度。1995年纽约The Bottom Line现场版：贝兹与Indigo Girls三重唱：1963年她独自唱迪伦的分手歌，32年后由她提携的后辈姐妹陪她一起转身走进黎明，和声让责备变成了释然。",
@@ -37257,7 +37255,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "叙述者警告妹妹远离新奥尔良那座毁了许多穷姑娘的“旭日之屋”，自己却仍要回去耗尽余生。",
-  "interpretation_zh": "这首歌源头不详，在美国南方口传已久；1937年Alan Lomax在肯塔基录下十六岁矿工女儿Georgia Turner的演唱，女性叙述的版本由此广为流传。贝兹1960年的演唱早于动物乐队1964年的电声版，她保留了女性视角：母亲是裁缝，心上人是酒鬼或赌徒，屋子究竟是赌场还是妓院，歌里并不明说。最刺痛的是结尾的自相矛盾——她劝妹妹避开，自己却一脚在站台、一脚在火车上，要回去戴上镣铐。警告与沉沦同在一个人身上，使它不只是道德训诫，而是成瘾与命运的自白。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "这首歌源头不详，在美国南方口传已久；1937年Alan Lomax在肯塔基录下十六岁矿工女儿Georgia Turner的演唱，女性叙述的版本由此广为流传。贝兹1960年的演唱早于动物乐队1964年的电声版，她保留了女性视角：母亲是裁缝，心上人是酒鬼或赌徒，屋子究竟是赌场还是妓院，歌里并不明说。最刺痛的是结尾的自相矛盾——她劝妹妹避开，自己却一脚在站台、一脚在火车上，要回去戴上镣铐。警告与沉沦同在一个人身上，使它不只是道德训诫，而是成瘾与命运的自白。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "It's been the ruin of many a poor girl",
   "key_line_zh": "它毁了许多可怜的姑娘。",
   "listening_note_zh": "对比她劝妹妹时的清醒与结尾回去时的无力，同一嗓音两种命运。",
@@ -37455,7 +37453,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "她永远抗拒不了一条蜿蜒的路：在一个地方待不久，不停留才是她的归宿；爱她的人只能爱她此刻，然后放她走。",
-  "interpretation_zh": "理查德·汤普森2015年专辑《Still》的开场曲。他说歌中人取材于他认识的某个永远不安分的人，也承认写完后发现写的也是自己：蜿蜒的路看不见拐弯处，正因如此诱人，人生亦然。叙述者是被留下的人——站在门口，望着她车停过的地方，知道自己在一百英里之后追赶。贝兹把人称翻转过来唱（“你四处寻找我”），于是她成了那个抗拒不了弯路的人：七十五岁仍在巡演的她，唱这首歌等于自画像。汤普森与她双吉他合唱，是老朋友之间的心照不宣。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "理查德·汤普森2015年专辑《Still》的开场曲。他说歌中人取材于他认识的某个永远不安分的人，也承认写完后发现写的也是自己：蜿蜒的路看不见拐弯处，正因如此诱人，人生亦然。叙述者是被留下的人——站在门口，望着她车停过的地方，知道自己在一百英里之后追赶。贝兹把人称翻转过来唱（“你四处寻找我”），于是她成了那个抗拒不了弯路的人：七十五岁仍在巡演的她，唱这首歌等于自画像。汤普森与她双吉他合唱，是老朋友之间的心照不宣。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "she never could resist a winding road",
   "key_line_zh": "她永远抗拒不了一条蜿蜒的路",
   "listening_note_zh": "贝兹与汤普森双吉他、轮唱和声；特别留意贝兹把叙述视角翻转到自己身上，以及汤普森吉他间奏如何像弯路一样盘旋。",
@@ -37502,7 +37500,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "洪水来临之前：一代理想主义者曾想回到自然，最终却在疲惫与妥协中被洪水卷走。",
-  "interpretation_zh": "杰克逊·布朗1974年专辑《Late for the Sky》的收尾曲，写于水门事件与环保运动兴起之时；布朗说灵感来自作家保罗·埃利希。歌里的一代人怀着天真收集工具、想重返自然，却在青春的翅膀破损后，用爱明亮脆弱的光换来浮华的胭脂。贝兹四年前唱过布朗的《Fountain of Sorrow》，这次在马斯尔肖尔斯乐队的伴奏下唱得更开阔；两人后来多次同台合唱此歌。副歌的祈愿——让音乐振奋精神、让房屋护住孩子——是全碟最接近她公共身份的一刻。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "杰克逊·布朗1974年专辑《Late for the Sky》的收尾曲，写于水门事件与环保运动兴起之时；布朗说灵感来自作家保罗·埃利希。歌里的一代人怀着天真收集工具、想重返自然，却在青春的翅膀破损后，用爱明亮脆弱的光换来浮华的胭脂。贝兹四年前唱过布朗的《Fountain of Sorrow》，这次在马斯尔肖尔斯乐队的伴奏下唱得更开阔；两人后来多次同台合唱此歌。副歌的祈愿——让音乐振奋精神、让房屋护住孩子——是全碟最接近她公共身份的一刻。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "let the music keep our spirits high",
   "key_line_zh": "让音乐使我们的精神高昂。",
   "listening_note_zh": "听副歌两次出现时编曲的推进，末段的幸存者意象让祈愿带上末世感。",
@@ -37536,7 +37534,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Shazam",
     "version": "Joan Baez 版",
     "language": "en",
-    "notes": "已打开验证，页面标题、演唱者与歌词对应无误。"
+    "notes": ""
   },
   "performer_zh": "琼·贝兹与嘉宾杰克逊·布朗（Jackson Browne，作者本人）合唱；布朗兼弹钢琴，德克·鲍威尔小提琴、加布里埃尔·哈里斯打击乐伴奏。"
 },
@@ -37550,7 +37548,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "一通意外的电话，把歌手带回十年前与旧情人相爱的时光。她没有控诉，只承认回忆既珍贵又会腐蚀人心。",
-  "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "这首歌通常被认为写给鲍勃·迪伦，但歌里不提名字，反而更像写给所有人心里那段回不去的关系。六十年代的格林尼治村、旅馆房间、袖扣这些具体细节，让往事不是抽象的“曾经”，而是能摸到的东西。贝兹唱得克制而亲近，没有把旧爱神化，也没有把自己写成受害者。“钻石”与“铁锈”放在一起，是她对记忆最诚实的判语：爱过是真的，伤痕也是真的。放在专辑开头，它为整张唱片定下基调——这一次，她要唱自己的故事。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "we both know what memories can bring",
   "key_line_zh": "我们都知道，回忆会带来什么",
   "listening_note_zh": "留意她唱到往事细节时几乎像说话的语气，副歌才慢慢把情绪推开。1995年The Bottom Line现场版为贝兹与Mary Chapin Carpenter二重唱：卡彭特的女低音沉稳托底，贝兹的高音在上方盘旋，二十年前的旧情故事被两代女歌手共同讲述。",
@@ -37589,7 +37587,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "url": "https://www.shazam.com/song/1469550556/diamonds-and-rust",
     "provider": "Shazam (Apple)",
     "version": "Joan Baez",
-    "notes": "页面标题为 Diamonds And Rust - Joan Baez: Song Lyrics，含完整英文歌词，无需登录即可阅读（抓取验证）。"
+    "notes": ""
   },
   "performer_zh": "琼·贝兹与嘉宾朱迪·柯林斯（Judy Collins）合唱；贝兹弹吉他，德克·鲍威尔钢琴伴奏。"
 },
@@ -37603,7 +37601,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "es",
   "theme_zh": "逐一感谢生活赐予的眼睛、耳朵、语言、双脚、心与笑泪，最后把自己的歌汇入众人的歌。",
-  "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "智利新歌运动先驱薇奥莱塔·帕拉1966年发表此歌，收在她生前最后一张专辑中，次年她自尽身亡，因此这份感恩常被听成告别与遗言。歌词像一份身体的清单：能分辨黑白与星空的眼睛、能录下虫鸣与机器声的耳朵、能说出母亲与朋友的语言、走过城市与荒漠的双脚。贝兹在1973年智利政变后以它为专辑命名并开场，感恩便不只是个人抒情，而是在暴力之后仍肯定生活、把歌声交还给人民的姿态。她后来称这首歌几乎成了自己的主题歌，因为它在独裁之下不喊口号，而是以感谢作答。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "Gracias a la vida que me ha dado tanto",
   "key_line_zh": "感谢生活，它给了我这么多。",
   "listening_note_zh": "听每节开头同一句感恩如何层层推进，到结尾由“我”扩大为“我们所有人”。",
@@ -37645,7 +37643,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Letras.com",
     "version": "Joan Baez 版",
     "language": "es",
-    "notes": "已打开验证为贝兹版完整西班牙语歌词。搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
+    "notes": "搜索到的Shazam贝兹页歌词混入Mercedes Sosa现场介绍等异文，不采用；未找到可信Musixmatch/Genius贝兹版页。"
   },
   "performer_zh": "琼·贝兹与嘉宾纳诺·斯特恩（Nano Stern）合唱；斯特恩兼吉他与钢琴，德克·鲍威尔贝斯、加布里埃尔·哈里斯打击乐伴奏。"
 },
@@ -37659,7 +37657,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "离乡青年在纽约的贫困、孤独与羞辱中挣扎，最后化作擂台上不肯倒下的拳手。",
-  "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "保罗·西蒙1969年为 Simon & Garfunkel 写的歌，贝兹在现场把它唱成一首更赤裸的自白。叙述者自称贫穷的男孩，离家来到纽约，在车站、廉价街区与第七大道上寻找工作和慰藉，得到的只有空话与轻蔑。歌中没有胜利，只有反复的“lie-la-lie”哼唱，像伤口结痂又裂开。最后出现的拳手带着每一副把他击倒的手套留下的痕迹，喊着要离开，却仍然站着。贝兹的清亮嗓音削弱了原版的制作感，让“坚持”听起来不是豪言，而是别无选择。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "but the fighter still remains",
   "key_line_zh": "但那个拳手依然站着。",
   "listening_note_zh": "注意贝兹如何处理无词的哼唱段落：它不是装饰，而是叙述者说不下去时剩下的呼吸。",
@@ -37686,12 +37684,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     },
     {
       "label_zh": "结尾",
-      "meaning_zh": "空地上站着一位以打拳为生的拳手，身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
+      "meaning_zh": "身上带着被击倒、被割伤的记忆。他在愤怒与羞耻中喊着要离开，但拳手依然留在原地。"
     }
   ],
   "full_translation": null,
   "lyrics_link": {
-    "label": "完整歌词外链（Shazam）",
+    "label": "完整歌词（Shazam）",
     "url": "https://www.shazam.com/song/1440945462/the-boxer-live",
     "provider": "Shazam",
     "version": "Joan Baez 与 Paul Simon 现场合唱版（非1980年独唱版）",
@@ -37710,7 +37708,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "内战末期一个南方穷白人铁路工人的自述：饥饿、弟弟战死与故土陷落，副歌却像节日合唱。",
-  "interpretation_zh": "罗比·罗伯逊为乐队The Band写的这首歌1969年发表，利文·赫尔姆主唱；贝兹1971年的翻唱成为她最大的单曲成功，美国流行榜第3位、英国第6位。她当年是听唱片学歌、没看过印刷歌词，唱错了几处：把斯通曼骑兵听成“许多骑兵”，把罗伯特·E·李唱得像一艘船，后来演出时改回原词。歌中主人公维吉尔·凯恩是虚构的丹维尔铁路工人，弟弟十八岁死于北方士兵之手。贝兹明亮的大合唱让挽歌带上庆典感，这正是它走红也惹争议的原因。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "罗比·罗伯逊为乐队The Band写的这首歌1969年发表，利文·赫尔姆主唱；贝兹1971年的翻唱成为她最大的单曲成功，美国流行榜第3位、英国第6位。她当年是听唱片学歌、没看过印刷歌词，唱错了几处：把斯通曼骑兵听成“许多骑兵”，把罗伯特·E·李唱得像一艘船，后来演出时改回原词。歌中主人公维吉尔·凯恩是虚构的丹维尔铁路工人，弟弟十八岁死于北方士兵之手。贝兹明亮的大合唱让挽歌带上庆典感，这正是它走红也惹争议的原因。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "the night they drove old Dixie down",
   "key_line_zh": "他们攻陷旧南方迪克西的那一夜。",
   "listening_note_zh": "听副歌里她从录音室里召集的大合唱如何涌起，与主歌的个人叙述形成人群与个体的对照。",
@@ -37744,7 +37742,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Apple Music",
     "version": "Joan Baez 版",
     "language": "en",
-    "notes": "此为贝兹版单曲页（出自精选集条目）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
+    "notes": "此为贝兹版单曲页（出自精选集页面）；与本专辑录音为同一时期版本，个别听错的词以贝兹演唱为准。"
   },
   "performer_zh": "琼·贝兹主唱；格蕾丝·斯坦伯格（Grace Stumberg）演唱、吉他，德克·鲍威尔钢琴、加布里埃尔·哈里斯打击乐伴奏（无明星嘉宾）。"
 },
@@ -37753,7 +37751,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "album_year": 2016,
   "category": "C",
   "full_translation": null,
-  "interpretation_zh": "迪伦在1970年代初写下这首歌，想着自己的一个儿子，又不想写得太感伤；1974年的《Planet Waves》里收了快慢两个版本。它几乎没有叙事，全是祝福的排比：愿你为他人做事，也让他人为你做事；愿你搭一架通往星星的梯子，一级一级爬上去；愿你在风向转变时有坚固的根基。所谓“永远年轻”不是不老，而是心里始终有喜悦、口中始终有歌。贝兹唱它时，祝福的对象从迪伦的孩子扩大到台下所有人，也包括她自己那一代正在步入中年的听众。 这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
+  "interpretation_zh": "迪伦在1970年代初写下这首歌，想着自己的一个儿子，又不想写得太感伤；1974年的《Planet Waves》里收了快慢两个版本。它几乎没有叙事，全是祝福的排比：愿你为他人做事，也让他人为你做事；愿你搭一架通往星星的梯子，一级一级爬上去；愿你在风向转变时有坚固的根基。所谓“永远年轻”不是不老，而是心里始终有喜悦、口中始终有歌。贝兹唱它时，祝福的对象从迪伦的孩子扩大到台下所有人，也包括她自己那一代正在步入中年的听众。这一版录于2016年1月27日纽约Beacon Theatre的75岁生日庆祝演唱会。",
   "key_line_original": "May you stay forever young",
   "key_line_zh": "愿你永远年轻",
   "language": "en",
@@ -37804,14 +37802,14 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "album_year": 2019,
   "category": "D",
   "full_translation": null,
-  "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以本站只作大意并外链歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这首歌有三层来源：歌词源头是18世纪牧师菲利普·多德里奇1755年的圣诗《O Happy Day》，19世纪爱德华·林鲍特为它配了“耶稣洗去我罪”的副歌；1967年埃德温·霍金斯把这段副歌改编成现代福音歌，1969年由埃德温·霍金斯歌手团唱成全球热门。底层圣诗虽已进入公有领域，但今天大家唱的旋律、结构与唱法是霍金斯的现代改编，仍受版权保护，所以这里只作大意并原文链接歌词。内容本身极简：反复庆祝罪被洗净，并学会警醒、祷告、每日喜乐地生活。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "Oh happy day, when Jesus washed my sins away",
   "key_line_zh": "哦，快乐的日子，耶稣洗去了我的罪",
   "language": "en",
-  "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。 本站复用此前版本的中文解读；在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
+  "listening_note_zh": "1975年夏巡演现场，紧接《Swing Low, Sweet Chariot》，是专辑电声乐队后半程福音段落的高潮。贝兹以独唱带起呼应式的重复，乐队与现场气氛把这首合唱福音歌推得热烈明亮。在这张原声专辑里，它与大卫·哈里斯入狱前的口述和现场演唱交织，听时请留意纪录片语境。",
   "lyrics_link": {
     "label": "在 Apple Music 查看歌词（The Edwin Hawkins Singers）",
-    "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故外链其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
+    "notes": "底层圣诗为公有领域，但霍金斯的现代改编仍受版权保护，故原文链接其代表录音的歌词页；贝兹现场版所唱即这一改编的文本。",
     "provider": "Apple Music",
     "url": "https://music.apple.com/gb/song/oh-happy-day/1492500492",
     "version": "The Edwin Hawkins Singers 现代福音版（1969年热门录音）"
@@ -37851,7 +37849,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "album_year": 2019,
   "category": "C",
   "full_translation": null,
-  "interpretation_zh": "这是汤姆·帕克斯顿1964年首录于《Ramblin' Boy》的代表作，后来被无数歌手翻唱。歌里的人眼看爱人要走，才明白自己疏于照料这段感情：杂草在花园里悄悄长高，歌声在胸口还没出生就死去。他没有指责对方，只一遍遍问“你真的要不告而别吗”，并承认自己本可以爱得更好、从未想过要刻薄待人——那恰恰是他最没想到的事。放在这张关于分离的原声专辑里，它与哈里斯入狱的背景轻轻共振：有些告别不是出于不爱，而是来得太突然，让人来不及好好说再见。琼的演唱克制而清澈，把悔意唱得像一声叹息。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这是汤姆·帕克斯顿1964年首录于《Ramblin' Boy》的代表作，后来被无数歌手翻唱。歌里的人眼看爱人要走，才明白自己疏于照料这段感情：杂草在花园里悄悄长高，歌声在胸口还没出生就死去。他没有指责对方，只一遍遍问“你真的要不告而别吗”，并承认自己本可以爱得更好、从未想过要刻薄待人——那恰恰是他最没想到的事。放在这张关于分离的原声专辑里，它与哈里斯入狱的背景轻轻共振：有些告别不是出于不爱，而是来得太突然，让人来不及好好说再见。琼的演唱克制而清澈，把悔意唱得像一声叹息。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "that was the last thing on my mind",
   "key_line_zh": "那是我最没想到的事",
   "language": "English",
@@ -37875,7 +37873,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "theme_zh": "离别在即的悔意：我本可以爱得更好",
   "title": "The Last Thing On My Mind",
-  "uncertainty_zh": "词曲作者汤姆·帕克斯顿1964年首录此歌，作品仍在保护期内，列为C类。外链为琼·贝兹演唱版歌词页，未标注是否为《Carry It On》同一次现场录音，段落顺序以该页为准。",
+  "uncertainty_zh": "词曲作者汤姆·帕克斯顿1964年首录此歌，作品仍在保护期内，版权情况还不明确。原文链接为琼·贝兹演唱版歌词页，未标注是否为《Carry It On》同一次现场录音，段落顺序以该页为准。",
   "verse_sections": [
     {
       "label_zh": "第一段",
@@ -37909,7 +37907,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "囚徒望见自西向东的光，相信“就在这一两天，我将被释放”——专辑标题即取自此歌副歌。",
-  "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这是1967年“地下室录音带”时期的歌，贝兹录制时迪伦尚未正式发行，The Band同年在《Music from Big Pink》发表了他们的版本。歌中的囚禁既是字面也是处境：人人需要保护、人人终将跌倒、有人高喊被陷害。贝兹叠加了福音式和声，自己与自己合唱，让释放的盼望听起来像一群人的祷告；她后来在伍德斯托克也唱了这首歌。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "any day now, I shall be released",
   "key_line_zh": "就在这一两天，我将被释放。",
   "listening_note_zh": "听叠录的和声如何把独唱变成合唱；副歌的“any day now”是全碟的题眼。",
@@ -37939,7 +37937,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "bobdylan.com",
     "version": "Bob Dylan official song page",
     "language": "en",
-    "notes": "迪伦官方站歌曲页（作者版歌词），已逐一打开验证；贝兹演唱的词句与官方文本可能有个别出入，上站时应标注为迪伦官方歌词页，而非贝兹版逐字歌词。"
+    "notes": ""
   }
 },
   "live-at-woodstock::He's Fine, And We're Fine, Too": {
@@ -37951,7 +37949,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "key_line_original": "He's fine, and we're fine too",
   "key_line_zh": "他很好，我们也很好",
   "language": "en",
-  "listening_note_zh": "注意她语气的克制与幽默：越是轻描淡写，越能听出强撑的镇定；观众的笑声与掌声也是这段录音的一部分。本站只作内容概述，不转录口白全文。",
+  "listening_note_zh": "注意她语气的克制与幽默：越是轻描淡写，越能听出强撑的镇定；观众的笑声与掌声也是这段录音的一部分。这里只作内容概述，不转录口白全文。",
   "lyrics_link": null,
   "performer_zh": "琼·贝兹（口白）",
   "songwriters": [
@@ -37992,7 +37990,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "梦中见到已被处死的工会组织者乔·希尔，他说自己从未死去——只要工人在罢工与组织，他就在那里。",
-  "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "乔·希尔是瑞典裔美国工会组织者与歌曲作者，1915年在犹他州以谋杀罪被枪决，工会圈普遍认为他是被陷害的。阿尔弗雷德·海斯写下诗作《昨夜我梦见乔·希尔》，厄尔·罗宾逊1936年为之谱曲（1938年登记版权），保罗·罗伯逊唱遍世界。贝兹1969年在伍德斯托克演唱此歌，此时丈夫正因拒服兵役入狱，歌中“枪杀杀不死一个人”的信念与她的处境彼此呼应。她唱得像圣歌：梦境不是逃避，而是把死者请回来给生者壮胆。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "I never died, says he",
   "key_line_zh": "他说：我从未死去。",
   "listening_note_zh": "听贝兹如何用近乎咏叹的长音处理每节末尾的重复句，让对话感变成宣言。",
@@ -38042,7 +38040,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "key_line_original": "We three together constitute the Struggle Mountain Resistance Band",
   "key_line_zh": "我们三个人合起来，就是斗争山抵抗乐队",
   "language": "en",
-  "listening_note_zh": "听她一本正经念出这个长得滑稽的乐队名时观众的反应；这段介绍之后，演出的声场从独唱变为三人合奏，气氛明显热闹起来。本站只作内容概述，不转录口白全文。",
+  "listening_note_zh": "听她一本正经念出这个长得滑稽的乐队名时观众的反应；这段介绍之后，演出的声场从独唱变为三人合奏，气氛明显热闹起来。这里只作内容概述，不转录口白全文。",
   "lyrics_link": null,
   "performer_zh": "琼·贝兹（口白）",
   "songwriters": [
@@ -38081,7 +38079,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "贝兹写给妹妹米米·法里尼亚的歌：丧夫之后，新的爱人如骑士般出现，悲伤未消，黎明已至。",
-  "interpretation_zh": "这是贝兹最早广为人知的自创曲之一，1969年已在伍德斯托克演唱。米米的第一任丈夫、作家理查德·法里尼亚1966年死于摩托车事故；后来音乐制作人米兰·梅尔文追求她，夜里从窗户进入她的房间，两人1968年在 Big Sur 民谣节结婚。贝兹把这段真实求爱写成中世纪骑士故事，却始终把目光放在妹妹身上：她白天强颜欢笑、夜里哭泣，担心自己生得太晚、什么都做不好。骑士并不拯救谁，只是陪伴；副歌向“他们日子的黎明”举杯，祝福的是她重新开始的权利。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这是贝兹最早广为人知的自创曲之一，1969年已在伍德斯托克演唱。米米的第一任丈夫、作家理查德·法里尼亚1966年死于摩托车事故；后来音乐制作人米兰·梅尔文追求她，夜里从窗户进入她的房间，两人1968年在 Big Sur 民谣节结婚。贝兹把这段真实求爱写成中世纪骑士故事，却始终把目光放在妹妹身上：她白天强颜欢笑、夜里哭泣，担心自己生得太晚、什么都做不好。骑士并不拯救谁，只是陪伴；副歌向“他们日子的黎明”举杯，祝福的是她重新开始的权利。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "here's to the dawn of their days",
   "key_line_zh": "为他们日子的黎明干杯。",
   "listening_note_zh": "听贝兹指弹吉他如何像流水一样托着叙事，以及副歌的哼唱如何把祝福唱得轻而不煽情。",
@@ -38110,12 +38108,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "full_translation": null,
   "lyrics_link": {
-    "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+    "label": "在 Apple Music 查看整张专辑",
     "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
     "provider": "Apple Music",
     "version": "Joan Baez 专辑版",
     "language": "en",
-    "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
   }
 },
   "live-at-woodstock::Hickory Wind": {
@@ -38129,7 +38127,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "远离故乡的人在异乡城市里，靠想象山核桃风吹过南卡罗来纳松林来慰藉乡愁。",
-  "interpretation_zh": "Gram Parsons与Bob Buchanan 1968年初在从佛罗里达开往洛杉矶的火车上写成此曲，同年由飞鸟乐队收入《Sweetheart of the Rodeo》，成为Parsons的标志作；贝兹次年翻唱，是极早的致敬。歌里南卡罗来纳的高松、童年攀爬的橡树，与远方城市的陌生感对照：年少时什么都有，富贵享乐却填不满，唯有想象山核桃风吹来、唤他回家，才稍感好受。在这张写给即将入狱丈夫的专辑里，“风唤我回家”听来格外切肤。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "Gram Parsons与Bob Buchanan 1968年初在从佛罗里达开往洛杉矶的火车上写成此曲，同年由飞鸟乐队收入《Sweetheart of the Rodeo》，成为Parsons的标志作；贝兹次年翻唱，是极早的致敬。歌里南卡罗来纳的高松、童年攀爬的橡树，与远方城市的陌生感对照：年少时什么都有，富贵享乐却填不满，唯有想象山核桃风吹来、唤他回家，才稍感好受。在这张写给即将入狱丈夫的专辑里，“风唤我回家”听来格外切肤。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "callin' me home, hickory wind",
   "key_line_zh": "山核桃风啊，唤我回家",
   "listening_note_zh": "听踏板钢吉他如何模拟风声，贝兹的长音像风穿过松林。",
@@ -38159,7 +38157,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "provider": "Gram Parsons official site",
     "version": "Gram Parsons (songwriter)",
     "language": "en",
-    "notes": "已核：Gram Parsons官方网站歌词页含Hickory Wind全文；为词曲作者版，贝兹版段落大体相同，须标注版本。"
+    "notes": ""
   }
 },
   "live-at-woodstock::Drug Store Truck Drivin' Man": {
@@ -38175,7 +38173,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "lyrics_link": {
     "label": "完整英文歌词（SoundHound，琼·贝兹与杰弗里·舒特勒夫伍德斯托克版）",
     "language": "en",
-    "notes": "已打开验证：页面标题为 Drug Store Truck Drivin' Man [Live At The Woodstock Music & Art Fair / 1969] by Joan Baez, Jeffrey Shurtleff，含完整歌词，标注 Writer(s): GRAM PARSONS, ROGER MCGUINN。",
+    "notes": "",
     "provider": "SoundHound",
     "url": "https://music.soundhound.com/?t=100765709532424807",
     "version": "Joan Baez & Jeffrey Shurtleff (Live at Woodstock, 1969)"
@@ -38222,7 +38220,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "威利·纳尔逊的处世哲学：一次过一天、一次做一个梦，昨天已死、明天盲目，只活在今天。",
-  "interpretation_zh": "这首歌由威利·纳尔逊创作，收录于他1965年的专辑《Country Willie》，贝兹与舒特勒夫合唱的版本为专辑收尾并成为标题来源。需澄清一个常见混淆：玛丽约翰·威尔金与克里斯·克里斯托弗森1974年另有一首同名福音歌《One Day at a Time》，与本曲无关，本曲作者只有纳尔逊一人。在丈夫入狱、独自育儿的处境里，这首歌对贝兹想必不只是乡村小调：不问要等多久、不计划停留多久，把漫长的刑期切成一天一天来过。燕子追逐阳光的意象，让坚持带上了一点自由的影子。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这首歌由威利·纳尔逊创作，收录于他1965年的专辑《Country Willie》，贝兹与舒特勒夫合唱的版本为专辑收尾并成为标题来源。需澄清一个常见混淆：玛丽约翰·威尔金与克里斯·克里斯托弗森1974年另有一首同名福音歌《One Day at a Time》，与本曲无关，本曲作者只有纳尔逊一人。在丈夫入狱、独自育儿的处境里，这首歌对贝兹想必不只是乡村小调：不问要等多久、不计划停留多久，把漫长的刑期切成一天一天来过。燕子追逐阳光的意象，让坚持带上了一点自由的影子。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "I live one day at a time",
   "key_line_zh": "我一次只过一天。",
   "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像对话一样交替，副歌的重复正是歌词所说的活法。",
@@ -38246,12 +38244,12 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "full_translation": null,
   "lyrics_link": {
-    "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+    "label": "在 Apple Music 查看整张专辑",
     "url": "https://music.apple.com/us/album/one-day-at-a-time/712176313",
     "provider": "Apple Music",
     "version": "Joan Baez 与 Jeffrey Shurtleff 合唱版",
     "language": "en",
-    "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页兜底，请在专辑内点开本曲查看歌词。"
+    "notes": "未找到可信的单曲歌词页（官方/Shazam/Musixmatch/Genius），故诚实标注为专辑页，请在专辑内点开本曲查看歌词。"
   }
 },
   "live-at-woodstock::Take Me Back To The Sweet Sunny South": {
@@ -38264,7 +38262,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "离乡者对南方故土的怀念：想回到出生地，看看还剩下什么，哪怕亲人多已长眠地下。",
-  "interpretation_zh": "与此歌相关的早期版本见于1853年，署名布鲁姆菲尔德（同名老歌的源流有争议），后在民间流传中成为传统歌曲，蓝草与民谣歌手世代传唱。贝兹1969年在伍德斯托克唱过它，专辑中与杰弗里·舒特勒夫合唱。歌的表面是思乡：橘子树、模仿鸟、河边花香；底里却是死亡——小路长草、老屋无存、童年好友所剩无几，归乡更像赴一场与亡者的约。歌中“主人”一词留下奴隶制时代的痕迹，提醒听者：这份乡愁来自一个并不甜美的南方。本站提供完整中文翻译。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "与此歌相关的早期版本见于1853年，署名布鲁姆菲尔德（同名老歌的源流有争议），后在民间流传中成为传统歌曲，蓝草与民谣歌手世代传唱。贝兹1969年在伍德斯托克唱过它，专辑中与杰弗里·舒特勒夫合唱。歌的表面是思乡：橘子树、模仿鸟、河边花香；底里却是死亡——小路长草、老屋无存、童年好友所剩无几，归乡更像赴一场与亡者的约。歌中“主人”一词留下奴隶制时代的痕迹，提醒听者：这份乡愁来自一个并不甜美的南方。这里提供完整中文翻译。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "take me back to the sweet sunny south",
   "key_line_zh": "带我回到那甜美的阳光南方。",
   "listening_note_zh": "听贝兹与舒特勒夫的二重唱如何像老式乡村二重唱一样交叠，轻快的节奏与歌词的哀伤形成反差。",
@@ -38275,7 +38273,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "verse_sections": null,
   "full_translation": {
-    "background_zh": "与此歌相关的早期版本可追溯到1853年，署名威廉·利奇·布鲁姆菲尔德（William Leach Bloomfield）；民谣索引提醒，同名的两首老歌在流传中常被混淆，确切源流仍有争议，后成为流传甚广的传统歌曲，贝兹在专辑中署为 Traditional，并与杰弗里·舒特勒夫合唱。歌词以离乡者的口吻怀念南方故土：橘子树、模仿鸟、已故的亲人。需注意，歌中提及“主人”（massa）的段落带有奴隶制时代的印记，是理解这首老歌历史语境时不应回避的部分。本站译文依据下方公开流传的传统文本，与贝兹演唱版本在个别词句与段落顺序上可能略有出入。",
+    "background_zh": "与此歌相关的早期版本可追溯到1853年，署名威廉·利奇·布鲁姆菲尔德（William Leach Bloomfield）；民谣索引提醒，同名的两首老歌在流传中常被混淆，确切源流仍有争议，后成为流传甚广的传统歌曲，贝兹在专辑中署为 Traditional，并与杰弗里·舒特勒夫合唱。歌词以离乡者的口吻怀念南方故土：橘子树、模仿鸟、已故的亲人。需注意，歌中提及“主人”（massa）的段落带有奴隶制时代的印记，是理解这首老歌历史语境时不应回避的部分。这里译文依据下方公开流传的传统文本，与贝兹演唱版本在个别词句与段落顺序上可能略有出入。",
     "verse_selection_note_zh": "译文按公开传统文本的段落顺序完整译出，包括提及“主人”的末段，以保留原歌的历史面貌；贝兹版演唱时段落取舍与个别用词可能不同（如 wife and children / dear ones 等异文）。",
     "source_url": "https://www.deaddisc.com/songs/Sweet_Sunny_South.htm",
     "sections": [
@@ -38428,7 +38426,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "lyrics_link": {
     "label": "完整英文歌词（Shazam，珀西·斯莱奇版）",
     "language": "en",
-    "notes": "已打开验证：页面为 Percy Sledge 的 Warm and Tender Love (Rerecorded)，含完整歌词，标注 Written by: Bobby Robinson, Irral Berger。贝兹现场版词句可能有个别出入。",
+    "notes": "贝兹现场版词句可能有个别出入。",
     "provider": "Shazam",
     "url": "https://www.shazam.com/song/274685240/warm-and-tender-love-rerecorded",
     "version": "Percy Sledge（原唱者的重录版；未找到可靠的琼·贝兹版歌词页）"
@@ -38446,7 +38444,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "theme_zh": "灵魂乐情歌：请让我用温暖而温柔的爱把你包裹起来",
   "title": "Warm And Tender Love",
-  "uncertainty_zh": "作者署名历来混乱：早期唱片只署鲍比·罗宾逊，后来版本多署罗宾逊与克拉拉·汤普森，Shazam等数据库则署罗宾逊与伊拉尔·伯杰；另有说法称灵魂歌手乔·海伍德（1965年先录此歌）才是真正作者，其家人称歌是为女儿出生而写。本站按常见唱片署名列罗宾逊与汤普森，并在此注明争议；无论作者为谁，均为现代作品，受版权保护。",
+  "uncertainty_zh": "作者署名历来混乱：早期唱片只署鲍比·罗宾逊，后来版本多署罗宾逊与克拉拉·汤普森，Shazam等数据库则署罗宾逊与伊拉尔·伯杰；另有说法称灵魂歌手乔·海伍德（1965年先录此歌）才是真正作者，其家人称歌是为女儿出生而写。这里按常见唱片署名列罗宾逊与汤普森，并在此注明争议；无论作者为谁，均为现代作品，受版权保护。",
   "verse_sections": [
     {
       "label_zh": "第一节",
@@ -38578,7 +38576,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
     "source_url": "https://www.christianity.com/wiki/christian-life/swing-low-sweet-chariot.html",
     "verse_selection_note_zh": "译文采用1872年印本的完整文本（副歌+四节）；现场演唱通常每节后重唱副歌，贝兹版可能只选唱其中数节。"
   },
-  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这是非裔美国人灵歌中最著名的一首，传统上归于被奴役的华莱士·威利斯，1872年由费斯克大学朱比利歌手印行于《Jubilee Songs》。歌中“低低荡来的甜美车驾”源自圣经先知以利亚乘火车升天的意象；对被奴役的人而言，“回家”既指天国，也暗含脱离苦役、得自由的渴望。约旦河、天使队伍、洗去罪孽的明亮日子，都是把苦难人生望向彼岸安息的语言。贝兹在1975年现场唱它，接续的正是她早年民歌与民权运动的根脉。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "Swing low, sweet chariot, coming for to carry me home",
   "key_line_zh": "低低荡来吧，甜美的车驾，来载我回家",
   "language": "en",
@@ -38605,7 +38603,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "key_line_original": "I think it's amazing that you people are still awake",
   "key_line_zh": "你们居然还醒着，我觉得真是了不起",
   "language": "en",
-  "listening_note_zh": "只有42秒，注意笑声之后她如何顺势把疲惫的人群带进终曲的合唱；听完这一轨再听《We Shall Overcome》，献歌的指向会格外清楚。本站只作内容概述，不转录口白全文。",
+  "listening_note_zh": "只有42秒，注意笑声之后她如何顺势把疲惫的人群带进终曲的合唱；听完这一轨再听《We Shall Overcome》，献歌的指向会格外清楚。这里只作内容概述，不转录口白全文。",
   "lyrics_link": null,
   "performer_zh": "琼·贝兹（口白）",
   "songwriters": [
@@ -38644,7 +38642,7 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "language": "en",
   "theme_zh": "民权运动的颂歌：我们终将克服、手牵手同行、和平生活、获得自由——而且我们不害怕。",
-  "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，本站谨慎按受保护歌曲的方式处理，只给大意与外链，不刊全文。 这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
+  "interpretation_zh": "这首歌源于黑人福音歌与劳工歌，经泽尔菲娅·霍顿、皮特·西格、盖伊·卡拉万等人传唱改编，成为民权运动的标志。贝兹这一版1963年5月录于伯明翰的迈尔斯学院，正是民权示威者遭大规模逮捕的那一天，所以它不只是演唱，而是身在现场的见证。版权上，美国法院2017年认定其核心词曲与更早的公版版本差异太小、不足以构成新版权，2018年和解后出版方承诺不再主张权利，核心部分在美国可视为公版；但改编层与各国情况仍有不确定性，这里不在这里刊载完整歌词，只给大意与原文链接，不刊全文。这一版录于1969年8月16日凌晨伍德斯托克音乐节现场，当时贝兹怀有身孕，丈夫大卫·哈里斯因拒绝入伍入狱不久。",
   "key_line_original": "We shall overcome some day",
   "key_line_zh": "我们终有一天会克服一切。",
   "listening_note_zh": "听现场的合唱感与贝兹领唱的克制：这不是独唱炫技，而是带一群人一起唱的歌。",
@@ -38678,11 +38676,11 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   ],
   "full_translation": null,
   "lyrics_link": {
-    "label": "完整歌词外链（Apple Music 专辑页，兜底）",
+    "label": "在 Apple Music 查看整张专辑",
     "url": "https://music.apple.com/us/album/battle-hymn-of-the-republic/712154726?i=712154836",
     "provider": "Apple Music",
     "version": "Joan Baez 1963 现场专辑版",
-    "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页兜底，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，本站仍以外链方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
+    "notes": "未找到可信的 Shazam/Musixmatch/Genius 单曲歌词页，故诚实标注为 Apple Music 本专辑页，请在专辑内点开《We Shall Overcome》查看歌词。注：本曲核心词曲在美国经2017年判决与2018年和解后已可视为公版，但改编层仍有不确定性，这里仍以原文链接方式提供全文。专辑原署名为 Guy Carawan、Lee Hamilton、Zilphia Horton、Pete Seeger，其中 Hamilton 一般认为应为 Frank Hamilton。"
   }
 },
 };
