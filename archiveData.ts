@@ -1611,7 +1611,7 @@ export const DIAMONDS_MEDLEY_FULL = {
   ]
 };
 
-// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks.
+// Early studio albums batch 1 (1960/1961/1964): 39 tracks; batch 2 (1965/1966/1967): 40 tracks; batch 3 (1968/1969/1970): 37 tracks; batch 4 (1971/1972): 34 tracks; batch 5 (1973/1974): 22 tracks; batch 6 (1976/1977): 19 tracks.
 // Category A = public-domain underlying work, full Chinese translation from PD text.
 // Categories B/C/D = verse-by-verse Chinese meaning + verified external original-lyrics link.
 export interface FullTranslationLine { original: string; zh: string; }
@@ -1640,7 +1640,9 @@ export const EARLY_ALBUM_INTROS: Record<string, string> = {
   "blessed-are": "《Blessed Are...》是琼·贝兹1971年由Vanguard发行的双张专辑，也是她与这家合作了十一年的唱片公司的最后一张录音室专辑，次年她转投A&M。专辑在纳什维尔Quadrafonic录音室录制，制作人Norbert Putnam，乡村气息浓厚；原版另附一张7英寸赠片，收西语歌《Maria Dolores》与伍迪·格思里的《Plane Wreck at Los Gatos (Deportee)》。她自己的创作占了近半，其余是The Band、滚石、披头士、克里斯·克里斯托弗森与米基·纽伯里等人的歌。翻唱The Band的《The Night They Drove Old Dixie Down》打到美国流行榜第3位，是她最大的单曲成功；专辑登上Billboard 200第11位并获金唱片。本站对这22首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
   "come-from-the-shadows": "《Come from the Shadows》（走出阴影）是琼·贝兹1972年在A&M发行的首张专辑，离开合作十余年的Vanguard后，她尝试稍偏商业的方向，政治色彩却依旧鲜明。专辑由贝兹本人制作、Norbert Putnam联合制作，在纳什维尔Quadrafonic录音室与当地一流乐手录制；封面是一对老年夫妇在反战抗议中被捕、手牵手比出和平手势。标题取自《The Partisan》英文版结尾“我们将走出阴影”。她自己的歌写囚徒、写陌生人、写给迪伦的《To Bobby》，也唱妹妹米米为贾尼斯·乔普林写的《In the Quiet Morning》、列侬的《Imagine》与孟加拉国的苦难。专辑在美国Billboard最高第48位、加拿大第41位。本站对这12首歌提供中文解读、逐段大意、关键句与经验证的原文外链，不刊载完整受保护歌词。",
   "where-are-you-now-my-son": "《Where Are You Now, My Son?》是琼·贝兹1973年由A&M发行的专辑，制作人署名为贝兹、Norbert Putnam与Henry Lewy，Billboard 200最高第138位。1972年12月她随和平代表团赴河内给美国战俘送圣诞邮件与礼物，恰逢美军对河内、海防的“圣诞轰炸”，她在酒店防空洞里用便携录音机录下警报、爆炸与人声。回国后她于1973年1月在纳什维尔录制第一面的七首歌：多首自创曲、妹妹米米·法里尼亚的两首，以及霍伊特·埃克斯顿的《Less Than the Song》；第二面整面是约21分42秒的标题曲，把演唱、朗诵与河内实地录音剪接成一份见证。她在封套上写道，印度支那的战争尚未结束，反对暴力的战争才刚刚开始。",
-  "gracias-a-la-vida": "《Gracias a la Vida》（副题“琼·贝兹用西班牙语歌唱”）是贝兹1974年由A&M发行的专辑，几乎全以西班牙语演唱，只有一首加泰罗尼亚语的《El Rossinyol》和一首无词的《Dida》。1973年9月智利政变推翻阿连德、歌手维克托·哈拉遇害之后，她说这张唱片是“给在皮诺切特统治下受苦的智利人的一则希望讯息”；唱片同时献给生于墨西哥普埃布拉的父亲，感谢他给了她拉丁姓氏与对生活的乐观。曲目横跨智利、墨西哥、古巴与西班牙：帕拉与哈拉的歌、墨西哥传统与ranchera、古巴的《Guantanamera》、埃尔南德斯的诗。它在美国反响平平、未见重要榜单名次，在拉丁美洲却广受欢迎；西班牙佛朗哥末期的首版中，两首抗议歌曲曾被审查删去。"
+  "gracias-a-la-vida": "《Gracias a la Vida》（副题“琼·贝兹用西班牙语歌唱”）是贝兹1974年由A&M发行的专辑，几乎全以西班牙语演唱，只有一首加泰罗尼亚语的《El Rossinyol》和一首无词的《Dida》。1973年9月智利政变推翻阿连德、歌手维克托·哈拉遇害之后，她说这张唱片是“给在皮诺切特统治下受苦的智利人的一则希望讯息”；唱片同时献给生于墨西哥普埃布拉的父亲，感谢他给了她拉丁姓氏与对生活的乐观。曲目横跨智利、墨西哥、古巴与西班牙：帕拉与哈拉的歌、墨西哥传统与ranchera、古巴的《Guantanamera》、埃尔南德斯的诗。它在美国反响平平、未见重要榜单名次，在拉丁美洲却广受欢迎；西班牙佛朗哥末期的首版中，两首抗议歌曲曾被审查删去。",
+  "gulf-winds": "《Gulf Winds》是琼·贝兹1976年11月由A&M发行的专辑，制作人David Kershenbaum，Billboard 200最高第62位。它是她为A&M录制的最后一张新歌专辑，也是她全部作品中唯一一张没有翻唱、九首歌全由自己创作的专辑。她在自传中说，多数歌曲写于随鲍勃·迪伦的Rolling Thunder Revue巡演期间；封套内页里她把创作比作夜里醒来写歌、散步时哼出旋律、在旧金山酒吧记下“无意识的溪流”。因此这张碟既有迪伦的影子——《O Brother!》直接回应他的《Oh, Sister》——也有很私人的部分：为萨拉·迪伦写的《Still Waters at Night》、近八分钟的《Kingdom of Childhood》，以及收尾十分半钟、只用一把木吉他自弹自唱的标题曲，回忆童年、父母与墨西哥血脉。其余曲目是1970年代中期的流行摇滚乐队伴奏。商业上它远不及前一年金唱片《Diamonds & Rust》（第11位），乐评也多认为歌曲不如前作整齐；但作为贝兹唯一的全原创专辑，它是理解她作为词曲作者最完整的一张唱片。",
+  "blowin-away": "《Blowin' Away》是琼·贝兹1977年6月发行的专辑，也是她离开A&M、转投CBS新成立的Portrait厂牌后的第一张唱片，制作人是大卫·克尔申鲍姆，Billboard 200最高第54位。前作《Gulf Winds》全是自创曲，这一张回到自创与翻唱各半：五首自己的歌，加上罗德·斯图尔特唱红的《Sailing》、Traffic的《Many a Mile to Freedom》、史蒂夫·古德曼的《Yellow Coat》、埃里克·卡兹的标题来源曲与标准曲《Cry Me a River》。制作是她当时最光滑主流的一次，乐评褒贬不一；她在自传里自嘲这是“一张好专辑配一幅糟糕封面”——封面上的她戴着飞行头盔、穿着银色飞行服。专辑的焦虑感本身成了主题：《Time Rag》直接唱销量下滑与媒体采访，而《Luba the Baroness》《Altar Boy and the Thief》则显示她写人物的功力正值巅峰。"
 };
 export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
   "joan-baez::Silver Dagger": {
@@ -14960,6 +14962,904 @@ export const EARLY_TRACK_CONTENT: Record<string, EarlyTrackContent> = {
       "version": "Joan Baez 版",
       "language": "es",
       "notes": "已打开验证为贝兹版完整西班牙语歌词；个别重音与标点与通行文本略有出入。"
+    }
+  },
+  "gulf-winds::Sweeter for Me": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "开场曲是贝兹自己弹钢琴的抒情歌，后来被收入A&M时期的精选集，是本碟流传最广的一首。歌中人深夜守着床边的红色电话，若不是楼上睡着孩子，她早已搭午夜航班去洛杉矶找他。她反复说对方为她受的苦比任何人都甜——这句副歌把感激与愧疚拧在一起。对方有妻子，她甚至想过怀上他的孩子、问儿子介不介意多一个弟妹。歌曲对象的身份没有可靠来源证实，本站不指认具体人物；可以确定的是，它写的是1970年代中期贝兹作为单亲母亲、与一个无法真正属于她的人之间的感情。结尾她请对方在她死后骑白马把骨灰撒向风沙与大海，回到她歌声开始的地方。",
+    "key_line_original": "You suffered sweeter for me",
+    "key_line_zh": "你为我受的苦，是最甜的。",
+    "language": "en",
+    "listening_note_zh": "听贝兹自己的钢琴琶音如何托着副歌，最后一节的骨灰意象让情歌突然变成遗嘱。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Gulf_Winds",
+      "https://www.qobuz.com/no-en/album/diamonds-rust-joan-baez/j560qkx6cjonb",
+      "https://www.richardhess.com/joan/joan200.htm"
+    ],
+    "theme_zh": "等一个有妇之夫的电话：她有年幼的儿子、他有妻子，爱意与不可能的生活并存，最后只求死后把骨灰撒向山海。",
+    "title": "Sweeter for Me",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·等电话",
+        "meaning_zh": "深夜她独自躺着，床边的红色电话几乎写着他的名字，她等他的电话打进来。若不是楼上睡着年幼的孩子，她此刻已经在午夜飞往洛杉矶的飞机上了。母亲的身份与恋人的冲动，在开场就彼此拉扯。"
+      },
+      {
+        "label_zh": "第二节·不可能的生活",
+        "meaning_zh": "她鼓起勇气望向未来：多年以后他是否仍有妻子，两人能否真正过上一种生活？她甚至想过怀上他的孩子，还认真问过儿子介不介意多一个弟妹。幻想越具体，越显出这段关系没有安放之处。"
+      },
+      {
+        "label_zh": "第三节·雾与沉默",
+        "meaning_zh": "雾再次漫向大海，树木褪色、云停在风吹过的地方。她害怕夜晚来临，怕自己变成不了他想要的样子；他沉默着退开、披上伪装，而她熟悉的民谣情节一一成真，爱在变老、变冷。"
+      },
+      {
+        "label_zh": "结尾·骨灰之约",
+        "meaning_zh": "她只求他一件事：若她今天死去，请把她带到山与海相遇的暴风雨之地，骑白马登上山脊，把骨灰撒向风与沙——撒回她的歌声开始的地方。副歌最后一次响起，感激成了告别。"
+      }
+    ]
+  },
+  "gulf-winds::Seabirds": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这首歌正对应封套内页所说的创作方式：在酒吧里把“无意识的溪流”涂在记事本上。她自嘲从没在醉时写过歌、这次也许会很了不起；旁边一对陌生男女在说真话与谎话，不知道她已经“疯了”似的在涂写。副歌的海鸟在风中挣扎、倾倒、重新平衡，像她在名声、政治期待与私人疲惫之间的姿态。有乐评形容它节奏如不安的塔兰泰拉舞曲、歌词意象层层叠压，与切分节奏相配。后段出现四只鹈鹕，其中一只带着“上帝的气息”飞去换取纷争的终结——玩笑与祈祷在同一首歌里，结尾仍回到那只海鸟。",
+    "key_line_original": "the seabird struggles in the wind",
+    "key_line_zh": "海鸟在风中挣扎。",
+    "language": "en",
+    "listening_note_zh": "听切分节奏与副歌短句如何制造倾斜感，鹈鹕一节的异想天开是全歌的转折。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Gulf_Winds",
+      "https://en.debaser.it/joan-baez/gulf-winds/review"
+    ],
+    "theme_zh": "在俯瞰太平洋的酒吧里即兴涂写：海鸟在风中挣扎、倾斜又恢复平衡，是歌者自我的写照。",
+    "title": "Seabirds",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·酒吧涂写",
+        "meaning_zh": "她说别担心她的政治立场，那自有其然；她休息够了才工作得好，而此刻她在俯瞰太平洋的酒吧里。她从没在醉时写过歌，半开玩笑地说这一次也许会很了不起。海鸟的副歌随即出现。"
+      },
+      {
+        "label_zh": "第二节·旁座的陌生人",
+        "meaning_zh": "邻座女子凝视着陌生男子，男子说着真话与谎话；她觉得他其实不错、相貌诚实，只是他不知道她正像发了疯一样在记事本上涂写。旁观者与被旁观者在这里互换了位置。"
+      },
+      {
+        "label_zh": "第三节·厌倦与大海",
+        "meaning_zh": "她沉浸在夜晚的杰作里、完全内向，觉得从这里可以凝视永恒，独处也不觉被抛弃。她厌倦有趣的面孔、无趣的又令她落泪，拒绝以星座换取廉价的亲密；大海丰饶，挚爱之物随日出色彩飘进怀里。"
+      },
+      {
+        "label_zh": "结尾·鹈鹕",
+        "meaning_zh": "四只大鹈鹕飞过，房间安静下来；她说其中一只喙里藏着上帝的气息、生命的秘密，正带去给伊朗国王，换取纷争的终结。异想之后副歌再起，海鸟仍在风中倾斜、恢复平衡。"
+      }
+    ]
+  },
+  "gulf-winds::Caruso": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "卡鲁索（Enrico Caruso，1873–1921）是意大利歌剧男高音，唱片工业早期的巨星。歌里说朋友给她一盘从世纪之交的老唱片转录的磁带，在大提琴、竖琴与柔音号之间，那个声音如蜂鸟心脏般精确，是“帝王蝶之王”、一度统治艺术世界的人。她坦言自己仿佛一直睡着，直到听见卡鲁索。副歌请求把无穷带回家、再拥抱一次，无论它化作田野的百合还是巅峰期的卡鲁索。最动人的是分寸感：她说他的嗓音奇迹只是次要的，真正让她有点害怕的是帝王蝶的灵魂——伟大艺术背后那种脆弱而不可捉摸的东西。结尾她提醒自己别在玫瑰床上找丁香，眼前的奇迹已经足够。",
+    "key_line_original": "Bring infinity home",
+    "key_line_zh": "把无穷带回家。",
+    "language": "en",
+    "listening_note_zh": "听她如何用民谣歌手的嗓音向歌剧巨星致敬，副歌的祈求一次比一次虔诚。",
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "language": "en",
+      "notes": "已打开验证，页面标题、演唱者与歌词对应无误。",
+      "provider": "Shazam",
+      "url": "https://www.shazam.com/song/1425152719/caruso",
+      "version": "Joan Baez 版"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://www.shazam.com/song/1425152719/caruso",
+      "http://en.wikipedia.org/wiki/Gulf_Winds"
+    ],
+    "theme_zh": "听见伟大男高音恩里科·卡鲁索的老录音后，她想把“无穷”带回家——以田野的百合或巅峰期的卡鲁索为形。",
+    "title": "Caruso",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·奇迹",
+        "meaning_zh": "无穷令她战栗，冰岛的海水也能；但在铁锈里找到钻石，与在洗碗盆里找到水钻，终究不同。奇迹总让她倾倒，她觉得自己一直睡着，直到听见伟大卡鲁索的声音。副歌的祈求由此开始。"
+      },
+      {
+        "label_zh": "第二节·老磁带",
+        "meaning_zh": "朋友给她一盘磁带，是从一张世纪之交的老唱片转录的，唱片原先装在标着“杂项”的套子里。在大提琴、竖琴与柔音号之间，那个声音精确如蜂鸟的心脏，是帝王蝶的君主、一度统治艺术世界的人。"
+      },
+      {
+        "label_zh": "第三节·帝王蝶的灵魂",
+        "meaning_zh": "她说众王之王是恩里科，他的胸腔能抵得上一百个在帐篷布道会上放声歌唱的浸信会信徒。但她随即收住：嗓音的奇迹只是次要的，真正令她有点害怕的，是帝王蝶的灵魂。"
+      },
+      {
+        "label_zh": "结尾·玫瑰床上",
+        "meaning_zh": "也许他只是一辆载具，把人送往大写的“真理”之丘，那真理还在神秘主义者的摊位上兜售。西边的天空已经展露太多奇迹，何必躺在玫瑰床上还去寻找丁香？副歌最后一次祈求拥抱无穷。"
+      }
+    ]
+  },
+  "gulf-winds::Still Waters at Night": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "贝兹在自传中写道，萨拉（鲍勃·迪伦的妻子）害怕站在静止的水面之上的桥上，她觉得这恐惧比自己的更富诗意，于是为她写了这首歌。歌中的“你”在最深的黑暗里升起，白如桦树皮或冬日的苍狼，低头望着夜里的静水发抖；桥那头有个声音请她轻轻走来。恐惧并非没有道理——没有保护，只有翡翠花环与月光下远处小船的倒影，魔鬼也许会趁机而入。结尾的安慰是舞蹈：跳一支小舞，夜伤不了你，水不会沉默；船上满是鲜亮的围巾与野性的帽子，流浪者的歌正是为她而唱，打碎了静水的寂静。末句的“流浪者”很容易让人想到迪伦本人。",
+    "key_line_original": "Still waters at night",
+    "key_line_zh": "夜里的静水。",
+    "language": "en",
+    "listening_note_zh": "这是全碟最短、最像摇篮曲的一首，听华尔兹节奏如何把恐惧一步步哄睡。",
+    "lyrics_link": {
+      "label": "完整英文歌词（SoundHound，Joan Baez 版）",
+      "language": "en",
+      "notes": "已打开验证，页面标题、演唱者、词曲作者与版权标注对应无误；未找到Shazam/Apple单曲/Musixmatch/Genius页，故用此授权歌词页。",
+      "provider": "SoundHound",
+      "url": "https://music.soundhound.com/?t=100467595753259957",
+      "version": "Joan Baez 版"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://bob-dylan.org.uk/archives/20341",
+      "https://music.soundhound.com/?t=100467595753259957",
+      "http://en.wikipedia.org/wiki/Gulf_Winds"
+    ],
+    "theme_zh": "为萨拉·迪伦写的夜曲：她害怕桥下静止的水，歌者请她轻轻走过、跳一支小舞，夜与水便伤不了她。",
+    "title": "Still Waters at Night",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·静水与苍白的身影",
+        "meaning_zh": "夜里的静水沉在最深的黑暗中，她却苍白地升起，白如桦树皮，或冬日里一匹苍白的狼。她低头望着静水，浑身发抖。恐惧的对象不是汹涌，而是纹丝不动的水面。"
+      },
+      {
+        "label_zh": "第二节·桥上的声音",
+        "meaning_zh": "她的眼睛黑如她所害怕的黑暗；不远处有一座桥，传来一个听得见的声音，请她轻轻地走过来、低头看。邀请温柔而具体：不是叫她别怕，而是陪她走近所怕之物。"
+      },
+      {
+        "label_zh": "第三节·没有保护",
+        "meaning_zh": "歌者承认她有理由害怕，这里没有保护，只有一串翡翠花环、月光下远处小船的倒影，魔鬼也许正等着机会。安慰没有否认危险，反而先把危险说清楚。"
+      },
+      {
+        "label_zh": "结尾·一支小舞",
+        "meaning_zh": "她请对方为她跳一支小舞：这样夜伤不了她，水不会沉默，翡翠不会离弃她。船上满是鲜亮围巾与野性帽子，流浪者的歌正是为她而唱，已经打碎了夜里静水的寂静。"
+      }
+    ]
+  },
+  "gulf-winds::Kingdom of Childhood": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这是第一面的收尾长歌，与标题曲一起构成专辑的童年主题，但角度不同：标题曲是具体的家庭回忆，这首更像寓言与哲思。她从航行七海的船唱起——那船终于让她跪下；岩石上的人天真无知，不知潮水将至、死亡如维京人般骑潮而来。金色王子、白马、哈姆雷特的“命运的矢石”、沉默的大天使、黎明林中的自己，意象层层叠加，每节都回到同一副歌：幸福是暂时的，像闪亮的水晶到来、像融雪离去，少年少女们啊，童年的王国正在消逝。结尾她说近旁还有另一个王国，要趁它消失前赶快行动——哀悼之后仍有催促。没有可靠来源说它写给某个具体人物，本站按歌词本身解读。",
+    "key_line_original": "Happiness is temporary",
+    "key_line_zh": "幸福是暂时的。",
+    "language": "en",
+    "listening_note_zh": "听副歌四次回来时情绪的微妙变化，长歌的耐心本身就是主题的一部分。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Gulf_Winds",
+      "https://en.debaser.it/joan-baez/gulf-winds/review",
+      "https://sonichits.com/video/Joan_Baez/Kingdom_Of_Childhood"
+    ],
+    "theme_zh": "近八分钟的长歌：幸福如水晶般到来、如融雪般离去，童年的王国正在消逝，而她选择忍耐并继续歌唱。",
+    "title": "Kingdom of Childhood",
+    "verse_sections": [
+      {
+        "label_zh": "开头·船与潮水",
+        "meaning_zh": "航行七海的船终于让她跪下，这并非她所愿。岩石上的人天真无知，不知道潮水正在涨来，死亡如维京人般骑着潮水。她也想着从未吻过的金色王子，他今夜也许会死；可与他同骑，生命便被永远笼罩。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "幸福是暂时的，她说，相信我，我知道。它能像闪亮的水晶一样到来，又像融化的雪一样离去。她招呼少年少女们：童年的王国正在消逝。副歌在全歌反复出现，像一句必须学会的判词。"
+      },
+      {
+        "label_zh": "中间段·哈姆雷特与大天使",
+        "meaning_zh": "她说这些年自己足够坚韧，否则早已随眼泪沉入脚下的土地；她想忍受哈姆雷特所说的命运矢石，可哈姆雷特被骄傲与悲伤压垮、没有忍耐到底。她又质问沉默旁观的大天使，为何有选择却不发声。"
+      },
+      {
+        "label_zh": "后段·黎明的林中",
+        "meaning_zh": "黎明时她在林中，夜里的蜡烛还亮着，空谷传来钟声。她说自己也值等重的黄金，只是与卖鱼人一样老了；不幸曾把她唤醒、倒给她破杯中的残渣，她要把不幸推开，等日出与嘲鸫的歌。"
+      },
+      {
+        "label_zh": "结尾·另一个王国",
+        "meaning_zh": "副歌最后一次响起之后，她补上一句：近旁还有另一个王国，要趁它消失之前赶快行动。童年的王国消逝并不等于一切结束，歌在催促中收尾，而不是在绝望中。"
+      }
+    ]
+  },
+  "gulf-winds::O Brother!": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "迪伦1976年1月在《Desire》中发表《Oh, Sister》，以兄妹相称、带宗教意味地请求亲近；同年11月贝兹以《O Brother!》回敬，副歌式的劝告是“放轻松、放轻些，但你得接住”。她说对方有耶稣般的眼睛、毒蛇般的舌头，问他何时才明白离不开身边那位穿鹿皮的女士；她认识他很久了，请他解释自己怎么就成了他的妹妹。她还指责他亏待终身朋友、被寄生虫与谄媚者包围、会在她转身时掷来匕首。但结尾不是绝交：她说对他的爱贯穿一生、不愿浪费，若有勇气，她会把友谊押上，教他如何“接住”。乐评普遍把这首歌读作写给迪伦，歌词中的“女士”与兄妹称呼都与《Oh, Sister》呼应。",
+    "key_line_original": "Did I come to be your sister?",
+    "key_line_zh": "我怎么就成了你的妹妹？",
+    "language": "en",
+    "listening_note_zh": "与迪伦的《Oh, Sister》连着听，听她如何把他的宗教式恳求改写成带笑的责备。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Gulf_Winds",
+      "https://faroutmagazine.co.uk/the-heartfelt-songs-bob-dylan-and-joan-baez-wrote-about-each-other/",
+      "https://americansongwriter.com/3-songs-joan-baez-supposedly-wrote-about-bob-dylan/"
+    ],
+    "theme_zh": "直接回应迪伦的《Oh, Sister》：她反问自己怎么成了他的“妹妹”，并数落他对老朋友与身边人的刻薄。",
+    "title": "O Brother!",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·耶稣的眼睛",
+        "meaning_zh": "她说他有耶稣般的眼睛，却说着毒蛇般的话；大家本来好好地坐在人间，他到底从哪儿冒出来的？他身边那位穿鹿皮的女士自有魅力，他何时才明白自己根本离不开她？劝告随即响起：放轻松，但接住。"
+      },
+      {
+        "label_zh": "第二节·怎么成了妹妹",
+        "meaning_zh": "她说那位女士的力量来自女神与星辰，他的力量来自树木、溪流，还有一点火星生活。她认识他已经很久，请他行行好告诉她：以圣父圣子之名，她怎么就成了他的妹妹？这是对《Oh, Sister》最直接的回敬。"
+      },
+      {
+        "label_zh": "第三节·亏待朋友",
+        "meaning_zh": "她指责他亏待终身朋友，几乎不给借口，反问谁赐他王冠来分发这些虐待。那位女士知道这些事却不被压垮；她也知道，只是她的反应如雷霆。责备里仍有对那位女士的敬意。"
+      },
+      {
+        "label_zh": "第四节·寄生虫与匕首",
+        "meaning_zh": "她说他被寄生虫与谄媚者包围，她去看他时得先服凝血剂，因为他掷匕首时总趁她转身、正在为他做小事的时候。夸张的玩笑之下，是多年相处中真实的受伤经验。"
+      },
+      {
+        "label_zh": "结尾·把友谊押上",
+        "meaning_zh": "她说小弟弟来敲门时，她不想让他失落，可自己刚经历坠落；她对他的爱贯穿一生、不愿浪费，但他给出的东西他自己也不会想尝。若有勇气冒险或了断，她会把友谊押上，教他如何接住。"
+      }
+    ]
+  },
+  "gulf-winds::Time Is Passing Us By": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "这首歌常被放在迪伦的影子下听：歌里说最初几年“扮演我们时代的传奇”很好玩，有人议论他们在盛年渐行渐远；两人没有太多共同点，除了彼此太相像。但歌词本身没有点名，本站只把它读作写给一位共同成名、如今疏远的旧人。她说他偶尔召唤她，她总是赶去，可她的火车进站时他似乎并不在乎；从他游移的眼角，她读出两人是最先知道时间正在流走的人。结尾的画面很克制：她坐银椅、他坐金椅，他说有承诺在身，她说自己在变老；船已归港、夜色涌入。最后三行却留了余地：若把两人放逐漂流、错开几颗星，她还愿意再试一次。",
+    "key_line_original": "our time is passing us by",
+    "key_line_zh": "我们的时间正从身边流走。",
+    "language": "en",
+    "listening_note_zh": "听每节末尾同一句判词的语气变化，最后一节的“再试一次”是全歌唯一的转机。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Gulf_Winds",
+      "https://bob-dylan.org.uk/archives/26165",
+      "https://oregonnews.uoregon.edu/lccn/2004260239/1977-01-20/ed-1/seq-12/ocr.txt"
+    ],
+    "theme_zh": "两个曾经的“时代传奇”在盛年渐行渐远：她坐银椅、他坐金椅，时间正从两人身边流走。",
+    "title": "Time Is Passing Us By",
+    "verse_sections": [
+      {
+        "label_zh": "第一节·南方的月亮",
+        "meaning_zh": "月亮低垂在南方，青蛙在湖上睡着。她问对方可知道眼泪会汇成细流、心能反复破碎。这也许是最后一次了，若她的精神不能振作飞起；虽然悲伤，却可能是真的：他们的时间正从身边流走。"
+      },
+      {
+        "label_zh": "第二节·召唤与火车",
+        "meaning_zh": "他偶尔召唤她，她总是努力赶到；可每当她的火车进站，他似乎并不真的在乎。她唯一能从他游移的眼角读出的，是两人其实最先知道，他们的时间已经在流走了。"
+      },
+      {
+        "label_zh": "第三节·时代的传奇",
+        "meaning_zh": "最初几年扮演“我们时代的传奇”很好玩，有人议论他们在盛年渐行渐远。两人没有太多共同点，除了彼此太相像；她为此懊恼，因为他是她生命的很大一部分，可时间仍在流走。"
+      },
+      {
+        "label_zh": "结尾·银椅与金椅",
+        "meaning_zh": "她坐银椅、他坐金椅，他说有承诺在身，她说自己在变老；她可以起身评论晚霞的颜色，可船已归港、夜色涌入。最后她留下一线希望：若放逐漂流、错开几颗星，她还愿意再试一次。"
+      }
+    ]
+  },
+  "gulf-winds::Stephanie's Room": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "歌曲以一段对话开场：对方说她爱得精致、问能否做最好的朋友、能否永远爱他，她笑着答应又反问“但你会吗”。满月倾泻在斯蒂芬妮的房间里，对方说会永远记得山丘的影子，她仍问：你会吗？她看清对方是眼里有魔鬼的海盗，唯一偷走的是她的笑声与她为充盈他而造的爱；清晨的白雪令她害怕，他却照样出航。她说不会改变他的习惯，也知道船沉会要他的命；他身边的女士们来来去去，她只想像斯蒂芬妮一样被特别地、常常地记住。结尾五只红尾鹰盘旋，他说会带来好运、说很快再见，她最后一次问：你会吗？有乐评称此歌隐晦回忆她与大卫·克罗斯比在坦格尔伍德附近Wheatleigh庄园的时光，但仅有单一来源，斯蒂芬妮的身份也未核实，本站标注为不确定。",
+    "key_line_original": "just want to be remembered",
+    "key_line_zh": "只想被记住。",
+    "language": "en",
+    "listening_note_zh": "听反复出现的“你会吗”如何从俏皮变成不安，钢琴与弦乐托着这场告别。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius），故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "https://theartsdesk.com/node/86897",
+      "https://www.cancioneros.com/lyrics/song/1441217/stephanie-s-room-joan-baez",
+      "http://en.wikipedia.org/wiki/Gulf_Winds"
+    ],
+    "theme_zh": "在斯蒂芬妮的房间里，满月如千河倾泻；她只求像斯蒂芬妮一样被特别地、常常地记住，并反复问：你会吗？",
+    "title": "Stephanie's Room",
+    "verse_sections": [
+      {
+        "label_zh": "开头·对话与满月",
+        "meaning_zh": "对话中对方说她爱得精致，问能否做最好的朋友、能否永远爱他；她说从未对他撒谎，笑着答应，又反问他会不会。她希望有一种新方式歌唱满月——满月如千条河流倾泻在斯蒂芬妮的房间里。"
+      },
+      {
+        "label_zh": "第二节·海盗",
+        "meaning_zh": "他从没向她兜售她不会买的货色，可她阅历已深，凭眼里的魔鬼认得出海盗。他唯一从她这里偷走的，是笑声和她为充盈他而造的爱。清醒与纵容在这一节里同时存在。"
+      },
+      {
+        "label_zh": "第三节·白雪与出航",
+        "meaning_zh": "清晨的白雪令她有点害怕，他却照样出航，海上的事自有不同。她说不会试图改变他的习惯，也清楚若他的船沉没，那会要他的命。爱在这里表现为不挽留、只知情。"
+      },
+      {
+        "label_zh": "结尾·红尾鹰",
+        "meaning_zh": "在他之前与之后来去的女士们都很相似，都是他快乐小游戏的一部分；她只想像斯蒂芬妮一样被特别地、常常地记住。五只红尾鹰在空中盘旋，他说会带来好运，随即告别，说很快再见——她问：你会吗？"
+      }
+    ]
+  },
+  "gulf-winds::Gulf Winds": {
+    "album": "Gulf Winds",
+    "album_year": 1976,
+    "category": "C",
+    "full_translation": null,
+    "interpretation_zh": "标题曲不是写迪伦，而是贝兹最完整的自传歌：她只用一把木吉他自弹自唱，像回到了最早的纯民谣录音。副歌反复出现五次——海湾的风带来新月下闪光的飞鱼，指向黎明将破的地平线，冷却孤独码头上的她，回响父亲在墨西哥小镇知道的歌。她唱三姐妹的西班牙名字、自己是中间那个；唱棕色皮肤在美国做“公主”的难处，母亲抚平她忧愁的眉头。她唱祖父辈是牧师、父亲十来岁就在父母的教堂讲道，母亲穿教区居民的旧衣、不信地狱，外祖父曾与美国革命女儿会抗争。她唱父亲为给孩子真实的东西拒绝许多工作，在美国做有理想的科学家之难，母亲记账、种园、周四买鱼、喂饱家人与陌生人。结尾父亲秋天要去印度，父母努力维系却无法兼顾一切，她为两人祈祷、为两人唱这首歌。",
+    "key_line_original": "Echo the songs my father knew",
+    "key_line_zh": "回响我父亲知道的歌。",
+    "language": "en",
+    "listening_note_zh": "请整首听完：只有人声与木吉他，副歌五次回来像潮汐，把家庭史一节节送回岸边。",
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music 合辑页，兜底）",
+      "language": "en",
+      "notes": "未找到可信的单曲歌词页（官方/Shazam/Apple单曲/Musixmatch/Genius）。注意：Shazam有一页标题误标为Autumn Leaves、正文实为本曲歌词，因标题与曲目不符不采用。故诚实标注为合辑页兜底，请在合辑内点开本曲查看歌词。",
+      "provider": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-complete-a-m-recordings/1425147314",
+      "version": "Joan Baez 版（收于 The Complete A&M Recordings）"
+    },
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "sources": [
+      "http://en.wikipedia.org/wiki/Gulf_Winds",
+      "https://en.debaser.it/joan-baez/gulf-winds/review",
+      "https://bob-dylan.org.uk/archives/26165"
+    ],
+    "theme_zh": "十分半钟的自传长歌：三姐妹、墨西哥裔父亲与不信地狱的母亲，海湾的风带回飞鱼与父亲在墨西哥小镇唱过的歌。",
+    "title": "Gulf Winds",
+    "verse_sections": [
+      {
+        "label_zh": "开头·码头与副歌",
+        "meaning_zh": "只有大风吹起时她才希望头发留长，穿过秋叶唱一首古老的歌，或在夜晚的广场边坠入爱河；她只是今夜在此、想着自己在彼处。码头上风高，她的灵魂如姐姐的幽灵向南跨过幽暗海面，追溯祖先。副歌随即带来飞鱼与父亲的歌。"
+      },
+      {
+        "label_zh": "第一节·三姐妹",
+        "meaning_zh": "年幼时她眼睛明智，父亲待她很好；他没有一群儿子，只有另外两个女孩和她。若用西班牙名字，三姐妹依次是塔莉娅、玛格丽塔与胡安妮塔，她是中间那个。纱门把恶魔关在屋里，他们辗转迁徙；棕色皮肤在美国做公主并不容易，母亲问她为何背负全世界的重量。"
+      },
+      {
+        "label_zh": "第二节·牧师与不信地狱的母亲",
+        "meaning_zh": "祖父辈都是牧师，父亲十来岁就在父母的教堂讲道；母亲穿教区居民的衣服，不相信地狱，她的父亲曾与美国革命女儿会抗争。孩子们被送去找主日学，几乎试遍了所有；一位牧师叫他们大声唱，另一位叫他们在世上行善。"
+      },
+      {
+        "label_zh": "第三节·科学家的理想",
+        "meaning_zh": "父亲拒绝许多工作，只为给孩子一些真实的东西；在美国做有理想的科学家并不容易。母亲记账簿、照料菜园，周四向鱼贩买鱼，喂饱全家与陌生人。她说时间会带走大半所知，但今夜记忆清晰，她要与弱者打球、与受委屈的孩子同坐。"
+      },
+      {
+        "label_zh": "结尾·父亲去印度",
+        "meaning_zh": "父亲秋天要去印度，父母努力维系却无法兼顾一切。她会想念他，他发间已有少许灰白——不多，因为墨西哥人不老去，只是做准备。若他去印度，她最想念他；母亲大概留在家里，担心自己是否做错。她为两人祈祷，为两人唱这首歌，副歌最后一次响起。"
+      }
+    ]
+  },
+  "blowin-away::Sailing": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Sailing",
+    "category": "C",
+    "songwriters": [
+      "Gavin Sutherland"
+    ],
+    "language": "en",
+    "theme_zh": "穿越风浪与夜空，只为靠近你、获得自由；作者说这其实是人类走向自由与圆满的精神远航。",
+    "interpretation_zh": "加文·萨瑟兰1972年与兄弟组成的萨瑟兰兄弟乐队首录此歌，单曲只到英国榜第54位；罗德·斯图尔特1975年翻唱后成为国际大热、英国四周冠军，琼·贝兹正是在这股热潮后把它选作新专辑开场。萨瑟兰曾澄清：多数人以为是青年横渡大西洋去见恋人，其实写的是人类一生走向自由、与至高者相遇的精神旅程。贝兹清亮的高音把海浪唱得像祈祷，开场即定下全碟“远行与归家”的基调。",
+    "key_line_original": "to be near you, to be free",
+    "key_line_zh": "为了靠近你，为了自由。",
+    "listening_note_zh": "听副歌由“我”变为“我们”时声部的打开感，独行变成了众人同航。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.wikipedia.org/wiki/Sailing_(Sutherland_Brothers_song)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "歌者说自己正在航行，跨海回家，穿过汹涌的水面，只为靠近对方、获得自由。海不是风景，而是必须渡过的阻隔；“回家”与“靠近你”被叠在一起，归宿因此有了人的面孔。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "意象从海面升到天空：他像鸟一样飞翔，掠过高高的云层，仍是为与对方在一起、为自由。航行与飞翔互相替换，旅程不再受交通方式限制，更像灵魂的移动。"
+      },
+      {
+        "label_zh": "第三节",
+        "meaning_zh": "他在远方的黑夜里呼唤：你能听见我吗？他说自己在消亡、一直在哭泣、一直在努力，能否相见谁也说不准。先前的笃定在这里裂开，露出远行者最脆弱的不确定。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "主语变成“我们”：众人一起跨海航行、穿过风浪，只为靠近、只为自由，并向主呼求。个人的渴望汇成集体的祷告，歌曲在合唱般的重复中靠岸。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Rod Stewart 热门版）",
+      "url": "https://music.apple.com/us/song/sailing-2008-remaster/295535279",
+      "provider": "Apple Music",
+      "version": "Rod Stewart 版（1975年热门翻唱版，非琼版）",
+      "notes": "未找到可信的琼版单曲歌词页；此为使本歌走红的斯图尔特版，词曲作者标注为 Gavin Sutherland，歌词与琼版大体相同。已打开验证标题与演唱者。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Many a Mile to Freedom": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Many a Mile to Freedom",
+    "category": "C",
+    "songwriters": [
+      "Steve Winwood",
+      "Anna Capaldi"
+    ],
+    "language": "en",
+    "theme_zh": "离自由还有许多英里，要像河流一起流淌、像雪一起融化。",
+    "interpretation_zh": "这是英国乐队 Traffic 1971年专辑《The Low Spark of High Heeled Boys》中的长曲，原版七分多钟，由史蒂夫·温伍德与安娜·卡帕尔迪（鼓手吉姆·卡帕尔迪之妻）合写；贝兹把它压缩成不到三分钟的明亮小品。青鸟、许愿井、驯鹿与谷物等童话意象层层叠加，自由被写成一段需要众人同行的路，而不是一个人冲刺的终点。她轻快的唱法让原曲的迷幻雾气散开，只剩清晨般的希望。",
+    "key_line_original": "together we flow like the river",
+    "key_line_zh": "我们一起像河流那样流淌。",
+    "listening_note_zh": "对比 Traffic 原版的长篇即兴，听贝兹如何把七分钟的雾气收束成三分钟的晴空。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.wikipedia.org/wiki/The_Low_Spark_of_High_Heeled_Boys"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "离自由还有许多英里，还有许多微笑要诉说；请让青鸟从许愿井的心里为你歌唱。召唤驯鹿来此吃草、谷物在此生长之后，两人便像河流一起流、像雪一起融。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "许多念头没有答案，许多故事要讲，青鸟与许愿井的意象再次出现。若你问我生命的理由，答案仍是那句副歌：一起如河流动，一起如雪消融。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "歌名被反复吟唱，距离从“许多英里”慢慢变成“只剩几英里”。自由没有突然降临，而是在重复中一点点靠近，结尾因此带着耐心而非狂喜。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Apple Music，Traffic 原版专辑页，兜底）",
+      "url": "https://music.apple.com/us/album/the-low-spark-of-high-heeled-boys-bonus-track/1440911725",
+      "provider": "Apple Music",
+      "version": "Traffic 原版（收于 The Low Spark of High Heeled Boys 专辑页）",
+      "notes": "未找到可信的琼版或 Traffic 版单曲歌词页，故诚实标注为原版专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页且介绍文字提及本曲。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Miracles": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Miracles",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "奇迹每天都在发生：太阳照常升起，忧郁总会过去，另一首歌终将到来。",
+    "interpretation_zh": "这是贝兹的自创曲，长达五分多钟，是全碟最内省的段落之一。她把“奇迹”从神迹拉回日常：清晨醒来、海与阳光、干旱冬天里的灌木。歌里坦承自己许久没有恋爱、年纪渐长便越发挑剔难相处，也承认人人都在苦难里有一小份股份。她并不假装已经痊愈，只是坐在阳光里等下一首歌来——对一位以歌为业的人，这就是最实际的信仰。",
+    "key_line_original": "miracles keep happening",
+    "key_line_zh": "奇迹不断发生。",
+    "listening_note_zh": "听她唱“等那首歌来”时的停顿，整首歌本身正是那首等来的歌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.debaser.it/joan-baez/blowin-away/review"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "奇迹不断发生，今天太阳从东方升起，她第一百万次叹着气坐起来，看黎明把夜晚推开。忧郁只能持续那么久，深渊里终会升起另一首歌，她坐在海与阳光之间等待。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "她说不必是黑人才能唱蓝调，只要心里发蓝就够了；自我放纵是普遍的，青春不过是排练。环顾四周，每个人都在苦难中占有一小份股份，谁也不比谁更无辜。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "等她找回嗓音，就会为你唱一首歌；人在高处时就在高处，跌到低处时别无选择。这句近乎宿命的坦白不带怨气，反而像接受潮汐涨落的平静。"
+      },
+      {
+        "label_zh": "后段",
+        "meaning_zh": "冬天没有雨，干旱让灌木提醒她久未恋爱：越长大越挑剔、越难相处，柏树与雪松无法嫁接。情绪如海变化，她想成为许多种人，只能继续坐在阳光里等歌。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "url": "https://www.shazam.com/album/385804027/blowin-away",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（Blowin' Away 专辑页）",
+      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Yellow Coat": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Yellow Coat",
+    "category": "C",
+    "songwriters": [
+      "Steve Goodman"
+    ],
+    "language": "en",
+    "theme_zh": "久别重逢时问一句：你最后买到那件黄外套了吗？小物件承载着整段旧情。",
+    "interpretation_zh": "史蒂夫·古德曼是芝加哥民谣作者，以《City of New Orleans》闻名；《Yellow Coat》收在他的1971年同名首张专辑里，贝兹当年录《Blessed Are...》时就在纳什维尔与古德曼、约翰·普赖恩等人相识。歌里没有大事件，只有窗台的花、没读完的信、替朋友看孩子时谈起的生育计划。黄外套买没买到并不重要，重要的是两个人都在用琐碎问题试探：我们错过的生活，还在不在那里。",
+    "key_line_original": "did you ever get to buy that yellow coat",
+    "key_line_zh": "你最后买到那件黄外套了吗？",
+    "listening_note_zh": "听贝兹把连珠炮似的提问唱得克制，克制之下全是没说出口的遗憾。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.wikipedia.org/wiki/Steve_Goodman_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "好久不见，你过得怎样？你买到那件黄外套了吗？窗台上的花在你进门时还微笑吗？我写的信你读了吗？一连串具体小事，把多年空白瞬间填满。"
+      },
+      {
+        "label_zh": "中间段",
+        "meaning_zh": "她说自己圣诞节后一直在路上，其余没什么可说；酒喝得少了些，又写了一首歌，只希望对方别那样看着她。巡演生活被轻轻带过，真正的重量在目光里。"
+      },
+      {
+        "label_zh": "回忆段",
+        "meaning_zh": "她想起清晨在公园散步、替朋友照看孩子的夜晚，以及两人谈起要自己的孩子，却想不起为什么始终没有。邻居是否还抱怨音乐太吵，旧日子在细节里复活。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "去纽约要开两天车，她该走了，天气似乎变冷了。临别又问起黄外套——问题绕回原点，答案其实已不重要，重要的是多年之后，她依然记得那件外套。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Apple Music，Steve Goodman 原作者版）",
+      "url": "https://music.apple.com/xk/song/yellow-coat/254474828",
+      "provider": "Apple Music",
+      "version": "Steve Goodman 版（词曲作者本人）",
+      "notes": "未找到可信的琼版单曲歌词页；此为作者本人版本，页面标题为 Song with Lyrics，歌词与琼版大体相同。已打开验证标题与演唱者。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Time Rag": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Time Rag",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "唱片销量下滑，经纪人安排《时代》杂志采访，记者却只想打听迪伦——她用一首近乎说唱的歌回敬。",
+    "interpretation_zh": "这是全碟最出名的自创曲。贝兹以自嘲开场：奔向中年，音乐生涯漏了一页，销量下滑，管理层忙着用新鲜曝光把她推回榜首。于是有了与《时代》周刊记者的采访：她滔滔谈爱尔兰、智利、诗歌与政治、政治犯与性取向，对方真正关心的却似乎只有她与鲍勃·迪伦的旧事。她后来笑称这是一首说唱歌——1977年，离说唱走红还有两年。结尾她撂下话：打心底里，她根本不在乎自己在排行榜上的位置。",
+    "key_line_original": "I don't give a damn where I stand",
+    "key_line_zh": "我根本不在乎我排在哪里。",
+    "listening_note_zh": "听她连珠炮般的念唱与 funk 贝斯线，愤怒被节奏驯成了幽默。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://bohemian.com/joan-baez-1-2/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "她飞奔着迈向中年，音乐生涯仿佛漏掉一页，唱片销量开始下滑，管理层顿时忙乱起来，说她需要新鲜曝光，只要点头，他们就把她重新推上顶峰。"
+      },
+      {
+        "label_zh": "采访邀约",
+        "meaning_zh": "她答应试试，挂了电话正做着变成别人的白日梦，电话又响：能赶上一月刊的《时代》杂志，只要下周一下午两点到四点接受采访。她嘴上吐槽，心里却记在日历上。"
+      },
+      {
+        "label_zh": "等待与幻想",
+        "meaning_zh": "她想象采访者也许是个和善的人，两人会忘掉任务开车去法国；大日子临近，她扫车道、打扮、整理靠垫，对方却迟到三小时，摄影师还在山里迷路。"
+      },
+      {
+        "label_zh": "采访本身",
+        "meaning_zh": "记者终于到来，她好奇他的兴趣，滔滔列出世界清单：爱尔兰、智利、非洲、诗歌与政治、母职与合成器、政治犯与性取向——而对方的兴趣显然另有所指。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她把话说透：打心底里，她根本不在乎自己在排行榜上站在哪里。名气游戏被她用一首歌拆穿，讽刺的锋芒最后落在坦然上，排行榜的数字再也绑不住她。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "url": "https://www.shazam.com/album/385804027/blowin-away",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（Blowin' Away 专辑页）",
+      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "language": "en"
+    }
+  },
+  "blowin-away::A Heartfelt Line or Two": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "A Heartfelt Line or Two",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "今晚坐下来写一两句真心话，献给所有在低谷时扶过她的人。",
+    "interpretation_zh": "贝兹自嘲：业界词曲作者写了她唱的大多数歌，也没人能唱得像她；今晚她要自己写一两句发自内心的话，若写得好，每一个字都归功于“你”——而这个“你”是许多人：那个在她低落时带她出去、想找出她忧郁原因的年轻人，海边野餐时体贴地不打扰她、临走只说一句“你对我们意义重大”的夫妇，还有她称为朋友的那群“吉普赛人”。这是一封写给歌迷与朋友的感谢信，也是她对“成名”最温柔的回答。",
+    "key_line_original": "I owe every word to you",
+    "key_line_zh": "每一个字我都欠你的。",
+    "listening_note_zh": "听副歌每次回来时“你”的所指如何扩大，从一个人变成所有人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.debaser.it/joan-baez/blowin-away/review"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "业界的词曲作者写了她唱的大多数歌，也没人能唱得像她；今晚她要坐下来写一两句真心话，若写得足够好，每一个字都归功于你。创作的谦卑与自信同在。"
+      },
+      {
+        "label_zh": "致年轻人",
+        "meaning_zh": "她想起那个被她认为太年轻、不懂悲伤的孩子，却在她低落时带她出门，想找出她忧郁的原因。她笑说那孩子仿佛已经活了一百五十年，体贴与年龄无关。"
+      },
+      {
+        "label_zh": "致海边夫妇",
+        "meaning_zh": "一对在海边野餐的夫妇瞥了她一眼，又把目光收回孩子与食物，不愿打扰；临走时男人俯身说：你对我们意义重大，不想打扰你，祝你有美好的一天。"
+      },
+      {
+        "label_zh": "致朋友们",
+        "meaning_zh": "还有她称为朋友的那群吉普赛人，对生活方式与他们迥异的她说话格外小心，在她低落时有圣徒般的耐心。她只恨找不到足够好的话，祝他们一切都好。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Joan Baez 版）",
+      "url": "https://www.shazam.com/song/385804315/a-heartfelt-line-or-two",
+      "provider": "Shazam",
+      "version": "Joan Baez 版",
+      "notes": "已打开验证：标题、演唱者 Joan Baez、1977年6月1日发行、收于 Blowin' Away；抓取文本未显示歌词全文，请在页面 LYRICS 页签查看。",
+      "language": "en"
+    }
+  },
+  "blowin-away::I'm Blowin' Away": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "I'm Blowin' Away",
+    "category": "C",
+    "songwriters": [
+      "Eric Kaz"
+    ],
+    "language": "en",
+    "theme_zh": "被浪漫、宴请与舞蹈包围过，生活却失去神秘，爱是盲的，找不到她，她正被吹散。",
+    "interpretation_zh": "埃里克·卡兹是七十年代备受歌手青睐的词曲作者，邦妮·雷特1975年已唱过这首歌，贝兹则干脆用它给整张专辑命名。歌词极简：两段主歌加反复的副歌。影子一次次带走她的爱又离开，她抛下愚蠢的骄傲、走遍大地与海洋，爱依然找不到她。“被吹走”既是专辑的标题意象，也是贝兹当时处境的写照——换了唱片公司、销量下滑、形象被要求重塑，她唱的正是那种无处着陆的感觉。",
+    "key_line_original": "love is blind and it cannot find me",
+    "key_line_zh": "爱是盲的，它找不到我。",
+    "listening_note_zh": "听副歌里“影子”一词的重复，爱不是被夺走，而是被影子带走的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.wikipedia.org/wiki/Home_Plate_(album)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "她被浪漫追求、被宴请、被邀跳舞，经历过疯狂的夜晚与狂野的时光，生活却失去了神秘。爱是盲的，找不到她；她正被吹散，影子带走她的爱然后离开。"
+      },
+      {
+        "label_zh": "副歌",
+        "meaning_zh": "她一遍遍唱自己正在被吹走，影子不断带走她的爱、离她而去。重复本身就是内容：同样的失去发生了一次又一次，她只能看着它发生。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "她抛下了愚蠢的骄傲，说自己要最后一次沉下去；她搜遍大地、航遍海洋，爱依然是盲的、找不到她。努力与寻找都试过了，无力感因此更深。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "副歌再起，最后指向具体的“你”：是你不断带走我的爱、离我而去。抽象的影子落到一个人身上，整首歌的哀怨终于有了具体的收信人，也有了告别的方向。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Linda Ronstadt 版）",
+      "url": "https://www.shazam.com/song/880534881/blowing-away",
+      "provider": "Shazam",
+      "version": "Linda Ronstadt 版（题作 Blowing Away，非琼版）",
+      "notes": "未找到可信的琼版单曲歌词页；此为同一 Eric Kaz 作品的另一著名版本，页面标注词曲作者 Eric Kaz，歌词与琼版大体相同。已打开验证标题与作者，抓取文本未显示歌词全文，请在 LYRICS 页签查看。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Luba the Baroness": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Luba the Baroness",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "写给巴黎故人卢芭与她三个儿子的一封长信：华贵往事、父辈之死与长子之殇。",
+    "interpretation_zh": "卢芭即柳博芙·克拉辛，布尔什维克外交家之女，丈夫埃马纽埃尔·达斯捷是法国抵抗运动人物、《游击队之歌》词作者之一；贝兹是这个家庭的朋友。歌中回忆六十年代的巴黎：最好的酒、最好的餐厅、三个儿子。丈夫1969年去世，长子让-弗朗索瓦后来也在十一月离世，贝兹得知死讯后写下这首七分钟的华尔兹。次子克里斯托夫被迫成为“长子”，幼子热罗姆偏爱阴暗角落；结尾卢芭的信里说，小朱利安的手会引领她，小塞巴斯蒂安的父亲在天堂等她。",
+    "key_line_original": "you had three sons",
+    "key_line_zh": "你有三个儿子。",
+    "listening_note_zh": "听华尔兹节奏如何托起长达七分钟的家族史，像翻一本相册。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.wikipedia.org/wiki/Emmanuel_d%27Astier_de_La_Vigerie"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "卢芭，那时只有最好的酒、最好的餐厅，六十年代的巴黎，你有三个儿子，英俊的丈夫在侧。贝兹笑说自己与所有人调情，唯独卢芭这位男爵夫人始终高不可攀。"
+      },
+      {
+        "label_zh": "三个儿子",
+        "meaning_zh": "幼子热罗姆聪明过人，偏爱阴暗角落，有个孩子叫朱利安；长子让-弗朗索瓦甜美又势利，结了又离，有个孩子叫塞巴斯蒂安。三兄弟的命运被逐一展开。"
+      },
+      {
+        "label_zh": "克里斯托夫",
+        "meaning_zh": "她想起十七岁的克里斯托夫、与吉普赛人的家庭晚餐；1969年父亲去世，她看着他长成英俊冲动的富家子，照顾着女王般的母亲，在法国南部办了三天婚礼。"
+      },
+      {
+        "label_zh": "长子之死",
+        "meaning_zh": "十一月，让-弗朗索瓦去世，众人在他身旁，她为哭泣道歉——这些事很难藏在心里。电话里克里斯托夫的声音依旧，她感叹：以这种方式成为长子，真是残酷。"
+      },
+      {
+        "label_zh": "结尾的信",
+        "meaning_zh": "卢芭的信说，小朱利安的手会好好引领她，小塞巴斯蒂安的父亲在天堂等她。生者与逝者在同一句话里相逢，这首长歌最终在跨越生死的祝福中缓缓收束。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "url": "https://www.shazam.com/album/385804027/blowin-away",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（Blowin' Away 专辑页）",
+      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Altar Boy and the Thief": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Altar Boy and the Thief",
+    "category": "C",
+    "songwriters": [
+      "Joan Baez"
+    ],
+    "language": "en",
+    "theme_zh": "献给她的同性恋歌迷：在酒吧的阴影与人群中，人们寻找一点解脱与做自己的地方。",
+    "interpretation_zh": "贝兹明言这首歌是献给她的同性恋歌迷的，据报道也与圣莫尼卡一家同性恋酒吧有关；次年她便公开参与反对加州“布里格斯倡议”的义演。歌里的人物一一登场：修眉、缎子般皮肤的舞者，戴翡翠戒指、默默制止打斗的高个子，有妻有子却把半生花在酒吧台球桌边的卡车司机。标题的“祭坛侍童与小偷”是她最喜欢的一对恋人——在点唱机黄蓝的光里相拥起舞。在她眼中，他们永远无羞、无驯、无可指责。注：部分唱片与乐评把标题拼作 Alter Boy。",
+    "key_line_original": "unshamed, untamed, and unblamed",
+    "key_line_zh": "无羞、无驯、无可指责。",
+    "listening_note_zh": "听钢琴伴奏的克制，她不猎奇、不说教，只是陪这些人坐一晚。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://faroutmagazine.co.uk/joan-baez-six-best-songs/"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "开头",
+        "meaning_zh": "夜里，在阴影与人群的安全之中，人们寻找一块不受束缚的地盘，买卖随意的目光。母亲也许曾试图理解，父亲的小男子汉放弃了向首领敬礼，只为寻找一点解脱。"
+      },
+      {
+        "label_zh": "舞者",
+        "meaning_zh": "修得精细的眉毛、缎子般的皮肤，笑容魅惑而充满拉丁风情，奥运选手般的身体在舞步上，香水浓得像热气。他辞了工作、改了名字，是酒吧里短暂的明星。"
+      },
+      {
+        "label_zh": "酒吧众生",
+        "meaning_zh": "戴翡翠戒指的高个子一言不发制止打斗，警察巡逻而过；有妻有子的卡车司机宁愿把半生花在波希米亚式的台球与解脱里。每个人都有白天之外的另一面。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "她最喜欢的一对恋人在点唱机黄蓝的光里起舞、相拥，如年轻恋人。在她眼中他们永远无羞、无驯、无可指责——祭坛侍童与小偷，为自己争取一点解脱。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整歌词外链（Shazam 专辑页，兜底）",
+      "url": "https://www.shazam.com/album/385804027/blowin-away",
+      "provider": "Shazam",
+      "version": "Joan Baez 版（Blowin' Away 专辑页）",
+      "notes": "未找到可信的琼版单曲歌词页（官方/Shazam单曲/Apple单曲/Musixmatch/Genius），故诚实标注为 Shazam 专辑页兜底，请在专辑内点开本曲查看歌词；已打开验证专辑页标题与艺人无误。",
+      "language": "en"
+    }
+  },
+  "blowin-away::Cry Me a River": {
+    "album": "Blowin' Away",
+    "album_year": 1977,
+    "title": "Cry Me a River",
+    "category": "C",
+    "songwriters": [
+      "Arthur Hamilton"
+    ],
+    "language": "en",
+    "theme_zh": "如今你说你孤独、说你抱歉、说你爱我——那就为我哭出一条河吧，我曾为你哭过一条河。",
+    "interpretation_zh": "阿瑟·汉密尔顿1953年写下这首歌，原想给埃拉·菲茨杰拉德在电影里唱，却被删掉；他的高中同学朱莉·伦敦1955年首录并使之成为标准曲，伦敦的版本后来入选美国国会图书馆国家录音登记册。贝兹以柔和的爵士编曲收尾全碟：不控诉、不哀求，只是把对方当年的冷漠原样奉还。歌中“爱太庸俗”一词当年曾让唱片公司高管皱眉，如今听来正是全歌最锋利的一刀。",
+    "key_line_original": "I cried a river over you",
+    "key_line_zh": "我曾为你哭出一条河。",
+    "listening_note_zh": "听她唱标题句时的平静，报复被唱成了优雅的告别。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowin%27_Away",
+      "https://en.wikipedia.org/wiki/Cry_Me_a_River_(1953_song)"
+    ],
+    "verse_sections": [
+      {
+        "label_zh": "第一节",
+        "meaning_zh": "如今你说你孤独，整夜哭泣；那你就为我哭出一条河吧——我曾为你哭出一条河。对方的孤独被轻轻推回，泪水的账目一目了然，谁欠谁的十分清楚。"
+      },
+      {
+        "label_zh": "第二节",
+        "meaning_zh": "如今你说你抱歉，为自己的不忠道歉；那就为我哭出一条河吧，我曾为你哭过。道歉来得太迟，她要的不是歉意，而是与她当年同样分量的眼泪。"
+      },
+      {
+        "label_zh": "桥段",
+        "meaning_zh": "你曾把我逼得几乎发疯，自己却不曾掉一滴泪；我记得你说过的一切——你说爱太庸俗，你说你与我结束了。那些旧话被逐句翻出来摆在面前，无可抵赖，也无可挽回。"
+      },
+      {
+        "label_zh": "结尾",
+        "meaning_zh": "如今你说你爱我，那就证明给我看：来吧，为我哭出一条河，因为我曾为你哭过。标题句反复落下，像河水一次次漫过堤岸，把旧情冲得干干净净。"
+      }
+    ],
+    "full_translation": null,
+    "lyrics_link": {
+      "label": "完整英文歌词（Shazam，Julie London 成名版）",
+      "url": "https://www.shazam.com/song/716358233/cry-me-a-river",
+      "provider": "Shazam",
+      "version": "Julie London 版（1955年成名版，非琼版）",
+      "notes": "未找到可信的琼版单曲歌词页；此为使本歌成为标准曲的伦敦版，已打开验证页面含完整歌词且作者标注为 Arthur Hamilton，歌词与琼版大体相同（琼版个别词句略有出入）。",
+      "language": "en"
     }
   }
 };
