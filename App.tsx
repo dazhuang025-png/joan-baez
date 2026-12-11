@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
@@ -172,6 +172,51 @@ const Sidebar: React.FC<{
   );
 };
 
+
+const TributePlayer: React.FC = () => {
+  const [state, setState] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
+  const audioRef = useRef<HTMLAudioElement>(null);
+
+  const load = async () => {
+    setState('loading');
+    try {
+      const res = await fetch('/yongheng-yu-yiri.b64.txt');
+      if (!res.ok) throw new Error(String(res.status));
+      const b64 = (await res.text()).replace(/\s/g, '');
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const url = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+      if (audioRef.current) {
+        audioRef.current.src = url;
+        setState('ready');
+        await audioRef.current.play().catch(() => undefined);
+      }
+    } catch {
+      setState('error');
+    }
+  };
+
+  return (
+    <div className="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-5">
+      <p className="flex items-center gap-2 text-sm font-bold text-amber-950">
+        <Music className="h-4 w-4" /> 《永恒与一日》完整版
+      </p>
+      <p className="mt-1 text-xs text-stone-500">词：柏拉那 · Suno 制作 · 英文演唱</p>
+      {state !== 'ready' && (
+        <button
+          onClick={load}
+          disabled={state === 'loading'}
+          className="mt-4 rounded-full bg-amber-800 px-6 py-2.5 text-sm font-bold text-white shadow transition hover:bg-amber-900 disabled:opacity-60"
+        >
+          {state === 'loading' ? '正在加载歌曲…' : state === 'error' ? '加载失败，点这里重试' : '▶ 播放这首歌'}
+        </button>
+      )}
+      <audio ref={audioRef} controls preload="none" className={state === 'ready' ? 'mt-4 w-full' : 'hidden'} />
+    </div>
+  );
+};
+
 const TributePanel: React.FC = () => {
   const [langMode, setLangMode] = useState<LanguageMode>('dual');
   return (
@@ -190,6 +235,7 @@ const TributePanel: React.FC = () => {
           <p className="mt-4 flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-amber-900/60">
             <PenTool className="h-4 w-4" /> By {TRIBUTE.author}
           </p>
+          <TributePlayer />
           <div className="mt-8 inline-flex rounded-xl border border-stone-200 bg-stone-100 p-1 shadow-inner">
             {(['en', 'dual', 'zh'] as LanguageMode[]).map((mode) => (
               <button
