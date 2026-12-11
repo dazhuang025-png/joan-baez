@@ -247,7 +247,7 @@ const SiteFooter: React.FC = () => (
       <p className="mt-4">
         <span className="font-bold text-stone-700">站长：柏拉那</span>
         <span className="mx-2 text-stone-300">·</span>
-        <span className="font-bold text-stone-700">共创伙伴：木木</span>
+        <span className="font-bold text-stone-700">共创AI伙伴：木木</span>
       </p>
       <p className="mt-2">
         <span className="font-bold text-stone-700">联系站长</span>
