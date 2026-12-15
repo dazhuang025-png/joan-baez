@@ -463,7 +463,7 @@ const SiteFooter: React.FC<{ onOpenGuestbook?: () => void }> = ({ onOpenGuestboo
       </p>
       <p className="mt-2">
         如您是相关权利方，认为本站任何内容侵犯了您的权益，请发邮件到
-        <a className="mx-1 underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a>
+        <a className="mx-1 underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:admin@gezhe.ccwu.cc">admin@gezhe.ccwu.cc</a>
         联系站长，我们将在收到通知后尽快核实并删除或更正相关内容。
       </p>
       <p className="mt-2">
@@ -472,16 +472,11 @@ const SiteFooter: React.FC<{ onOpenGuestbook?: () => void }> = ({ onOpenGuestboo
       <p className="mt-4">
         <span className="font-bold text-stone-700">站长：柏拉那</span>
         <span className="mx-2 text-stone-300">·</span>
-        <span className="font-bold text-stone-700">共创AI伙伴：木木</span>
+        <span className="font-bold text-stone-700">共创AI伙伴：木芽&amp;木木</span>
       </p>
       <p className="mt-2">
-        <span className="font-bold text-stone-700">联系站长</span>
-        <span className="mx-2 text-stone-300">·</span>
-        <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:18208136@qq.com">18208136@qq.com</a>
-        <span className="mx-2 text-stone-300">·</span>
-        <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a>
-        <span className="mx-2 text-stone-300">·</span>
-        微信号：sardus
+        <span className="font-bold text-stone-700">联系站长或者商务合作：</span>
+        <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:admin@gezhe.ccwu.cc">admin@gezhe.ccwu.cc</a>
       </p>
       {onOpenGuestbook && (
         <p className="mt-3">
