@@ -216,7 +216,7 @@ const TributePlayer: React.FC = () => {
       <p className="flex items-center gap-2 text-sm font-bold text-amber-950">
         <Music className="h-4 w-4" /> 《永恒与一日》完整版
       </p>
-      <p className="mt-1 text-xs text-stone-500">词：柏拉那 · Suno 制作 · 英文演唱</p>
+      <p className="mt-1 text-xs text-stone-500">词：Bolana · Suno 制作 · 英文演唱</p>
       {state !== 'ready' && (
         <button
           onClick={load}
@@ -470,7 +470,7 @@ const SiteFooter: React.FC<{ onOpenGuestbook?: () => void }> = ({ onOpenGuestboo
         专辑封面图片版权归原唱片公司及相关权利方所有，本站仅作介绍与识别之用，图片由 Apple Music、Cover Art Archive 等来源提供。
       </p>
       <p className="mt-4">
-        <span className="font-bold text-stone-700">站长：柏拉那</span>
+        <span className="font-bold text-stone-700">站长：Bolana</span>
         <span className="mx-2 text-stone-300">·</span>
         <span className="font-bold text-stone-700">共创AI伙伴：木芽&amp;木木</span>
       </p>
