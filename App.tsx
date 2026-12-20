@@ -478,6 +478,10 @@ const SiteFooter: React.FC<{ onOpenGuestbook?: () => void }> = ({ onOpenGuestboo
         <span className="font-bold text-stone-700">联系站长或者商务合作：</span>
         <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:admin@gezhe.ccwu.cc">admin@gezhe.ccwu.cc</a>
       </p>
+      <p className="mt-2">
+        站长也为独立音乐人与艺术家定制这样的作品档案网站——专辑、歌词与故事，一页页安放好。有意者请联系站长：
+        <a className="underline decoration-amber-300 underline-offset-2 hover:text-amber-800" href="mailto:admin@gezhe.ccwu.cc">admin@gezhe.ccwu.cc</a>
+      </p>
       {onOpenGuestbook && (
         <p className="mt-3">
           <button
